@@ -1,4 +1,4 @@
-# gtfs-portale-immobiliare
+# gtfs-portale
 
 Fermate del trasporto pubblico italiano con tipi di mezzo, numero di linee e partenze giornaliere, calcolate dai feed GTFS.
 
