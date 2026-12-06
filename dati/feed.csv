@@ -1,0 +1,106 @@
+id_feed,gestore,area,validita_da,validita_a,fermate,licenza,aggiornato
+mdb-1047,Delcomar,Sardinia / Câdesédda/Calasetta,2026-01-01,2027-03-28,7,https://creativecommons.org/licenses/by/4.0/deed.it,2026-12-06
+mdb-1052,TRENITALIA,Sardinia / Figari/Golfo Aranci,2026-06-06,2026-12-12,42,,2026-12-06
+mdb-1059,Autolinee Varesine,Lombardy / Varese,2026-11-19,2027-06-08,1758,,2026-12-06
+mdb-1062,Automobilistico,Veneto / Venice,2026-12-07,2027-01-10,2206,,2026-12-06
+mdb-1063,Azienda del Consorzio Trasporti Veneziano (ACTV) Navigazione,Veneto / Cavallino-Treporti,2026-11-20,2026-12-23,139,https://actv.avmspa.it/it/content/catalogo-dei-dati-metadati-e-banche-dati-actv,2026-12-06
+mdb-1068,Toremar Toscana Regionale Marittima,Tuscany / Isola del Giglio,2026-01-14,2026-12-31,10,,2026-12-06
+mdb-1294,Roma Servizi per la Mobilità,Lazio / Rome,2026-11-30,2027-01-06,8336,https://romamobilita.it/it/tecnologie/open-data/dataset,2026-12-06
+mdb-1319,Trenitalia,Liguria / Genoa,2026-01-15,2026-12-12,313,http://www.opendefinition.org/licenses/cc-by,2026-12-06
+mdb-2008,ASPO Olbia,Sardinia / Olbia,2026-10-27,2026-12-31,422,https://www.sardegnamobilita.it/open-data,2026-12-06
+mdb-2020,STP Brindisi,Apulia / Ostuni,2026-12-01,2026-12-31,58,https://www.stpbrindisi.it/index.php/linee-e-orari/open-data-esercizio,2026-12-06
+mdb-2021,STP Brindisi,Apulia / Brindisi,2026-12-01,2026-12-31,798,https://www.stpbrindisi.it/index.php/linee-e-orari/open-data-esercizio,2026-12-06
+mdb-2022,STP Brindisi,Apulia / Brindisi,2026-12-01,2026-12-31,355,https://www.stpbrindisi.it/index.php/linee-e-orari/open-data-esercizio,2026-12-06
+mdb-2023,STP Brindisi,Apulia / Francavilla Fontana,2026-12-01,2026-12-31,62,https://www.stpbrindisi.it/index.php/linee-e-orari/open-data-esercizio,2026-12-06
+mdb-2666,Azienda Trasporti MIlanesi (ATM),Lombardy / Milan,2026-12-01,2027-01-04,4913,https://dati.comune.milano.it/dataset/ds929-orari-del-trasporto-pubblico-locale-nel-comune-di-milano-in-formato-gtfs,2026-12-06
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,Calabria / Rende,1970-01-01,2027-12-31,6243,https://dati.regione.calabria.it/catalogo/percorsi-linee-trasporto-pubblico/,2026-12-06
+mdb-2687,Gruppo Torinese Trasporti (GTT),Piemont / Agliè,2026-10-22,2027-01-31,7054,https://www.gtt.to.it/gtt_gtfs_license.html,2026-12-06
+mdb-2993,ASARA GIUSEPPE EREDI AUTOSERVIZI S.R.L.,Sardinia / Quartu Sant'Aleni/Quartu Sant'Elena,2026-01-01,2027-06-30,1973,,2026-12-06
+mdb-3041,Trasporto Passeggeri Emilia-Romagna,Emilia-Romagna / Bologna,2025-12-23,2026-12-31,3,https://solweb.tper.it/web/tools/open-data/open-data.aspx,2026-12-06
+mdb-3386,Cotral S.p.A.,Lazio / Rome,2026-11-30,2027-01-03,13614,https://proxy.busone.app/cotral/readme,2026-12-06
+mdb-3548,Azienda del Consorzio Trasporti Veneziano (ACTV) Navigazione,Veneto / Cavallino-Treporti,2026-09-12,2026-12-13,142,https://proxy.busone.app/actv-nav/readme,2026-12-06
+mdb-3551,TEP S.p.A.,Emilia-Romagna / Parma,2026-10-07,2027-06-05,4600,https://proxy.busone.app/tep/readme,2026-12-06
+mdb-3554,SETA S.p.A. - Modena,Emilia-Romagna / Baiso,2026-11-03,2026-12-23,4770,https://proxy.busone.app/seta-mo/readme,2026-12-06
+mdb-3557,SETA S.p.A. - Reggio Emilia,Emilia-Romagna / Albinea,2026-11-03,2026-12-23,3153,https://proxy.busone.app/seta-re/readme,2026-12-06
+mdb-3560,SETA S.p.A. - Piacenza,Emilia-Romagna / Agazzano,2026-11-03,2026-12-23,1761,https://proxy.busone.app/seta-pc/readme,2026-12-06
+mdb-3563,Autolinee Toscane S.p.A.,Tuscany / Florence,2026-12-05,2026-12-25,33713,https://proxy.busone.app/toscana/readme,2026-12-06
+mdb-3566,TPL FVG,Friuli-Venezia Giulia / Trieste,2026-11-02,2027-02-28,7944,https://proxy.busone.app/TPLFVG/readme,2026-12-06
+mdb-3569,TRENITALIA S.p.A.,,2026-10-17,2027-12-11,1909,https://proxy.busone.app/trenitalia/readme,2026-12-06
+mdb-3571,Italo,Calabria / Villa San Giovanni,2026-12-04,2027-06-12,68,https://proxy.busone.app/italo/readme,2026-12-06
+mdb-3573,STA - Südtiroler Transportstrukturen AG,Trentino-Alto Adige/Südtirol / Bolzano - Bozen,2025-12-14,2027-08-31,6335,https://proxy.busone.app/sta/readme,2026-12-06
+mdb-3576,START Romagna S.p.A.,Emilia-Romagna / Ravenna,2026-11-18,2027-01-03,8446,https://proxy.busone.app/start/readme,2026-12-06
+mdb-3579,AMTAB S.p.A.,Apulia / Bari,2026-11-30,2026-12-22,1107,https://proxy.busone.app/amtab/readme,2026-12-06
+mdb-3582,Trentino trasporti S.p.A.,Lombardy / Anfo,2026-09-10,2027-06-25,3973,https://proxy.busone.app/trentino/readme,2026-12-06
+mdb-3584,Busitalia Veneto S.p.A.,Veneto / Padua,2026-11-23,2027-01-04,3877,https://proxy.busone.app/biv/readme,2026-12-06
+mdb-3587,Gruppo Torinese Trasporti (GTT),Piemont / Turin,2026-12-04,2027-12-31,7025,https://proxy.busone.app/gtt/readme,2026-12-06
+mdb-3590,Azienda del Consorzio Trasporti Veneziano (ACTV) Automobilistico,Veneto / Venice,2026-09-07,2026-12-13,2207,https://proxy.busone.app/actv-aut/readme,2026-12-06
+mdb-3659,STC Società Trasporti Cerignola,Apulia / Cerignola,2026-10-01,2027-12-31,41,https://creativecommons.org/licenses/by/4.0/,2026-12-06
+mdb-3718,Trenitalia,Lazio / Rome,2026-11-21,2027-12-11,1940,,2026-12-06
+mdb-3719,Italo - Nuovo Trasporto Viaggiatori,Lazio / Rome,2026-11-21,2027-02-02,63,,2026-12-06
+mdb-3722,Comune di Marsala,Sicily / Marsala,2026-11-02,2027-06-13,572,,2026-12-06
+mdb-854,Azienda Trasporti Automobilistici Pubblici delle Province di Biella e Vercelli (ATAP),Piemont / Biella,2026-01-01,2027-12-31,2311,,2026-12-06
+mdb-855,Trenord,Lombardy / Milan,2026-07-26,2026-12-12,520,,2026-12-06
+mdb-891,Alilaguna,Veneto / Venice,2026-10-28,2027-04-30,25,,2026-12-06
+mdb-893,Azienda Napoletana Mobilità,Campania / Naples,2026-12-07,2026-12-31,2369,,2026-12-06
+mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,Sardinia / Aristanis/Oristano,2026-01-01,2026-12-31,3442,,2026-12-06
+mdb-912,Miccolis S.p.A.,Apulia,2022-01-01,2022-12-31,326,,2026-12-06
+mdb-978,Trentino Trasporti SpA (TT),Trentino-Alto Adige/Südtirol / Trento,2026-09-10,2027-06-08,1116,,2026-12-06
+mdb-991,ATP Nuoro,Sardinia / Nùgoro/Nuoro,2026-01-01,2026-12-31,315,https://creativecommons.org/licenses/by/4.0/deed.it,2026-12-06
+tld-47,"Azienda Napoletana Mobilità, Trenitalia",Campania / Naples,2026-12-07,2026-12-31,2369,,2026-12-06
+tld-4833,"Ente Autonomo Volturno  S.r.l., Prova",Campania / Naples,2025-09-15,2030-12-31,4210,,2026-12-06
+tld-576,CTM SpA Cagliari,Sardinia / Cagliari - Casteddu,2026-12-06,2027-01-31,967,,2026-12-06
+tld-6952,Autolinee Toscane - ExtraUrbano Arezzo,Tuscany / Arezzo,2026-03-25,2026-12-31,3300,,2026-12-06
+tld-6953,Autolinee Toscane - ExtraUrbano Firenze,Tuscany / Florence,2026-03-24,2026-12-31,3128,,2026-12-06
+tld-6955,Autolinee Toscane - ExtraUrbano Siena,Tuscany / Siena,2026-03-25,2026-12-31,2977,,2026-12-06
+tld-6956,GEST S.p.A.,Tuscany / Florence,2026-08-10,2026-12-30,61,,2026-12-06
+tld-6957,Autolinee Toscane - Linee Regionali,Tuscany / Prato,2026-03-25,2026-12-31,537,,2026-12-06
+tld-6958,Autolinee Toscane - Servizi Sostitutivi Ferro,Tuscany / Arezzo,2025-12-22,2026-12-31,97,,2026-12-06
+tld-6959,Autolinee Toscane - Urbano Area Metropolitana Fiorentina,Tuscany / Florence,2026-03-26,2026-12-31,2422,,2026-12-06
+tld-6960,Autolinee Toscane - Debole Extraurbano CEV,Tuscany / Montelupo Fiorentino,2026-03-25,2026-12-31,114,,2026-12-06
+tld-6963,Autolinee Toscane - Emg Extraurbano Pisa,Tuscany / San Miniato,2026-03-25,2026-12-31,1750,,2026-12-06
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,Tuscany / Carrara,2026-03-30,2026-12-31,938,,2026-12-06
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,Tuscany / Casciana Terme Lari,2026-03-24,2026-12-31,1739,,2026-12-06
+tld-6969,Autolinee Toscane - Urbano Livorno,Tuscany / Livorno,2026-03-25,2026-12-31,503,,2026-12-06
+tld-6970,Autolinee Toscane - Urbano Pisa,Tuscany / Pisa,2026-03-25,2026-12-31,773,,2026-12-06
+tld-6972,Autolinee Toscane - Servizi Area Poggibonsi,Tuscany / Poggibonsi,2026-03-25,2026-12-31,200,,2026-12-06
+tld-6973,Autolinee Toscane - Urbano Cecina,Tuscany / Cecina,2026-03-25,2026-12-31,277,,2026-12-06
+tld-6974,Autolinee Toscane - Urbano Colle Valdelsa,Tuscany / Colle di Val d'Elsa,2026-03-25,2026-12-31,127,,2026-12-06
+tld-6975,Autolinee Toscane - Urbano Piombino,Tuscany / Piombino,2026-03-25,2026-12-31,222,,2026-12-06
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,Tuscany / Rosignano Marittimo,2026-03-25,2026-12-31,437,,2026-12-06
+tld-6977,Autolinee Toscane - Urbano San Gimignano,Tuscany / San Gimignano,2026-03-25,2026-12-31,91,,2026-12-06
+tld-6978,Autolinee Toscane - Urbano Portoferraio,Tuscany / Portoferraio,2026-03-25,2026-12-31,143,,2026-12-06
+tld-6979,Autolinee Toscane - Urbano Grosseto,Tuscany / Grosseto,2026-03-25,2026-12-31,206,,2026-12-06
+tld-6980,Autolinee Toscane - Urbano Follonica,Tuscany / Follonica,2026-03-25,2026-12-31,96,,2026-12-06
+tld-6981,Autolinee Toscane - Emg Urbano Volterra,Tuscany / Volterra,2026-03-25,2026-12-31,62,,2026-12-06
+tld-6982,Autolinee Toscane - Urbano Certaldo,Tuscany / Certaldo,2026-03-25,2026-12-31,118,,2026-12-06
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,Tuscany / San Marcello Piteglio,2026-03-25,2026-12-31,507,,2026-12-06
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,Tuscany / Carmignano,2026-03-25,2026-12-31,360,,2026-12-06
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,Tuscany / Pisa,2026-03-25,2026-12-31,418,,2026-12-06
+tld-6986,Autolinee Toscane - Emg Extraurbano Lucca,Tuscany / Capannori,2026-03-25,2026-12-31,2985,,2026-12-06
+tld-6987,Autolinee Toscane - ExtraUrbano Lucca,Tuscany / Lucca,2026-03-24,2026-12-31,3566,,2026-12-06
+tld-6988,Autolinee Toscane - ExtraUrbano Pistoia,Tuscany / Pistoia,2026-03-24,2026-12-31,1953,,2026-12-06
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,Tuscany / Prato,2026-03-24,2026-12-31,924,,2026-12-06
+tld-6990,Autolinee Toscane - Urbano Empoli,Tuscany / Empoli,2026-03-25,2026-12-31,234,,2026-12-06
+tld-6991,Autolinee Toscane - Urbano Lucca,Tuscany / Lucca,2026-03-25,2026-12-31,739,,2026-12-06
+tld-6992,Autolinee Toscane - Urbano Massa,Tuscany / Massa,2026-03-25,2026-12-31,353,,2026-12-06
+tld-6993,Autolinee Toscane - Urbano Pistoia,Tuscany / Pistoia,2026-03-25,2026-12-31,1049,,2026-12-06
+tld-6994,Autolinee Toscane - Urbano Viareggio,Tuscany / Viareggio,2026-03-25,2026-12-31,220,,2026-12-06
+tld-6995,Autolinee Toscane - Urbano Carrara,Tuscany / Carrara,2026-03-25,2026-12-31,300,,2026-12-06
+tld-6996,Autolinee Toscane - Urbano Massa e Carrara,Tuscany / Massa,2026-03-25,2026-12-31,271,,2026-12-06
+tld-6997,Autolinee Toscane - Emg Urbano Pontedera,Tuscany / Pontedera,2026-03-25,2026-12-31,126,,2026-12-06
+tld-6998,Autolinee Toscane - Emg Urbano San Miniato,Tuscany / San Miniato,2026-03-25,2026-12-31,53,,2026-12-06
+tld-6999,Autolinee Toscane - Urbano Montecatini Terme,Tuscany / Montecatini-Terme,2026-03-25,2026-12-31,42,,2026-12-06
+tld-7000,Autolinee Toscane - Urbano Pescia,Tuscany / Pescia,2026-03-30,2026-12-31,58,,2026-12-06
+tld-7002,Autolinee Toscane - Emg Extraurbano Sansepolcro,Tuscany / Sansepolcro,2026-03-25,2026-12-31,214,,2026-12-06
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,Tuscany / Caprese Michelangelo,2026-03-25,2026-12-31,803,,2026-12-06
+tld-7005,Trasporto Ferroviario Toscano,Tuscany / Arezzo,2026-09-08,2026-12-12,25,,2026-12-06
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,Tuscany / Montevarchi,2026-03-25,2026-12-31,587,,2026-12-06
+tld-7007,Autolinee Toscane - Emg Extraurbano Civitella in Val di Chiana,Tuscany / Civitella in Val di Chiana,,,0,,2026-12-06
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,Tuscany / Montepulciano,2026-03-26,2026-12-31,1033,,2026-12-06
+tld-7010,Autolinee Toscane - Urbano Arezzo,Tuscany / Arezzo,2026-03-25,2026-12-31,857,,2026-12-06
+tld-7011,Autolinee Toscane - Urbano Chiusi,Tuscany / Chiusi,2026-03-25,2026-12-31,65,,2026-12-06
+tld-7012,Autolinee Toscane - Urbano Chianciano Terme,Tuscany / Chianciano Terme,2026-03-25,2026-12-31,59,,2026-12-06
+tld-7013,Autolinee Toscane - Urbano Montepulciano,Tuscany / Montepulciano,2026-03-25,2026-12-31,50,,2026-12-06
+tld-7014,Autolinee Toscane - Urbano Siena,Tuscany / Siena,2026-03-25,2026-12-31,770,,2026-12-06
+tld-7015,Autolinee Toscane - Emg Extraurbano Monte San Savino,Tuscany / Monte San Savino,2026-03-25,2026-12-31,153,,2026-12-06
+tld-958,Azienda Mobilità e Trasporti,Liguria / Genoa,2026-12-03,2027-01-22,2751,,2026-12-06

@@ -1,0 +1,60 @@
+id_feed,gestore,id_fermata,nome,lat,lon,mezzi,linee,partenze_feriale,partenze_domenica
+tld-7012,Autolinee Toscane - Urbano Chianciano Terme,CHO001_600,Chianciano Viale Dante,43.058172,11.826327,bus,2,9,0
+tld-7012,Autolinee Toscane - Urbano Chianciano Terme,CHO002_600,Cavernano,43.063821,11.832078,bus,2,7,0
+tld-7012,Autolinee Toscane - Urbano Chianciano Terme,CHO003_600,V.Risorgimento 73,43.060463,11.829151,bus,2,6,0
+tld-7012,Autolinee Toscane - Urbano Chianciano Terme,CHO004_600,Cavernano 31,43.062167,11.83115,bus,2,7,0
+tld-7012,Autolinee Toscane - Urbano Chianciano Terme,CHO005_600,V.Del Prato 24,43.060575,11.829823,bus,2,7,0
+tld-7012,Autolinee Toscane - Urbano Chianciano Terme,CHO022_600,P.Za Indipendenza,43.037088,11.823835,bus,2,9,0
+tld-7012,Autolinee Toscane - Urbano Chianciano Terme,CHO024_600,V.Le Baccelli 92,43.038729,11.820082,bus,2,9,0
+tld-7012,Autolinee Toscane - Urbano Chianciano Terme,CHO027_600,"Via Roma, 15",43.043347,11.815381,bus,2,9,0
+tld-7012,Autolinee Toscane - Urbano Chianciano Terme,CHO028_600,Via Roma Ang. P.Za Italia,43.044447,11.814638,bus,2,9,0
+tld-7012,Autolinee Toscane - Urbano Chianciano Terme,CHO067_600,Viale Liberta' N.36,43.057196,11.823938,bus,2,9,0
+tld-7012,Autolinee Toscane - Urbano Chianciano Terme,CHO073_600,Sant'Elena (Esterno),43.056386,11.821912,bus,2,9,0
+tld-7012,Autolinee Toscane - Urbano Chianciano Terme,CHO074_600,V.Le Liberta' 166 (Ang. V.Piave),43.054579,11.823081,bus,1,0,0
+tld-7012,Autolinee Toscane - Urbano Chianciano Terme,CHO075_600,V.Le Liberta' (Consorzio Agrario),43.052127,11.821385,bus,1,0,0
+tld-7012,Autolinee Toscane - Urbano Chianciano Terme,CHO076_600,V.Le Liberta',43.050674,11.820312,bus,1,0,0
+tld-7012,Autolinee Toscane - Urbano Chianciano Terme,CHO077_600,V.Le Liberta' 356 (Hotel Rossana),43.048276,11.818899,bus,1,0,0
+tld-7012,Autolinee Toscane - Urbano Chianciano Terme,CHO078_600,V.Le Liberta' (Bar Florida),43.046768,11.817772,bus,1,0,0
+tld-7012,Autolinee Toscane - Urbano Chianciano Terme,CHO080_600,V.Le Roma Ang. Largo Siena,43.042747,11.815449,bus,2,9,0
+tld-7012,Autolinee Toscane - Urbano Chianciano Terme,CHO110_600,Viale Liberta' N.65,43.056864,11.823433,bus,2,9,0
+tld-7012,Autolinee Toscane - Urbano Chianciano Terme,CHO112_600,Sant'Elena (Interno),43.055871,11.819536,bus,1,6,0
+tld-7012,Autolinee Toscane - Urbano Chianciano Terme,CHO113_600,"Via Di Vittorio, 62",43.053533,11.821132,bus,1,9,0
+tld-7012,Autolinee Toscane - Urbano Chianciano Terme,CHO114_600,"Via Di Vittorio, 104",43.052425,11.820413,bus,1,9,0
+tld-7012,Autolinee Toscane - Urbano Chianciano Terme,CHO115_600,"Via Di Vittorio, 138",43.051398,11.81955,bus,1,9,0
+tld-7012,Autolinee Toscane - Urbano Chianciano Terme,CHO116_600,"Via Dei Colli, 92",43.049888,11.816715,bus,2,18,0
+tld-7012,Autolinee Toscane - Urbano Chianciano Terme,CHO117_600,Via Aldo Moro,43.05051,11.815754,bus,2,18,0
+tld-7012,Autolinee Toscane - Urbano Chianciano Terme,CHO118_600,"Via Tevere, 125",43.051948,11.817856,bus,2,18,0
+tld-7012,Autolinee Toscane - Urbano Chianciano Terme,CHO120_600,V.Lombardia Ang Via Ingegnoli,43.047864,11.816773,bus,1,9,0
+tld-7012,Autolinee Toscane - Urbano Chianciano Terme,CHO121_600,Via Lombardia,43.046649,11.815669,bus,1,9,0
+tld-7012,Autolinee Toscane - Urbano Chianciano Terme,CHO123_600,Chianciano-Ufficio Postale,43.044798,11.813313,bus,1,9,0
+tld-7012,Autolinee Toscane - Urbano Chianciano Terme,CHO126_600,"Via Pascoli, 22",43.03824,11.819615,bus,2,9,0
+tld-7012,Autolinee Toscane - Urbano Chianciano Terme,CHO127_600,"Via Marchesi, 45",43.03689,11.819997,bus,2,9,0
+tld-7012,Autolinee Toscane - Urbano Chianciano Terme,CHO128_600,Via Marchesi (Parcheggio),43.036294,11.822787,bus,2,9,0
+tld-7012,Autolinee Toscane - Urbano Chianciano Terme,CHO137_600,"Via Lombardia, 49",43.046294,11.814552,bus,2,9,0
+tld-7012,Autolinee Toscane - Urbano Chianciano Terme,CHO138_600,"Via Lombardia, 23",43.046912,11.81597,bus,2,9,0
+tld-7012,Autolinee Toscane - Urbano Chianciano Terme,CHO139_600,Via Di Vittorio Ang Ingenioli,43.047935,11.817015,bus,2,9,0
+tld-7012,Autolinee Toscane - Urbano Chianciano Terme,CHO144_600,"Via Di Vittorio,97",43.051483,11.819753,bus,2,9,0
+tld-7012,Autolinee Toscane - Urbano Chianciano Terme,CHO145_600,Via Di Vittorio (Hotel Luca),43.05369,11.821364,bus,2,9,0
+tld-7012,Autolinee Toscane - Urbano Chianciano Terme,CHO146_600,S.Elena (Interno),43.055996,11.820483,bus,2,6,0
+tld-7012,Autolinee Toscane - Urbano Chianciano Terme,CHO153_600,Chianciano-P.Zza Italia (Taxi),43.044622,11.813824,bus,2,9,0
+tld-7012,Autolinee Toscane - Urbano Chianciano Terme,CHO154_600,Terme Sillene (Interno),43.042395,11.81067,bus,2,18,0
+tld-7012,Autolinee Toscane - Urbano Chianciano Terme,CHO155_600,Via Le Piane,43.041043,11.812046,bus,2,18,0
+tld-7012,Autolinee Toscane - Urbano Chianciano Terme,CHO157_600,Via Le Piane (Hotel Gina),43.039862,11.812667,bus,2,18,0
+tld-7012,Autolinee Toscane - Urbano Chianciano Terme,CHO158_600,"Via Le Piane, 106",43.03924,11.812332,bus,2,18,0
+tld-7012,Autolinee Toscane - Urbano Chianciano Terme,CHO159_600,Via Galilei (Gabbiano),43.038138,11.81193,bus,1,18,0
+tld-7012,Autolinee Toscane - Urbano Chianciano Terme,CHO161_600,"Via Galilei, 92",43.039395,11.810244,bus,1,18,0
+tld-7012,Autolinee Toscane - Urbano Chianciano Terme,CHO162_600,Le Piane (Casa Cantoniera),43.040357,11.806138,bus,2,18,0
+tld-7012,Autolinee Toscane - Urbano Chianciano Terme,CHO163_600,Via Le Piane Ang. Galilei,43.039151,11.81228,bus,2,18,0
+tld-7012,Autolinee Toscane - Urbano Chianciano Terme,CHO164_600,Via Le Piane (Hotel Piane),43.039859,11.812418,bus,2,18,0
+tld-7012,Autolinee Toscane - Urbano Chianciano Terme,CHO165_600,Via Le Piane Ang. Via Volta,43.041317,11.812255,bus,2,18,0
+tld-7012,Autolinee Toscane - Urbano Chianciano Terme,CHO241_600,Chianciano-P.Za M.Ri Perugini Acquasanta,43.041467,11.817092,bus,2,9,0
+tld-7012,Autolinee Toscane - Urbano Chianciano Terme,CHO290_600,Via Lombardia,43.046363,11.814369,bus,1,9,0
+tld-7012,Autolinee Toscane - Urbano Chianciano Terme,CHO291_600,Chianciano-P.Zza Italia,43.045024,11.814849,bus,2,9,0
+tld-7012,Autolinee Toscane - Urbano Chianciano Terme,CHO294_600,Chianciano-Autostazione,43.037007,11.826037,bus,2,18,0
+tld-7012,Autolinee Toscane - Urbano Chianciano Terme,CHO390_600,Parco Dei Fucoli,43.039562,11.818414,bus,2,9,0
+tld-7012,Autolinee Toscane - Urbano Chianciano Terme,CHO393_600,Parco Dei Fucoli,43.039793,11.818723,bus,2,9,0
+tld-7012,Autolinee Toscane - Urbano Chianciano Terme,CHO460_600,Chianciano-V.Baccelli,43.037626,11.821762,bus,2,9,0
+tld-7012,Autolinee Toscane - Urbano Chianciano Terme,CHO492_600,Viale Roma Opp. Acquasanta,43.041598,11.816834,bus,2,9,0
+tld-7012,Autolinee Toscane - Urbano Chianciano Terme,CHO530_600,Chianciano-P.Zza Italia (Distr.Fina),43.044523,11.814118,bus,2,9,0
+tld-7012,Autolinee Toscane - Urbano Chianciano Terme,CHO805_600,Chianciano-P.Za Gramsci,43.058193,11.828611,bus,2,18,0
+tld-7012,Autolinee Toscane - Urbano Chianciano Terme,CHO995_600,Chianciano-V.Di Vittorio,43.049959,11.818153,bus,1,9,0

@@ -1,0 +1,127 @@
+id_feed,gestore,id_fermata,nome,lat,lon,mezzi,linee,partenze_feriale,partenze_domenica
+tld-6997,Autolinee Toscane - Emg Urbano Pontedera,CLN113_611,Fornacette 1,43.670615,10.580097,bus,1,17,0
+tld-6997,Autolinee Toscane - Emg Urbano Pontedera,CLN603_611,Oltrarno Chiesino Allori,43.676304,10.615307,bus,1,56,0
+tld-6997,Autolinee Toscane - Emg Urbano Pontedera,CLN637_611,Oltrarno V.Giovanni Xxiii 26,43.673522,10.615304,bus,1,28,0
+tld-6997,Autolinee Toscane - Emg Urbano Pontedera,CLN702_611,Oltrarno V.Giovanni Xxiii 69,43.673601,10.615417,bus,1,28,0
+tld-6997,Autolinee Toscane - Emg Urbano Pontedera,CLN703_611,Fornacette 2,43.671107,10.581472,bus,1,19,0
+tld-6997,Autolinee Toscane - Emg Urbano Pontedera,PNS014_611,Romito V.Pinocchio,43.644438,10.644659,bus,1,20,0
+tld-6997,Autolinee Toscane - Emg Urbano Pontedera,PNS015_611,Romito V.Pinocchio 70,43.64325,10.644319,bus,1,12,0
+tld-6997,Autolinee Toscane - Emg Urbano Pontedera,PNS042_611,V.Cavalcanti,43.638976,10.648746,bus,1,19,0
+tld-6997,Autolinee Toscane - Emg Urbano Pontedera,PNS429_611,Le Melorie V.Prov. Di Gello 191,43.63084,10.609538,bus,1,9,0
+tld-6997,Autolinee Toscane - Emg Urbano Pontedera,PNS430_611,Le Melorie Bar Sport,43.627774,10.615478,bus,1,9,0
+tld-6997,Autolinee Toscane - Emg Urbano Pontedera,PNS437_611,Le Melorie,43.630596,10.610463,bus,1,18,0
+tld-6997,Autolinee Toscane - Emg Urbano Pontedera,PTD001_611,Stazione Fs,43.662307,10.629847,bus,4,97,0
+tld-6997,Autolinee Toscane - Emg Urbano Pontedera,PTD004_611,La Rotta Botteghino,43.660339,10.681591,bus,1,20,0
+tld-6997,Autolinee Toscane - Emg Urbano Pontedera,PTD006_611,Pontedera V.Roma,43.655206,10.6315,bus,2,65,0
+tld-6997,Autolinee Toscane - Emg Urbano Pontedera,PTD007_611,Piazza Martiri,43.663155,10.638848,bus,3,65,0
+tld-6997,Autolinee Toscane - Emg Urbano Pontedera,PTD009_611,Stadio,43.669652,10.642527,bus,1,13,0
+tld-6997,Autolinee Toscane - Emg Urbano Pontedera,PTD010_611,V. Xxiv Maggio,43.664723,10.623278,bus,1,28,0
+tld-6997,Autolinee Toscane - Emg Urbano Pontedera,PTD011_611,Ospedale,43.659239,10.633116,bus,2,37,0
+tld-6997,Autolinee Toscane - Emg Urbano Pontedera,PTD013_611,La Rotta Botteghino,43.660911,10.682122,bus,1,13,0
+tld-6997,Autolinee Toscane - Emg Urbano Pontedera,PTD016_611,Pietroconti,43.663456,10.667054,bus,1,13,0
+tld-6997,Autolinee Toscane - Emg Urbano Pontedera,PTD017_611,V.Le Africa Palazzo Blu (Asl) A,43.656369,10.619106,bus,1,18,0
+tld-6997,Autolinee Toscane - Emg Urbano Pontedera,PTD019_611,Pietroconti,43.663693,10.666253,bus,1,13,0
+tld-6997,Autolinee Toscane - Emg Urbano Pontedera,PTD021_611,Duomo,43.662606,10.635752,bus,5,102,0
+tld-6997,Autolinee Toscane - Emg Urbano Pontedera,PTD025_611,V.Le Italia,43.663764,10.644778,bus,2,65,0
+tld-6997,Autolinee Toscane - Emg Urbano Pontedera,PTD026_611,V.Turati,43.659347,10.630044,bus,1,28,0
+tld-6997,Autolinee Toscane - Emg Urbano Pontedera,PTD027_611,V.Dei Donatori Del Sangue,43.657757,10.628551,bus,1,28,0
+tld-6997,Autolinee Toscane - Emg Urbano Pontedera,PTD031_611,V.Leopardi 1,43.662411,10.63343,bus,2,26,0
+tld-6997,Autolinee Toscane - Emg Urbano Pontedera,PTD032_611,V.Saffi,43.664133,10.634674,bus,3,65,0
+tld-6997,Autolinee Toscane - Emg Urbano Pontedera,PTD033_611,V.V.Veneto 57,43.664585,10.641893,bus,2,26,0
+tld-6997,Autolinee Toscane - Emg Urbano Pontedera,PTD035_611,Gello,43.636078,10.599556,bus,1,9,0
+tld-6997,Autolinee Toscane - Emg Urbano Pontedera,PTD036_611,V.Delle Calende,43.640894,10.590942,bus,1,9,0
+tld-6997,Autolinee Toscane - Emg Urbano Pontedera,PTD037_611,V.T.Romagnola 232,43.665332,10.65643,bus,1,13,0
+tld-6997,Autolinee Toscane - Emg Urbano Pontedera,PTD039_611,Pardossi V.Del Fosso Nuovo,43.665845,10.574265,bus,1,23,0
+tld-6997,Autolinee Toscane - Emg Urbano Pontedera,PTD040_611,(Tmp) Pardossi V.Silone,43.664711,10.575201,bus,1,22,0
+tld-6997,Autolinee Toscane - Emg Urbano Pontedera,PTD050_611,Park Cimitero,43.653132,10.630576,bus,1,112,0
+tld-6997,Autolinee Toscane - Emg Urbano Pontedera,PTD051_611,P.Za Garibaldi,43.66244,10.638413,bus,2,168,0
+tld-6997,Autolinee Toscane - Emg Urbano Pontedera,PTD087_611,La Rotta V.San Gervasio 3,43.654054,10.683379,bus,1,6,0
+tld-6997,Autolinee Toscane - Emg Urbano Pontedera,PTD089_611,La Rotta Stazione,43.656939,10.682765,bus,1,6,0
+tld-6997,Autolinee Toscane - Emg Urbano Pontedera,PTD095_611,Montecastello V.Della Pineta 2,43.640665,10.688765,bus,1,6,0
+tld-6997,Autolinee Toscane - Emg Urbano Pontedera,PTD096_611,Montecastello V.D.Pineta Fr 7,43.643623,10.686959,bus,1,6,0
+tld-6997,Autolinee Toscane - Emg Urbano Pontedera,PTD134_611,V.Dante 22,43.662669,10.633442,bus,5,102,0
+tld-6997,Autolinee Toscane - Emg Urbano Pontedera,PTD137_611,V. Pisana14,43.664642,10.628856,bus,1,28,0
+tld-6997,Autolinee Toscane - Emg Urbano Pontedera,PTD143_611,V.Le Iv Novembre 27,43.660775,10.635115,bus,2,65,0
+tld-6997,Autolinee Toscane - Emg Urbano Pontedera,PTD145_611,V. B. Partigiane 31,43.663318,10.627243,bus,1,28,0
+tld-6997,Autolinee Toscane - Emg Urbano Pontedera,PTD148_611,V.Buozzi 14,43.655912,10.632912,bus,2,37,0
+tld-6997,Autolinee Toscane - Emg Urbano Pontedera,PTD150_611,La Rotta,43.65992,10.673912,bus,1,13,0
+tld-6997,Autolinee Toscane - Emg Urbano Pontedera,PTD191_611,Treggiaia V.La Salita Fr 17,43.623584,10.669582,bus,1,4,0
+tld-6997,Autolinee Toscane - Emg Urbano Pontedera,PTD196_611,La Rotta Cimitero,43.652626,10.684657,bus,1,6,0
+tld-6997,Autolinee Toscane - Emg Urbano Pontedera,PTD197_611,Montecastello,43.635314,10.693609,bus,1,12,0
+tld-6997,Autolinee Toscane - Emg Urbano Pontedera,PTD208_611,Pontedera Vill.Piaggio 109,43.665482,10.622435,bus,1,28,0
+tld-6997,Autolinee Toscane - Emg Urbano Pontedera,PTD219_611,V.V.Veneto 182,43.668122,10.642503,bus,1,13,0
+tld-6997,Autolinee Toscane - Emg Urbano Pontedera,PTD220_611,V.Della Costituzione 37,43.669895,10.645891,bus,1,13,0
+tld-6997,Autolinee Toscane - Emg Urbano Pontedera,PTD221_611,V.T.Romagnola 200,43.666696,10.647082,bus,1,13,0
+tld-6997,Autolinee Toscane - Emg Urbano Pontedera,PTD223_611,V.T.Romagnola 254,43.664218,10.662891,bus,1,13,0
+tld-6997,Autolinee Toscane - Emg Urbano Pontedera,PTD225_611,La Rotta V.T.Romagnola 446,43.659301,10.677082,bus,1,13,0
+tld-6997,Autolinee Toscane - Emg Urbano Pontedera,PTD226_611,La Rotta V.T.Romagnola 383,43.659153,10.676125,bus,1,13,0
+tld-6997,Autolinee Toscane - Emg Urbano Pontedera,PTD228_611,V.T.Romagnola Fr 254,43.664373,10.662448,bus,1,13,0
+tld-6997,Autolinee Toscane - Emg Urbano Pontedera,PTD229_611,V.T.Romagnola Fr 234,43.665263,10.657487,bus,1,13,0
+tld-6997,Autolinee Toscane - Emg Urbano Pontedera,PTD230_611,V.Della Costituzione,43.667224,10.646065,bus,1,13,0
+tld-6997,Autolinee Toscane - Emg Urbano Pontedera,PTD231_611,V.D.Costituzione Piscina,43.670009,10.64602,bus,1,13,0
+tld-6997,Autolinee Toscane - Emg Urbano Pontedera,PTD238_611,V. Pisana,43.664969,10.626269,bus,1,28,0
+tld-6997,Autolinee Toscane - Emg Urbano Pontedera,PTD239_611,V. B. Partigiane (Agraria),43.663739,10.624317,bus,1,28,0
+tld-6997,Autolinee Toscane - Emg Urbano Pontedera,PTD241_611,V.Le Risorgimento Scuola,43.66134,10.636601,bus,2,37,0
+tld-6997,Autolinee Toscane - Emg Urbano Pontedera,PTD242_611,V.Le Iv Novembre 79,43.660437,10.637897,bus,2,65,0
+tld-6997,Autolinee Toscane - Emg Urbano Pontedera,PTD245_611,Romito,43.649963,10.644939,bus,1,13,0
+tld-6997,Autolinee Toscane - Emg Urbano Pontedera,PTD247_611,V.Galimberti 5,43.655783,10.630624,bus,1,28,0
+tld-6997,Autolinee Toscane - Emg Urbano Pontedera,PTD250_611,V.Della Bianca,43.658925,10.635911,bus,2,37,0
+tld-6997,Autolinee Toscane - Emg Urbano Pontedera,PTD252_611,V.Le Iv Novembre 70,43.660279,10.63827,bus,2,37,0
+tld-6997,Autolinee Toscane - Emg Urbano Pontedera,PTD253_611,Piazza Garibaldi,43.661792,10.638247,bus,1,9,0
+tld-6997,Autolinee Toscane - Emg Urbano Pontedera,PTD260_611,V.Le Della Repubblica,43.661657,10.634132,bus,2,37,0
+tld-6997,Autolinee Toscane - Emg Urbano Pontedera,PTD261_611,V.Roma 244,43.657321,10.632328,bus,2,37,0
+tld-6997,Autolinee Toscane - Emg Urbano Pontedera,PTD269_611,Romito V.Gagarin 116,43.648842,10.644868,bus,1,13,0
+tld-6997,Autolinee Toscane - Emg Urbano Pontedera,PTD270_611,Romito Chiesa,43.646169,10.644673,bus,1,13,0
+tld-6997,Autolinee Toscane - Emg Urbano Pontedera,PTD271_611,Romito V.Gagarin 176,43.646687,10.644823,bus,1,13,0
+tld-6997,Autolinee Toscane - Emg Urbano Pontedera,PTD272_611,Romito V.Gagarin 51,43.648746,10.644994,bus,1,13,0
+tld-6997,Autolinee Toscane - Emg Urbano Pontedera,PTD274_611,V.D.Colline Tiro A Segno,43.657131,10.641043,bus,1,13,0
+tld-6997,Autolinee Toscane - Emg Urbano Pontedera,PTD275_611,V.De Nicola 14,43.662178,10.642558,bus,1,26,0
+tld-6997,Autolinee Toscane - Emg Urbano Pontedera,PTD276_611,V.De Nicola 102,43.662199,10.645143,bus,1,26,0
+tld-6997,Autolinee Toscane - Emg Urbano Pontedera,PTD277_611,V.De Nicola 148,43.661322,10.647811,bus,1,26,0
+tld-6997,Autolinee Toscane - Emg Urbano Pontedera,PTD278_611,V.Indipendenza 23,43.663729,10.646937,bus,2,65,0
+tld-6997,Autolinee Toscane - Emg Urbano Pontedera,PTD280_611,V.Le Italia 21,43.663798,10.642623,bus,2,65,0
+tld-6997,Autolinee Toscane - Emg Urbano Pontedera,PTD290_611,V.T.Romagnola C/O Park,43.666552,10.650281,bus,1,13,0
+tld-6997,Autolinee Toscane - Emg Urbano Pontedera,PTD291_611,V.T.Romagnola C/O Park,43.666685,10.649602,bus,1,13,0
+tld-6997,Autolinee Toscane - Emg Urbano Pontedera,PTD293_611,Romito,43.65036,10.64511,bus,1,13,0
+tld-6997,Autolinee Toscane - Emg Urbano Pontedera,PTD300_611,Pontedera V.T.Romagnola 150,43.666861,10.643173,bus,1,39,0
+tld-6997,Autolinee Toscane - Emg Urbano Pontedera,PTD304_611,Park V.T.Romagnola,43.667096,10.649056,bus,1,78,0
+tld-6997,Autolinee Toscane - Emg Urbano Pontedera,PTD306_611,Piazza Gronchi,43.664696,10.636528,bus,3,104,0
+tld-6997,Autolinee Toscane - Emg Urbano Pontedera,PTD337_611,Montecastello V.Della Pineta 1,43.640383,10.68889,bus,1,6,0
+tld-6997,Autolinee Toscane - Emg Urbano Pontedera,PTD341_611,Montecastello V.D.Pineta 7,43.643927,10.68708,bus,1,6,0
+tld-6997,Autolinee Toscane - Emg Urbano Pontedera,PTD348_611,La Rotta,43.659403,10.674412,bus,1,13,0
+tld-6997,Autolinee Toscane - Emg Urbano Pontedera,PTD350_611,La Rotta Stazione,43.656864,10.682451,bus,1,6,0
+tld-6997,Autolinee Toscane - Emg Urbano Pontedera,PTD351_611,La Rotta V.S.Gervasio Fr 3,43.653929,10.683347,bus,1,6,0
+tld-6997,Autolinee Toscane - Emg Urbano Pontedera,PTD356_611,Treggiaia Alta,43.62369,10.675875,bus,1,12,0
+tld-6997,Autolinee Toscane - Emg Urbano Pontedera,PTD382_611,La Rotta Cimitero,43.652691,10.684726,bus,1,6,0
+tld-6997,Autolinee Toscane - Emg Urbano Pontedera,PTD384_611,I Fabbri V.La Salita (Lato Park),43.623601,10.669323,bus,1,5,0
+tld-6997,Autolinee Toscane - Emg Urbano Pontedera,PTD416_611,Pontedera V.Terracini,43.652247,10.624131,bus,1,9,0
+tld-6997,Autolinee Toscane - Emg Urbano Pontedera,PTD419_611,S.Lucia V.Del Popolo Fr 11,43.647563,10.615857,bus,1,9,0
+tld-6997,Autolinee Toscane - Emg Urbano Pontedera,PTD420_611,S.Lucia,43.644932,10.613871,bus,1,9,0
+tld-6997,Autolinee Toscane - Emg Urbano Pontedera,PTD421_611,S.Lucia V.Del Popolo 88,43.643875,10.609985,bus,1,9,0
+tld-6997,Autolinee Toscane - Emg Urbano Pontedera,PTD422_611,V.S.Lucia Fr 7a,43.641348,10.603461,bus,1,9,0
+tld-6997,Autolinee Toscane - Emg Urbano Pontedera,PTD425_611,V.Delle Calende,43.64076,10.590965,bus,1,9,0
+tld-6997,Autolinee Toscane - Emg Urbano Pontedera,PTD426_611,Gello Chiesa,43.639308,10.594579,bus,1,9,0
+tld-6997,Autolinee Toscane - Emg Urbano Pontedera,PTD427_611,Gello,43.636051,10.599445,bus,1,9,0
+tld-6997,Autolinee Toscane - Emg Urbano Pontedera,PTD438_611,V.Prov.Di Gello Cavalcavia,43.633315,10.604411,bus,1,9,0
+tld-6997,Autolinee Toscane - Emg Urbano Pontedera,PTD441_611,V.S.Lucia 9,43.641334,10.603927,bus,1,9,0
+tld-6997,Autolinee Toscane - Emg Urbano Pontedera,PTD442_611,S.Lucia,43.645179,10.614166,bus,1,9,0
+tld-6997,Autolinee Toscane - Emg Urbano Pontedera,PTD443_611,S.Lucia V.Del Popolo 11,43.647213,10.615684,bus,1,9,0
+tld-6997,Autolinee Toscane - Emg Urbano Pontedera,PTD444_611,V.S.Lucia Fr 8,43.651309,10.620587,bus,1,9,0
+tld-6997,Autolinee Toscane - Emg Urbano Pontedera,PTD445_611,V.S.Lucia 39,43.650666,10.625141,bus,1,9,0
+tld-6997,Autolinee Toscane - Emg Urbano Pontedera,PTD448_611,S.Lucia V.Del Popolo Fr 82,43.643889,10.610473,bus,1,9,0
+tld-6997,Autolinee Toscane - Emg Urbano Pontedera,PTD450_611,V.Nenni,43.661855,10.650428,bus,1,26,0
+tld-6997,Autolinee Toscane - Emg Urbano Pontedera,PTD451_611,V.Gandhi Scuole,43.662937,10.651331,bus,1,26,0
+tld-6997,Autolinee Toscane - Emg Urbano Pontedera,PTD452_611,V.Indipendenza C/O Park,43.663624,10.649209,bus,2,65,0
+tld-6997,Autolinee Toscane - Emg Urbano Pontedera,PTD453_611,Gello Fr Chiesa,43.639265,10.594786,bus,1,9,0
+tld-6997,Autolinee Toscane - Emg Urbano Pontedera,PTD461_611,(Tmp) Gello Z.Ind. V.Toscana 1,43.645788,10.597031,bus,1,9,0
+tld-6997,Autolinee Toscane - Emg Urbano Pontedera,PTD462_611,(Tmp) Gello Z.Ind. V.Toscana 2,43.643529,10.594904,bus,1,9,0
+tld-6997,Autolinee Toscane - Emg Urbano Pontedera,PTD463_611,(Tmp) Gello Z.Ind. V.Toscana 3,43.643824,10.595285,bus,1,9,0
+tld-6997,Autolinee Toscane - Emg Urbano Pontedera,PTD464_611,(Tmp) Gello Z.Ind. V.Toscana 4,43.645821,10.597263,bus,1,9,0
+tld-6997,Autolinee Toscane - Emg Urbano Pontedera,PTD513_611,Pontedera V.R.Piaggio 22,43.661025,10.633219,bus,1,28,0
+tld-6997,Autolinee Toscane - Emg Urbano Pontedera,PTD624_611,Pontedera V.De Gasperi,43.656586,10.637025,bus,1,28,0
+tld-6997,Autolinee Toscane - Emg Urbano Pontedera,PTD638_611,V.S.D'Acquisto 26,43.670911,10.614885,bus,1,28,0
+tld-6997,Autolinee Toscane - Emg Urbano Pontedera,PTD639_611,V.S.D'Acquisto 27,43.668627,10.614194,bus,1,28,0
+tld-6997,Autolinee Toscane - Emg Urbano Pontedera,PTD699_611,V.S.D'Acquisto Fr 53,43.671247,10.615082,bus,1,28,0
+tld-6997,Autolinee Toscane - Emg Urbano Pontedera,PTD700_611,V.S.D'Acquisto Fr 31,43.668904,10.614402,bus,1,28,0
+tld-6997,Autolinee Toscane - Emg Urbano Pontedera,PTD800_611,Pontedera Autostazione,43.66349,10.628655,bus,1,1,0
+tld-6997,Autolinee Toscane - Emg Urbano Pontedera,PTD985_611,Pontedera Stadio,43.668034,10.64234,bus,1,13,0

@@ -1,0 +1,43 @@
+id_feed,gestore,id_fermata,nome,lat,lon,mezzi,linee,partenze_feriale,partenze_domenica
+tld-6999,Autolinee Toscane - Urbano Montecatini Terme,MCT000_600,Montecatini Terme (P.Za Italia),43.879627,10.781242,bus,2,19,0
+tld-6999,Autolinee Toscane - Urbano Montecatini Terme,MCT000_A_600,Montecatini Stazione (Arrivo),43.879602,10.781214,bus,2,19,0
+tld-6999,Autolinee Toscane - Urbano Montecatini Terme,MCT026_600,Querceta,43.88947,10.778769,bus,1,9,0
+tld-6999,Autolinee Toscane - Urbano Montecatini Terme,MCT036_600,La Borra,43.885879,10.761861,bus,1,9,0
+tld-6999,Autolinee Toscane - Urbano Montecatini Terme,MCT042_600,Via Marruota (Via Marche),43.877298,10.768155,bus,1,10,0
+tld-6999,Autolinee Toscane - Urbano Montecatini Terme,MCT044_600,Via Marruota (Via Lombardia),43.873308,10.76725,bus,1,10,0
+tld-6999,Autolinee Toscane - Urbano Montecatini Terme,MCT106_600,Palo Alto,43.893281,10.775723,bus,1,9,0
+tld-6999,Autolinee Toscane - Urbano Montecatini Terme,MCT108_600,Le Panteraie,43.891766,10.770675,bus,1,9,0
+tld-6999,Autolinee Toscane - Urbano Montecatini Terme,MCT116_600,Via Vincenzo Bellini (Polizia Di Stato),43.888701,10.764047,bus,1,9,0
+tld-6999,Autolinee Toscane - Urbano Montecatini Terme,MCT118_600,Via Vincenzo Bellini,43.891735,10.763705,bus,1,9,0
+tld-6999,Autolinee Toscane - Urbano Montecatini Terme,MCT120_600,Via Pietro Mascagni (Giardini),43.893534,10.762893,bus,1,9,0
+tld-6999,Autolinee Toscane - Urbano Montecatini Terme,MCT122_600,Via Pietro Mascagni (Via Cherubini),43.891355,10.759129,bus,1,9,0
+tld-6999,Autolinee Toscane - Urbano Montecatini Terme,MCT124_600,Via Pietro Mascagni (Via Cilea),43.888686,10.759037,bus,1,9,0
+tld-6999,Autolinee Toscane - Urbano Montecatini Terme,MCT128_600,Via Marruota (Via Ariosto),43.878613,10.7686,bus,1,10,0
+tld-6999,Autolinee Toscane - Urbano Montecatini Terme,MCT130_600,Via Marruota (Campo Sportivo),43.87619,10.767758,bus,1,10,0
+tld-6999,Autolinee Toscane - Urbano Montecatini Terme,MCT132_600,Via Marruota (Via Veneto),43.874495,10.767358,bus,1,10,0
+tld-6999,Autolinee Toscane - Urbano Montecatini Terme,MCT140_600,Via Biscolla (Via Cimabue),43.864043,10.766691,bus,1,10,0
+tld-6999,Autolinee Toscane - Urbano Montecatini Terme,MCT142_600,Via Biscolla (Rotatoria),43.867548,10.767078,bus,1,10,0
+tld-6999,Autolinee Toscane - Urbano Montecatini Terme,MCT152_600,Via Leonardo Da Vinci,43.880042,10.767877,bus,1,10,0
+tld-6999,Autolinee Toscane - Urbano Montecatini Terme,MCT155_600,Via Ugo Bassi,43.879388,10.770591,bus,1,10,0
+tld-6999,Autolinee Toscane - Urbano Montecatini Terme,MCT210_600,V.Le Bicchierai (Terme Redi),43.884328,10.776655,bus,1,9,0
+tld-6999,Autolinee Toscane - Urbano Montecatini Terme,MCT212_600,La Salute,43.886357,10.777504,bus,1,9,0
+tld-6999,Autolinee Toscane - Urbano Montecatini Terme,MCT224_600,Corso Roma (Kursaal),43.884088,10.768983,bus,1,9,0
+tld-6999,Autolinee Toscane - Urbano Montecatini Terme,MCT226_600,V.Le 4 Novembre,43.885206,10.770418,bus,1,9,0
+tld-6999,Autolinee Toscane - Urbano Montecatini Terme,MCT228_600,V.Le Giovanni Amendola,43.885326,10.77142,bus,1,9,0
+tld-6999,Autolinee Toscane - Urbano Montecatini Terme,MCT230_600,Via Alessandro Manzoni,43.88449,10.774089,bus,1,9,0
+tld-6999,Autolinee Toscane - Urbano Montecatini Terme,MCT232_600,V.Le Guglielmo Marconi (Terme Redi),43.884081,10.777054,bus,1,9,0
+tld-6999,Autolinee Toscane - Urbano Montecatini Terme,MCT234_600,Parcheggio Marconi,43.883668,10.77949,bus,1,9,0
+tld-6999,Autolinee Toscane - Urbano Montecatini Terme,MCT302_600,V.Le Fedele Fedeli (Via Marucelli),43.892322,10.777475,bus,1,9,0
+tld-6999,Autolinee Toscane - Urbano Montecatini Terme,MCT304_600,Il Discepolo,43.893756,10.777924,bus,1,9,0
+tld-6999,Autolinee Toscane - Urbano Montecatini Terme,MCT308_600,Via Del Gallo,43.874385,10.774404,bus,1,10,0
+tld-6999,Autolinee Toscane - Urbano Montecatini Terme,MCT310_600,Via Tripoli,43.877534,10.775717,bus,1,10,0
+tld-6999,Autolinee Toscane - Urbano Montecatini Terme,MCT312_600,Via Ugo Foscolo,43.878569,10.774575,bus,1,10,0
+tld-6999,Autolinee Toscane - Urbano Montecatini Terme,MCT410_600,Montecatini Terme (P.Za Gramsci),43.881615,10.770953,bus,1,10,0
+tld-6999,Autolinee Toscane - Urbano Montecatini Terme,MCT412_600,Montecatini Terme (P.Za Gramsci),43.881687,10.770942,bus,1,10,0
+tld-6999,Autolinee Toscane - Urbano Montecatini Terme,MCT414_600,C.So Giacomo Matteotti,43.880726,10.776853,bus,1,10,0
+tld-6999,Autolinee Toscane - Urbano Montecatini Terme,MCT420_600,C.So Giacomo Matteotti,43.880751,10.777296,bus,2,19,0
+tld-6999,Autolinee Toscane - Urbano Montecatini Terme,MCT440_600,Clinica Santa Rita,43.882308,10.767194,bus,1,10,0
+tld-6999,Autolinee Toscane - Urbano Montecatini Terme,MCT613_600,Via Dei Colombi,43.872793,10.770665,bus,1,10,0
+tld-6999,Autolinee Toscane - Urbano Montecatini Terme,MCZ134_600,Via Biscolla (Rotatoria),43.867667,10.766999,bus,1,10,0
+tld-6999,Autolinee Toscane - Urbano Montecatini Terme,MCZ136_600,Via Biscolla (Via Cimabue),43.864323,10.76664,bus,1,10,0
+tld-6999,Autolinee Toscane - Urbano Montecatini Terme,MCZ138_600,Via Biscolla (Ipercoop),43.862454,10.766683,bus,1,10,0

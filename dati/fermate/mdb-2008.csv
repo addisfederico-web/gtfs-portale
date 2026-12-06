@@ -1,0 +1,423 @@
+id_feed,gestore,id_fermata,nome,lat,lon,mezzi,linee,partenze_feriale,partenze_domenica
+mdb-2008,ASPO Olbia,1001,Colcò,40.90596,9.5014,bus,3,21,8
+mdb-2008,ASPO Olbia,1002,Padrongianus,40.889,9.50453,bus,1,4,0
+mdb-2008,ASPO Olbia,1003,Castello di Pedres,40.88414,9.50662,bus,1,4,0
+mdb-2008,ASPO Olbia,1004,V. Fiorita Eliporto,40.87079,9.50508,bus,1,4,0
+mdb-2008,ASPO Olbia,1005,Loiri,40.84505,9.49428,bus,1,4,0
+mdb-2008,ASPO Olbia,1006,Zappalli,40.83886,9.47822,bus,1,4,0
+mdb-2008,ASPO Olbia,1007,Via Nazionale 1,40.82204,9.46256,bus,1,4,0
+mdb-2008,ASPO Olbia,1008,Via Nazionale 70,40.82021,9.46506,bus,1,4,0
+mdb-2008,ASPO Olbia,1009,BASA-PARK,40.959481,9.486143,bus,1,25,13
+mdb-2008,ASPO Olbia,101,Centro Martini Parco,40.92816,9.5017,bus,13,153,93
+mdb-2008,ASPO Olbia,1010,V.le Pittulongu,40.943288,9.565672,bus,1,10,10
+mdb-2008,ASPO Olbia,102,D'Annunzio caserma,40.92643,9.5005,bus,13,153,93
+mdb-2008,ASPO Olbia,103,Via D'Annunzio fronte stazione FS,40.92522,9.49861,bus,13,153,93
+mdb-2008,ASPO Olbia,104,Necropoli S.Simplicio,40.92472,9.4968,bus,13,153,93
+mdb-2008,ASPO Olbia,105,"Via San Simplicio,11",40.9244,9.49636,bus,13,128,80
+mdb-2008,ASPO Olbia,1051,Colcò agraria,40.90596,9.50148,bus,2,6,0
+mdb-2008,ASPO Olbia,1052,Padrongianus,40.88908,9.50456,bus,1,4,0
+mdb-2008,ASPO Olbia,1053,Castello di Pedres,40.88403,9.50676,bus,1,4,0
+mdb-2008,ASPO Olbia,1054,Vena Fiorita,40.871679,9.50533,bus,1,4,0
+mdb-2008,ASPO Olbia,1055,Loiri,40.84495,9.49426,bus,1,4,0
+mdb-2008,ASPO Olbia,1056,Zappalli,40.83839,9.47764,bus,1,4,0
+mdb-2008,ASPO Olbia,1057,Via Nazionale fr.1,40.82216,9.46262,bus,1,4,0
+mdb-2008,ASPO Olbia,1058,Via Nazionale fr.70,40.82049,9.46487,bus,1,4,0
+mdb-2008,ASPO Olbia,106,Mameli 6,40.92299,9.49651,bus,14,181,121
+mdb-2008,ASPO Olbia,1060,V.le Pittulongu,40.943123,9.565412,bus,1,10,10
+mdb-2008,ASPO Olbia,107,Mameli Casermette,40.92079,9.49695,bus,14,181,121
+mdb-2008,ASPO Olbia,108,int. via Campidano,40.918488,9.49568,bus,14,181,121
+mdb-2008,ASPO Olbia,1091,Cimitero Berchiddeddu,40.81205,9.46082,bus,1,4,0
+mdb-2008,ASPO Olbia,1195,Via Ferrara civ.46,40.91141,9.49435,bus,3,45,13
+mdb-2008,ASPO Olbia,1196,Via Ferrara civico 98,40.90884,9.49493,bus,3,45,13
+mdb-2008,ASPO Olbia,1197,Via Ferrara fronte civico 98,40.90916,9.49491,bus,3,45,13
+mdb-2008,ASPO Olbia,1198,Via Ferrara civ. 55,40.91146,9.49443,bus,3,45,13
+mdb-2008,ASPO Olbia,151,Centro Martini,40.92856,9.5017,bus,14,165,95
+mdb-2008,ASPO Olbia,152,Via D'Annunzio fronte Carabinieri,40.92628,9.50051,bus,14,163,95
+mdb-2008,ASPO Olbia,153,Via D'Annunzio stazione FS,40.92515,9.49859,bus,14,165,95
+mdb-2008,ASPO Olbia,154,Necropoli S.Simplicio,40.92468,9.49714,bus,14,165,95
+mdb-2008,ASPO Olbia,155,Via San Simplicio 6,40.92433,9.49644,bus,14,139,82
+mdb-2008,ASPO Olbia,156,Via Mameli 1,40.92315,9.49653,bus,14,175,95
+mdb-2008,ASPO Olbia,157,Mameli fr.Casermette,40.9211,9.49694,bus,14,175,95
+mdb-2008,ASPO Olbia,158,Roma fr. Campidano,40.91856,9.49601,bus,14,175,95
+mdb-2008,ASPO Olbia,2005,Sa Castanza dir. Mamusi,40.80257,9.44925,bus,1,4,0
+mdb-2008,ASPO Olbia,2006,Via Trainu Moltu dir. Mamusi,40.78573,9.45497,bus,1,4,0
+mdb-2008,ASPO Olbia,2007,Mamusi Via Omodeo,40.77132,9.47067,bus,1,8,0
+mdb-2008,ASPO Olbia,2008,Trainu Moltu dir. Olbia,40.78564,9.4547,bus,1,4,0
+mdb-2008,ASPO Olbia,2009,Sa Castanza dir. Olbia,40.80235,9.4492,bus,1,4,0
+mdb-2008,ASPO Olbia,201,Via Dei Lidi fr.5,40.92947,9.50503,bus,13,53,21
+mdb-2008,ASPO Olbia,2010,SP n°79 fronte civico 10,40.81161,9.46018,bus,1,4,0
+mdb-2008,ASPO Olbia,2011,Via Rio sos Campitos dir. Mamusi,40.78624,9.44845,bus,1,4,0
+mdb-2008,ASPO Olbia,2012,Via Rio sos Campitos dir. Olbia,40.78639,9.44844,bus,1,4,0
+mdb-2008,ASPO Olbia,2013,Via Gianni Rodari,40.92384,9.47063,bus,2,21,0
+mdb-2008,ASPO Olbia,2014,Via San Severino,40.92685,9.46638,bus,1,1,0
+mdb-2008,ASPO Olbia,2015,Battista dir.Mamusi,40.77896,9.46481,bus,1,4,0
+mdb-2008,ASPO Olbia,2016,"Olbia, Via Monte Aspru",40.7793,9.46463,bus,1,4,0
+mdb-2008,ASPO Olbia,2017,Sos Coddos Dir. Mamusi,40.78481,9.45013,bus,1,4,0
+mdb-2008,ASPO Olbia,2018,Sos Coddos dir. Olbia,40.7849,9.45028,bus,1,4,0
+mdb-2008,ASPO Olbia,2019,Via Olivà Dir. Mamusi,40.80204,9.44822,bus,1,4,0
+mdb-2008,ASPO Olbia,202,Via Dei Lidi fr.69,40.93037,9.50791,bus,13,53,21
+mdb-2008,ASPO Olbia,2020,Via Olivà dir. Olbia,40.80194,9.44816,bus,1,4,0
+mdb-2008,ASPO Olbia,2021,Via San Vittore fronte via Faggio,40.94455,9.45522,bus,1,10,0
+mdb-2008,ASPO Olbia,2022,"Olbia, Via San Vittore",40.94101,9.45656,bus,1,10,0
+mdb-2008,ASPO Olbia,2023,Santa Mariedda SP 38bis Civico 50,40.93024,9.44442,bus,1,10,0
+mdb-2008,ASPO Olbia,2024,S. Mariedda S.P. 38 bis Civ 62,40.93184,9.43518,bus,1,10,0
+mdb-2008,ASPO Olbia,2025,S.P. 38bis Bivio Campo di Pino,40.93545,9.42267,bus,1,10,0
+mdb-2008,ASPO Olbia,2026,Via della Cantoniera Putzolu,40.93205,9.41283,bus,1,10,0
+mdb-2008,ASPO Olbia,2027,Via della Cantoniera Putzolu,40.93232,9.4167,bus,1,11,0
+mdb-2008,ASPO Olbia,2028,Via della Cantoniera int.38 bis,40.93533,9.42237,bus,1,11,0
+mdb-2008,ASPO Olbia,2029,SP38 bis Inters.  Via Del Nuraghe,40.93164,9.43548,bus,1,11,0
+mdb-2008,ASPO Olbia,2030,Stazione Terranova,40.922546,9.493915,bus,3,66,28
+mdb-2008,ASPO Olbia,2031,"Olbia, Via Viterbo - Fronte Campi",40.91422,9.49504,bus,2,26,13
+mdb-2008,ASPO Olbia,2034,Via San Vittore Lato Via Plebi,40.9581,9.47561,bus,1,10,0
+mdb-2008,ASPO Olbia,204,V.le Italia ZI,40.93546,9.52843,bus,2,11,10
+mdb-2008,ASPO Olbia,205,Cala Saccaia,40.9328,9.53983,bus,2,11,0
+mdb-2008,ASPO Olbia,2059,V.Forteleoni fr7,40.929524,9.491773,bus,2,20,0
+mdb-2008,ASPO Olbia,206,Pozzo Sacro,40.93369,9.54306,bus,1,10,0
+mdb-2008,ASPO Olbia,207,SP82 Pozzo sacro,40.934946,9.545364,bus,1,10,10
+mdb-2008,ASPO Olbia,208,SP82 Olbia G.Aranci,40.93728,9.55283,bus,1,10,10
+mdb-2008,ASPO Olbia,2081,"Via Viterbo, 9",40.914507,9.495161,bus,3,45,13
+mdb-2008,ASPO Olbia,2082,"Olbia, Via Imperia, 1",40.91578,9.49444,bus,2,27,13
+mdb-2008,ASPO Olbia,2083,"Via Loiri, Istituto I.P.A.A.",40.90426,9.50095,bus,3,7,0
+mdb-2008,ASPO Olbia,2084,S.Vitt. fr Plebi,40.958097,9.475188,bus,1,1,0
+mdb-2008,ASPO Olbia,2085,Mater,40.901678,9.547951,bus,1,54,54
+mdb-2008,ASPO Olbia,2086,Via della Cantoniera Putzolu,40.93029,9.40938,bus,1,11,0
+mdb-2008,ASPO Olbia,2087,"Via Mestre 27, angolo Via Perugia",40.9112,9.5123,bus,1,20,0
+mdb-2008,ASPO Olbia,2088,Nicosia,40.955069,9.494856,bus,1,58,56
+mdb-2008,ASPO Olbia,2089,sp 125 lato ristorante,40.97777,9.49122,bus,2,7,5
+mdb-2008,ASPO Olbia,2090,Strada Statale Orientale Sarda,40.97768,9.49148,bus,2,7,5
+mdb-2008,ASPO Olbia,2091,Strada Statale Orientale Sarda 14,40.90908,9.51602,bus,5,63,47
+mdb-2008,ASPO Olbia,2092,OlbiaVia Picciaredda,40.984489,9.49988,bus,2,7,5
+mdb-2008,ASPO Olbia,2093,"Olbia, fronte Via Picciaredda",40.98451,9.49996,bus,2,7,5
+mdb-2008,ASPO Olbia,2094,"SS 125, civ. 20",40.90868,9.51774,bus,4,37,34
+mdb-2008,ASPO Olbia,2095,Via Monte Rosa 5,40.9226,9.48318,bus,1,11,0
+mdb-2008,ASPO Olbia,2096,2096 - Via Mosca,40.950795,9.49123,bus,1,27,27
+mdb-2008,ASPO Olbia,2099,Forteleoni 17,40.929849,9.491681,bus,1,19,0
+mdb-2008,ASPO Olbia,210,Spiaggia Lo Squalo,40.94395,9.56623,bus,1,10,10
+mdb-2008,ASPO Olbia,211,Spiaggia Pellicano,40.9478,9.56947,bus,1,10,10
+mdb-2008,ASPO Olbia,212,Spiaggia Mare Rocce,40.95162,9.57166,bus,1,10,10
+mdb-2008,ASPO Olbia,224,Molo Brin,40.92301,9.50513,bus,1,13,13
+mdb-2008,ASPO Olbia,225,Capitaneria di Porto,40.9242,9.50973,bus,1,15,15
+mdb-2008,ASPO Olbia,231,V. Indonesia fr Mc,40.93083,9.51141,bus,12,43,12
+mdb-2008,ASPO Olbia,232,Fronte ASPO,40.93149,9.51384,bus,11,38,8
+mdb-2008,ASPO Olbia,233,V. Indonesia Fronte CFadda,40.93361,9.52057,bus,2,18,1
+mdb-2008,ASPO Olbia,234,V.Seychelles,40.9364,9.52137,bus,2,11,0
+mdb-2008,ASPO Olbia,235,Delta Center,40.93624,9.51578,bus,1,18,0
+mdb-2008,ASPO Olbia,236,Via Capo Verde 2a Ferm Direz Geov.,40.93855,9.51499,bus,1,18,0
+mdb-2008,ASPO Olbia,237,Via Corea 1a ferm. direz Geov.,40.94085,9.52155,bus,1,18,0
+mdb-2008,ASPO Olbia,238,Via Sierra Leone,40.94126,9.52715,bus,1,18,0
+mdb-2008,ASPO Olbia,251,Via Dei Lidi 5,40.92961,9.50521,bus,11,48,17
+mdb-2008,ASPO Olbia,252,Via Dei Lidi 67,40.93039,9.50778,bus,11,48,17
+mdb-2008,ASPO Olbia,253,Blumarine,40.93495,9.51775,bus,3,29,10
+mdb-2008,ASPO Olbia,254,V.le Italia Zona Ind.le,40.93554,9.52787,bus,2,11,10
+mdb-2008,ASPO Olbia,255,Cala Saccaia,40.93286,9.53982,bus,2,11,0
+mdb-2008,ASPO Olbia,256,Pozzo Sacro,40.93369,9.54294,bus,1,10,0
+mdb-2008,ASPO Olbia,257,SP82 Pozzo Sacro,40.93493,9.54381,bus,1,10,10
+mdb-2008,ASPO Olbia,258,SP82 Olbia G. Aranci,40.93733,9.55234,bus,1,10,10
+mdb-2008,ASPO Olbia,260,Lo squalo,40.94384,9.56602,bus,1,10,10
+mdb-2008,ASPO Olbia,261,Pellicano,40.94783,9.5694,bus,1,10,10
+mdb-2008,ASPO Olbia,262,Mare Rocce,40.95164,9.57157,bus,1,10,10
+mdb-2008,ASPO Olbia,274,Comune di Olbia,40.92296,9.50501,bus,1,13,13
+mdb-2008,ASPO Olbia,275,V.le I.Bianca fronte capitaneria,40.92479,9.51031,bus,1,15,15
+mdb-2008,ASPO Olbia,281,V. Indonesia,40.9309,9.5114,bus,9,37,7
+mdb-2008,ASPO Olbia,282,Deposito ASPO,40.93148,9.51359,bus,9,37,7
+mdb-2008,ASPO Olbia,283,V. Indonesia Fronte Trony,40.93364,9.52056,bus,1,17,0
+mdb-2008,ASPO Olbia,285,Capo Verde dirCentro,40.936098,9.515755,bus,1,36,0
+mdb-2008,ASPO Olbia,286,V.Capo Verde 1a ferm. Direz Centro,40.93855,9.51495,bus,1,18,0
+mdb-2008,ASPO Olbia,287,Via Corea 2a fermata,40.94086,9.52147,bus,1,18,0
+mdb-2008,ASPO Olbia,288,Via Sierra Leone 1,40.94127,9.52713,bus,1,18,0
+mdb-2008,ASPO Olbia,291,Bados,40.954616,9.575132,bus,1,20,20
+mdb-2008,ASPO Olbia,292,Porto,40.92371,9.52012,bus,1,30,30
+mdb-2008,ASPO Olbia,293,Geovillage,40.94625,9.52687,bus,1,18,0
+mdb-2008,ASPO Olbia,301,A.Moro Ospedale,40.93086,9.5004,bus,5,83,67
+mdb-2008,ASPO Olbia,302,V.le A.Moro 42,40.93222,9.49936,bus,4,63,47
+mdb-2008,ASPO Olbia,303,V.le A.Moro 78 poste,40.9341,9.49884,bus,4,63,47
+mdb-2008,ASPO Olbia,304,V.le A.Moro fr.bartolo,40.9366,9.49821,bus,4,63,47
+mdb-2008,ASPO Olbia,305,V.le A.Moro ex enel,40.93782,9.498,bus,4,63,47
+mdb-2008,ASPO Olbia,306,A.Moro 206 tropical,40.93924,9.49808,bus,4,63,47
+mdb-2008,ASPO Olbia,307,V.le A.Moro 252,40.94139,9.49849,bus,4,63,47
+mdb-2008,ASPO Olbia,308,A.Moro Romagnolo,40.94292,9.49845,bus,4,63,47
+mdb-2008,ASPO Olbia,309,V.le A.Moro ENI,40.94522,9.49819,bus,4,63,47
+mdb-2008,ASPO Olbia,310,A.Moro Case Popolari,40.94685,9.49804,bus,4,63,47
+mdb-2008,ASPO Olbia,311,V.le A.Moro fr.417,40.94899,9.49828,bus,4,63,47
+mdb-2008,ASPO Olbia,312,A.Moro fr. V.Bonn,40.95194,9.49834,bus,4,62,47
+mdb-2008,ASPO Olbia,313,V.le A.Moro V.Cairo,40.95427,9.49673,bus,4,63,47
+mdb-2008,ASPO Olbia,314,V.le A.Moro fr. 511,40.95987,9.49359,bus,4,36,19
+mdb-2008,ASPO Olbia,315,V.le Basa Terranova,40.96096,9.49146,bus,1,25,13
+mdb-2008,ASPO Olbia,316,V.le Basa Eurospin,40.96031,9.48886,bus,1,25,13
+mdb-2008,ASPO Olbia,317,V.le Basa Piscina,40.95907,9.48463,bus,1,25,13
+mdb-2008,ASPO Olbia,351,A.Moro fr.Ospedale,40.93094,9.50024,bus,5,62,47
+mdb-2008,ASPO Olbia,352,V.le A.Moro 87,40.93226,9.49931,bus,5,64,49
+mdb-2008,ASPO Olbia,353,V.le A.Moro 137,40.9345,9.49869,bus,5,64,49
+mdb-2008,ASPO Olbia,354,A.Moro 181 bartolo,40.93633,9.4982,bus,5,64,49
+mdb-2008,ASPO Olbia,355,V.le A.Moro 227,40.9378,9.49793,bus,5,64,49
+mdb-2008,ASPO Olbia,356,V.le A.Moro 245,40.93924,9.49803,bus,5,64,49
+mdb-2008,ASPO Olbia,357,V.le A.Moro fr.252,40.94137,9.49843,bus,5,64,49
+mdb-2008,ASPO Olbia,358,A.Moro Romagnolo,40.94299,9.49838,bus,5,64,49
+mdb-2008,ASPO Olbia,359,V.le A.Moro fr.ENI,40.94474,9.49819,bus,5,64,49
+mdb-2008,ASPO Olbia,360,A.Moro fr.popolari,40.94706,9.49792,bus,5,64,49
+mdb-2008,ASPO Olbia,361,V.le A.Moro 409,40.94892,9.49821,bus,5,64,49
+mdb-2008,ASPO Olbia,362,A.Moro Minda Noa,40.95157,9.49828,bus,5,36,21
+mdb-2008,ASPO Olbia,363,A.Moro fr. V.Cairo,40.95442,9.49654,bus,5,38,22
+mdb-2008,ASPO Olbia,364,V.le A.Moro 511,40.95948,9.49363,bus,4,37,21
+mdb-2008,ASPO Olbia,366,V.le Basa fr.Eurospin,40.96024,9.4889,bus,1,25,13
+mdb-2008,ASPO Olbia,377,Via Londra,40.94983,9.4952,bus,1,27,27
+mdb-2008,ASPO Olbia,391,Basa,40.96092,9.49164,bus,1,56,28
+mdb-2008,ASPO Olbia,401,SS125 Li Puntitti,40.97166,9.49081,bus,2,7,5
+mdb-2008,ASPO Olbia,402,SP73,40.97914,9.49258,bus,2,7,5
+mdb-2008,ASPO Olbia,403,SP73 Riv. Legnami,40.98149,9.4978,bus,2,7,5
+mdb-2008,ASPO Olbia,404,SP73 Vivaio,40.98707,9.50027,bus,2,7,5
+mdb-2008,ASPO Olbia,405,V.le Rudalza,40.99122,9.50201,bus,2,7,5
+mdb-2008,ASPO Olbia,406,Rudalza Pazzolu,40.99505,9.51526,bus,2,7,5
+mdb-2008,ASPO Olbia,407,Rudalza fr.rist.,40.99684,9.52177,bus,2,7,5
+mdb-2008,ASPO Olbia,408,Rudalza,40.99898,9.52916,bus,2,7,5
+mdb-2008,ASPO Olbia,409,Monte Ladu,41.00016,9.53277,bus,2,7,5
+mdb-2008,ASPO Olbia,410,Monte Ladu ristorante,41.00677,9.53151,bus,2,7,5
+mdb-2008,ASPO Olbia,411,Monte Ladu I.Piumica,41.0106,9.53216,bus,2,7,5
+mdb-2008,ASPO Olbia,412,Monte Ladu fr.St.Bide,41.01287,9.53555,bus,2,7,5
+mdb-2008,ASPO Olbia,413,Monte Ladu I Valentini,41.01684,9.53928,bus,2,7,5
+mdb-2008,ASPO Olbia,414,Monte Ladu Maiore,41.01881,9.5413,bus,2,7,5
+mdb-2008,ASPO Olbia,415,Porto Rotondo CC,41.02416,9.54351,bus,2,5,5
+mdb-2008,ASPO Olbia,416,P.Rotondo P.zza Krizia,41.02588,9.54669,bus,2,5,5
+mdb-2008,ASPO Olbia,451,SS125 ex SAFA,40.97124,9.49103,bus,2,7,5
+mdb-2008,ASPO Olbia,452,SP73 fr. Agriturismo,40.97902,9.49257,bus,2,7,5
+mdb-2008,ASPO Olbia,453,SP73 Tecnoverde,40.98192,9.49852,bus,2,7,5
+mdb-2008,ASPO Olbia,454,SP73,40.98644,9.50036,bus,2,7,5
+mdb-2008,ASPO Olbia,455,Rudalza int.SP73,40.99113,9.50203,bus,2,7,5
+mdb-2008,ASPO Olbia,456,Rudalza fr. Pazzolu,40.99509,9.51564,bus,2,7,5
+mdb-2008,ASPO Olbia,457,V.le Rudalza rist.,40.99677,9.52206,bus,2,7,5
+mdb-2008,ASPO Olbia,458,Rudalza,40.99892,9.52922,bus,2,7,5
+mdb-2008,ASPO Olbia,459,Monte Ladu edicola,41.00067,9.53296,bus,2,7,5
+mdb-2008,ASPO Olbia,460,Monte Ladu rist.,41.0067,9.53176,bus,2,7,5
+mdb-2008,ASPO Olbia,461,V.M.Ladu fr. I.Piumica,41.01087,9.53279,bus,2,7,5
+mdb-2008,ASPO Olbia,462,V.Monte Ladu St. Bide,41.01297,9.53577,bus,2,7,5
+mdb-2008,ASPO Olbia,463,Monte Ladu Valentini,41.01704,9.53955,bus,2,7,5
+mdb-2008,ASPO Olbia,464,V.Monte Ladu,41.01924,9.54204,bus,2,7,5
+mdb-2008,ASPO Olbia,465,P.Rotondo Farmacia,41.02436,9.54441,bus,2,5,5
+mdb-2008,ASPO Olbia,466,P.Rotondo Tartarughino,41.02594,9.54696,bus,2,5,5
+mdb-2008,ASPO Olbia,491,Porto Rotondo,41.027653,9.548691,bus,2,10,10
+mdb-2008,ASPO Olbia,501,Via Galvani 12A,40.92957,9.50075,bus,2,29,0
+mdb-2008,ASPO Olbia,502,Via Galvani 78,40.92974,9.49723,bus,2,29,0
+mdb-2008,ASPO Olbia,504,Via Petta incrocio Piro,40.92888,9.49092,bus,1,19,0
+mdb-2008,ASPO Olbia,505,Via Petta 60,40.930981,9.488126,bus,1,19,0
+mdb-2008,ASPO Olbia,507,Via Petta 51,40.932847,9.483656,bus,1,19,0
+mdb-2008,ASPO Olbia,511,Via Euclide fr. 12,40.93105,9.49664,bus,1,10,0
+mdb-2008,ASPO Olbia,512,Veronese Gramsci,40.93313,9.49377,bus,1,10,0
+mdb-2008,ASPO Olbia,513,Veronese V.Pisano,40.93532,9.49218,bus,1,10,0
+mdb-2008,ASPO Olbia,514,Via Veronese Vignola,40.93723,9.49235,bus,1,10,0
+mdb-2008,ASPO Olbia,515,Via Veronese Lamberti,40.941,9.49098,bus,1,10,0
+mdb-2008,ASPO Olbia,516,Via Veronese Dei Pini,40.94315,9.48901,bus,1,10,0
+mdb-2008,ASPO Olbia,517,Veronese fr.Dei Fiori,40.944879,9.487869,bus,1,10,0
+mdb-2008,ASPO Olbia,518,Plebi fr.V.Abba Fritta,40.96187,9.47701,bus,1,11,0
+mdb-2008,ASPO Olbia,519,Via Plebi Santa Lucia,40.96688,9.47729,bus,1,11,0
+mdb-2008,ASPO Olbia,520,V.Plebi S.Lucia,40.97259,9.47684,bus,1,11,0
+mdb-2008,ASPO Olbia,521,V.S.Vittore fr.Chidonza,40.95993,9.46865,bus,1,10,0
+mdb-2008,ASPO Olbia,522,S.Vittore 2a fermata,40.96399,9.46214,bus,1,10,0
+mdb-2008,ASPO Olbia,523,S.Vittore 3a fermata,40.96251,9.455129,bus,1,10,0
+mdb-2008,ASPO Olbia,524,S.Vittore 4a fermata,40.95826,9.45075,bus,1,10,0
+mdb-2008,ASPO Olbia,525,S.Vittore Chinzana,40.95305,9.44885,bus,1,10,0
+mdb-2008,ASPO Olbia,526,S.Vittore fr.Sa Istrana,40.95278,9.48214,bus,1,10,0
+mdb-2008,ASPO Olbia,530,Via Plebi Culatolzu,40.96992,9.47782,bus,1,11,0
+mdb-2008,ASPO Olbia,551,Via Galvani fr. 14,40.9295,9.50046,bus,3,41,20
+mdb-2008,ASPO Olbia,552,Via Galvani fr. 78,40.92965,9.49738,bus,3,41,20
+mdb-2008,ASPO Olbia,554,Petta Croce Bianca,40.92883,9.48991,bus,1,19,0
+mdb-2008,ASPO Olbia,555,Via Petta fr. 60,40.9309,9.48812,bus,1,19,0
+mdb-2008,ASPO Olbia,562,Veronese fr.Gramsci,40.93305,9.49375,bus,1,1,0
+mdb-2008,ASPO Olbia,563,Veronese fr. Pisano,40.93504,9.49206,bus,1,1,0
+mdb-2008,ASPO Olbia,564,Veronese fr.Vignola,40.93722,9.4923,bus,1,1,0
+mdb-2008,ASPO Olbia,565,Veronese fr.Lamberti,40.9408,9.49104,bus,1,1,0
+mdb-2008,ASPO Olbia,566,Veronese fr. Dei Pini,40.942596,9.489214,bus,1,1,0
+mdb-2008,ASPO Olbia,567,Veronese via dei Fiori,40.944871,9.487763,bus,1,1,0
+mdb-2008,ASPO Olbia,568,Plebi Via Abba Fritta,40.96189,9.47696,bus,1,11,0
+mdb-2008,ASPO Olbia,569,Plebi fr. Santa Lucia,40.96661,9.47717,bus,1,11,0
+mdb-2008,ASPO Olbia,571,San Vittore Chidonza,40.95984,9.46857,bus,1,1,0
+mdb-2008,ASPO Olbia,572,Via San Vittore 2a fer.,40.96377,9.4623,bus,1,1,0
+mdb-2008,ASPO Olbia,573,Via San Vittore,40.962349,9.4553,bus,1,1,0
+mdb-2008,ASPO Olbia,574,Via San Vittore 4a fer.,40.95827,9.45086,bus,1,1,0
+mdb-2008,ASPO Olbia,575,V.S.Vittore fr.Chinzana,40.9531,9.44901,bus,1,1,0
+mdb-2008,ASPO Olbia,576,San Vittore Sa Istrana,40.95287,9.482,bus,1,1,0
+mdb-2008,ASPO Olbia,580,Via Plebi Culatolzu,40.96986,9.47779,bus,1,1,0
+mdb-2008,ASPO Olbia,591,San Nicola,40.93202,9.48597,bus,1,38,0
+mdb-2008,ASPO Olbia,592,San Vittore,40.94819,9.44961,bus,1,11,0
+mdb-2008,ASPO Olbia,601,Via Brigata Sassari,40.92456,9.49323,bus,1,25,13
+mdb-2008,ASPO Olbia,602,Barcellona V.Rossini,40.92504,9.49052,bus,1,25,13
+mdb-2008,ASPO Olbia,605,Barcellona Porpora,40.9258,9.48774,bus,1,25,13
+mdb-2008,ASPO Olbia,606,Barcellona fr.Nassiria,40.92643,9.48625,bus,1,25,13
+mdb-2008,ASPO Olbia,607,Via Barc. fr. 157,40.927658,9.481826,bus,1,25,13
+mdb-2008,ASPO Olbia,608,Via De Sanctis,40.92756,9.48002,bus,1,25,13
+mdb-2008,ASPO Olbia,609,Via Correggio V.Corelli,40.92616,9.48014,bus,1,25,13
+mdb-2008,ASPO Olbia,610,Via Correggio Gregorio,40.92369,9.48101,bus,1,25,13
+mdb-2008,ASPO Olbia,611,Via Vesuvio,40.9217,9.48157,bus,1,25,13
+mdb-2008,ASPO Olbia,612,Corso Vittorio Veneto fr.ENI,40.92157,9.48278,bus,3,56,34
+mdb-2008,ASPO Olbia,613,Corso Vittorio Veneto V.Emilia,40.92191,9.48511,bus,4,67,34
+mdb-2008,ASPO Olbia,614,Corso Vittorio Veneto A.Adige,40.9224,9.4883,bus,4,67,34
+mdb-2008,ASPO Olbia,615,Corso Vittorio Veneto Campania,40.92297,9.49211,bus,3,62,41
+mdb-2008,ASPO Olbia,616,Veneto fr.Toti,40.92323,9.49372,bus,2,26,13
+mdb-2008,ASPO Olbia,617,C.so V. Veneto Diaz,40.92358,9.49617,bus,4,55,41
+mdb-2008,ASPO Olbia,622,Via Cesti,40.92412,9.486,bus,1,11,0
+mdb-2008,ASPO Olbia,623,Via Tre Venezie LD,40.92093,9.48175,bus,1,21,21
+mdb-2008,ASPO Olbia,624,Tre Venezie 2a fer.,40.91794,9.48252,bus,1,21,21
+mdb-2008,ASPO Olbia,625,Via Bazzoni ASL,40.91606,9.47949,bus,1,21,21
+mdb-2008,ASPO Olbia,626,Via Bazzoni,40.91488,9.47772,bus,1,21,21
+mdb-2008,ASPO Olbia,627,via Bazzoni (Chiesa),40.91358,9.47541,bus,1,21,21
+mdb-2008,ASPO Olbia,634,S.Lucia San Vittore,40.93033,9.45987,bus,1,10,0
+mdb-2008,ASPO Olbia,635,Santa Lucia V.Pegaso,40.93018,9.45687,bus,1,10,0
+mdb-2008,ASPO Olbia,636,V.S.Lucia 3a fermata,40.93005,9.45363,bus,1,10,0
+mdb-2008,ASPO Olbia,637,V.S.Lucia fr.V.Lattea,40.93013,9.45179,bus,1,10,0
+mdb-2008,ASPO Olbia,638,V.S.Lucia V.Del Grano,40.93006,9.44993,bus,1,10,0
+mdb-2008,ASPO Olbia,639,V.Santa Lucia,40.93006,9.44676,bus,1,10,0
+mdb-2008,ASPO Olbia,651,V.F.Noce S.Simplicio,40.92574,9.49596,bus,1,26,13
+mdb-2008,ASPO Olbia,652,V.Fausto Noce 1a,40.92653,9.49297,bus,1,26,13
+mdb-2008,ASPO Olbia,653,V.Leoncavallo 2a,40.9275,9.49038,bus,2,27,13
+mdb-2008,ASPO Olbia,654,V.Leoncavallo 1a,40.92527,9.48989,bus,2,27,13
+mdb-2008,ASPO Olbia,655,V.Barcellona V.Vivaldi,40.92577,9.48772,bus,2,27,13
+mdb-2008,ASPO Olbia,656,Barcellona P.Nassiria,40.92636,9.48628,bus,3,38,13
+mdb-2008,ASPO Olbia,657,Barcellona Monteverdi,40.92747,9.48287,bus,3,38,13
+mdb-2008,ASPO Olbia,658,Via Masaccio,40.92739,9.48063,bus,1,26,13
+mdb-2008,ASPO Olbia,659,Via Masaccio V.Giotto,40.92634,9.48072,bus,1,26,13
+mdb-2008,ASPO Olbia,660,Via Masaccio V.Corelli,40.92518,9.48119,bus,1,26,13
+mdb-2008,ASPO Olbia,661,Masaccio V.Cimabue,40.9234,9.48184,bus,1,26,13
+mdb-2008,ASPO Olbia,662,Corso Vittorio Veneto ENI,40.92162,9.48283,bus,4,59,34
+mdb-2008,ASPO Olbia,663,Corso Vittorio Veneto fr.VEmilia,40.92193,9.48504,bus,4,59,34
+mdb-2008,ASPO Olbia,664,Corso Vittorio Veneto Cimabue,40.92242,9.48819,bus,4,59,34
+mdb-2008,ASPO Olbia,665,Corso Vittorio Veneto Toscana,40.92293,9.49163,bus,3,45,13
+mdb-2008,ASPO Olbia,666,Veneto V.Toti,40.92329,9.49388,bus,3,56,13
+mdb-2008,ASPO Olbia,667,Corso Vittorio Diaz,40.92355,9.49577,bus,3,38,13
+mdb-2008,ASPO Olbia,671,Via Cimabue fr. scuole,40.92311,9.48728,bus,1,0,0
+mdb-2008,ASPO Olbia,672,Cimabue G.D'Arezzo,40.9239,9.4855,bus,2,11,0
+mdb-2008,ASPO Olbia,673,Via Val D'Aosta,40.92034,9.48259,bus,1,21,21
+mdb-2008,ASPO Olbia,674,Via Tre Venezie,40.91795,9.48267,bus,1,21,21
+mdb-2008,ASPO Olbia,675,Via Bazzoni fr. ASL,40.916,9.47954,bus,1,21,21
+mdb-2008,ASPO Olbia,676,Via Bazzoni,40.91487,9.47784,bus,1,21,21
+mdb-2008,ASPO Olbia,677,via Bazzoni fr.Chiesa,40.91351,9.47551,bus,1,21,21
+mdb-2008,ASPO Olbia,678,Barcellona De Santis,40.928,9.47983,bus,2,12,0
+mdb-2008,ASPO Olbia,679,Barcellona Cambini,40.92812,9.47713,bus,2,12,0
+mdb-2008,ASPO Olbia,680,Barcellona S.Basilio,40.9287,9.47418,bus,2,12,0
+mdb-2008,ASPO Olbia,681,Barcellona San Pietro,40.92926,9.47166,bus,2,12,0
+mdb-2008,ASPO Olbia,682,Barcellona S.Severino,40.92927,9.46593,bus,1,11,0
+mdb-2008,ASPO Olbia,683,Barcellona S.Giovanni,40.92948,9.4634,bus,1,11,0
+mdb-2008,ASPO Olbia,684,V.Santa Lucia,40.9302,9.45985,bus,1,11,0
+mdb-2008,ASPO Olbia,685,V.S. Lucia fr.V.Pegaso,40.93015,9.45687,bus,1,11,0
+mdb-2008,ASPO Olbia,686,V.S. Lucia 3a fermata,40.93002,9.45361,bus,1,11,0
+mdb-2008,ASPO Olbia,687,V.S. Lucia V.Lattea,40.9301,9.45179,bus,1,11,0
+mdb-2008,ASPO Olbia,688,S. Lucia fr.Del Grano,40.93003,9.44994,bus,1,11,0
+mdb-2008,ASPO Olbia,689,S. Lucia fr.S.Mariedda,40.92997,9.44666,bus,1,11,0
+mdb-2008,ASPO Olbia,691,Osp.le G. Paolo II,40.91194,9.47226,bus,1,42,42
+mdb-2008,ASPO Olbia,692,Santa Mariedda,40.93014,9.44437,bus,1,11,0
+mdb-2008,ASPO Olbia,701,Corso Vittorio Veneto 136,40.92133,9.48106,bus,2,12,0
+mdb-2008,ASPO Olbia,702,Corso Vittorio Veneto scuola,40.92075,9.47711,bus,2,12,0
+mdb-2008,ASPO Olbia,703,Corso Vittorio Veneto Capuana,40.92018,9.47413,bus,2,12,0
+mdb-2008,ASPO Olbia,705,Marco Polo civico 39,40.92312,9.47044,bus,2,20,0
+mdb-2008,ASPO Olbia,706,Marco Polo civico 17,40.92049,9.47166,bus,2,20,0
+mdb-2008,ASPO Olbia,707,Corso Vittorio Veneto J.Cook,40.91926,9.46967,bus,1,11,0
+mdb-2008,ASPO Olbia,708,SS127 Nieddu trasporti,40.91937,9.46091,bus,1,11,0
+mdb-2008,ASPO Olbia,709,SS127 Via Urano,40.92,9.45449,bus,1,11,0
+mdb-2008,ASPO Olbia,710,SS127 Rio Saligheddu,40.9203,9.44932,bus,1,11,0
+mdb-2008,ASPO Olbia,711,SS127 fr. Maltanedda,40.92022,9.44708,bus,1,11,0
+mdb-2008,ASPO Olbia,712,SS127 V. Del Nuraghe,40.92002,9.44297,bus,1,11,0
+mdb-2008,ASPO Olbia,713,SS127 V. Lu Caprioni,40.91861,9.43861,bus,1,11,0
+mdb-2008,ASPO Olbia,714,SS127 fr. Telti,40.91768,9.43704,bus,1,11,0
+mdb-2008,ASPO Olbia,715,SS127 km 6.2 Caresi,40.91602,9.43211,bus,1,11,0
+mdb-2008,ASPO Olbia,716,SS127 fr. Il Botteghino,40.91491,9.42738,bus,1,11,0
+mdb-2008,ASPO Olbia,717,SS127,40.91091,9.41027,bus,1,11,0
+mdb-2008,ASPO Olbia,718,Putzolu fr. V.Peditoltu,40.91248,9.40461,bus,1,11,0
+mdb-2008,ASPO Olbia,719,Putzolu St.zo Caprolu,40.9179,9.40792,bus,1,11,0
+mdb-2008,ASPO Olbia,720,Putzolu Rio Caprolu,40.92111,9.41011,bus,1,11,0
+mdb-2008,ASPO Olbia,721,Putzolu fr.Spiegana,40.92279,9.40982,bus,1,11,0
+mdb-2008,ASPO Olbia,722,Putzolu Spiegana,40.92437,9.40854,bus,1,11,0
+mdb-2008,ASPO Olbia,723,Cantoniera Putzolu,40.92595,9.40806,bus,1,11,0
+mdb-2008,ASPO Olbia,730,V.Putzolu SS127,40.90989,9.40474,bus,1,11,0
+mdb-2008,ASPO Olbia,731,SS127 fr. V.Scalpitta,40.91635,9.43354,bus,1,11,0
+mdb-2008,ASPO Olbia,751,Corso Vittorio Veneto Via Apulia,40.92119,9.4803,bus,1,10,0
+mdb-2008,ASPO Olbia,752,Corso Vittorio Veneto fr. scuola,40.92078,9.47769,bus,1,10,0
+mdb-2008,ASPO Olbia,753,Corso Vittorio Veneto fr.Capuana,40.92014,9.47416,bus,1,10,0
+mdb-2008,ASPO Olbia,755,Marco Polo civico 20,40.92045,9.47172,bus,2,21,0
+mdb-2008,ASPO Olbia,756,Marco Polo civico 40,40.9231,9.47051,bus,2,21,0
+mdb-2008,ASPO Olbia,757,Corso Vittorio Veneto fr. J.Cook,40.91923,9.46968,bus,1,10,0
+mdb-2008,ASPO Olbia,758,SS127,40.91898,9.46368,bus,1,10,0
+mdb-2008,ASPO Olbia,759,SS127 V. del Satellite,40.91984,9.45569,bus,1,10,0
+mdb-2008,ASPO Olbia,760,SS127 fr. Saligheddu,40.92026,9.44966,bus,1,10,0
+mdb-2008,ASPO Olbia,761,SS127 Maltanedda,40.92015,9.44702,bus,1,10,0
+mdb-2008,ASPO Olbia,762,SS127 fr. Del Nuraghe,40.91996,9.44358,bus,1,10,0
+mdb-2008,ASPO Olbia,763,SS127 Lu Caprioni,40.91858,9.43865,bus,1,10,0
+mdb-2008,ASPO Olbia,764,SS127 Monte A Telti,40.9177,9.43719,bus,1,10,0
+mdb-2008,ASPO Olbia,765,SS127 km 6.200,40.91599,9.43213,bus,1,10,0
+mdb-2008,ASPO Olbia,766,SS127 Il Botteghino,40.91488,9.42736,bus,1,10,0
+mdb-2008,ASPO Olbia,767,SS127 S. Elisabetta,40.91088,9.41029,bus,1,10,0
+mdb-2008,ASPO Olbia,768,Putzolu Peditoltu,40.91249,9.40455,bus,1,10,0
+mdb-2008,ASPO Olbia,769,V.Putzolu fr.Caprolu,40.91818,9.40783,bus,1,10,0
+mdb-2008,ASPO Olbia,770,Putzolu Rio Caprolu,40.9211,9.41002,bus,1,10,0
+mdb-2008,ASPO Olbia,771,Putzolu Spiegana,40.92261,9.40975,bus,1,10,0
+mdb-2008,ASPO Olbia,772,Putzolu Spiegana,40.92467,9.40835,bus,1,10,0
+mdb-2008,ASPO Olbia,773,Putzolu Littunedda,40.92594,9.40799,bus,1,10,0
+mdb-2008,ASPO Olbia,780,Putzolu,40.90976,9.4046,bus,1,10,0
+mdb-2008,ASPO Olbia,781,SS127 Scalpitta,40.91631,9.43354,bus,1,10,0
+mdb-2008,ASPO Olbia,791,Caresi,40.93061,9.4095,bus,1,10,0
+mdb-2008,ASPO Olbia,801,Via Ungheria Nespoli,40.91589,9.49393,bus,3,45,13
+mdb-2008,ASPO Olbia,802,Via Ungheria Nespoli,40.91558,9.49118,bus,1,19,0
+mdb-2008,ASPO Olbia,803,Via Germania 370,40.91561,9.4884,bus,1,19,0
+mdb-2008,ASPO Olbia,804,Via Gran Bretagna,40.91447,9.48818,bus,1,19,0
+mdb-2008,ASPO Olbia,808,Via Messico,40.91343,9.48989,bus,1,19,0
+mdb-2008,ASPO Olbia,809,Via Belluno 55/57,40.91215,9.49191,bus,1,19,0
+mdb-2008,ASPO Olbia,813,Via Vicenza,40.90906,9.49816,bus,3,45,13
+mdb-2008,ASPO Olbia,814,Via Vicenza V.Asti,40.90934,9.50034,bus,3,45,13
+mdb-2008,ASPO Olbia,815,Via Venafiorita,40.91136,9.50074,bus,5,62,24
+mdb-2008,ASPO Olbia,820,Via Roma p.zzo Pinna,40.91585,9.4958,bus,8,80,72
+mdb-2008,ASPO Olbia,821,Sacra Famiglia,40.91568,9.4989,bus,8,80,72
+mdb-2008,ASPO Olbia,822,Via Roma Market,40.91464,9.50027,bus,8,80,72
+mdb-2008,ASPO Olbia,823,Via Roma Cimitero,40.912883,9.500584,bus,8,80,72
+mdb-2008,ASPO Olbia,826,Via Modena V.Parma,40.91013,9.51361,bus,1,25,13
+mdb-2008,ASPO Olbia,827,Via Modena fr. Jesolo,40.91017,9.51638,bus,1,25,13
+mdb-2008,ASPO Olbia,828,Via Modena,40.91024,9.51955,bus,1,25,13
+mdb-2008,ASPO Olbia,829,"Via Pistoia, lato civ. pari",40.91385,9.4884,bus,1,18,0
+mdb-2008,ASPO Olbia,830,SS125 Jazz Hotel,40.909209,9.512736,bus,7,97,67
+mdb-2008,ASPO Olbia,831,V.Astronauti CC,40.907139,9.512843,bus,2,68,74
+mdb-2008,ASPO Olbia,832,Cimitero Nuovo,40.894617,9.499671,bus,2,22,8
+mdb-2008,ASPO Olbia,833,Aviazione Generale,40.89762,9.50247,bus,1,14,8
+mdb-2008,ASPO Olbia,835,SS125 Olbia Mare,40.90814,9.52161,bus,3,4,0
+mdb-2008,ASPO Olbia,836,Via Gran Bretagna civ.19,40.91447,9.48822,bus,1,18,0
+mdb-2008,ASPO Olbia,841,V.Venafiorita fr. Trib.,40.90912,9.50077,bus,2,6,0
+mdb-2008,ASPO Olbia,851,Via Svizzera,40.91443,9.49212,bus,1,18,0
+mdb-2008,ASPO Olbia,852,Via Ungheria Nespoli,40.91556,9.49138,bus,1,18,0
+mdb-2008,ASPO Olbia,853,Via Messico V.Austria,40.91498,9.48957,bus,1,18,0
+mdb-2008,ASPO Olbia,858,Via Messico,40.91345,9.48995,bus,1,18,0
+mdb-2008,ASPO Olbia,859,Via Belluno 70,40.91214,9.4917,bus,1,18,0
+mdb-2008,ASPO Olbia,863,Vicenza 122,40.909036,9.497242,bus,3,45,13
+mdb-2008,ASPO Olbia,864,Fronte ex tribunale,40.90982,9.50064,bus,6,66,21
+mdb-2008,ASPO Olbia,865,Fr. ex trib.,40.91141,9.50068,bus,6,66,21
+mdb-2008,ASPO Olbia,866,Lituania fr. pescheria,40.91517,9.49658,bus,1,18,0
+mdb-2008,ASPO Olbia,870,Roma Cervo,40.915884,9.495899,bus,8,100,74
+mdb-2008,ASPO Olbia,871,Via Roma S.Famiglia,40.91583,9.49863,bus,8,82,74
+mdb-2008,ASPO Olbia,873,Via Roma fr. Cimitero,40.91292,9.50066,bus,8,82,74
+mdb-2008,ASPO Olbia,879,Via Pistoia lato civici dispari,40.91379,9.48864,bus,1,19,0
+mdb-2008,ASPO Olbia,880,SS125 fr. Jazz Hotel,40.909434,9.512668,bus,7,137,89
+mdb-2008,ASPO Olbia,881,Astronauti INPS-INAIL,40.907026,9.512989,bus,2,83,83
+mdb-2008,ASPO Olbia,892,Poltu Cuadu,40.912378,9.511225,bus,1,40,0
+mdb-2008,ASPO Olbia,893,Sa Marinedda,40.90993,9.52163,bus,1,56,28
+mdb-2008,ASPO Olbia,894,Aeroporto,40.904122,9.516428,bus,2,111,111
+mdb-2008,ASPO Olbia,895,Via G. Vico,40.91062,9.50101,bus,1,17,21
+mdb-2008,ASPO Olbia,901,SS125 fr. Comm,40.908159,9.52411,bus,2,33,33
+mdb-2008,ASPO Olbia,903,SS125 Padrongianus,40.90208,9.54024,bus,2,33,33
+mdb-2008,ASPO Olbia,904,SS125 Lato Mater Olbia,40.9022,9.54735,bus,2,33,33
+mdb-2008,ASPO Olbia,905,SS125 fr. lido Sole,40.903274,9.550661,bus,2,33,33
+mdb-2008,ASPO Olbia,906,Via P. Fiaso fronte Residence,40.90336,9.57034,bus,1,11,11
+mdb-2008,ASPO Olbia,907,Le Saline,40.90439,9.57338,bus,1,11,11
+mdb-2008,ASPO Olbia,908,Le Saline Residence,40.90358,9.57021,bus,1,11,11
+mdb-2008,ASPO Olbia,909,SS125 S.Santo,40.894944,9.566896,bus,1,6,6
+mdb-2008,ASPO Olbia,910,SS125 fr. MarinaMaria,40.89061,9.58515,bus,1,6,6
+mdb-2008,ASPO Olbia,911,V.le Porto Istana 12,40.88937,9.5901,bus,1,6,6
+mdb-2008,ASPO Olbia,912,P.Istana fr.Ceraso,40.89094,9.59413,bus,1,6,6
+mdb-2008,ASPO Olbia,913,P.Istana Ville,40.89367,9.60212,bus,1,6,6
+mdb-2008,ASPO Olbia,914,P.Istana fr.Arcob.,40.89414,9.60533,bus,1,6,6
+mdb-2008,ASPO Olbia,915,V.le Porto Istana,40.89455,9.61125,bus,1,6,6
+mdb-2008,ASPO Olbia,951,SS125 lato Comm,40.90821,9.52412,bus,2,33,33
+mdb-2008,ASPO Olbia,953,SS125 fr.Padrongianus,40.90193,9.54053,bus,2,33,33
+mdb-2008,ASPO Olbia,954,SS125 fr. Mater,40.90222,9.54725,bus,2,33,33
+mdb-2008,ASPO Olbia,955,SS125 Lido del Sole,40.903369,9.55077,bus,2,33,33
+mdb-2008,ASPO Olbia,959,SS125 fr. Spirito S.,40.895048,9.567021,bus,1,6,6
+mdb-2008,ASPO Olbia,960,SS125 Marina Maria,40.89084,9.58471,bus,1,6,6
+mdb-2008,ASPO Olbia,961,V.le Porto Istana,40.88925,9.58971,bus,1,6,6
+mdb-2008,ASPO Olbia,962,V.le P.Istana C.Ceraso,40.89118,9.59454,bus,1,6,6
+mdb-2008,ASPO Olbia,963,V.le P.Istana V.D.Ville,40.89399,9.60277,bus,1,6,6
+mdb-2008,ASPO Olbia,964,V.le P.Istana Arcob.,40.89423,9.6058,bus,1,6,6
+mdb-2008,ASPO Olbia,965,P.Istana fr. P.Hotel,40.89465,9.61152,bus,1,6,6
+mdb-2008,ASPO Olbia,991,Porto Istana,40.89468,9.6139,bus,1,12,12

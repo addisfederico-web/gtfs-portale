@@ -1,0 +1,588 @@
+id_feed,gestore,id_fermata,nome,lat,lon,mezzi,linee,partenze_feriale,partenze_domenica
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,BCN001_600,Magazzino Expert,43.504519,11.610289,bus,4,35,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,BCN002_600,Ss.69 Nc. 89,43.501942,11.613509,bus,4,35,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,BCN003_600,Levane Di Fr. Distributore Erg,43.500588,11.615184,bus,4,35,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,BCN004_600,Levane Palazzetto,43.495304,11.620045,bus,2,4,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,BCN005_600,Levane Paradiso,43.494678,11.618126,bus,2,4,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,BCN006_600,Via Valiani N. 29 Valprint,43.504442,11.603526,bus,1,4,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,BCN007_600,Via Valiani N.14 Lem,43.505563,11.605276,bus,1,4,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,BCN011_600,Capannole Posta,43.443824,11.621541,bus,1,3,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,BCN012_600,Capannole,43.44395,11.621545,bus,1,3,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,BCN013_600,Pogi,43.466785,11.614103,bus,1,3,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,BCN014_600,Pogi Paese,43.466792,11.614021,bus,1,3,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,BCN015_600,Badia Agnano Farmacia,43.436205,11.645326,bus,1,11,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,BCN025_600,San Leolino,43.457003,11.584636,bus,1,4,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,BCN026_600,Bv. San Leolino,43.473541,11.586593,bus,1,4,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,BCN027_600,Bv. San Leolino,43.473688,11.585973,bus,1,6,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,BCN030_600,Badia Agnano Via 1â° Maggio,43.435808,11.649437,bus,1,9,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,BCN031_600,Bv. Capannole,43.442734,11.62314,bus,1,3,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,BCN032_600,Bv. Capannole,43.442834,11.623515,bus,1,3,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,BCN033_600,Pianacci,43.473879,11.597566,bus,1,6,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,BCN034_600,Pianacci,43.473912,11.597395,bus,1,4,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,BCN036_600,Bv. Migliarina,43.491942,11.629323,bus,1,1,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,BCN037_600,Loc. Levane Nc.43,43.494373,11.621512,bus,1,1,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,BCN050_600,Piscina Di Capannole,43.446163,11.619291,bus,1,3,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,BCN051_600,Piscina La Chiocciola,43.446103,11.619259,bus,1,3,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,BCN052_600,Loc. Borro A Iosi,43.452331,11.614747,bus,1,3,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,BCN053_600,Borro A Iosi,43.452419,11.614792,bus,1,3,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,BCN054_600,Ponte Pogi,43.463053,11.613399,bus,1,3,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,BCN055_600,Ponte Pogi,43.463304,11.613547,bus,1,3,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,BCN056_600,Pogi Nc.10,43.468751,11.614809,bus,1,3,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,BCN057_600,Pogi Nc.10,43.469156,11.615089,bus,1,3,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,BCN058_600,Officina Gori,43.472674,11.615885,bus,2,9,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,BCN059_600,Officina Gori,43.473074,11.615999,bus,2,6,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,BCN062_600,Ponte F.S.,43.481827,11.618967,bus,1,3,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,BCN063_600,Ponte F.S.,43.481848,11.61905,bus,1,3,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,BCN064_600,Mulino,43.484669,11.620181,bus,1,3,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,BCN079_600,Il Ranch,43.444133,11.626313,bus,1,3,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,BCN080_600,Il Ranch,43.44417,11.626218,bus,1,3,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,BCN081_600,Il Prato,43.440971,11.635286,bus,1,3,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,BCN082_600,Il Prato,43.440807,11.635266,bus,1,3,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,BCN084_600,Ponte Granchiaie,43.477095,11.578252,bus,1,4,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,BCN085_600,Le Granchiaie,43.476185,11.580087,bus,1,6,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,BCN086_600,Strada Di San Leolino,43.472965,11.584681,bus,1,4,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,BCN089_600,Poggio Amaro,43.471571,11.613832,bus,1,1,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,BCN091_600,Mulino,43.484491,11.620033,bus,1,3,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,BCN102_600,Cimitero,43.478613,11.570006,bus,1,6,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,BCN103_600,Mercatale Cimitero,43.478657,11.570039,bus,1,4,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,BCN109_600,Strada Di San Leolino,43.473027,11.584925,bus,1,4,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,BCN112_600,Casa Il Cipresso,43.473121,11.590729,bus,1,4,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,BCN113_600,Casa Il Cipresso,43.473089,11.591009,bus,1,6,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,BCN115_600,Bucine Via Della Stazione (Edicola),43.478544,11.619819,bus,2,15,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,BCN117_600,Levane Prima Ristorante La Querce,43.49238,11.625475,bus,1,1,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,BCN120_600,Levane 1,43.491607,11.618426,bus,1,3,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,BCN121_600,Levane 2,43.491133,11.618592,bus,1,3,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,BCN122_600,Via Valiani N.18 Semilla,43.501389,11.602551,bus,1,4,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,BCN222_600,Badia Agnano-Sp 18 Di Fronte Al Nc.1,43.436,11.652651,bus,1,5,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,BCN239_600,Badia Agnano-Sp 18 Nc.134 (Distributore),43.43578,11.653558,bus,1,6,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,BCN240_600,Mulino,43.506316,11.606088,bus,4,35,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,BCN701_600,Magazzino Expert,43.504519,11.610289,bus,1,4,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,BCN702_600,Ss69 13\A,43.50197,11.613495,bus,1,4,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,BCN703_600,Levane Di Fr. Distributore Erg,43.500459,11.61535,bus,1,4,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,BCN735_600,Bv. Migliarina,43.4916,11.628358,bus,1,5,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,BCN736_600,Bv. Migliarina,43.491942,11.629323,bus,1,5,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,BCN737_600,Loc. Levane Nc.43,43.494373,11.621512,bus,1,5,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,BCN738_600,Loc. Levane Nc.43,43.494157,11.621757,bus,1,5,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,BCN816_600,Levane Dopo Ristorante La Querce,43.492346,11.625586,bus,1,5,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,BCN817_600,Levane Prima Ristorante La Querce,43.49238,11.625475,bus,1,5,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,BCN919_600,Mulino,43.506316,11.606088,bus,1,4,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,CPS001_600,Faella,43.627979,11.516423,bus,1,9,3
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,CPS002_600,Casariccio,43.624975,11.533405,bus,2,9,3
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,CPS003_600,Castelfranco Di Sopra,43.622513,11.553794,bus,2,13,3
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,CPS006_600,Frantoio (Bonciani),43.634592,11.559221,bus,3,12,3
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,CPS007_600,Frantoio (Bonciani) Ritorno,43.634621,11.559312,bus,2,13,3
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,CPS008_600,Ponte A Mandri,43.625786,11.562826,bus,3,12,3
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,CPS009_600,Ponte A Mandri Ritorno,43.625937,11.562905,bus,2,13,3
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,CPS010_600,Steccata,43.608809,11.54164,bus,1,4,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,CPS011_600,Steccata Ritorno,43.608911,11.541714,bus,1,6,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,CPS012_600,Botriolo,43.613403,11.538611,bus,1,4,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,CPS013_600,Castelfranco Di Sopra,43.622528,11.553424,bus,3,13,3
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,CPS016_600,Via Soffena Ritorno,43.623038,11.560413,bus,2,13,3
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,CPS017_600,Via Soffena,43.622817,11.559636,bus,3,12,3
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,CPS018_600,Pineta Ritorno,43.621751,11.556329,bus,2,13,3
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,CPS019_600,Bar Baldi,43.622197,11.556065,bus,3,12,3
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,CPS020_600,Via A. De Gasperi (Scuola Elementare),43.621052,11.552694,bus,2,12,3
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,CPS021_600,Via A. De Gasperi (Scuola Elem.) Ritorno,43.621063,11.552825,bus,2,13,3
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,CPS022_600,Fornace Ritorno,43.624335,11.51,bus,1,8,3
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,CPS023_600,Loc.Capalli Direz. Pian Di Sco',43.62999,11.562586,bus,2,13,3
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,CPS024_600,Loc.Capalli Direz. Castelfranco,43.62998,11.562272,bus,3,12,3
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,CPS025_600,Manganelli Ritorno,43.619252,11.505505,bus,1,8,3
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,CPS028_600,Via Della Castagneta Dir. Pian Di Sco',43.640086,11.534659,bus,1,6,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,CPS029_600,Via Della Castagneta Dir. Vaggio,43.640076,11.535289,bus,1,7,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,CPS030_600,Pian Di Sco' Via Larga Casa Serena,43.6382,11.538513,bus,3,37,6
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,CPS031_600,Viale De Gasperi Civ.1,43.64333,11.546205,bus,3,2,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,CPS103_600,Il Pino,43.624916,11.533266,bus,1,8,3
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,CPS104_600,Pian Di Sco' Farmacia,43.643551,11.546277,bus,2,13,3
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,CPS105_600,Pian Di Sco' Piazza Europa,43.643344,11.54651,bus,3,21,3
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,CPS107_600,Steccata Bv.,43.6027,11.541734,bus,1,4,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,CPS112_600,Pian Di Sco' Di Fronte Deposito,43.641249,11.543603,bus,3,16,3
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,CPS113_600,Pian Di Sco' Deposito,43.641343,11.543532,bus,3,20,3
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,CPS114_600,Pian Di Sco' Via Marconi,43.643326,11.550107,bus,3,12,3
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,CPS115_600,Pian Di Sco' Via Marconi Ritorno,43.643432,11.550117,bus,2,13,3
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,CPS116_600,Faella Raffantini,43.625344,11.528027,bus,2,9,3
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,CPS117_600,Faella Raffantini Ritorno,43.62527,11.527974,bus,1,8,3
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,CPS118_600,Faella,43.627011,11.521485,bus,2,10,3
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,CPS119_600,Faella,43.627832,11.513864,bus,1,9,3
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,CPS120_600,Faella Ritorno,43.627093,11.51302,bus,1,8,3
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,CPS121_600,Faella Ritorno,43.627765,11.515731,bus,1,8,3
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,CPS122_600,Faella Ritorno,43.627032,11.520962,bus,1,8,3
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,CPS123_600,Fornace,43.62443,11.509931,bus,1,9,3
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,CPS124_600,Manganelli,43.619336,11.505356,bus,1,9,3
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,CPS158_600,Steccata Bv. Ritorno,43.60273,11.541897,bus,1,6,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,CPS159_600,Bernardoni,43.621868,11.495527,bus,1,9,3
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,CPS161_600,Borratino,43.623912,11.490225,bus,1,9,3
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,CPS163_600,Matassino Dir. Figline,43.62497,11.486595,bus,1,9,3
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,CVR001_600,Cavriglia 01,43.517738,11.496949,bus,1,1,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,CVR002_600,Cavriglia 01,43.517656,11.496931,bus,1,1,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,CVR003_600,Cavriglia 02,43.51655,11.494133,bus,1,1,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,CVR004_600,Cavriglia 02,43.516596,11.494222,bus,1,1,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,CVR005_600,Cavriglia 03,43.516676,11.493858,bus,1,1,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,CVR008_600,Bv. Montegonzi,43.517314,11.508065,bus,1,10,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,CVR009_600,Bv. Montegonzi,43.51732,11.508276,bus,1,10,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,CVR010_600,Cetinale,43.576994,11.503402,bus,1,12,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,CVR011_600,Cetinale,43.578601,11.506894,bus,1,12,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,CVR012_600,Cetinale,43.578522,11.506502,bus,1,12,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,CVR018_600,Santa Lucia Tabernacolo,43.538805,11.505047,bus,1,1,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,CVR019_600,Sp. Di Santa Lucia Nc.187,43.536598,11.501461,bus,1,1,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,CVR022_600,Roseto,43.531621,11.498081,bus,1,1,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,CVR023_600,Sp. Di Santa Lucia Nc.121,43.526739,11.495403,bus,1,5,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,CVR024_600,Sp. Di Santa Lucia Di Fr. Nc.121,43.526723,11.495279,bus,1,6,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,CVR025_600,Loc. Cavriglia Nc.12,43.526963,11.489117,bus,1,9,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,CVR026_600,Localita Cavriglia N12,43.527394,11.489238,bus,1,12,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,CVR027_600,Loc. Bellosguardo Nc.24,43.533429,11.490685,bus,1,9,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,CVR028_600,Localita Bellosguardo,43.533367,11.490745,bus,1,12,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,CVR031_600,Sp. Di Vacchereccia,43.544996,11.48945,bus,1,9,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,CVR032_600,Le Casacce,43.544943,11.490262,bus,1,12,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,CVR033_600,Malpasso,43.551681,11.496656,bus,1,9,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,CVR034_600,Malpasso,43.551697,11.496784,bus,1,12,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,CVR035_600,Mobilificio Mobilextra,43.554689,11.499472,bus,1,9,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,CVR036_600,Mobilificio Mobilextra,43.554793,11.499611,bus,1,12,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,CVR037_600,Loc. Vacchereccia Nc.59,43.557267,11.500816,bus,1,15,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,CVR038_600,Loc. Vacchereccia Centro Spesa,43.55726,11.500722,bus,1,9,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,CVR039_600,Loc. Vacchereccia Nc.81,43.559145,11.501507,bus,1,11,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,CVR040_600,Panificio,43.524532,11.489084,bus,2,48,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,CVR044_600,La Bottega,43.559196,11.501674,bus,1,14,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,CVR048_600,La Torre,43.522999,11.492507,bus,2,39,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,CVR050_600,Neri,43.534907,11.461708,bus,1,12,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,CVR051_600,Neri,43.535004,11.461456,bus,1,12,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,CVR052_600,Castelnuovo Dei Sabbioni,43.537596,11.452681,bus,1,12,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,CVR053_600,Castelnuovo Dei Sabbioni,43.537714,11.452761,bus,1,12,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,CVR054_600,Castelnuovo Dei Sabbioni (Piazza),43.5428,11.453466,bus,1,12,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,CVR055_600,Castelnuovo Dei Sabbioni (Piazza),43.542912,11.45329,bus,1,12,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,CVR056_600,Castelnuovo Dei Sabbioni,43.544967,11.450641,bus,1,12,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,CVR057_600,Castelnuovo Dei Sabbioni,43.544479,11.450962,bus,1,12,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,CVR058_600,Villini,43.54936,11.451488,bus,1,12,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,CVR059_600,Villini,43.549268,11.451434,bus,1,12,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,CVR060_600,Crocina,43.56167,11.468149,bus,1,12,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,CVR061_600,Crocina,43.561632,11.467529,bus,1,12,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,CVR063_600,Meleto Viale Barberino,43.568896,11.465917,bus,1,17,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,CVR065_600,Meleto Via Sdrucciolo (Parcheggio),43.568745,11.46167,bus,1,17,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,CVR068_600,S.Barbara Scuole,43.568823,11.486793,bus,1,12,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,CVR069_600,S.Barbara Scuole,43.568856,11.486793,bus,1,12,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,CVR070_600,S.Barbara Case Agricole,43.570092,11.488653,bus,1,12,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,CVR071_600,S.Barbara Case Agricole,43.570967,11.489078,bus,1,12,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,CVR072_600,S.Cipriano,43.572971,11.491985,bus,1,12,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,CVR073_600,S.Cipriano,43.572992,11.491857,bus,1,12,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,CVR074_600,Cetinale,43.575386,11.500083,bus,1,12,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,CVR075_600,Cetinale,43.575435,11.50004,bus,1,12,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,CVR076_600,S.Barbara Zona Ind.Le,43.563075,11.472518,bus,1,12,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,CVR077_600,S.Barbara Zona Ind.Le,43.563049,11.472416,bus,1,12,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,CVR078_600,Centrale Enel,43.563531,11.480084,bus,1,12,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,CVR079_600,Centrale Enel,43.56304,11.475642,bus,1,12,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,CVR080_600,S.Barbara Piazza,43.566125,11.483528,bus,1,12,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,CVR081_600,S.Barbara Via Delle Miniere,43.566205,11.48357,bus,1,12,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,CVR084_600,Cavriglia Municipio,43.522432,11.488743,bus,2,43,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,CVR087_600,S.P. 14 Loc. La Bomba (Dir. Cavriglia),43.55833,11.452054,bus,1,12,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,CVR088_600,S.P. 14 Loc. La Bomba (Dir. S.Giovanni),43.558775,11.452784,bus,1,12,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,CVR089_600,Bivio Monteriani Ritorno,43.515022,11.486813,bus,1,1,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,CVR091_600,Olivacci Ritorno,43.511471,11.482031,bus,1,1,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,CVR092_600,Olivacci Andata,43.511476,11.482262,bus,1,1,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,CVR093_600,Tribolino Ritorno,43.507471,11.471596,bus,1,1,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,CVR094_600,Tribolino Andata,43.507335,11.471669,bus,1,1,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,CVR097_600,Meleto Via Turati Incr. Via Iv Luglio,43.568091,11.463484,bus,1,17,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,CVR098_600,Meleto Viale Barberino,43.568716,11.466016,bus,1,17,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,CVR099_600,Zi Bomba Via Strasburgo,43.560782,11.454792,bus,1,4,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,CVR100_600,Cavriglia Nardi,43.530561,11.498674,bus,1,9,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,CVR101_600,Cavriglia Sp13 La Fornace,43.529724,11.489638,bus,1,9,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,CVR102_600,Cavriglia Sp13 Opposta La Fornace,43.529633,11.489731,bus,1,12,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,CVR208_600,Vacchereccia Interno Via Fabbrini,43.557439,11.499684,bus,1,2,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,FIV028_600,Figline Valdarno,43.620142,11.472692,bus,2,24,6
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,FIV036_600,Figline Valdarno Fs,43.620654,11.474119,bus,3,30,6
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,FIV038_600,Figline Sp 87_V,43.618669,11.475881,bus,2,14,3
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,FIV039_600,Figline Sp 87,43.618514,11.47537,bus,2,16,3
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,FIV040_600,Figline Valdarno 6,43.610821,11.482977,bus,2,11,3
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,FIV041_600,Figline Valdarno 6_V,43.610976,11.483037,bus,3,10,3
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,FIV042_600,Ripalta,43.604535,11.488414,bus,3,10,3
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,FIV043_600,Carresi,43.597731,11.493451,bus,2,11,3
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,FIV044_600,Carresi_V,43.597973,11.493334,bus,3,10,3
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,FIV045_600,Restone_V,43.587704,11.503096,bus,3,10,3
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,FIV049_600,Tartigliese,43.59666,11.495174,bus,3,10,3
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,FIV065_600,Restone,43.587576,11.503095,bus,2,11,3
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,FIV066_600,Figline Valdarno 5,43.617577,11.475853,bus,3,10,3
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,FIV067_600,Casa Nuova,43.590551,11.502167,bus,3,10,3
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,FIV068_600,Casa Nuova_V,43.590521,11.50209,bus,2,11,3
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,FIV069_600,Sr69 Sbandieratori,43.616287,11.477164,bus,2,11,3
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,FIV071_600,Sr69 Rismauto,43.615236,11.478525,bus,2,11,3
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,FIV072_600,Sr69 Rismauto_V,43.615246,11.478748,bus,3,10,3
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,FIV073_600,Ripalta_V,43.60447,11.488353,bus,2,11,3
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,FIV074_600,Sr69 Deposito Gas,43.59288,11.501042,bus,2,11,3
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,FIV075_600,Sr 69 Deposito Gas_V,43.593031,11.501095,bus,3,10,3
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,FIV078_600,Porcellino_V,43.578451,11.510682,bus,3,21,3
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,FIV096_600,Draga,43.594846,11.49796,bus,2,11,3
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,FIV097_600,Draga_V,43.594971,11.498007,bus,3,10,3
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,FIV098_600,Restone 1,43.58386,11.507131,bus,2,11,3
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,FIV099_600,Restone 2,43.584079,11.50706,bus,3,10,3
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,FIV142_600,Matassino Scuola,43.623937,11.484669,bus,1,9,3
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,FIV143_600,Matassino Paese,43.625201,11.483634,bus,2,14,3
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,FIV144_600,Montalpero Ritorno,43.61626,11.49846,bus,1,8,3
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,FIV145_600,Montalpero,43.616259,11.498585,bus,1,9,3
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,FIV160_600,Bernardoni Ritorno,43.621948,11.495345,bus,1,8,3
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,FIV162_600,Borratino Ritorno,43.62387,11.490162,bus,1,8,3
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,FIV164_600,Matassino Dir. Faella,43.625587,11.485478,bus,1,8,3
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,FIV253_600,Variante Nuova,43.62602,11.479816,bus,1,8,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,LOC016_600,Via Turati Nc.32,43.581558,11.622909,bus,1,15,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,LOC017_600,Via Turati Di Fronte Nc.32,43.582673,11.623761,bus,1,15,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,LOC018_600,Via Turati Di Fronte Nc.19,43.583376,11.624079,bus,1,15,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,LOC019_600,Via Turati Angolo Via C. Battisti,43.585151,11.625353,bus,1,15,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,LOC020_600,Villa Benedetti,43.585469,11.625469,bus,1,15,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,LOC101_600,Via Piana Nc.2 Di Via Buozzi,43.588027,11.627986,bus,1,15,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,LOC102_600,Piana Fr 2 Di Via Buozzi,43.588125,11.627946,bus,1,15,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,LOC103_600,Loro Ciuffenna Via Gruissan (Poste),43.592748,11.633423,bus,1,30,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,LOC114_600,Via Circonvallazione 2,43.591788,11.632939,bus,1,15,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,LPR005_600,Pieve A Presciano,43.4519,11.67213,bus,1,6,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,LPR006_600,Pieve A Presciano,43.451806,11.672207,bus,1,5,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,LPR007_600,Poggio Bagnoli,43.478952,11.677335,bus,1,3,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,LPR011_600,Loc. Malafrasca Nc.147,43.497215,11.643886,bus,1,1,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,LPR014_600,Casa Cantoniera,43.495124,11.636501,bus,1,1,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,LPR015_600,Bv. Civitella Sp.18,43.436386,11.659428,bus,1,5,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,LPR016_600,Bv. Civitella Sp.18,43.436085,11.659223,bus,1,6,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,LPR017_600,Sp.18 Nc.24,43.442837,11.664739,bus,1,6,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,LPR018_600,Casa Del Fruttivendolo,43.442993,11.664861,bus,1,5,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,LPR019_600,Sp.18,43.446845,11.667941,bus,1,6,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,LPR020_600,Bv. Sp.18,43.446985,11.667915,bus,1,5,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,LPR021_600,Bv. Pieve A Presciano,43.456017,11.669637,bus,1,5,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,LPR022_600,Bv. Pieve A Presciano,43.455996,11.669822,bus,1,6,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,LPR023_600,Chiesa Nc.23,43.449383,11.671972,bus,1,6,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,LPR024_600,Pieve A Presciano Chiesa,43.449496,11.671911,bus,1,5,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,LPR025_600,Casa Dori Sp. 18 Nc.4,43.462663,11.669195,bus,1,6,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,LPR026_600,Casa Dori Nc.4,43.462661,11.669099,bus,1,5,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,LPR028_600,Poggio Bagnoli 139,43.480237,11.672683,bus,1,1,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,LPR029_600,Via Terresi,43.487781,11.667819,bus,1,1,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,LPR032_600,Poggio Bagnoli Nc.22,43.478972,11.676744,bus,1,8,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,LPR033_600,Distributore Api,43.475203,11.680624,bus,1,3,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,LPR034_600,Il Bagno,43.475189,11.680719,bus,1,1,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,LPR035_600,Via Del Bagno Nc.6,43.472356,11.684394,bus,1,3,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,LPR036_600,Via Del Bagno Nc.6,43.472448,11.684246,bus,1,1,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,LPR037_600,Via Del Querceto Nc.21,43.468424,11.683185,bus,1,1,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,LPR038_600,Via Del Querceto 21,43.468454,11.683063,bus,1,3,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,LPR049_600,Pergine Valdarno (Le Due Vie),43.472148,11.686298,bus,1,1,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,LPR050_600,Sp.18,43.467244,11.678116,bus,1,3,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,LPR051_600,Via Del Querceto 11,43.467176,11.678174,bus,1,1,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,LPR055_600,Montalto Farmacia,43.49781,11.665126,bus,1,4,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,LPR056_600,Montalto Farmacia,43.497913,11.66545,bus,1,5,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,LPR058_600,Montalto Di Fr. Stazione,43.497125,11.661655,bus,1,1,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,LPR059_600,Casa Chini,43.491846,11.663889,bus,1,1,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,LPR063_600,Ramarella Direzione Poggio Bagnoli,43.469543,11.67218,bus,1,5,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,LPR064_600,Ramarella Direzione Pieve A Presciano,43.47005,11.672222,bus,1,2,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,LPR103_600,Pergine Valdarno Via Alighieri,43.470633,11.685088,bus,1,3,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,LPR104_600,Pergine Valdarno,43.470613,11.685879,bus,1,1,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,LPR109_600,Laterina (Paese),43.508411,11.71276,bus,1,4,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,LPR110_600,Laterina Bar,43.505619,11.711665,bus,1,5,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,LPR111_600,La Concezione,43.503791,11.689805,bus,1,4,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,LPR114_600,Bv. Cava Ponte Del Romito,43.501824,11.680064,bus,1,5,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,LPR122_600,Laterina (Paese),43.508204,11.712429,bus,1,5,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,LPR123_600,Laterina Bar,43.505654,11.711514,bus,1,4,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,LPR124_600,Podere Campavena,43.504449,11.6993,bus,1,4,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,LPR125_600,Podere Campavena,43.504311,11.698818,bus,1,5,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,LPR126_600,La Concezione,43.503848,11.689985,bus,1,5,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,LPR127_600,Bv. Cava Ponte Del Romito,43.501903,11.679973,bus,1,4,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,LPR133_600,Laterina Via Fermi (Supermercato),43.506761,11.713227,bus,1,4,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,LPR134_600,Casa Cantoniera,43.495124,11.636501,bus,1,5,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,LPR158_600,Montalto Di Fr. Stazione,43.497125,11.661655,bus,1,5,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,LPR228_600,Montalto Stazione,43.497052,11.661661,bus,1,5,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,LPR231_600,Loc. Malafrasca Nc.147,43.497215,11.643886,bus,1,5,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,LPR232_600,Malafrasca Ritorno,43.497235,11.643718,bus,1,5,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,LPR233_600,Casa Cantoniera,43.495264,11.636646,bus,1,5,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,MTV001_600,Levane Fronte Pensilina (Provvisoria),43.497834,11.617641,bus,2,0,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,MTV002_600,Vecchia Autostazione Montevarchi,43.528633,11.566505,bus,10,147,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,MTV003_600,Polo Intermodale,43.524336,11.565148,bus,3,3,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,MTV004_600,Intermodale Esterna,43.523437,11.566045,bus,10,86,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,MTV005_600,Montevarchi Liceo,43.530941,11.576652,bus,7,37,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,MTV006_600,Podere Gruccia,43.542472,11.550346,bus,5,50,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,MTV007_600,Bivio Messino,43.521109,11.540189,bus,1,10,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,MTV008_600,Bivio Messino,43.52128,11.540634,bus,1,10,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,MTV009_600,Bivio Terranuova,43.536693,11.55825,bus,5,50,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,MTV012_600,Montevarchi Vasca,43.521398,11.570517,bus,10,81,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,MTV013_600,Bivio Terranuova,43.536645,11.558034,bus,6,52,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,MTV015_600,Montevarchi,43.532351,11.562246,bus,9,56,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,MTV016_600,Montevarchi,43.532233,11.562553,bus,7,54,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,MTV020_600,Ospedale Del Valdarno,43.545298,11.553592,bus,6,76,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,MTV031_600,Lo Scambio,43.51641,11.587603,bus,4,36,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,MTV043_600,Prada Stab.Via Aretina Di Fr.552/556,43.508223,11.60069,bus,4,35,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,MTV055_600,Via Di Mercatale,43.508146,11.563631,bus,1,4,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,MTV056_600,Mercatale Valdarno,43.480098,11.562273,bus,1,4,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,MTV057_600,Mercatale Valdarno,43.480018,11.562234,bus,1,6,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,MTV058_600,Bv. Rendola,43.487241,11.56147,bus,1,4,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,MTV059_600,Bv. Rendola,43.487274,11.5609,bus,1,6,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,MTV060_600,Bv. Ricasoli,43.522578,11.548382,bus,1,10,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,MTV061_600,Bv. Ricasoli,43.522502,11.548386,bus,1,10,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,MTV062_600,Il Paradiso,43.523362,11.552306,bus,1,10,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,MTV063_600,Il Paradiso,43.523387,11.55211,bus,1,10,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,MTV064_600,Loc. Boccagnano,43.522839,11.522795,bus,1,10,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,MTV065_600,Loc. Boccagnano,43.522778,11.522536,bus,1,10,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,MTV066_600,Ristorante Pitena,43.519778,11.517094,bus,1,10,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,MTV067_600,Ristorante Pitena,43.519714,11.517192,bus,1,10,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,MTV068_600,Mercatale Crocifisso,43.484629,11.563424,bus,1,4,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,MTV069_600,Mercatale Crocefisso Nc135,43.485291,11.562903,bus,1,6,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,MTV070_600,Sp.16,43.497375,11.565688,bus,1,4,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,MTV071_600,Via Di Noferi Nc.94,43.496814,11.565385,bus,1,6,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,MTV072_600,Sp.16,43.499957,11.56471,bus,1,6,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,MTV073_600,Via Di Noferi Ang. Via Rendola Olivieri,43.499945,11.564835,bus,1,4,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,MTV074_600,Sp.16,43.502559,11.564159,bus,1,6,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,MTV075_600,Via Di Noferi Nc.59,43.502674,11.564249,bus,1,4,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,MTV076_600,Via Di Mercatale,43.507987,11.563509,bus,1,6,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,MTV077_600,Cinema Guerra,43.522309,11.567159,bus,10,84,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,MTV078_600,Il Pino,43.51808,11.565152,bus,1,6,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,MTV079_600,Il Pino,43.518003,11.565249,bus,1,4,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,MTV080_600,Lo Scambio,43.516117,11.588238,bus,4,35,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,MTV083_600,Via Di Mercatale Nc.16,43.511189,11.56391,bus,1,4,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,MTV084_600,Via Di Noferi Angolo Via Dei Noci,43.511144,11.563848,bus,1,6,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,MTV085_600,Via Marconi Ex Fama Pazzagli,43.51871,11.57999,bus,4,36,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,MTV086_600,Via Marconi Incr. Via Felici,43.518454,11.58049,bus,4,35,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,MTV087_600,Sottopasso Pestello,43.52083,11.567345,bus,1,9,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,MTV088_600,Sottopasso Pestello,43.520716,11.567439,bus,1,10,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,MTV089_600,Sottopasso F.S.,43.525007,11.563974,bus,1,9,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,MTV090_600,Sottopasso F.S.,43.525236,11.563929,bus,1,10,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,MTV091_600,Cimitero,43.524441,11.560461,bus,1,10,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,MTV092_600,Cimitero,43.524394,11.560574,bus,1,9,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,MTV093_600,Bivio La Selva,43.521092,11.53463,bus,1,10,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,MTV094_600,Bivio La Selva,43.520374,11.535557,bus,1,10,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,MTV095_600,Chiesa,43.515722,11.563206,bus,1,6,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,MTV096_600,Chiesa,43.515644,11.563347,bus,1,4,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,MTV099_600,Gruccia,43.542571,11.550125,bus,6,52,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,MTV100_600,Scuole Magiotti,43.530124,11.56449,bus,9,56,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,MTV101_600,Scuole Magiotti,43.529836,11.564944,bus,7,53,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,MTV102_600,Casa Di Riposo,43.527528,11.566995,bus,12,104,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,MTV106_600,Via Marconi Nc. 13,43.520515,11.573586,bus,4,35,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,MTV107_600,Via Marconi Fr. Nc. 15,43.520548,11.573833,bus,4,36,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,MTV110_600,Via Marconi Concess. Ford Di Mella,43.517451,11.583811,bus,4,35,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,MTV111_600,Via Marconi Di Fr. Conc. Ford Di Mella,43.517228,11.584863,bus,4,36,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,MTV112_600,Via Di Terranuova Nc.85,43.537363,11.562875,bus,2,1,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,MTV113_600,Levanella,43.513037,11.593429,bus,4,35,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,MTV114_600,Loc. Levanella Nc. 269,43.513169,11.59345,bus,4,36,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,MTV115_600,Pellettieri D'Italia-Prada,43.510363,11.597059,bus,4,35,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,MTV116_600,Pellettieri D'Italia-Prada,43.510162,11.597509,bus,4,36,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,MTV117_600,Vivaio Bv. Caposelvi,43.507086,11.603019,bus,4,35,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,MTV118_600,Vivaio Becattini,43.50705,11.603423,bus,4,35,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,MTV120_600,Mulino,43.506311,11.606491,bus,4,35,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,MTV121_600,Via Di Terranuova Nc.1,43.535943,11.56086,bus,2,2,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,MTV122_600,Levane,43.50074,11.615246,bus,4,35,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,MTV123_600,Levane Centro,43.498403,11.619063,bus,3,6,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,MTV124_600,Prada Stab.Via Aretina 552/556,43.508243,11.600445,bus,4,35,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,MTV125_600,Levane Cimitero,43.502924,11.612521,bus,4,35,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,MTV126_600,Banca Fideuram,43.52218,11.571968,bus,9,80,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,MTV128_600,Dogana,43.524688,11.569947,bus,9,80,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,MTV130_600,Via Di Terranuova Nc.98,43.537772,11.563074,bus,1,1,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,MTV131_600,Via Di Terranuova Nc.2,43.535876,11.560611,bus,5,1,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,MTV133_600,V.Le Giacomo Leopardi (Dir. Ospedale),43.542855,11.558179,bus,1,1,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,MTV134_600,V.Le Giacomo Leopardi (Dir. Terranuova),43.542761,11.558183,bus,1,1,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,MTV138_600,Montevarchi Hotel Delta,43.528229,11.566572,bus,6,43,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,MTV139_600,Levane Pensilina,43.497817,11.617753,bus,2,5,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,MTV141_600,Piazzale Allende,43.530606,11.568546,bus,7,30,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,MTV142_600,Piazzale Allende Poste Lato Centro,43.530345,11.568183,bus,1,1,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,MTV143_600,Via Della Farnia Coop,43.535701,11.563638,bus,1,1,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,MTV144_600,Via Della Farnia Obi,43.535455,11.564763,bus,5,28,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,MTV145_600,Viale Matteotti Asl,43.528539,11.572421,bus,6,22,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,MTV146_600,Viale Matteotti Nc 20,43.528404,11.571828,bus,6,28,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,MTV147_600,Levane Coop,43.501394,11.6194,bus,2,61,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,MTV148_600,Levane Via Arno,43.499221,11.618641,bus,2,30,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,MTV149_600,Via Della Lama Dir Levanella,43.512552,11.598809,bus,1,3,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,MTV150_600,Via Della Lama Dir Ponte Leonardo,43.512239,11.598992,bus,1,2,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,MTV205_600,Montevarchi Liceo,43.531078,11.57675,bus,1,5,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,MTV212_600,Montevarchi Vasca,43.521398,11.570517,bus,1,1,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,MTV215_600,Montevarchi,43.532507,11.562102,bus,2,5,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,MTV216_600,Montevarchi,43.532678,11.562163,bus,2,5,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,MTV220_600,Ospedale Del Valdarno,43.545264,11.553611,bus,1,56,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,MTV277_600,Cinema Guerra,43.522027,11.567524,bus,1,1,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,MTV312_600,Montevarchi Vasca,43.521398,11.570517,bus,1,4,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,MTV331_600,Lo Scambio,43.516333,11.587832,bus,1,4,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,MTV343_600,Prada Stab. Via Aretina Di Fr. 552/556,43.508218,11.6007,bus,1,4,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,MTV354_600,Levane Centro,43.498694,11.618821,bus,1,5,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,MTV377_600,Cinema Guerra,43.522027,11.567524,bus,1,4,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,MTV380_600,Lo Scambio,43.516117,11.588238,bus,1,4,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,MTV385_600,Via Marconi Ex Fama Pazzagli,43.51871,11.57999,bus,1,4,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,MTV386_600,Via Marconi Incr. Via Felici,43.518454,11.58049,bus,1,4,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,MTV400_600,Scuola Magiotti,43.53026,11.564341,bus,2,5,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,MTV401_600,Scuola Magiotti,43.529665,11.565137,bus,2,4,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,MTV402_600,Montevarchi Casa Di Riposo,43.527612,11.566972,bus,1,8,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,MTV412_600,Via Di Terranuova Nc.85,43.537759,11.563263,bus,3,33,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,MTV421_600,Via Di Terranuova Nc.1,43.535973,11.560914,bus,2,5,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,MTV426_600,Banca Fideuram,43.521787,11.572175,bus,2,3,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,MTV428_600,Dogana,43.524601,11.570016,bus,2,3,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,MTV430_600,Via Di Terranuova Nc.98,43.537565,11.562873,bus,2,34,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,MTV431_600,Via Di Terranuova Nc.2,43.535883,11.560623,bus,2,5,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,MTV433_600,Giacomo Leopardi (Dir. Ospedale),43.54273,11.558476,bus,1,56,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,MTV434_600,Giacomo Leopardi (Terranuova),43.542757,11.558209,bus,1,56,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,MTV438_600,Montevarchi Hotel Delta,43.528213,11.566589,bus,1,3,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,MTV439_600,Levane Pensilina,43.497851,11.617772,bus,1,0,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,MTV442_600,Piazzale Allende Poste Lato Centro,43.530344,11.568182,bus,2,29,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,MTV443_600,Via Della Farnia Coop,43.535701,11.563638,bus,2,29,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,MTV445_600,Viale Matteotti Asl,43.528538,11.572423,bus,2,31,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,MTV446_600,Viale Matteotti Nc 20,43.528404,11.571828,bus,2,30,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,MTV506_600,Via Marconi (Di Fr. Distributore Agip),43.520566,11.573394,bus,1,4,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,MTV507_600,Via Marconi (Distributore Agip),43.5206,11.573651,bus,1,4,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,MTV510_600,Via Marconi Concess. Ford Di Mella,43.517451,11.583811,bus,1,4,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,MTV511_600,Via Marconi Di Fr. Conc. Ford Di Mella,43.517228,11.584863,bus,1,4,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,MTV513_600,Levanella,43.513037,11.593429,bus,1,4,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,MTV514_600,Loc. Levanella Nc.3a,43.513008,11.593625,bus,1,4,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,MTV515_600,Pellettieri D'Italia-Prada,43.510363,11.597059,bus,1,4,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,MTV516_600,Pellettieri D'Italia-Prada,43.510162,11.597509,bus,1,4,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,MTV517_600,Vivaio Bv. Caposelvi,43.507086,11.603019,bus,1,4,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,MTV518_600,Vivaio Becattini,43.50705,11.603423,bus,1,4,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,MTV520_600,Mulino,43.506311,11.606491,bus,1,4,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,MTV522_600,Levane Distributore Erg,43.500626,11.615302,bus,1,4,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,MTV523_600,Levane Centro,43.498566,11.61882,bus,1,5,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,MTV524_600,Prada Stab. Via Aretina 552/556,43.508243,11.600445,bus,1,4,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,MTV525_600,Cimitero,43.50288,11.612535,bus,1,4,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,MTV526_600,Banca Fideuram,43.521787,11.572175,bus,1,4,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,MTV528_600,Dogana,43.524601,11.570016,bus,1,4,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,MTV547_600,Levane Coop,43.501394,11.6194,bus,1,2,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,MTV548_600,Levane Via Arno,43.499221,11.618641,bus,1,1,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,REG002_600,Vaggio,43.640712,11.508212,bus,1,6,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,REG003_600,Vaggio Ritorno,43.640762,11.508237,bus,1,7,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,REG038_600,Ponte Matassino,43.626494,11.484355,bus,1,7,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,REG039_600,Bivio Viesca,43.63342,11.496252,bus,1,6,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,REG040_600,Vaggio Isolotto,43.638591,11.504108,bus,1,7,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,REG085_600,Vaggio Isolotto_V,43.638497,11.504053,bus,1,6,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,REG086_600,Bivio Viesca_V,43.633618,11.496413,bus,1,7,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,REG118_600,Via Vecchia,43.63154,11.475125,bus,1,2,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,REG120_600,Matassino Dir. Prulli,43.626786,11.483087,bus,1,7,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,REG154_600,Tamburesco,43.642583,11.515562,bus,1,6,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,REG155_600,Tamburesco Ritorno,43.642698,11.515538,bus,1,7,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,REG190_600,Istituto De Angeli_V,43.649027,11.466213,bus,1,2,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,REG191_600,Istituto De Angeli,43.649429,11.466153,bus,1,2,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,REG244_600,Matassino Dir. Vaggio,43.626419,11.484497,bus,1,6,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,REG247_600,Prulli (Leone),43.63715,11.469725,bus,1,2,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,REG248_600,Bivio Rona,43.637177,11.469489,bus,1,2,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,REG254_600,Via Mameli 1,43.62793,11.480082,bus,1,7,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,SGV002_600,S.Giovanni Valdarno Coop,43.567696,11.528466,bus,2,37,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,SGV003_600,Orti Sociali,43.576885,11.521105,bus,6,24,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,SGV005_600,Bivio S.Giovanni Sud,43.548806,11.544685,bus,5,54,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,SGV006_600,Ponte Alle Forche,43.573549,11.518213,bus,5,37,3
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,SGV013_600,Monumento,43.567028,11.533778,bus,7,56,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,SGV014_600,Ristorante La Bianca,43.570243,11.531728,bus,8,74,3
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,SGV016_600,S.Giovanni Monumento,43.566827,11.533709,bus,8,59,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,SGV017_600,Gruccia,43.548622,11.544683,bus,6,56,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,SGV018_600,Via Risorgimento 23,43.562717,11.53641,bus,1,2,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,SGV019_600,S.Giovanni Mutua,43.56383,11.535879,bus,5,53,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,SGV022_600,Casoni,43.574392,11.514421,bus,4,23,3
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,SGV023_600,Casoni,43.574422,11.514537,bus,4,22,3
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,SGV024_600,Ponte Alle Forche_V,43.573682,11.517666,bus,5,33,3
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,SGV025_600,Calambrone,43.571029,11.524452,bus,3,22,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,SGV026_600,Ferriera,43.570739,11.524582,bus,9,98,3
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,SGV028_600,Scuole/Polizia,43.558947,11.535419,bus,6,54,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,SGV029_600,Via Lavagnini Repubblica,43.557289,11.53709,bus,6,54,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,SGV030_600,Ss.69 Di Fronte Nc.54(Distrib Agip),43.553855,11.540183,bus,5,53,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,SGV031_600,Ss.69 Nc. 19,43.553904,11.539984,bus,6,56,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,SGV032_600,Ss.69 Di Fronte Nc.4,43.545898,11.547294,bus,5,54,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,SGV033_600,Ss.69 Nc.4,43.545603,11.547381,bus,6,56,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,SGV035_600,I.T.T. Ferraris,43.572211,11.525098,bus,8,53,3
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,SGV038_600,Via F.Lli Cervi Di Fronte Nc.13,43.565553,11.537395,bus,2,3,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,SGV039_600,Via F.Lli Cervi Nc.13,43.565496,11.537573,bus,2,2,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,SGV041_600,S.Giovanni Valentino,43.562925,11.532801,bus,6,54,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,SGV042_600,Via Ville Di Fronte Nc.,43.567171,11.536383,bus,1,2,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,SGV043_600,Via Ville 1,43.567894,11.537972,bus,1,2,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,SGV047_600,Distillerie,43.547888,11.540873,bus,1,1,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,SGV048_600,Sp.13,43.565725,11.504913,bus,1,11,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,SGV049_600,La Fattoria,43.565764,11.505045,bus,1,14,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,SGV050_600,Sp.13,43.570386,11.511366,bus,1,14,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,SGV051_600,Casa Del Gennaioli,43.570382,11.511254,bus,1,11,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,SGV053_600,Cetinale,43.577233,11.503839,bus,1,12,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,SGV059_600,Magazzino Posfortunati,43.558371,11.539198,bus,5,53,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,SGV063_600,Penny Market (Direz. Montevarchi),43.551113,11.542438,bus,6,56,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,SGV064_600,Penny Market (Direz. S.Giovanni),43.5514,11.542359,bus,5,53,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,SGV065_600,Magazzino Posfortunati,43.558873,11.538871,bus,1,2,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,SGV066_600,Piazza Palermo,43.573301,11.525471,bus,7,31,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,SGV067_600,Sp13 Opposta Tabernacolo,43.562641,11.500988,bus,1,14,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,SGV068_600,Sp13 Tabernacolo,43.56288,11.500989,bus,1,11,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,SGV069_600,Via Dell'Energia Abb,43.576587,11.521392,bus,1,1,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,SGV077_600,Porcellino,43.578229,11.510613,bus,3,22,3
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,SGV202_600,San Giovanni Valdarno Coop,43.567683,11.52835,bus,9,163,6
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,SGV213_600,Monumento,43.566951,11.533865,bus,1,19,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,SGV214_600,Ristorante La Bianca,43.570328,11.531621,bus,1,19,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,SGV216_600,S.Giovanni Monumento,43.566655,11.533804,bus,1,19,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,SGV226_600,Ferriera,43.570734,11.524636,bus,2,22,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,SGV235_600,S.Giovanni V.No Gramsci (I.T.I.),43.572209,11.525112,bus,1,18,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,SGV238_600,Via F.Lli Cervi Di Fronte Nc.13,43.565594,11.537413,bus,1,17,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,SGV239_600,Via F.Lli Cervi Nc.13,43.565492,11.537544,bus,1,16,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,SGV243_600,Via Ville Di Fronte Nc.44,43.569186,11.544489,bus,1,2,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,SGV244_600,Via Ville Nc.44,43.569312,11.544674,bus,1,2,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,SGV266_600,S.Giovanni V.No Piazza Palermo,43.573376,11.525661,bus,1,4,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,TBN009_600,Santa Maria (Badiola),43.579801,11.534783,bus,1,4,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,TBN011_600,Bv. Treggiaia,43.596244,11.539536,bus,1,4,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,TBN012_600,Bv. Treggiaia Ritorno,43.596307,11.539783,bus,1,6,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,TBN013_600,Treggiaia Sud,43.592454,11.538037,bus,1,4,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,TBN015_600,Bv. Renacci,43.584648,11.536108,bus,1,4,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,TBN038_600,Via Turati Nc.133,43.578658,11.621029,bus,1,15,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,TBN042_600,V. Veneto Di Fronte 64 (Pernina),43.554945,11.59476,bus,3,15,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,TBN045_600,Via S.Tito (Autostazione Terranuova),43.550023,11.585342,bus,2,3,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,TBN048_600,Via Ville Prima Fine Strada,43.552394,11.584399,bus,1,2,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,TBN049_600,Via Ville Lato Cimitero,43.553823,11.580228,bus,1,2,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,TBN050_600,Via Ville Di Fronte Nc.762,43.555742,11.578005,bus,1,2,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,TBN052_600,Via Ville Di Fronte Nc.1,43.563062,11.571611,bus,1,2,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,TBN053_600,Via Ville 27c,43.567066,11.570283,bus,1,2,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,TBN054_600,Via Ville 62,43.567953,11.562187,bus,1,2,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,TBN055_600,Via Ville Di Fronte Nc.66,43.567865,11.557893,bus,1,2,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,TBN056_600,Via Ville 82/A,43.567957,11.552405,bus,1,2,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,TBN057_600,Via Della Penna  Autovelox,43.567866,11.611517,bus,1,15,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,TBN058_600,Della Penna Fr. Bv. Scalpellini,43.576657,11.619841,bus,1,15,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,TBN059_600,Via Della Penna Bv. Scalpellini,43.576582,11.619701,bus,1,15,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,TBN060_600,Via Della Penna 12,43.568318,11.612332,bus,1,15,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,TBN061_600,Via Della Penna 13,43.567462,11.610142,bus,1,15,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,TBN062_600,Della Penna 64b (Pecoriccio),43.565672,11.606106,bus,1,15,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,TBN063_600,Della Penna Fr. Bv. La Steccata,43.56315,11.602333,bus,1,15,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,TBN064_600,Viale Europa Di Fronte Nc.80,43.55069,11.588319,bus,3,15,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,TBN066_600,Viale Europa 13/A,43.548582,11.583015,bus,4,51,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,TBN068_600,Viale Europa Di Fronte Nc.2/A,43.548318,11.580532,bus,4,51,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,TBN070_600,Via Ponte Mocarini 694,43.543766,11.570418,bus,3,35,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,TBN071_600,Sp.11 Le Coste Dir Terranuova,43.543453,11.571336,bus,3,33,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,TBN072_600,Di Terranuova,43.546863,11.575854,bus,4,50,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,TBN073_600,Via Poggilupi 130 (Novauto),43.546881,11.569406,bus,1,16,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,TBN074_600,Via Poggilupi Motel,43.548818,11.564359,bus,1,16,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,TBN076_600,Terranuova Poggilupi Stab.Prada,43.550487,11.559539,bus,1,16,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,TBN077_600,Via Poggilupi 1594 (Termolana),43.552255,11.552735,bus,1,16,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,TBN078_600,Via Poggilupi (Stab. Resti),43.553735,11.550366,bus,1,16,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,TBN081_600,Terranuova Poggilupi Fr.Stb.Prada,43.550628,11.559243,bus,1,1,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,TBN082_600,Via Delle Ville,43.558601,11.576379,bus,1,2,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,TBN083_600,Via Ville Dopo Inizio Strada,43.552349,11.584619,bus,1,2,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,TBN084_600,Via Ville Di Fronte Cimitero,43.553751,11.580439,bus,1,2,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,TBN085_600,Via Ville Nc.762,43.555614,11.578144,bus,1,2,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,TBN086_600,Ville Fr. 6 (Vastrichino),43.561336,11.57396,bus,1,2,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,TBN087_600,Via Ville Nc.11,43.563121,11.571649,bus,1,2,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,TBN088_600,Via Ville Nc.33/A,43.566611,11.571022,bus,1,2,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,TBN089_600,Via Ville Nc.42,43.56867,11.567574,bus,1,2,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,TBN090_600,Via Ville Nc.62/B,43.568063,11.562351,bus,1,2,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,TBN091_600,Via Ville Nc.66,43.567891,11.557947,bus,1,2,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,TBN092_600,Via Ville Nc.82/B,43.567954,11.552551,bus,1,2,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,TBN093_600,Via Ville Nc.84/C-D,43.569572,11.548447,bus,1,2,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,TBN094_600,Via Ville Nc.84/E,43.569559,11.54814,bus,1,2,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,TBN095_600,Via Ville Di Fronte Nc.42,43.568723,11.567185,bus,1,2,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,TBN152_600,Penna,43.561308,11.600906,bus,1,15,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,TBN156_600,Santa Maria (Badiola) Ritorno,43.580506,11.534714,bus,1,6,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,TBN157_600,Treggiaia Sud Ritorno,43.592294,11.538138,bus,1,6,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,TBN158_600,Bv. Renacci Ritorno,43.5849,11.536173,bus,1,6,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,TBN163_600,Viale Europa Nc.91,43.553601,11.592109,bus,3,15,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,TBN164_600,Della Penna (Opposta P. Matassoni),43.557032,11.597692,bus,1,15,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,TBN165_600,Viale Europa Nc.22,43.548498,11.58289,bus,4,50,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,TBN166_600,Viale Europa Nc.12/A,43.548245,11.58107,bus,4,50,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,TBN167_600,Viale Europa Di Fronte Nc.59,43.550694,11.588724,bus,3,17,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,TBN168_600,Viale Europa Di Fronte Nc.91,43.553575,11.592246,bus,3,15,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,TBN169_600,Via V. Veneto Nc.64 (Pernina),43.554805,11.594646,bus,3,15,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,TBN170_600,Della Penna (Piazzola Matassoni),43.556902,11.5978,bus,1,15,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,TBN171_600,Via Della Penna (Bv. La Steccata),43.56257,11.60194,bus,1,15,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,TBN172_600,Via Della Penna 64b (Pecoriccio),43.565528,11.605883,bus,1,15,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,TBN173_600,Via Della Penna Di Fronte Nc.13,43.567117,11.609697,bus,1,15,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,TBN183_600,Zucchetti,43.541551,11.570875,bus,1,2,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,TBN191_600,S.P. Della Penna 646/B,43.558856,11.598811,bus,1,15,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,TBN192_600,S.P. Della Penna Fr. 646/B,43.559561,11.599262,bus,1,15,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,TBN194_600,Via Turati Di Fronte Nc.135,43.579082,11.621385,bus,1,15,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,TBN195_600,Sp.11 Le Coste Dir P.Te Leonardo,43.54127,11.570675,bus,1,1,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,TBN205_600,Stab. Prada Valvigna,43.536126,11.577938,bus,1,6,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,TBN210_600,Via Ville Nc. 61,43.568984,11.564565,bus,1,2,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,TBN211_600,Via Ville Fr. 61,43.568825,11.564636,bus,1,2,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,TBN251_600,Via Ville Nc.6 (Vastrichino),43.561364,11.573716,bus,1,2,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,TBN256_600,Viale Europa Nc.12/A,43.548238,11.581092,bus,2,2,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,TBN265_600,Viale Europa Nc.22,43.548449,11.582815,bus,2,2,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,TBN266_600,Viale Europa 13/A,43.548548,11.582871,bus,2,1,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,TBN268_600,Viale Europa Di Fronte Nc.12/A,43.548318,11.580532,bus,1,1,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,TBN270_600,Via Ponte Mocarini 694,43.54377,11.570401,bus,1,3,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,TBN271_600,Sp.11 Loc. Le Coste Dir Terranuova,43.543453,11.571336,bus,2,3,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,TBN272_600,Via Di Terranuova 100m Prima Rotatoria,43.546863,11.575854,bus,2,2,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,TBN273_600,Via Poggilupi 130 (Novauto),43.547298,11.56832,bus,2,2,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,TBN274_600,Via Poggilupi Motel,43.548818,11.564359,bus,2,2,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,TBN276_600,Via Poggilupi 890 Stab. Prada,43.550459,11.559586,bus,2,2,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,TBN277_600,Via Poggilupi 1594 (Termolana),43.552253,11.552737,bus,2,2,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,TBN278_600,Via Poggilupi (Stabilimento Resti),43.553735,11.550366,bus,2,2,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,TBN295_600,Sp.11 Loc. Le Coste Dir P.Te Leonardo,43.54127,11.570675,bus,1,2,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,TBN305_600,Stab. Prada Valvigna,43.536531,11.577602,bus,1,1,0
+tld-7006,Autolinee Toscane - Urbano Intercomunale Valdarno Aretino,TBN645_600,Terranuova S.Tito,43.549919,11.585196,bus,4,106,0

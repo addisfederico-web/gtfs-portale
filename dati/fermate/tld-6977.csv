@@ -1,0 +1,92 @@
+id_feed,gestore,id_fermata,nome,lat,lon,mezzi,linee,partenze_feriale,partenze_domenica
+tld-6977,Autolinee Toscane - Urbano San Gimignano,CVE521_600,Castel San Gimignano,43.404353,11.019681,bus,1,3,0
+tld-6977,Autolinee Toscane - Urbano San Gimignano,SGM001_600,Stadio [P],43.452177,11.054919,bus,3,17,14
+tld-6977,Autolinee Toscane - Urbano San Gimignano,SGM069_600,P.Za Della Pace,43.469777,11.0356,bus,1,12,12
+tld-6977,Autolinee Toscane - Urbano San Gimignano,SGM070_600,La Croce,43.471237,11.038111,bus,2,16,13
+tld-6977,Autolinee Toscane - Urbano San Gimignano,SGM090_600,Il Cardino,43.407788,11.019223,bus,1,3,0
+tld-6977,Autolinee Toscane - Urbano San Gimignano,SGM091_600,Podere Mariano 1,43.41044,11.025334,bus,1,3,0
+tld-6977,Autolinee Toscane - Urbano San Gimignano,SGM092_600,Pescille 1,43.449145,11.021763,bus,1,3,0
+tld-6977,Autolinee Toscane - Urbano San Gimignano,SGM093_600,Poggiacolle 1,43.435881,11.018009,bus,1,3,0
+tld-6977,Autolinee Toscane - Urbano San Gimignano,SGM094_600,Poggiacolle 2,43.436716,11.017613,bus,1,3,0
+tld-6977,Autolinee Toscane - Urbano San Gimignano,SGM095_600,Pescille 2,43.449097,11.021648,bus,1,3,0
+tld-6977,Autolinee Toscane - Urbano San Gimignano,SGM096_600,Ranza 1,43.430077,11.024628,bus,1,3,0
+tld-6977,Autolinee Toscane - Urbano San Gimignano,SGM097_600,Ranza 2,43.429917,11.024548,bus,1,3,0
+tld-6977,Autolinee Toscane - Urbano San Gimignano,SGM098_600,Podere Mariano 2,43.410287,11.025318,bus,1,3,0
+tld-6977,Autolinee Toscane - Urbano San Gimignano,SGM184_600,Il Cardino,43.40743,11.019709,bus,1,3,0
+tld-6977,Autolinee Toscane - Urbano San Gimignano,SGM185_600,Castel S.Gimignano,43.405145,11.020456,bus,1,3,0
+tld-6977,Autolinee Toscane - Urbano San Gimignano,SGM186_600,Castel S.Gimignano - V.Nuova,43.404841,11.017958,bus,1,6,0
+tld-6977,Autolinee Toscane - Urbano San Gimignano,SGM201_600,Baccanella - Supermercato,43.462955,11.041648,bus,4,52,40
+tld-6977,Autolinee Toscane - Urbano San Gimignano,SGM202_600,Santa Chiara - (Relais),43.462211,11.038894,bus,2,33,27
+tld-6977,Autolinee Toscane - Urbano San Gimignano,SGM203_600,Santa Chiara - Piazza Xxv Aprile,43.462114,11.03716,bus,2,33,27
+tld-6977,Autolinee Toscane - Urbano San Gimignano,SGM204_600,Santa Chiara - Via Matteotti,43.461555,11.034896,bus,2,33,27
+tld-6977,Autolinee Toscane - Urbano San Gimignano,SGM205_600,Santa Chiara - Via Gramsci,43.460879,11.035141,bus,2,33,27
+tld-6977,Autolinee Toscane - Urbano San Gimignano,SGM206_600,V.Lavagnini Parcheggio,43.461024,11.039177,bus,2,33,27
+tld-6977,Autolinee Toscane - Urbano San Gimignano,SGM207_600,San Gimignano Porta San Giovanni,43.464602,11.042571,bus,1,32,4
+tld-6977,Autolinee Toscane - Urbano San Gimignano,SGM208_600,Via S.Giovanni,43.465418,11.042661,bus,1,32,4
+tld-6977,Autolinee Toscane - Urbano San Gimignano,SGM209_600,Bv.Quercecchio,43.466918,11.042995,bus,1,32,4
+tld-6977,Autolinee Toscane - Urbano San Gimignano,SGM210_600,Piazza Della Cisterna,43.467513,11.043727,bus,1,32,4
+tld-6977,Autolinee Toscane - Urbano San Gimignano,SGM211_600,Piazza Duomo,43.467914,11.043246,bus,1,32,4
+tld-6977,Autolinee Toscane - Urbano San Gimignano,SGM212_600,Via S.Matteo,43.468981,11.042194,bus,1,32,4
+tld-6977,Autolinee Toscane - Urbano San Gimignano,SGM213_600,Piazzetta Buonaccorsi,43.469538,11.041471,bus,1,32,4
+tld-6977,Autolinee Toscane - Urbano San Gimignano,SGM214_600,Piazzetta Capassi,43.469701,11.041847,bus,1,32,4
+tld-6977,Autolinee Toscane - Urbano San Gimignano,SGM217_600,Bv. Via Delle Fonti,43.470042,11.043323,bus,1,32,4
+tld-6977,Autolinee Toscane - Urbano San Gimignano,SGM218_600,Via Folgore - Ex Ospedale,43.47029,11.044765,bus,1,32,4
+tld-6977,Autolinee Toscane - Urbano San Gimignano,SGM219_600,Bagnaia [P3] [P4],43.471089,11.045148,bus,1,32,16
+tld-6977,Autolinee Toscane - Urbano San Gimignano,SGM220_600,Via Cannicci,43.4711,11.03877,bus,2,16,14
+tld-6977,Autolinee Toscane - Urbano San Gimignano,SGM221_600,Via Don Castaldi,43.470559,11.035278,bus,2,16,14
+tld-6977,Autolinee Toscane - Urbano San Gimignano,SGM222_600,Via Cappelletti,43.46986,11.032764,bus,2,16,14
+tld-6977,Autolinee Toscane - Urbano San Gimignano,SGM223_600,Piazza Della  Liberta',43.470944,11.032331,bus,2,16,14
+tld-6977,Autolinee Toscane - Urbano San Gimignano,SGM225_600,Via Don Carrara,43.473798,11.029935,bus,2,16,14
+tld-6977,Autolinee Toscane - Urbano San Gimignano,SGM226_600,Le Mosse,43.474253,11.028407,bus,2,32,27
+tld-6977,Autolinee Toscane - Urbano San Gimignano,SGM228_600,Via Don Carrara 82,43.475706,11.029476,bus,2,16,13
+tld-6977,Autolinee Toscane - Urbano San Gimignano,SGM229_600,Via Canonica,43.47083,11.040504,bus,2,16,14
+tld-6977,Autolinee Toscane - Urbano San Gimignano,SGM237_600,Giubileo Dir. Centro,43.461688,11.040862,bus,3,17,14
+tld-6977,Autolinee Toscane - Urbano San Gimignano,SGM238_600,Parcheggio Giubileo,43.461781,11.041003,bus,4,19,13
+tld-6977,Autolinee Toscane - Urbano San Gimignano,SGM245_600,Santa Lucia Vecchia,43.451666,11.062893,bus,2,17,14
+tld-6977,Autolinee Toscane - Urbano San Gimignano,SGM249_600,Monteoliveto Chiesa,43.456602,11.045895,bus,3,17,14
+tld-6977,Autolinee Toscane - Urbano San Gimignano,SGM260_600,S.Lucia - Camping,43.453624,11.053734,bus,3,17,14
+tld-6977,Autolinee Toscane - Urbano San Gimignano,SGM261_600,Piscina,43.453235,11.055086,bus,3,17,14
+tld-6977,Autolinee Toscane - Urbano San Gimignano,SGM262_600,Barbiano Cimitero,43.452215,11.05308,bus,3,16,13
+tld-6977,Autolinee Toscane - Urbano San Gimignano,SGM263_600,Monteoliveto - Chiesa,43.456605,11.045858,bus,3,16,13
+tld-6977,Autolinee Toscane - Urbano San Gimignano,SGM265_600,Bagnaia 1,43.471734,11.041728,bus,1,32,16
+tld-6977,Autolinee Toscane - Urbano San Gimignano,SGM269_600,Via Di Fugnano,43.472165,11.028324,bus,1,16,13
+tld-6977,Autolinee Toscane - Urbano San Gimignano,SGM270_600,Fugnano Centro Raccolta,43.472092,11.02944,bus,1,16,13
+tld-6977,Autolinee Toscane - Urbano San Gimignano,SGM271_600,Via Di Fugnano 3,43.472112,11.032162,bus,1,16,13
+tld-6977,Autolinee Toscane - Urbano San Gimignano,SGM276_600,Pescille,43.453457,11.028951,bus,1,3,0
+tld-6977,Autolinee Toscane - Urbano San Gimignano,SGM277_600,San Donato,43.439556,11.016664,bus,1,3,0
+tld-6977,Autolinee Toscane - Urbano San Gimignano,SGM278_600,Ranza,43.42633,11.025262,bus,1,3,0
+tld-6977,Autolinee Toscane - Urbano San Gimignano,SGM279_600,Ranza,43.426754,11.025706,bus,1,3,0
+tld-6977,Autolinee Toscane - Urbano San Gimignano,SGM280_600,San Donato,43.439736,11.016793,bus,1,3,0
+tld-6977,Autolinee Toscane - Urbano San Gimignano,SGM282_600,Pescille,43.452949,11.029132,bus,1,3,0
+tld-6977,Autolinee Toscane - Urbano San Gimignano,SGM283_600,Frantoio Palagetto,43.45554,11.034451,bus,1,3,0
+tld-6977,Autolinee Toscane - Urbano San Gimignano,SGM284_600,Frantoio Palagetto,43.455546,11.034287,bus,1,3,0
+tld-6977,Autolinee Toscane - Urbano San Gimignano,SGM285_600,Parcheggio Bus,43.455089,11.036452,bus,1,3,0
+tld-6977,Autolinee Toscane - Urbano San Gimignano,SGM286_600,Bv. Montauto,43.456505,11.038518,bus,1,3,0
+tld-6977,Autolinee Toscane - Urbano San Gimignano,SGM287_600,Bv. Montauto,43.456443,11.038636,bus,1,3,0
+tld-6977,Autolinee Toscane - Urbano San Gimignano,SGM288_600,Villa Palagetto,43.459163,11.039339,bus,1,3,0
+tld-6977,Autolinee Toscane - Urbano San Gimignano,SGM289_600,Villa Palagetto,43.459753,11.039959,bus,1,3,0
+tld-6977,Autolinee Toscane - Urbano San Gimignano,SGM573_600,Castel San Gimignano,43.404408,11.0185,bus,1,3,0
+tld-6977,Autolinee Toscane - Urbano San Gimignano,SGM662_600,Cimitero,43.467025,11.040416,bus,2,32,15
+tld-6977,Autolinee Toscane - Urbano San Gimignano,SGM663_600,Cimitero,43.467085,11.040446,bus,2,0,12
+tld-6977,Autolinee Toscane - Urbano San Gimignano,SGM694_600,Porta San Giovanni,43.464588,11.042103,bus,4,4,12
+tld-6977,Autolinee Toscane - Urbano San Gimignano,SGM695_600,Porta San Matteo,43.470066,11.04096,bus,2,0,12
+tld-6977,Autolinee Toscane - Urbano San Gimignano,SGM696_600,Porta San Matteo,43.470051,11.040837,bus,2,32,15
+tld-6977,Autolinee Toscane - Urbano San Gimignano,SGM697_600,Piazzale Montemaggio,43.464443,11.041539,bus,3,38,15
+tld-6977,Autolinee Toscane - Urbano San Gimignano,SGM698_600,Bivio Santa Chiara,43.46242,11.040003,bus,2,3,0
+tld-6977,Autolinee Toscane - Urbano San Gimignano,SGM707_600,Monteoliveto - Maccagli,43.457063,11.045103,bus,3,16,13
+tld-6977,Autolinee Toscane - Urbano San Gimignano,SGM708_600,Monteoliveto,43.453851,11.048945,bus,3,16,13
+tld-6977,Autolinee Toscane - Urbano San Gimignano,SGM709_600,Stadio [P5],43.451904,11.054897,bus,2,16,13
+tld-6977,Autolinee Toscane - Urbano San Gimignano,SGM710_600,Santa Lucia - Via Ghirlandaio,43.451011,11.061926,bus,2,33,27
+tld-6977,Autolinee Toscane - Urbano San Gimignano,SGM713_600,Monteoliveto,43.453888,11.04903,bus,3,17,14
+tld-6977,Autolinee Toscane - Urbano San Gimignano,SGM714_600,Monteoliveto - Maccagli,43.457127,11.045124,bus,3,17,14
+tld-6977,Autolinee Toscane - Urbano San Gimignano,SGM715_600,Martiri Di Citerna,43.473155,11.031865,bus,2,16,14
+tld-6977,Autolinee Toscane - Urbano San Gimignano,SGM737_600,San Gimignano - Strada,43.476651,11.02946,bus,1,16,13
+tld-6977,Autolinee Toscane - Urbano San Gimignano,SGM738_600,Martiri Di Citerna,43.472703,11.032038,bus,1,0,0
+tld-6977,Autolinee Toscane - Urbano San Gimignano,SGM882_600,San Gimignano - Baccanella,43.462404,11.041133,bus,2,17,14
+tld-6977,Autolinee Toscane - Urbano San Gimignano,SGM883_600,Monteoliveto - Barbiano,43.452478,11.05168,bus,3,16,13
+tld-6977,Autolinee Toscane - Urbano San Gimignano,SGM884_600,Santa Lucia - Il Pino,43.451476,11.057507,bus,2,16,13
+tld-6977,Autolinee Toscane - Urbano San Gimignano,SGM886_600,Santa Lucia - Le Retine,43.451545,11.057547,bus,2,17,14
+tld-6977,Autolinee Toscane - Urbano San Gimignano,SGM887_600,Monteoliveto Barbiano,43.452561,11.051669,bus,3,17,14
+tld-6977,Autolinee Toscane - Urbano San Gimignano,SGM970_600,Monteoliveto - Cortino,43.459489,11.042516,bus,3,16,13
+tld-6977,Autolinee Toscane - Urbano San Gimignano,SGM971_600,Monteoliveto - Cortino,43.45952,11.042568,bus,3,17,14
+tld-6977,Autolinee Toscane - Urbano San Gimignano,SGM979_600,Via Dante,43.471151,11.035352,bus,2,16,13

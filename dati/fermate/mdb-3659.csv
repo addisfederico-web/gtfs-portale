@@ -1,0 +1,42 @@
+id_feed,gestore,id_fermata,nome,lat,lon,mezzi,linee,partenze_feriale,partenze_domenica
+mdb-3659,STC Società Trasporti Cerignola,001,Cerignola Scalo (Capolinea),41.315213,15.897925,bus,1,36,30
+mdb-3659,STC Società Trasporti Cerignola,002,Ospedale,41.273911,15.918284,bus,1,7,0
+mdb-3659,STC Società Trasporti Cerignola,003,Via Falcone/Tribunale,41.268234,15.909727,bus,1,6,0
+mdb-3659,STC Società Trasporti Cerignola,004,Via San Ferdinando,41.265844,15.909436,bus,1,6,0
+mdb-3659,STC Società Trasporti Cerignola,005,Via San Ferdinando/Via Monterosa,41.264406,15.914324,bus,1,6,0
+mdb-3659,STC Società Trasporti Cerignola,006,Via Gen. Dalla Chiesa,41.262409,15.912495,bus,1,24,15
+mdb-3659,STC Società Trasporti Cerignola,007,Via Salvo D'Acquisto,41.260171,15.911279,bus,1,8,15
+mdb-3659,STC Società Trasporti Cerignola,008,Viale dei Mandorli,41.260311,15.908311,bus,1,8,15
+mdb-3659,STC Società Trasporti Cerignola,009,Viale di Levante,41.26052,15.905623,bus,1,17,15
+mdb-3659,STC Società Trasporti Cerignola,010,Via Puglie,41.262146,15.903317,bus,1,17,15
+mdb-3659,STC Società Trasporti Cerignola,011,Via Fratelli Rosselli,41.262854,15.901569,bus,1,17,15
+mdb-3659,STC Società Trasporti Cerignola,012,Piazza della Libertà,41.262904,15.898118,bus,1,17,15
+mdb-3659,STC Società Trasporti Cerignola,013,Via Consolare,41.262336,15.890237,bus,1,17,15
+mdb-3659,STC Società Trasporti Cerignola,014,Viale di Ponente,41.264354,15.88807,bus,1,17,15
+mdb-3659,STC Società Trasporti Cerignola,015,Viale USA,41.268515,15.890211,bus,1,17,15
+mdb-3659,STC Società Trasporti Cerignola,017,Via Manfredonia,41.273146,15.894842,bus,1,17,15
+mdb-3659,STC Società Trasporti Cerignola,037,Via Gen. Dalla Chiesa,41.262319,15.912645,bus,1,12,15
+mdb-3659,STC Società Trasporti Cerignola,100,Piano San Rocco,41.262817,15.898135,bus,1,12,15
+mdb-3659,STC Società Trasporti Cerignola,101,Via Manfredonia,41.273572,15.894749,bus,1,12,15
+mdb-3659,STC Società Trasporti Cerignola,102,Via Gentile,41.261379,15.909526,bus,1,4,0
+mdb-3659,STC Società Trasporti Cerignola,103,Via Gentile,41.261523,15.909468,bus,1,9,0
+mdb-3659,STC Società Trasporti Cerignola,33,Viale di Levante,41.260437,15.905389,bus,1,12,15
+mdb-3659,STC Società Trasporti Cerignola,34,Viale dei Mandorli,41.260137,15.908306,bus,1,8,15
+mdb-3659,STC Società Trasporti Cerignola,36,Via Salvo D'Acquisto,41.260088,15.9115,bus,1,8,15
+mdb-3659,STC Società Trasporti Cerignola,76,Via Puglie,41.262031,15.903742,bus,1,12,15
+mdb-3659,STC Società Trasporti Cerignola,84,Viale USA/Via Guido Reni,41.270407,15.892645,bus,1,12,15
+mdb-3659,STC Società Trasporti Cerignola,85,Viale USA,41.268519,15.890015,bus,1,12,15
+mdb-3659,STC Società Trasporti Cerignola,87,Via Fratelli Rosselli,41.262713,15.901752,bus,1,12,15
+mdb-3659,STC Società Trasporti Cerignola,98,Viale di Ponente,41.264098,15.887976,bus,1,12,15
+mdb-3659,STC Società Trasporti Cerignola,99,Via Consolare,41.262234,15.890156,bus,1,12,15
+mdb-3659,STC Società Trasporti Cerignola,BO1,Borgo Tressanti,41.394241,15.858547,bus,1,6,0
+mdb-3659,STC Società Trasporti Cerignola,ZI1,Zona Industriale 1,41.28489,15.894352,bus,1,5,0
+mdb-3659,STC Società Trasporti Cerignola,ZI10,Zona Industriale 10,41.284803,15.894189,bus,1,8,0
+mdb-3659,STC Società Trasporti Cerignola,ZI2,Zona Industriale 2,41.288861,15.893812,bus,1,5,0
+mdb-3659,STC Società Trasporti Cerignola,ZI3,Zona Industriale 3,41.299589,15.89405,bus,1,5,0
+mdb-3659,STC Società Trasporti Cerignola,ZI4,Zona Industriale 4,41.304984,15.894088,bus,1,5,0
+mdb-3659,STC Società Trasporti Cerignola,ZI5,Zona Industriale 5,41.311915,15.894157,bus,1,5,0
+mdb-3659,STC Società Trasporti Cerignola,ZI6,Zona Industriale 6,41.311951,15.89394,bus,1,8,0
+mdb-3659,STC Società Trasporti Cerignola,ZI7,Zona Industriale 7,41.304771,15.893878,bus,1,8,0
+mdb-3659,STC Società Trasporti Cerignola,ZI8,Zona Industriale 8,41.299574,15.893838,bus,1,8,0
+mdb-3659,STC Società Trasporti Cerignola,ZI9,Zona Industriale 9,41.288982,15.893667,bus,1,8,0

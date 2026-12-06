@@ -1,0 +1,140 @@
+id_feed,gestore,id_fermata,nome,lat,lon,mezzi,linee,partenze_feriale,partenze_domenica
+mdb-1063,Azienda del Consorzio Trasporti Veneziano (ACTV) Navigazione,15009,"S. Marco-San Zaccaria ""A""",45.433395,12.344964,traghetto,1,7,0
+mdb-1063,Azienda del Consorzio Trasporti Veneziano (ACTV) Navigazione,15020,Ospedale,45.44088,12.344753,traghetto,2,8,8
+mdb-1063,Azienda del Consorzio Trasporti Veneziano (ACTV) Navigazione,15065,"Murano Museo ""A""",45.456104,12.355435,traghetto,1,10,10
+mdb-1063,Azienda del Consorzio Trasporti Veneziano (ACTV) Navigazione,15124,"Giardini ""A""",45.42976,12.354997,traghetto,1,6,0
+mdb-1063,Azienda del Consorzio Trasporti Veneziano (ACTV) Navigazione,15692,Vignole A RICHIESTA,45.443707,12.376256,traghetto,1,1,1
+mdb-1063,Azienda del Consorzio Trasporti Veneziano (ACTV) Navigazione,5001,"Lido S.M.E. ""B""",45.417992,12.368725,traghetto,3,157,73
+mdb-1063,Azienda del Consorzio Trasporti Veneziano (ACTV) Navigazione,5002,"Lido S.M.E. ""C""",45.417683,12.368217,traghetto,2,40,39
+mdb-1063,Azienda del Consorzio Trasporti Veneziano (ACTV) Navigazione,5003,"Lido S.M.E. ""D""",45.41748,12.367735,traghetto,2,199,198
+mdb-1063,Azienda del Consorzio Trasporti Veneziano (ACTV) Navigazione,5004,"S.Elena-Stadio Penzo ""B""",45.42532,12.360782,traghetto,5,243,201
+mdb-1063,Azienda del Consorzio Trasporti Veneziano (ACTV) Navigazione,5005,"S.Elena-Stadio Penzo ""C""",45.425426,12.360565,traghetto,5,241,198
+mdb-1063,Azienda del Consorzio Trasporti Veneziano (ACTV) Navigazione,5006,"Giardini Biennale ""B""",45.429047,12.355934,traghetto,3,142,99
+mdb-1063,Azienda del Consorzio Trasporti Veneziano (ACTV) Navigazione,5007,"Giardini ""B""",45.429848,12.354835,traghetto,2,99,99
+mdb-1063,Azienda del Consorzio Trasporti Veneziano (ACTV) Navigazione,5008,"Arsenale ""A""",45.432774,12.348552,traghetto,2,133,132
+mdb-1063,Azienda del Consorzio Trasporti Veneziano (ACTV) Navigazione,5009,"S. Marco-San Zaccaria ""A""",45.433395,12.344964,traghetto,1,71,69
+mdb-1063,Azienda del Consorzio Trasporti Veneziano (ACTV) Navigazione,5011,"S. Marco-San Zaccaria ""D""",45.433456,12.342809,traghetto,2,103,103
+mdb-1063,Azienda del Consorzio Trasporti Veneziano (ACTV) Navigazione,5012,"S. Marco-San Zaccaria ""C""",45.433491,12.343048,traghetto,2,100,99
+mdb-1063,Azienda del Consorzio Trasporti Veneziano (ACTV) Navigazione,5013,"S. Marco-San Zaccaria ""F""",45.433342,12.342007,traghetto,4,160,160
+mdb-1063,Azienda del Consorzio Trasporti Veneziano (ACTV) Navigazione,5014,"S. Marco-San Zaccaria ""E""",45.433384,12.342215,traghetto,1,43,43
+mdb-1063,Azienda del Consorzio Trasporti Veneziano (ACTV) Navigazione,5015,S. Marta,45.433571,12.31126,traghetto,5,286,202
+mdb-1063,Azienda del Consorzio Trasporti Veneziano (ACTV) Navigazione,5018,Certosa,45.430523,12.367644,traghetto,2,8,8
+mdb-1063,Azienda del Consorzio Trasporti Veneziano (ACTV) Navigazione,5019,Celestia,45.439079,12.349658,traghetto,4,109,109
+mdb-1063,Azienda del Consorzio Trasporti Veneziano (ACTV) Navigazione,5020,Ospedale,45.44088,12.344753,traghetto,5,174,174
+mdb-1063,Azienda del Consorzio Trasporti Veneziano (ACTV) Navigazione,5021,S. Giorgio,45.42947,12.342235,traghetto,1,170,170
+mdb-1063,Azienda del Consorzio Trasporti Veneziano (ACTV) Navigazione,5022,"Giudecca Palanca ""B""",45.426849,12.325638,traghetto,3,146,146
+mdb-1063,Azienda del Consorzio Trasporti Veneziano (ACTV) Navigazione,5023,"Sacca Fisola ""A""",45.429008,12.315648,traghetto,3,137,137
+mdb-1063,Azienda del Consorzio Trasporti Veneziano (ACTV) Navigazione,5024,"Tronchetto ""B""",45.440094,12.306348,traghetto,2,98,98
+mdb-1063,Azienda del Consorzio Trasporti Veneziano (ACTV) Navigazione,5025,"Tronchetto ""A""",45.440308,12.306533,traghetto,2,99,99
+mdb-1063,Azienda del Consorzio Trasporti Veneziano (ACTV) Navigazione,5026,Tronchetto Ferry,45.438023,12.303988,traghetto,1,48,48
+mdb-1063,Azienda del Consorzio Trasporti Veneziano (ACTV) Navigazione,5027,"P.le Roma ""C""",45.43985,12.317839,traghetto,1,69,69
+mdb-1063,Azienda del Consorzio Trasporti Veneziano (ACTV) Navigazione,5028,"P.le Roma ""E""",45.439388,12.318463,traghetto,3,71,68
+mdb-1063,Azienda del Consorzio Trasporti Veneziano (ACTV) Navigazione,5029,"P.le Roma ""D""",45.439556,12.318337,traghetto,3,130,127
+mdb-1063,Azienda del Consorzio Trasporti Veneziano (ACTV) Navigazione,5030,"P.le Roma ""F""",45.438923,12.31883,traghetto,4,127,127
+mdb-1063,Azienda del Consorzio Trasporti Veneziano (ACTV) Navigazione,5031,"P.le Roma ""G""",45.438816,12.319038,traghetto,5,202,202
+mdb-1063,Azienda del Consorzio Trasporti Veneziano (ACTV) Navigazione,5032,"Ferrovia ""B""",45.440937,12.322042,traghetto,5,109,109
+mdb-1063,Azienda del Consorzio Trasporti Veneziano (ACTV) Navigazione,5033,"Ferrovia ""A""",45.441017,12.322206,traghetto,4,113,113
+mdb-1063,Azienda del Consorzio Trasporti Veneziano (ACTV) Navigazione,5034,"Riva de Biasio ""B""",45.441998,12.325667,traghetto,2,197,197
+mdb-1063,Azienda del Consorzio Trasporti Veneziano (ACTV) Navigazione,5035,"S. Marcuola-Casino' ""A""",45.442444,12.32882,traghetto,3,152,152
+mdb-1063,Azienda del Consorzio Trasporti Veneziano (ACTV) Navigazione,5036,S. Stae,45.441746,12.330798,traghetto,2,197,197
+mdb-1063,Azienda del Consorzio Trasporti Veneziano (ACTV) Navigazione,5037,Ca' d'Oro,45.440563,12.333899,traghetto,2,197,197
+mdb-1063,Azienda del Consorzio Trasporti Veneziano (ACTV) Navigazione,5038,"Rialto ""D""",45.437584,12.335558,traghetto,5,109,109
+mdb-1063,Azienda del Consorzio Trasporti Veneziano (ACTV) Navigazione,5039,"Rialto ""C""",45.437428,12.335405,traghetto,4,110,110
+mdb-1063,Azienda del Consorzio Trasporti Veneziano (ACTV) Navigazione,5040,"Rialto ""B""",45.437088,12.334779,traghetto,1,73,73
+mdb-1063,Azienda del Consorzio Trasporti Veneziano (ACTV) Navigazione,5041,S. Silvestro,45.43681,12.333188,traghetto,1,173,173
+mdb-1063,Azienda del Consorzio Trasporti Veneziano (ACTV) Navigazione,5042,S. Angelo,45.435596,12.33035,traghetto,1,174,173
+mdb-1063,Azienda del Consorzio Trasporti Veneziano (ACTV) Navigazione,5043,"S. Toma' ""B""",45.435184,12.327917,traghetto,3,133,132
+mdb-1063,Azienda del Consorzio Trasporti Veneziano (ACTV) Navigazione,5044,"S. Toma' ""A""",45.435249,12.328128,traghetto,3,131,131
+mdb-1063,Azienda del Consorzio Trasporti Veneziano (ACTV) Navigazione,5045,Ca' Rezzonico,45.433285,12.327133,traghetto,1,174,174
+mdb-1063,Azienda del Consorzio Trasporti Veneziano (ACTV) Navigazione,5046,S. Samuele,45.433479,12.3276,traghetto,3,90,89
+mdb-1063,Azienda del Consorzio Trasporti Veneziano (ACTV) Navigazione,5047,"Accademia ""B""",45.431633,12.328705,traghetto,3,133,132
+mdb-1063,Azienda del Consorzio Trasporti Veneziano (ACTV) Navigazione,5048,"Accademia ""A""",45.431736,12.328523,traghetto,3,131,131
+mdb-1063,Azienda del Consorzio Trasporti Veneziano (ACTV) Navigazione,5049,"Zattere ""B""",45.42926,12.32628,traghetto,5,211,160
+mdb-1063,Azienda del Consorzio Trasporti Veneziano (ACTV) Navigazione,5050,"Zattere ""A""",45.429153,12.3268,traghetto,4,191,150
+mdb-1063,Azienda del Consorzio Trasporti Veneziano (ACTV) Navigazione,5051,S. Maria del Giglio,45.431431,12.332637,traghetto,1,175,174
+mdb-1063,Azienda del Consorzio Trasporti Veneziano (ACTV) Navigazione,5052,Salute,45.431171,12.334374,traghetto,2,175,174
+mdb-1063,Azienda del Consorzio Trasporti Veneziano (ACTV) Navigazione,5053,"S. Marco Vallaresso ""B""",45.432125,12.337271,traghetto,2,94,94
+mdb-1063,Azienda del Consorzio Trasporti Veneziano (ACTV) Navigazione,5054,"S. Marco Vallaresso ""A""",45.432186,12.337525,traghetto,2,96,95
+mdb-1063,Azienda del Consorzio Trasporti Veneziano (ACTV) Navigazione,5056,"S. Marco Giardinetti ""A""",45.432446,12.338422,traghetto,2,80,74
+mdb-1063,Azienda del Consorzio Trasporti Veneziano (ACTV) Navigazione,5058,Orto,45.447674,12.332901,traghetto,4,197,197
+mdb-1063,Azienda del Consorzio Trasporti Veneziano (ACTV) Navigazione,5059,S. Alvise,45.448704,12.329509,traghetto,4,197,197
+mdb-1063,Azienda del Consorzio Trasporti Veneziano (ACTV) Navigazione,5060,"F.te Nove ""C""",45.443016,12.340888,traghetto,4,126,126
+mdb-1063,Azienda del Consorzio Trasporti Veneziano (ACTV) Navigazione,5061,"F.te Nove ""B""",45.443138,12.340671,traghetto,4,137,137
+mdb-1063,Azienda del Consorzio Trasporti Veneziano (ACTV) Navigazione,5062,Cimitero San Michele,45.448673,12.345977,traghetto,2,211,211
+mdb-1063,Azienda del Consorzio Trasporti Veneziano (ACTV) Navigazione,5063,"Murano Colonna ""A""",45.451107,12.349192,traghetto,3,82,79
+mdb-1063,Azienda del Consorzio Trasporti Veneziano (ACTV) Navigazione,5064,Murano Navagero,45.454693,12.35658,traghetto,4,147,144
+mdb-1063,Azienda del Consorzio Trasporti Veneziano (ACTV) Navigazione,5065,"Murano Museo ""A""",45.456104,12.355435,traghetto,2,125,122
+mdb-1063,Azienda del Consorzio Trasporti Veneziano (ACTV) Navigazione,5066,Murano Venier,45.457447,12.351191,traghetto,4,147,144
+mdb-1063,Azienda del Consorzio Trasporti Veneziano (ACTV) Navigazione,5067,Murano Serenella,45.454853,12.347479,traghetto,3,109,109
+mdb-1063,Azienda del Consorzio Trasporti Veneziano (ACTV) Navigazione,5068,"Burano ""B""",45.487602,12.416217,traghetto,3,51,48
+mdb-1063,Azienda del Consorzio Trasporti Veneziano (ACTV) Navigazione,5069,Treporti,45.471558,12.447123,traghetto,3,123,117
+mdb-1063,Azienda del Consorzio Trasporti Veneziano (ACTV) Navigazione,5070,"Punta Sabbioni ""B""",45.447639,12.424682,traghetto,3,75,69
+mdb-1063,Azienda del Consorzio Trasporti Veneziano (ACTV) Navigazione,5072,Chioggia,45.22369,12.280678,traghetto,1,60,62
+mdb-1063,Azienda del Consorzio Trasporti Veneziano (ACTV) Navigazione,5073,Pellestrina Cimitero,45.262791,12.299958,traghetto,1,60,62
+mdb-1063,Azienda del Consorzio Trasporti Veneziano (ACTV) Navigazione,5075,Tronchetto Mercato,45.441383,12.309408,traghetto,3,99,98
+mdb-1063,Azienda del Consorzio Trasporti Veneziano (ACTV) Navigazione,5076,"S. Marco-San Zaccaria ""B""",45.433514,12.344095,traghetto,2,187,187
+mdb-1063,Azienda del Consorzio Trasporti Veneziano (ACTV) Navigazione,5078,S. Servolo,45.419617,12.35535,traghetto,1,41,41
+mdb-1063,Azienda del Consorzio Trasporti Veneziano (ACTV) Navigazione,5079,S. Lazzaro,45.412113,12.359925,traghetto,1,11,11
+mdb-1063,Azienda del Consorzio Trasporti Veneziano (ACTV) Navigazione,5081,"Zitelle ""B""",45.42672,12.337905,traghetto,3,137,137
+mdb-1063,Azienda del Consorzio Trasporti Veneziano (ACTV) Navigazione,5082,Redentore,45.425579,12.332047,traghetto,4,274,274
+mdb-1063,Azienda del Consorzio Trasporti Veneziano (ACTV) Navigazione,5083,S. Basilio,45.430534,12.320824,traghetto,3,271,187
+mdb-1063,Azienda del Consorzio Trasporti Veneziano (ACTV) Navigazione,5084,"Guglie ""A""",45.444294,12.32445,traghetto,2,100,100
+mdb-1063,Azienda del Consorzio Trasporti Veneziano (ACTV) Navigazione,5085,Tre Archi,45.446289,12.31978,traghetto,2,109,109
+mdb-1063,Azienda del Consorzio Trasporti Veneziano (ACTV) Navigazione,5086,"F.te Nove ""A""",45.443958,12.339143,traghetto,1,71,65
+mdb-1063,Azienda del Consorzio Trasporti Veneziano (ACTV) Navigazione,5087,"F.te Nove ""D""",45.442867,12.341126,traghetto,5,151,151
+mdb-1063,Azienda del Consorzio Trasporti Veneziano (ACTV) Navigazione,5088,"Ferrovia ""C""",45.440372,12.321408,traghetto,3,124,121
+mdb-1063,Azienda del Consorzio Trasporti Veneziano (ACTV) Navigazione,5089,"Ferrovia ""D""",45.440216,12.321242,traghetto,3,127,124
+mdb-1063,Azienda del Consorzio Trasporti Veneziano (ACTV) Navigazione,5090,Vignole,45.443707,12.376256,traghetto,2,47,47
+mdb-1063,Azienda del Consorzio Trasporti Veneziano (ACTV) Navigazione,5091,S. Erasmo Capannone,45.454636,12.388567,traghetto,2,65,65
+mdb-1063,Azienda del Consorzio Trasporti Veneziano (ACTV) Navigazione,5092,S. Erasmo Chiesa,45.459461,12.410089,traghetto,2,65,65
+mdb-1063,Azienda del Consorzio Trasporti Veneziano (ACTV) Navigazione,5093,S. Erasmo Punta Vela,45.46838,12.42021,traghetto,2,48,48
+mdb-1063,Azienda del Consorzio Trasporti Veneziano (ACTV) Navigazione,5094,"Lido S.M.E. ""A""",45.418144,12.368973,traghetto,2,135,135
+mdb-1063,Azienda del Consorzio Trasporti Veneziano (ACTV) Navigazione,5095,"Murano Faro ""B""",45.452557,12.354241,traghetto,4,147,144
+mdb-1063,Azienda del Consorzio Trasporti Veneziano (ACTV) Navigazione,5096,"Murano Faro ""A""",45.452663,12.354642,traghetto,3,128,122
+mdb-1063,Azienda del Consorzio Trasporti Veneziano (ACTV) Navigazione,5097,Torcello,45.49509,12.412183,traghetto,3,99,96
+mdb-1063,Azienda del Consorzio Trasporti Veneziano (ACTV) Navigazione,5099,Lido S. Nicolo' Ferry,45.425873,12.378331,traghetto,1,48,48
+mdb-1063,Azienda del Consorzio Trasporti Veneziano (ACTV) Navigazione,5101,Mazzorbo,45.488094,12.409512,traghetto,2,77,71
+mdb-1063,Azienda del Consorzio Trasporti Veneziano (ACTV) Navigazione,5102,S. Maria del Mare Ferry,45.332737,12.316975,traghetto,1,72,72
+mdb-1063,Azienda del Consorzio Trasporti Veneziano (ACTV) Navigazione,5103,Alberoni Faro Rocchetta,45.341526,12.308979,traghetto,1,72,72
+mdb-1063,Azienda del Consorzio Trasporti Veneziano (ACTV) Navigazione,5104,"P.le Roma ""B""",45.4389,12.316018,traghetto,2,98,55
+mdb-1063,Azienda del Consorzio Trasporti Veneziano (ACTV) Navigazione,5108,"Punta Sabbioni ""A""",45.447338,12.424333,traghetto,5,23,20
+mdb-1063,Azienda del Consorzio Trasporti Veneziano (ACTV) Navigazione,5109,Punta Sabbioni Ferry,45.446976,12.424375,traghetto,1,0,0
+mdb-1063,Azienda del Consorzio Trasporti Veneziano (ACTV) Navigazione,5112,"P.le Roma ""A""",45.438629,12.31565,traghetto,1,41,0
+mdb-1063,Azienda del Consorzio Trasporti Veneziano (ACTV) Navigazione,5113,"Burano ""C""",45.487572,12.416754,traghetto,3,52,49
+mdb-1063,Azienda del Consorzio Trasporti Veneziano (ACTV) Navigazione,5114,"Murano Colonna ""B""",45.451111,12.348869,traghetto,1,59,59
+mdb-1063,Azienda del Consorzio Trasporti Veneziano (ACTV) Navigazione,5115,Bacini - Arsenale Nord,45.439205,12.357293,traghetto,4,137,137
+mdb-1063,Azienda del Consorzio Trasporti Veneziano (ACTV) Navigazione,5116,S. Pietro di Castello,45.433834,12.361842,traghetto,4,179,179
+mdb-1063,Azienda del Consorzio Trasporti Veneziano (ACTV) Navigazione,5117,Murano Da Mula,45.456116,12.351936,traghetto,4,147,144
+mdb-1063,Azienda del Consorzio Trasporti Veneziano (ACTV) Navigazione,5118,"Zitelle ""A""",45.426624,12.337678,traghetto,3,137,137
+mdb-1063,Azienda del Consorzio Trasporti Veneziano (ACTV) Navigazione,5119,"Murano Museo ""B""",45.456139,12.355189,traghetto,1,111,111
+mdb-1063,Azienda del Consorzio Trasporti Veneziano (ACTV) Navigazione,5120,"Murano Colonna ""C""",45.451134,12.348564,traghetto,3,115,115
+mdb-1063,Azienda del Consorzio Trasporti Veneziano (ACTV) Navigazione,5124,"Giardini ""A""",45.42976,12.354997,traghetto,2,100,99
+mdb-1063,Azienda del Consorzio Trasporti Veneziano (ACTV) Navigazione,5128,"Giardini Biennale ""A""",45.428886,12.356096,traghetto,3,143,102
+mdb-1063,Azienda del Consorzio Trasporti Veneziano (ACTV) Navigazione,5129,"Giudecca Palanca ""A""",45.426899,12.325401,traghetto,3,137,137
+mdb-1063,Azienda del Consorzio Trasporti Veneziano (ACTV) Navigazione,5132,"S. Marcuola-Casino' ""B""",45.442513,12.328278,traghetto,3,151,151
+mdb-1063,Azienda del Consorzio Trasporti Veneziano (ACTV) Navigazione,5133,"Arsenale ""B""",45.432896,12.34833,traghetto,2,129,129
+mdb-1063,Azienda del Consorzio Trasporti Veneziano (ACTV) Navigazione,5135,Crea,45.445278,12.321106,traghetto,2,88,88
+mdb-1063,Azienda del Consorzio Trasporti Veneziano (ACTV) Navigazione,5136,"Riva de Biasio ""A""",45.44183,12.325079,traghetto,2,102,102
+mdb-1063,Azienda del Consorzio Trasporti Veneziano (ACTV) Navigazione,5138,Rialto Mercato,45.439453,12.335298,traghetto,2,197,197
+mdb-1063,Azienda del Consorzio Trasporti Veneziano (ACTV) Navigazione,5139,"Sacca Fisola ""B""",45.428959,12.316327,traghetto,3,137,137
+mdb-1063,Azienda del Consorzio Trasporti Veneziano (ACTV) Navigazione,5151,"Burano ""A""",45.48769,12.415232,traghetto,1,68,68
+mdb-1063,Azienda del Consorzio Trasporti Veneziano (ACTV) Navigazione,5152,"Lido S.M.E. ""E""",45.417358,12.36754,traghetto,2,15,5
+mdb-1063,Azienda del Consorzio Trasporti Veneziano (ACTV) Navigazione,5158,"Lido S.M.E. ""C""",45.417698,12.368246,traghetto,2,40,39
+mdb-1063,Azienda del Consorzio Trasporti Veneziano (ACTV) Navigazione,5159,Spirito Santo,45.42831,12.331958,traghetto,1,84,0
+mdb-1063,Azienda del Consorzio Trasporti Veneziano (ACTV) Navigazione,5166,"Rialto ""A""",45.436981,12.334541,traghetto,1,75,75
+mdb-1063,Azienda del Consorzio Trasporti Veneziano (ACTV) Navigazione,5189,"Guglie ""B""",45.444424,12.324183,traghetto,2,97,97
+mdb-1063,Azienda del Consorzio Trasporti Veneziano (ACTV) Navigazione,5191,"Ferrovia ""E""",45.439873,12.32088,traghetto,1,145,145
+mdb-1063,Azienda del Consorzio Trasporti Veneziano (ACTV) Navigazione,5203,"S. Marco-San Zaccaria ""B""",45.433666,12.34424,traghetto,1,54,54
+mdb-1063,Azienda del Consorzio Trasporti Veneziano (ACTV) Navigazione,5210,Tronchetto Mercato,45.441353,12.309132,traghetto,2,96,96
+mdb-1063,Azienda del Consorzio Trasporti Veneziano (ACTV) Navigazione,5213,S. Giobbe,45.446522,12.318007,traghetto,1,2,2
+mdb-1063,Azienda del Consorzio Trasporti Veneziano (ACTV) Navigazione,5610,Lazzaretto N. A RICHIESTA,45.454956,12.386839,traghetto,1,46,46
+mdb-1063,Azienda del Consorzio Trasporti Veneziano (ACTV) Navigazione,5618,Certosa A RICHIESTA,45.430523,12.367644,traghetto,2,86,86
+mdb-1063,Azienda del Consorzio Trasporti Veneziano (ACTV) Navigazione,5619,Celestia A RICHIESTA,45.439079,12.34966,traghetto,2,70,70
+mdb-1063,Azienda del Consorzio Trasporti Veneziano (ACTV) Navigazione,5621,S. Giorgio A RICHIESTA,45.42947,12.342235,traghetto,1,17,17
+mdb-1063,Azienda del Consorzio Trasporti Veneziano (ACTV) Navigazione,5692,Vignole A RICHIESTA,45.443707,12.376256,traghetto,1,7,7
+mdb-1063,Azienda del Consorzio Trasporti Veneziano (ACTV) Navigazione,5693,Torcello A RICHIESTA,45.49509,12.412183,traghetto,2,10,8
+mdb-1063,Azienda del Consorzio Trasporti Veneziano (ACTV) Navigazione,5698,Lido S.Nicolo' A RICHIEST,45.424339,12.377112,traghetto,2,4,3
+mdb-1063,Azienda del Consorzio Trasporti Veneziano (ACTV) Navigazione,5715,Bacini A RICHIESTA,45.439201,12.357294,traghetto,3,44,44
+mdb-1063,Azienda del Consorzio Trasporti Veneziano (ACTV) Navigazione,5717,Caroman A RICHIESTA,45.243614,12.294,traghetto,1,60,62
+mdb-1063,Azienda del Consorzio Trasporti Veneziano (ACTV) Navigazione,5778,S. Servolo A RICHIESTA,45.419624,12.355349,traghetto,1,2,0
+mdb-1063,Azienda del Consorzio Trasporti Veneziano (ACTV) Navigazione,5791,Capannone. A RICHIESTA,45.454636,12.388569,traghetto,1,4,4

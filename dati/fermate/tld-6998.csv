@@ -1,0 +1,54 @@
+id_feed,gestore,id_fermata,nome,lat,lon,mezzi,linee,partenze_feriale,partenze_domenica
+tld-6998,Autolinee Toscane - Emg Urbano San Miniato,SMI045_611,S.Miniato Riposo Rotatoria,43.682629,10.854594,bus,1,6,0
+tld-6998,Autolinee Toscane - Emg Urbano San Miniato,SMI111_611,S.Miniato B. V.Le Marconi 100,43.696771,10.837211,bus,1,7,0
+tld-6998,Autolinee Toscane - Emg Urbano San Miniato,SMI112_611,S.Miniato B. V.Le Marconi,43.699423,10.833825,bus,1,7,0
+tld-6998,Autolinee Toscane - Emg Urbano San Miniato,SMI219_611,S.Miniato V.Roma 77,43.676619,10.842393,bus,1,26,0
+tld-6998,Autolinee Toscane - Emg Urbano San Miniato,SMI222_611,La Scala V.Sanminiatese,43.691611,10.863078,bus,1,7,0
+tld-6998,Autolinee Toscane - Emg Urbano San Miniato,SMI223_611,S.Miniato Ist.Pedagogico,43.677239,10.845127,bus,1,26,0
+tld-6998,Autolinee Toscane - Emg Urbano San Miniato,SMI224_611,S.Miniato Cassa Di Risparmio,43.678697,10.847683,bus,1,26,0
+tld-6998,Autolinee Toscane - Emg Urbano San Miniato,SMI225_611,S.Miniato P.Za Del Popolo,43.679803,10.849293,bus,1,26,0
+tld-6998,Autolinee Toscane - Emg Urbano San Miniato,SMI226_611,S.Miniato Municipio,43.679848,10.853266,bus,1,44,0
+tld-6998,Autolinee Toscane - Emg Urbano San Miniato,SMI227_611,S.Miniato Ang.V.Sanminiatese 40,43.685287,10.857699,bus,1,7,0
+tld-6998,Autolinee Toscane - Emg Urbano San Miniato,SMI230_611,S.Miniato Bv V.Aporti Coop,43.695201,10.835338,bus,1,7,0
+tld-6998,Autolinee Toscane - Emg Urbano San Miniato,SMI312_611,S.Miniato P.Za Dante,43.682139,10.852311,bus,1,63,0
+tld-6998,Autolinee Toscane - Emg Urbano San Miniato,SMI315_611,S.Miniato Ospedale,43.680822,10.861087,bus,1,45,0
+tld-6998,Autolinee Toscane - Emg Urbano San Miniato,SMI401_611,S.Miniato P.Za D.Giardini,43.681602,10.851836,bus,1,21,0
+tld-6998,Autolinee Toscane - Emg Urbano San Miniato,SMI426_611,S.Miniato P.Za Repubblica,43.679392,10.851718,bus,1,44,0
+tld-6998,Autolinee Toscane - Emg Urbano San Miniato,SMI445_611,S.Miniato P.Za Eufemi,43.677245,10.84001,bus,1,52,0
+tld-6998,Autolinee Toscane - Emg Urbano San Miniato,SMI446_611,S.Miniato P.Za Del Popolo,43.67992,10.849203,bus,1,26,0
+tld-6998,Autolinee Toscane - Emg Urbano San Miniato,SMI455_611,S.Miniato V.T.Romagnola Est (Ferramenta),43.693365,10.844231,bus,1,7,0
+tld-6998,Autolinee Toscane - Emg Urbano San Miniato,SMI457_611,S.Miniato B. V.T.Romagnola Case Nuove,43.69313,10.848214,bus,1,7,0
+tld-6998,Autolinee Toscane - Emg Urbano San Miniato,SMI458_611,S.Miniato B. V.T.Romagnola 761,43.692843,10.853108,bus,1,7,0
+tld-6998,Autolinee Toscane - Emg Urbano San Miniato,SMI459_611,La Scala Stab.Parri,43.69244,10.859071,bus,1,7,0
+tld-6998,Autolinee Toscane - Emg Urbano San Miniato,SMI461_611,La Scala Cimitero S.Lorenzo,43.690153,10.860493,bus,1,8,0
+tld-6998,Autolinee Toscane - Emg Urbano San Miniato,SMI462_611,La Scala Nocicchio,43.687866,10.859926,bus,1,8,0
+tld-6998,Autolinee Toscane - Emg Urbano San Miniato,SMI463_611,La Scala Poggio,43.684977,10.857089,bus,1,8,0
+tld-6998,Autolinee Toscane - Emg Urbano San Miniato,SMI464_611,S.Miniato Riposo Rotatoria,43.683182,10.855146,bus,1,8,0
+tld-6998,Autolinee Toscane - Emg Urbano San Miniato,SMI491_611,La Scala Nocicchio,43.688009,10.860014,bus,1,7,0
+tld-6998,Autolinee Toscane - Emg Urbano San Miniato,SMI492_611,S.Miniato Ist.Pedagogico,43.677172,10.844867,bus,1,26,0
+tld-6998,Autolinee Toscane - Emg Urbano San Miniato,SMI499_611,S.Miniato B. P.Te Di Ribecco,43.690151,10.829941,bus,1,6,0
+tld-6998,Autolinee Toscane - Emg Urbano San Miniato,SMI500_611,S.Miniato B. V.T.Romagnola (Officina),43.691706,10.835472,bus,1,7,0
+tld-6998,Autolinee Toscane - Emg Urbano San Miniato,SMI509_611,S.Miniato B. Casa Cantoniera La Catena,43.6887,10.824996,bus,1,6,0
+tld-6998,Autolinee Toscane - Emg Urbano San Miniato,SMI735_611,S.Miniato B. V.Pestalozzi Supermercato,43.693273,10.833572,bus,1,7,0
+tld-6998,Autolinee Toscane - Emg Urbano San Miniato,SMI799_611,La Scala,43.69197,10.867894,bus,1,1,0
+tld-6998,Autolinee Toscane - Emg Urbano San Miniato,SMI802_611,S.Miniato Stazione Fs,43.701081,10.831715,bus,1,14,0
+tld-6998,Autolinee Toscane - Emg Urbano San Miniato,SMI813_611,S.Miniato Basso V.T.Romagnola,43.693104,10.840241,bus,1,7,0
+tld-6998,Autolinee Toscane - Emg Urbano San Miniato,SMI848_611,S.Miniato B. V.T.Romagnola Oromoda,43.693207,10.845088,bus,1,7,0
+tld-6998,Autolinee Toscane - Emg Urbano San Miniato,SMI849_611,S.Miniato B. V.T.Rom.706 Case Nuove,43.692982,10.849279,bus,1,7,0
+tld-6998,Autolinee Toscane - Emg Urbano San Miniato,SMI850_611,S.Miniato B. V.T.Rom.753 Pista Atletica,43.692757,10.85296,bus,1,7,0
+tld-6998,Autolinee Toscane - Emg Urbano San Miniato,SMI851_611,La Scala V.T.Romagnola Arrivo,43.692342,10.859577,bus,1,7,0
+tld-6998,Autolinee Toscane - Emg Urbano San Miniato,SMI852_611,S.Miniato B. V.Le Marconi,43.698978,10.83426,bus,1,7,0
+tld-6998,Autolinee Toscane - Emg Urbano San Miniato,SMI866_611,S.Miniato P.Za Buonaparte Finanza,43.680151,10.855495,bus,1,45,0
+tld-6998,Autolinee Toscane - Emg Urbano San Miniato,SMI867_611,S.Miniato V.Maioli Chiesa,43.68042,10.857939,bus,1,45,0
+tld-6998,Autolinee Toscane - Emg Urbano San Miniato,SMI868_611,S.Miniato V.Maioli,43.680572,10.858376,bus,1,45,0
+tld-6998,Autolinee Toscane - Emg Urbano San Miniato,SMI869_611,S.Miniato P.Za Buonaparte 9,43.680375,10.85552,bus,1,45,0
+tld-6998,Autolinee Toscane - Emg Urbano San Miniato,SMI870_611,S.Miniato Riposo,43.682504,10.855049,bus,1,45,0
+tld-6998,Autolinee Toscane - Emg Urbano San Miniato,SMI871_611,S.Miniato V.Guicciardini,43.67952,10.848267,bus,1,26,0
+tld-6998,Autolinee Toscane - Emg Urbano San Miniato,SMI872_611,S.Miniato Palazzo Grifoni,43.678441,10.847038,bus,1,26,0
+tld-6998,Autolinee Toscane - Emg Urbano San Miniato,SMI873_611,S.Miniato V.Roma 52,43.676684,10.842109,bus,1,26,0
+tld-6998,Autolinee Toscane - Emg Urbano San Miniato,SMI874_611,La Scala Cimitero S.Lorenzo,43.69011,10.861329,bus,1,7,0
+tld-6998,Autolinee Toscane - Emg Urbano San Miniato,SMI875_611,S.Miniato Basso V.T.Romagnola,43.693022,10.839535,bus,1,7,0
+tld-6998,Autolinee Toscane - Emg Urbano San Miniato,SMI876_611,S.Miniato B. V.T.Romagnola 387,43.691634,10.834974,bus,1,7,0
+tld-6998,Autolinee Toscane - Emg Urbano San Miniato,SMI877_611,S.Miniato B. V.Pestalozzi Supermercato,43.693537,10.834431,bus,1,7,0
+tld-6998,Autolinee Toscane - Emg Urbano San Miniato,SMI878_611,S.Miniato B. V.Codignola,43.694733,10.836557,bus,1,7,0
+tld-6998,Autolinee Toscane - Emg Urbano San Miniato,SMI966_611,La Scala V.Sanminiatese,43.69164,10.863002,bus,1,8,0

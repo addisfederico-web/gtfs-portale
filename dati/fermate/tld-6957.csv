@@ -1,0 +1,538 @@
+id_feed,gestore,id_fermata,nome,lat,lon,mezzi,linee,partenze_feriale,partenze_domenica
+tld-6957,Autolinee Toscane - Linee Regionali,AR0005_600,Arezzo Terminal,43.462351,11.875212,bus,1,15,8
+tld-6957,Autolinee Toscane - Linee Regionali,AR0007_600,Viale Cittadini,43.462178,11.872773,bus,1,7,4
+tld-6957,Autolinee Toscane - Linee Regionali,AR0008_600,Via Veneto 66/A,43.458494,11.874782,bus,1,7,4
+tld-6957,Autolinee Toscane - Linee Regionali,AR0009_600,Via Baldaccio D'Anghiari,43.465288,11.871359,bus,1,7,4
+tld-6957,Autolinee Toscane - Linee Regionali,AR0010_600,Via Veneto 126 - Saione,43.45651,11.872401,bus,1,7,4
+tld-6957,Autolinee Toscane - Linee Regionali,AR0011_600,Via Romana 60 Opp Chiesa San Marco,43.451054,11.865602,bus,1,7,4
+tld-6957,Autolinee Toscane - Linee Regionali,AR0014_600,Via Veneto 220 Opp Pallanca,43.453279,11.868417,bus,1,7,4
+tld-6957,Autolinee Toscane - Linee Regionali,AR0018_600,La Mossa,43.442237,11.854574,bus,1,7,4
+tld-6957,Autolinee Toscane - Linee Regionali,AR0020_600,Olmo Palazzini,43.437327,11.851415,bus,1,7,4
+tld-6957,Autolinee Toscane - Linee Regionali,AR0082_600,La Mossa,43.442738,11.855379,bus,1,8,4
+tld-6957,Autolinee Toscane - Linee Regionali,AR0086_600,Via Romana 68 - Chiesa San Marco,43.450813,11.86547,bus,1,8,4
+tld-6957,Autolinee Toscane - Linee Regionali,AR0087_600,Via Veneto - Distributore Agip,43.45545,11.871264,bus,1,8,4
+tld-6957,Autolinee Toscane - Linee Regionali,AR0088_600,Olmo Palazzini,43.437341,11.851564,bus,1,8,4
+tld-6957,Autolinee Toscane - Linee Regionali,AR0090_600,Via Veneto 211 - Pallanca,43.453004,11.868256,bus,1,8,4
+tld-6957,Autolinee Toscane - Linee Regionali,AR1207_600,Via Xxv Aprile 44,43.457866,11.88113,bus,1,8,4
+tld-6957,Autolinee Toscane - Linee Regionali,AR2054_600,Ripa Olmo - San Zeno,43.426997,11.833509,bus,1,7,4
+tld-6957,Autolinee Toscane - Linee Regionali,AR2055_600,Ripa Dell'Olmo,43.431407,11.841834,bus,1,7,4
+tld-6957,Autolinee Toscane - Linee Regionali,AR2077_600,Ripa Olmo - San Zeno,43.427276,11.834354,bus,1,8,4
+tld-6957,Autolinee Toscane - Linee Regionali,AR2080_600,Ripa Dell'Olmo,43.43173,11.842257,bus,1,8,4
+tld-6957,Autolinee Toscane - Linee Regionali,BCN709_600,Ambra Ristorante,43.418074,11.608649,bus,1,1,0
+tld-6957,Autolinee Toscane - Linee Regionali,BCN710_600,Ambra Di Fr. Ristorante,43.417954,11.60869,bus,1,1,0
+tld-6957,Autolinee Toscane - Linee Regionali,BCN731_600,Bv. Capannole,43.442699,11.623091,bus,1,1,0
+tld-6957,Autolinee Toscane - Linee Regionali,BCN732_600,Bv. Capannole,43.442802,11.623442,bus,1,1,0
+tld-6957,Autolinee Toscane - Linee Regionali,BCN769_600,Ambra Scuola Elementare,43.412065,11.600059,bus,1,1,0
+tld-6957,Autolinee Toscane - Linee Regionali,BCN770_600,Ambra Di Fr. Scuola Elementare,43.411767,11.599957,bus,1,1,0
+tld-6957,Autolinee Toscane - Linee Regionali,BCN922_600,Badia Agnano Sp 18 Di Fronte Al Nc.1,43.436,11.652651,bus,1,1,0
+tld-6957,Autolinee Toscane - Linee Regionali,BCN928_600,"Bv. Pietraviva Al Km.14,850",43.391933,11.580026,bus,1,1,0
+tld-6957,Autolinee Toscane - Linee Regionali,BCN933_600,"Bv. Pietraviva Al Km.14,8",43.391991,11.580758,bus,1,1,0
+tld-6957,Autolinee Toscane - Linee Regionali,BCN939_600,Badia Agnano Sp 18 Nc.134 (Distributore),43.43578,11.653558,bus,1,1,0
+tld-6957,Autolinee Toscane - Linee Regionali,BTV179_600,Sambuca Campo Sportivo,43.57155,11.215708,bus,1,1,1
+tld-6957,Autolinee Toscane - Linee Regionali,BTV217_600,Il Cipressino,43.495433,11.152441,bus,1,1,1
+tld-6957,Autolinee Toscane - Linee Regionali,BTV286_600,Tavarnelle,43.564189,11.17475,bus,1,1,1
+tld-6957,Autolinee Toscane - Linee Regionali,BTV810_600,Ponte Nuovo,43.592769,11.196871,bus,1,1,1
+tld-6957,Autolinee Toscane - Linee Regionali,BTV812_600,Romita,43.581221,11.187882,bus,1,1,1
+tld-6957,Autolinee Toscane - Linee Regionali,BTV813_600,Capaccia,43.573217,11.183512,bus,1,1,1
+tld-6957,Autolinee Toscane - Linee Regionali,BTV814_600,Voltaccia,43.569822,11.181014,bus,1,1,1
+tld-6957,Autolinee Toscane - Linee Regionali,BTV815_600,Bivio San Donato,43.565655,11.179029,bus,1,1,1
+tld-6957,Autolinee Toscane - Linee Regionali,BTV816_600,Tavarnelle,43.561782,11.171447,bus,1,1,1
+tld-6957,Autolinee Toscane - Linee Regionali,BTV817_600,S.S.Cassia Km.265,43.556321,11.171945,bus,1,1,1
+tld-6957,Autolinee Toscane - Linee Regionali,BTV818_600,S.S.Cassia Km. 264.4,43.553481,11.173464,bus,1,1,1
+tld-6957,Autolinee Toscane - Linee Regionali,BTV819_600,Barberino Val D'Elsa Giardini,43.545815,11.175104,bus,1,1,1
+tld-6957,Autolinee Toscane - Linee Regionali,BTV820_600,Barberino Val D'Elsa,43.543178,11.172815,bus,1,1,1
+tld-6957,Autolinee Toscane - Linee Regionali,BTV821_600,Bivio Novoli,43.540218,11.17063,bus,1,1,1
+tld-6957,Autolinee Toscane - Linee Regionali,BTV822_600,La Portaccia,43.529959,11.168935,bus,1,1,1
+tld-6957,Autolinee Toscane - Linee Regionali,BTV823_600,San Filippo,43.525733,11.171894,bus,1,1,1
+tld-6957,Autolinee Toscane - Linee Regionali,BTV824_600,Bivio Cinciano,43.511494,11.162153,bus,1,1,1
+tld-6957,Autolinee Toscane - Linee Regionali,BTV825_600,San Martino,43.501166,11.154584,bus,1,1,1
+tld-6957,Autolinee Toscane - Linee Regionali,BTV826_600,Cipressino,43.490847,11.150845,bus,1,1,1
+tld-6957,Autolinee Toscane - Linee Regionali,BTV915_600,Bivio Sant'Appiano,43.488386,11.15047,bus,1,1,1
+tld-6957,Autolinee Toscane - Linee Regionali,BTV939_600,Tavarnelle,43.558925,11.169025,bus,1,1,1
+tld-6957,Autolinee Toscane - Linee Regionali,BTV993_600,Tavarnelle Via Mocale,43.55692,11.170492,bus,1,1,1
+tld-6957,Autolinee Toscane - Linee Regionali,CAL268_600,Calenzano,43.852839,11.163572,bus,1,2,0
+tld-6957,Autolinee Toscane - Linee Regionali,CBG014_600,Colonna Del Grillo,43.330949,11.553,bus,1,1,0
+tld-6957,Autolinee Toscane - Linee Regionali,CBG015_600,Colonna Del Grillo,43.330927,11.55315,bus,1,1,0
+tld-6957,Autolinee Toscane - Linee Regionali,CBG143_600,Colonna Del Grillo,43.330146,11.553877,bus,1,2,0
+tld-6957,Autolinee Toscane - Linee Regionali,CBG741_600,Casetta,43.303644,11.427244,bus,1,1,0
+tld-6957,Autolinee Toscane - Linee Regionali,CBI111_600,Via Einstein Campi Bisenzio,43.840667,11.149966,bus,1,2,0
+tld-6957,Autolinee Toscane - Linee Regionali,CMA032_600,Campiglia Stazione,43.017108,10.587262,bus,1,35,34
+tld-6957,Autolinee Toscane - Linee Regionali,CPA085_600,Paganico Piazzale,42.930005,11.267062,bus,2,21,8
+tld-6957,Autolinee Toscane - Linee Regionali,CPA091_600,Civitella Marittima Svincolo,42.996075,11.287521,bus,2,20,8
+tld-6957,Autolinee Toscane - Linee Regionali,CPA092_600,Civitella Marittima Svincolo,42.997075,11.288922,bus,2,20,8
+tld-6957,Autolinee Toscane - Linee Regionali,CPA104_600,Paganico Via Della Stazione,42.933144,11.273914,bus,1,1,0
+tld-6957,Autolinee Toscane - Linee Regionali,CPA108_600,Paganico Porta Gorella,42.932492,11.269724,bus,1,1,0
+tld-6957,Autolinee Toscane - Linee Regionali,CPA336_600,Civitella Marittima Le Croci,42.997098,11.285242,bus,2,8,0
+tld-6957,Autolinee Toscane - Linee Regionali,CPA337_600,Civitella Marittima Le Croci,42.997259,11.285459,bus,2,8,0
+tld-6957,Autolinee Toscane - Linee Regionali,CPA338_600,Civitella Marittima Centro,42.994187,11.281719,bus,1,1,0
+tld-6957,Autolinee Toscane - Linee Regionali,CPA339_600,Civitella Marittima Cimitero,42.997061,11.283304,bus,2,7,0
+tld-6957,Autolinee Toscane - Linee Regionali,CPA530_600,Casale Di Pari Svincolo,43.052489,11.286281,bus,2,40,16
+tld-6957,Autolinee Toscane - Linee Regionali,CPA980_600,Paganico (Hotel Pace),42.929227,11.265937,bus,2,19,8
+tld-6957,Autolinee Toscane - Linee Regionali,CVE063_600,Colle V.Elsa (V.Bilenchi),43.422569,11.127801,bus,1,10,3
+tld-6957,Autolinee Toscane - Linee Regionali,CVE088_600,Ponte Di Spugna,43.423645,11.130861,bus,1,10,5
+tld-6957,Autolinee Toscane - Linee Regionali,CVE089_600,Cristalleria Artistica,43.419862,11.137466,bus,1,10,5
+tld-6957,Autolinee Toscane - Linee Regionali,CVE098_600,Bivio Scarna,43.409901,11.162994,bus,1,1,1
+tld-6957,Autolinee Toscane - Linee Regionali,CVE099_600,Belvedere,43.408711,11.164736,bus,1,1,1
+tld-6957,Autolinee Toscane - Linee Regionali,CVE108_600,Belvedere,43.408746,11.164771,bus,1,2,0
+tld-6957,Autolinee Toscane - Linee Regionali,CVE109_600,Bivio Scarna,43.410209,11.162653,bus,1,2,0
+tld-6957,Autolinee Toscane - Linee Regionali,CVE113_600,Cristalleria Artistica,43.420044,11.137174,bus,1,8,3
+tld-6957,Autolinee Toscane - Linee Regionali,CVE114_600,Ponte Di Spugna,43.423735,11.130872,bus,1,8,3
+tld-6957,Autolinee Toscane - Linee Regionali,CVE223_600,Belvedere Hotel,43.414823,11.156532,bus,1,10,5
+tld-6957,Autolinee Toscane - Linee Regionali,CVE224_600,Podere La Segolina,43.405261,11.168778,bus,1,1,1
+tld-6957,Autolinee Toscane - Linee Regionali,CVE235_600,Podere La Segolina,43.405582,11.168506,bus,1,2,0
+tld-6957,Autolinee Toscane - Linee Regionali,CVE236_600,Belvedere Hotel,43.414892,11.156606,bus,1,8,3
+tld-6957,Autolinee Toscane - Linee Regionali,CVE312_600,Via Gramsci - Distributore,43.426566,11.126216,bus,1,10,3
+tld-6957,Autolinee Toscane - Linee Regionali,CVE314_600,Ponte Dell'Armi,43.433543,11.141886,bus,1,10,3
+tld-6957,Autolinee Toscane - Linee Regionali,CVE323_600,Via Gramsci,43.426136,11.126038,bus,1,12,5
+tld-6957,Autolinee Toscane - Linee Regionali,CVE423_600,Colle V.Elsa  Distr.Api,43.426331,11.126033,bus,1,6,5
+tld-6957,Autolinee Toscane - Linee Regionali,CVE518_600,La Fabbrichina,43.42461,11.126721,bus,1,10,3
+tld-6957,Autolinee Toscane - Linee Regionali,CVE519_600,La Fabbrichina,43.424527,11.126666,bus,1,11,4
+tld-6957,Autolinee Toscane - Linee Regionali,CVE560_600,Colle V.Elsa (V.Bilenchi),43.422456,11.127747,bus,1,12,5
+tld-6957,Autolinee Toscane - Linee Regionali,CVE713_600,Str.Prov. Opposto Calp,43.420044,11.137174,bus,1,9,6
+tld-6957,Autolinee Toscane - Linee Regionali,CVE714_600,Str.Prov.Op.V.Della Badia,43.423725,11.130772,bus,1,9,6
+tld-6957,Autolinee Toscane - Linee Regionali,CVE722_600,Colle V.Elsa Distr.Api,43.426392,11.126207,bus,1,9,6
+tld-6957,Autolinee Toscane - Linee Regionali,CVE723_600,Belvedere,43.414823,11.156532,bus,1,6,5
+tld-6957,Autolinee Toscane - Linee Regionali,CVE724_600,Colle V.Elsa 100 Mt. Sup.,43.433543,11.141886,bus,1,9,6
+tld-6957,Autolinee Toscane - Linee Regionali,CVE725_600,Loc. Vallebuona Direzione Poggibonsi,43.428827,11.12662,bus,1,9,6
+tld-6957,Autolinee Toscane - Linee Regionali,CVE731_600,Cappuccini (Pian Del Casone),43.416616,11.1472,bus,1,9,6
+tld-6957,Autolinee Toscane - Linee Regionali,CVE732_600,Cappuccini (Pian Del Casone),43.41662,11.147421,bus,1,6,5
+tld-6957,Autolinee Toscane - Linee Regionali,CVE736_600,Belvedere,43.414892,11.156606,bus,1,9,6
+tld-6957,Autolinee Toscane - Linee Regionali,CVE760_600,Colle V.Elsa (V.Bilenchi),43.422456,11.127747,bus,1,6,5
+tld-6957,Autolinee Toscane - Linee Regionali,CVE763_600,Colle V.Elsa (V.Bilenchi),43.422569,11.127801,bus,1,9,6
+tld-6957,Autolinee Toscane - Linee Regionali,CVE788_600,Str.Prov.Ang.V.Dellabadia,43.423645,11.130861,bus,1,6,5
+tld-6957,Autolinee Toscane - Linee Regionali,CVE789_600,Str.Prov.Per Siena Calp,43.419862,11.137466,bus,1,6,5
+tld-6957,Autolinee Toscane - Linee Regionali,CVE931_600,Cappuccini,43.416616,11.1472,bus,1,8,3
+tld-6957,Autolinee Toscane - Linee Regionali,CVE932_600,Cappuccini,43.41662,11.147421,bus,1,10,5
+tld-6957,Autolinee Toscane - Linee Regionali,CVT001_600,Pieve Al Toppo Banca Toscana,43.410614,11.799356,bus,1,4,4
+tld-6957,Autolinee Toscane - Linee Regionali,CVT006_600,Tegoleto,43.392865,11.78625,bus,1,3,4
+tld-6957,Autolinee Toscane - Linee Regionali,CVT007_600,Tegoleto,43.392754,11.786299,bus,1,4,4
+tld-6957,Autolinee Toscane - Linee Regionali,CVT015_600,Spoiano,43.370524,11.765121,bus,1,3,4
+tld-6957,Autolinee Toscane - Linee Regionali,CVT018_600,"Ss.73 Spoiano Al Km.128,300",43.364968,11.758067,bus,1,3,4
+tld-6957,Autolinee Toscane - Linee Regionali,CVT019_600,"Ss.73 Spoiano Al Km.128,350",43.364681,11.758208,bus,1,4,4
+tld-6957,Autolinee Toscane - Linee Regionali,CVT020_600,"Ss.73 Spoiano Centro Al Km.129,350",43.370653,11.765554,bus,1,4,4
+tld-6957,Autolinee Toscane - Linee Regionali,CVT030_600,Pieve Al Toppo Banca Toscana,43.410632,11.799646,bus,1,5,4
+tld-6957,Autolinee Toscane - Linee Regionali,CVT031_600,Via Della Piscina (Circolo Arci),43.408139,11.795227,bus,1,1,0
+tld-6957,Autolinee Toscane - Linee Regionali,CVT033_600,S.C. Dei Boschi Nc.111,43.406361,11.790012,bus,1,1,0
+tld-6957,Autolinee Toscane - Linee Regionali,CVT034_600,S.C.Dei Boschi Al Nc. 120,43.406253,11.789658,bus,1,1,0
+tld-6957,Autolinee Toscane - Linee Regionali,CVT054_600,Via Della Piscina (Simply),43.408203,11.795537,bus,1,1,0
+tld-6957,Autolinee Toscane - Linee Regionali,CVT129_600,S.Comunale Dei Boschi Cimitero,43.408048,11.768825,bus,1,1,0
+tld-6957,Autolinee Toscane - Linee Regionali,CVT130_600,S.C.Dei Boschi Cimitero,43.407964,11.768731,bus,1,1,0
+tld-6957,Autolinee Toscane - Linee Regionali,CVT221_600,Bivio Per Civitella S.P. 21,43.422155,11.729399,bus,1,1,0
+tld-6957,Autolinee Toscane - Linee Regionali,CVT240_600,Bivio Per Civitella S.P. 21,43.421964,11.728713,bus,1,1,0
+tld-6957,Autolinee Toscane - Linee Regionali,FI0102_600,Stazione Leopolda,43.777727,11.238489,bus,3,34,10
+tld-6957,Autolinee Toscane - Linee Regionali,FI0155_600,Orti Oricellari,43.776272,11.245397,bus,1,1,1
+tld-6957,Autolinee Toscane - Linee Regionali,FI0725_600,Via De' Vanni,43.774282,11.232227,bus,3,34,10
+tld-6957,Autolinee Toscane - Linee Regionali,FI0840_600,Le Romite,43.741586,11.224884,bus,2,27,7
+tld-6957,Autolinee Toscane - Linee Regionali,FI0869_600,Porta Al Prato,43.777611,11.238164,bus,2,22,10
+tld-6957,Autolinee Toscane - Linee Regionali,FI0870_600,Firenze Porta Romana,43.760583,11.241408,bus,2,22,10
+tld-6957,Autolinee Toscane - Linee Regionali,FI0871_600,Firenze Porta Romana,43.760997,11.241482,bus,2,22,10
+tld-6957,Autolinee Toscane - Linee Regionali,FI0872_600,Galluzzo,43.735996,11.224827,bus,2,22,10
+tld-6957,Autolinee Toscane - Linee Regionali,FI0873_600,Piazza Tasso,43.767012,11.240101,bus,2,22,10
+tld-6957,Autolinee Toscane - Linee Regionali,FI0874_600,Piazza Tasso_V,43.767121,11.240295,bus,2,22,10
+tld-6957,Autolinee Toscane - Linee Regionali,FI0876_600,Le Due Strade,43.749866,11.235651,bus,2,22,10
+tld-6957,Autolinee Toscane - Linee Regionali,FI0877_600,Le Due Strade_V,43.749666,11.235624,bus,2,22,10
+tld-6957,Autolinee Toscane - Linee Regionali,FI0878_600,Galluzzo Agip,43.73856,11.224462,bus,2,22,10
+tld-6957,Autolinee Toscane - Linee Regionali,FI0879_600,Galluzzo Agip,43.738298,11.224628,bus,2,22,10
+tld-6957,Autolinee Toscane - Linee Regionali,FI0896_600,Galluzzo Via Volterrana,43.736108,11.223269,bus,2,22,10
+tld-6957,Autolinee Toscane - Linee Regionali,FI0897_600,Via Senese_V,43.758139,11.240957,bus,2,22,10
+tld-6957,Autolinee Toscane - Linee Regionali,FI0899_600,Stazione Orti Oricellari,43.776212,11.245316,bus,2,22,10
+tld-6957,Autolinee Toscane - Linee Regionali,FI0900_600,Cavallotti,43.773023,11.235189,bus,2,22,10
+tld-6957,Autolinee Toscane - Linee Regionali,FI0902_600,Via Senese,43.757322,11.240504,bus,2,22,10
+tld-6957,Autolinee Toscane - Linee Regionali,FI0936_600,Le Romite,43.741472,11.224635,bus,2,28,7
+tld-6957,Autolinee Toscane - Linee Regionali,FI1004_600,Pratese Magrini,43.79879,11.195729,bus,1,1,0
+tld-6957,Autolinee Toscane - Linee Regionali,FI1005_600,Pratese Palagio Degli Spini,43.799457,11.193805,bus,1,1,0
+tld-6957,Autolinee Toscane - Linee Regionali,FI1007_600,Pratese Ponte A Giogoli,43.803544,11.186202,bus,1,1,0
+tld-6957,Autolinee Toscane - Linee Regionali,FI1013_600,Firenze Nova,43.801659,11.231235,bus,1,1,0
+tld-6957,Autolinee Toscane - Linee Regionali,FI1021_600,Pratese S.Piero A Quaracchi,43.803401,11.186246,bus,1,1,0
+tld-6957,Autolinee Toscane - Linee Regionali,FI1022_600,Pratese Sede At,43.801407,11.190208,bus,1,1,0
+tld-6957,Autolinee Toscane - Linee Regionali,FI1023_600,Pratese Ferrarin,43.799321,11.193694,bus,1,1,0
+tld-6957,Autolinee Toscane - Linee Regionali,FI1024_600,Pratese Primo Settembre,43.798752,11.195454,bus,1,1,0
+tld-6957,Autolinee Toscane - Linee Regionali,FI1037_600,Leopolda,43.777201,11.238652,bus,3,34,11
+tld-6957,Autolinee Toscane - Linee Regionali,FI1506_600,Pratese Ferrarin,43.799322,11.19361,bus,1,1,0
+tld-6957,Autolinee Toscane - Linee Regionali,FI1521_600,Pratese Magrini,43.79879,11.195729,bus,1,1,0
+tld-6957,Autolinee Toscane - Linee Regionali,FI1522_600,Pratese Palagio Degli Spini,43.799457,11.193805,bus,1,1,0
+tld-6957,Autolinee Toscane - Linee Regionali,FI1523_600,Pratese Ponte A Giogoli,43.803544,11.186202,bus,1,1,0
+tld-6957,Autolinee Toscane - Linee Regionali,FI1785_600,Firenze Autostazione,43.775979,11.24636,bus,1,11,3
+tld-6957,Autolinee Toscane - Linee Regionali,FI2126_600,Piazza Enrico Mattei,43.802576,11.230017,bus,1,2,0
+tld-6957,Autolinee Toscane - Linee Regionali,FI2570_600,Guidoni Valdera,43.797296,11.221278,bus,1,1,0
+tld-6957,Autolinee Toscane - Linee Regionali,FI2571_600,Via Magellano,43.800422,11.232754,bus,1,2,0
+tld-6957,Autolinee Toscane - Linee Regionali,FI3001_600,Firenze Autostazione,43.775863,11.246518,bus,2,44,20
+tld-6957,Autolinee Toscane - Linee Regionali,FI3125_600,De Vanni,43.774276,11.232244,bus,2,22,10
+tld-6957,Autolinee Toscane - Linee Regionali,FI3958_600,Via Magellano Ang. Panciatichi,43.800175,11.233172,bus,1,1,0
+tld-6957,Autolinee Toscane - Linee Regionali,FI3959_600,Via Eugenio Barsanti,43.797248,11.225729,bus,1,1,0
+tld-6957,Autolinee Toscane - Linee Regionali,FI3962_600,Firenze Via Barsanti,43.7971,11.225987,bus,1,2,0
+tld-6957,Autolinee Toscane - Linee Regionali,FI3986_600,Firenze Piazza Tasso,43.767048,11.240025,bus,3,34,10
+tld-6957,Autolinee Toscane - Linee Regionali,FI4002_600,Firenze T2 Guidoni P2,43.799964,11.208686,bus,3,74,0
+tld-6957,Autolinee Toscane - Linee Regionali,FI4003_600,Firenze T2 Guidoni P3,43.79992,11.208909,bus,1,132,28
+tld-6957,Autolinee Toscane - Linee Regionali,FI5640_600,Firenze Via Senese N.52/R,43.757923,11.240752,bus,2,28,7
+tld-6957,Autolinee Toscane - Linee Regionali,FI5643_600,Galluzzo,43.736073,11.223126,bus,2,28,7
+tld-6957,Autolinee Toscane - Linee Regionali,FI5644_600,Galluzzo,43.735976,11.224778,bus,3,33,10
+tld-6957,Autolinee Toscane - Linee Regionali,FI5659_600,Firenze Via Senese N.25/A,43.758122,11.240942,bus,2,27,7
+tld-6957,Autolinee Toscane - Linee Regionali,FI5778_600,Firenze Galluzzo,43.738536,11.224653,bus,2,27,7
+tld-6957,Autolinee Toscane - Linee Regionali,FI5779_600,Due Strade,43.74952,11.235526,bus,2,27,7
+tld-6957,Autolinee Toscane - Linee Regionali,FI5780_600,Firenze Porta Romana,43.761399,11.241425,bus,3,33,10
+tld-6957,Autolinee Toscane - Linee Regionali,FI5781_600,Piazza Tasso,43.767157,11.24029,bus,3,33,10
+tld-6957,Autolinee Toscane - Linee Regionali,FI5782_600,Via Cavallotti,43.772842,11.23509,bus,3,33,10
+tld-6957,Autolinee Toscane - Linee Regionali,FI5783_600,Firenze P.Prato Lato P.V.,43.777605,11.239567,bus,2,22,10
+tld-6957,Autolinee Toscane - Linee Regionali,FI5785_600,Firenze Autostazione,43.775997,11.246429,bus,3,56,16
+tld-6957,Autolinee Toscane - Linee Regionali,FI5789_600,Firenze Porta Romana,43.760901,11.241308,bus,3,34,10
+tld-6957,Autolinee Toscane - Linee Regionali,FI5790_600,Firenze Due Strade,43.749584,11.235299,bus,2,28,7
+tld-6957,Autolinee Toscane - Linee Regionali,FI5791_600,Firenze Galluzzo,43.738397,11.224467,bus,3,34,10
+tld-6957,Autolinee Toscane - Linee Regionali,FI6000_600,Pratese Sede At,43.801369,11.190129,bus,1,1,0
+tld-6957,Autolinee Toscane - Linee Regionali,FI6408_600,Pratese S.Piero A Quaracchi,43.802632,11.187664,bus,1,1,0
+tld-6957,Autolinee Toscane - Linee Regionali,FI6409_600,Pratese Primo Settembre,43.798657,11.195897,bus,1,1,0
+tld-6957,Autolinee Toscane - Linee Regionali,FI7140_600,Il Prato,43.775292,11.242069,bus,2,22,10
+tld-6957,Autolinee Toscane - Linee Regionali,FI7849_600,Geminiani Poste,43.798244,11.207402,bus,1,1,0
+tld-6957,Autolinee Toscane - Linee Regionali,FI8849_600,Geminiani Poste,43.79851,11.207501,bus,1,1,0
+tld-6957,Autolinee Toscane - Linee Regionali,GR0013_600,Grosseto F.S.,42.768451,11.107248,bus,2,40,16
+tld-6957,Autolinee Toscane - Linee Regionali,GR0052_600,Senese Airone,42.767644,11.11847,bus,2,20,8
+tld-6957,Autolinee Toscane - Linee Regionali,GR0053_600,Senese Airone,42.766558,11.117664,bus,2,20,8
+tld-6957,Autolinee Toscane - Linee Regionali,GR0057_600,Senese Ospedale,42.777219,11.12323,bus,2,20,8
+tld-6957,Autolinee Toscane - Linee Regionali,GR0058_600,Senese Ospedale,42.777464,11.124072,bus,2,20,8
+tld-6957,Autolinee Toscane - Linee Regionali,GR0143_600,Grosseto Cimabue Pizzetti,42.756421,11.100472,bus,1,0,0
+tld-6957,Autolinee Toscane - Linee Regionali,GR0144_600,Grosseto Cimabue Pizzetti,42.755877,11.100273,bus,1,1,0
+tld-6957,Autolinee Toscane - Linee Regionali,GR0730_600,Oberdan,42.764592,11.114343,bus,2,20,8
+tld-6957,Autolinee Toscane - Linee Regionali,GR1025_600,Grosseto Senese Zona Industriale,42.783968,11.126764,bus,2,20,8
+tld-6957,Autolinee Toscane - Linee Regionali,GR1026_600,Grosseto Senese Zona Industriale,42.784098,11.127166,bus,2,20,8
+tld-6957,Autolinee Toscane - Linee Regionali,GR3900_600,Via Tripoli (Edicola),42.764052,11.114702,bus,2,20,8
+tld-6957,Autolinee Toscane - Linee Regionali,IMT490_600,Uscita Firenze Impruneta,43.720792,11.223945,bus,3,33,10
+tld-6957,Autolinee Toscane - Linee Regionali,IMT491_600,Uscita Firenze Impruneta,43.720877,11.223659,bus,3,34,10
+tld-6957,Autolinee Toscane - Linee Regionali,IMT777_600,Firenze Bottai,43.726805,11.224596,bus,2,27,7
+tld-6957,Autolinee Toscane - Linee Regionali,IMT786_600,Bottai Ingr.A1,43.724445,11.225193,bus,2,22,10
+tld-6957,Autolinee Toscane - Linee Regionali,IMT787_600,Bottai Ingr.A1,43.723825,11.225119,bus,2,22,10
+tld-6957,Autolinee Toscane - Linee Regionali,IMT792_600,Firenze Bottai,43.726735,11.224479,bus,2,28,7
+tld-6957,Autolinee Toscane - Linee Regionali,IMT977_600,Firenze Bottai,43.726805,11.224596,bus,2,22,10
+tld-6957,Autolinee Toscane - Linee Regionali,IMT992_600,Firenze Bottai,43.726735,11.224479,bus,2,22,10
+tld-6957,Autolinee Toscane - Linee Regionali,LCG028_600,Frantoio Cinque Colli,43.296857,11.74316,bus,1,6,4
+tld-6957,Autolinee Toscane - Linee Regionali,LCG030_600,Bivio Per Tozzo,43.287271,11.747893,bus,1,6,4
+tld-6957,Autolinee Toscane - Linee Regionali,LCG031_600,S.P.19 Di Fronte Nc. 55,43.283375,11.748702,bus,1,6,4
+tld-6957,Autolinee Toscane - Linee Regionali,LCG036_600,S.P.19 Lucignano Nc. 55,43.283976,11.748433,bus,1,7,4
+tld-6957,Autolinee Toscane - Linee Regionali,LCG037_600,Bivio Per Tozzo,43.287564,11.747886,bus,1,7,4
+tld-6957,Autolinee Toscane - Linee Regionali,LCG039_600,Frantoio Cinque Colli,43.297677,11.743294,bus,1,7,4
+tld-6957,Autolinee Toscane - Linee Regionali,LCG190_600,Lucignano Paese,43.272979,11.744283,bus,1,7,4
+tld-6957,Autolinee Toscane - Linee Regionali,LCG207_600,Lucignano Paese,43.273037,11.744062,bus,1,6,4
+tld-6957,Autolinee Toscane - Linee Regionali,LCG933_600,Bivio Santa Maria,43.27082,11.733099,bus,1,7,4
+tld-6957,Autolinee Toscane - Linee Regionali,LCG940_600,Bivio Santa Maria,43.27086,11.733848,bus,1,6,4
+tld-6957,Autolinee Toscane - Linee Regionali,LU0061_600,Palatucci,43.847681,10.49558,bus,1,0,0
+tld-6957,Autolinee Toscane - Linee Regionali,LU0078_600,Arrivo Palatucci,43.84762,10.495143,bus,1,0,0
+tld-6957,Autolinee Toscane - Linee Regionali,LU0454_600,Carducci 1,43.838248,10.499986,bus,1,13,0
+tld-6957,Autolinee Toscane - Linee Regionali,LU0455_600,Carducci 4,43.838052,10.500283,bus,1,26,0
+tld-6957,Autolinee Toscane - Linee Regionali,LU0458_600,Stazione Fs,43.837591,10.505391,bus,1,26,0
+tld-6957,Autolinee Toscane - Linee Regionali,LU0490_600,Viale Papi,43.843848,10.494054,bus,1,0,0
+tld-6957,Autolinee Toscane - Linee Regionali,LU5099_600,Verdi 4,43.842341,10.496789,bus,1,26,0
+tld-6957,Autolinee Toscane - Linee Regionali,LU6202_600,Viale Europa  Hotel Napoleon,43.835181,10.494575,bus,1,13,0
+tld-6957,Autolinee Toscane - Linee Regionali,LU6203_600,Viale Europa 736,43.83306,10.494266,bus,1,13,0
+tld-6957,Autolinee Toscane - Linee Regionali,LU6206_600,Viale Europa Fr.736,43.832815,10.494381,bus,1,13,0
+tld-6957,Autolinee Toscane - Linee Regionali,LU6207_600,Viale Europa Fr. Hotel Napoleon,43.835003,10.494711,bus,1,13,0
+tld-6957,Autolinee Toscane - Linee Regionali,MCT000_600,Montecatini Terme (P.Za Italia),43.879627,10.781242,bus,1,34,0
+tld-6957,Autolinee Toscane - Linee Regionali,MNR003_600,Colonna Di Monteriggioni,43.393602,11.218445,bus,1,5,3
+tld-6957,Autolinee Toscane - Linee Regionali,MNR100_600,Sant'Antonio,43.400993,11.174798,bus,1,1,1
+tld-6957,Autolinee Toscane - Linee Regionali,MNR101_600,Belvedere - Ingresso 4,43.399054,11.176644,bus,1,1,1
+tld-6957,Autolinee Toscane - Linee Regionali,MNR103_600,Pian Del Casone,43.39424,11.185346,bus,1,1,1
+tld-6957,Autolinee Toscane - Linee Regionali,MNR104_600,Casone,43.394534,11.184695,bus,1,2,0
+tld-6957,Autolinee Toscane - Linee Regionali,MNR106_600,Belvedere - Ingresso 4,43.399108,11.176786,bus,1,2,0
+tld-6957,Autolinee Toscane - Linee Regionali,MNR107_600,Sant'Antonio,43.400872,11.175023,bus,1,2,0
+tld-6957,Autolinee Toscane - Linee Regionali,MNR203_600,Colonna Di Monteriggioni,43.393546,11.218487,bus,1,2,2
+tld-6957,Autolinee Toscane - Linee Regionali,MNR226_600,Casone Ingresso 17,43.393125,11.193223,bus,1,1,1
+tld-6957,Autolinee Toscane - Linee Regionali,MNR227_600,Bivio Strove,43.393038,11.199384,bus,1,1,1
+tld-6957,Autolinee Toscane - Linee Regionali,MNR229_600,Pian Del Casone - Superauto,43.3928,11.211511,bus,1,1,1
+tld-6957,Autolinee Toscane - Linee Regionali,MNR230_600,Pian Del Casone - Superauto,43.392839,11.211593,bus,1,2,0
+tld-6957,Autolinee Toscane - Linee Regionali,MNR231_600,Bivio Strove,43.393092,11.198744,bus,1,2,0
+tld-6957,Autolinee Toscane - Linee Regionali,MNR233_600,Pian Del Casone Ingresso 17,43.393256,11.192961,bus,1,2,0
+tld-6957,Autolinee Toscane - Linee Regionali,MNR929_600,Il Piccolo Castello,43.392963,11.207477,bus,1,2,0
+tld-6957,Autolinee Toscane - Linee Regionali,MNR930_600,Strada Della Cerreta,43.396198,11.180481,bus,1,2,0
+tld-6957,Autolinee Toscane - Linee Regionali,MNR933_600,Strada Della Cerreta,43.396302,11.180089,bus,1,1,1
+tld-6957,Autolinee Toscane - Linee Regionali,MNR934_600,Il Piccolo Castello,43.392859,11.207629,bus,1,1,1
+tld-6957,Autolinee Toscane - Linee Regionali,MSS006_600,Zona Industriale,43.338476,11.734949,bus,1,3,4
+tld-6957,Autolinee Toscane - Linee Regionali,MSS011_600,Monte San Savino - Stazione,43.331801,11.73075,bus,1,3,4
+tld-6957,Autolinee Toscane - Linee Regionali,MSS012_600,Monte San Savino - Stazione,43.331647,11.730981,bus,1,4,4
+tld-6957,Autolinee Toscane - Linee Regionali,MSS019_600,Ceneraia,43.312166,11.744157,bus,1,6,4
+tld-6957,Autolinee Toscane - Linee Regionali,MSS022_600,Ceneraia,43.312625,11.744345,bus,1,7,4
+tld-6957,Autolinee Toscane - Linee Regionali,MSS033_600,Zona Industriale,43.338818,11.735899,bus,1,4,4
+tld-6957,Autolinee Toscane - Linee Regionali,MUR651_600,Bivio Montioni,43.184172,11.276731,bus,2,20,8
+tld-6957,Autolinee Toscane - Linee Regionali,MUR913_600,Loc.Casetta Murlo Ss.223 (Mx220),43.169586,11.283654,bus,2,20,8
+tld-6957,Autolinee Toscane - Linee Regionali,MUR914_600,Loc.Casetta Murlo Ss.223 (Mx219),43.169638,11.283444,bus,2,20,8
+tld-6957,Autolinee Toscane - Linee Regionali,PGB001_600,Poggibonsi Salceto Rotond,43.467499,11.154504,bus,1,4,0
+tld-6957,Autolinee Toscane - Linee Regionali,PGB004_600,Poggibonsi-Esso,43.468335,11.1535,bus,1,9,6
+tld-6957,Autolinee Toscane - Linee Regionali,PGB015_600,Salceto,43.467706,11.154112,bus,1,5,0
+tld-6957,Autolinee Toscane - Linee Regionali,PGB017_600,Poggibonsi Scuole Roncalli,43.456578,11.155257,bus,1,6,5
+tld-6957,Autolinee Toscane - Linee Regionali,PGB029_600,Poggibonsi - Salceto,43.467763,11.154183,bus,2,13,4
+tld-6957,Autolinee Toscane - Linee Regionali,PGB033_600,Poggibonsi - Salceto,43.468213,11.153557,bus,2,13,3
+tld-6957,Autolinee Toscane - Linee Regionali,PGB085_600,Ospedale Val D'Elsa,43.452558,11.150393,bus,1,10,3
+tld-6957,Autolinee Toscane - Linee Regionali,PGB086_600,Ospedale Val D'Elsa,43.452501,11.150183,bus,1,12,5
+tld-6957,Autolinee Toscane - Linee Regionali,PGB201_600,Poggibonsi Fs,43.467924,11.148777,bus,1,30,22
+tld-6957,Autolinee Toscane - Linee Regionali,PGB229_600,Poggibonsi Rotatoria Salceto,43.467621,11.154371,bus,1,6,5
+tld-6957,Autolinee Toscane - Linee Regionali,PGB285_600,Ospedale Val D'Elsa,43.452502,11.150291,bus,1,9,6
+tld-6957,Autolinee Toscane - Linee Regionali,PGB286_600,Ospedale Val D'Elsa,43.452675,11.15015,bus,1,6,5
+tld-6957,Autolinee Toscane - Linee Regionali,PGB313_600,Castiglioni Basso,43.431717,11.136267,bus,1,10,3
+tld-6957,Autolinee Toscane - Linee Regionali,PGB315_600,Maltraverso,43.437997,11.147041,bus,1,10,3
+tld-6957,Autolinee Toscane - Linee Regionali,PGB316_600,Campostaggia,43.446152,11.149582,bus,1,10,3
+tld-6957,Autolinee Toscane - Linee Regionali,PGB319_600,Campostaggia,43.448388,11.148346,bus,1,12,5
+tld-6957,Autolinee Toscane - Linee Regionali,PGB322_600,Castiglioni Basso,43.431794,11.13629,bus,1,12,5
+tld-6957,Autolinee Toscane - Linee Regionali,PGB334_600,Loc. Vallebuona  Dir. Colle Val D'Elsa,43.431478,11.131803,bus,1,6,5
+tld-6957,Autolinee Toscane - Linee Regionali,PGB436_600,V.Trento Davanti M.P.S.,43.466979,11.147913,bus,1,6,5
+tld-6957,Autolinee Toscane - Linee Regionali,PGB462_600,Via Marconi 183,43.474842,11.146803,bus,1,1,1
+tld-6957,Autolinee Toscane - Linee Regionali,PGB466_600,Via Montegrappa,43.470441,11.150052,bus,1,1,1
+tld-6957,Autolinee Toscane - Linee Regionali,PGB467_600,Via Montegrappa 30,43.46824,11.15219,bus,1,1,1
+tld-6957,Autolinee Toscane - Linee Regionali,PGB500_600,Poggibonsi Fs [1],43.467619,11.148871,bus,1,23,8
+tld-6957,Autolinee Toscane - Linee Regionali,PGB512_600,Via Senese - Semaforo,43.464072,11.154006,bus,1,12,5
+tld-6957,Autolinee Toscane - Linee Regionali,PGB514_600,Romituzzo,43.461679,11.158282,bus,1,12,5
+tld-6957,Autolinee Toscane - Linee Regionali,PGB516_600,Roncalli,43.456457,11.155325,bus,1,12,5
+tld-6957,Autolinee Toscane - Linee Regionali,PGB546_600,Calcinaia Opp Roncalli,43.457009,11.156406,bus,1,10,3
+tld-6957,Autolinee Toscane - Linee Regionali,PGB549_600,Romituzzo,43.462038,11.158042,bus,1,10,3
+tld-6957,Autolinee Toscane - Linee Regionali,PGB551_600,Via Senese - Semaforo,43.464158,11.154009,bus,1,21,7
+tld-6957,Autolinee Toscane - Linee Regionali,PGB651_600,Bivio S.Lucchese,43.453021,11.151962,bus,1,9,6
+tld-6957,Autolinee Toscane - Linee Regionali,PGB712_600,V.Senese N.Civ.90-,43.464072,11.154006,bus,1,6,5
+tld-6957,Autolinee Toscane - Linee Regionali,PGB713_600,Colle V.Elsa  Distr.Esso,43.431717,11.136267,bus,1,9,6
+tld-6957,Autolinee Toscane - Linee Regionali,PGB714_600,Romituzzo Esseeffe-,43.461655,11.158251,bus,1,6,5
+tld-6957,Autolinee Toscane - Linee Regionali,PGB715_600,Maltraverso (Verso Pogg:),43.437997,11.147041,bus,1,9,6
+tld-6957,Autolinee Toscane - Linee Regionali,PGB716_600,Colle Opp.Conc.Fiat,43.446152,11.149582,bus,1,9,6
+tld-6957,Autolinee Toscane - Linee Regionali,PGB719_600,Campostaggia,43.448388,11.148346,bus,1,6,5
+tld-6957,Autolinee Toscane - Linee Regionali,PGB722_600,Colle V.Elsa  Distr.Esso,43.431794,11.13629,bus,1,6,5
+tld-6957,Autolinee Toscane - Linee Regionali,PGB746_600,Calcinaia Opp.Scuola Ronc,43.457009,11.156406,bus,1,9,6
+tld-6957,Autolinee Toscane - Linee Regionali,PGB749_600,Romituzzo,43.462038,11.158042,bus,1,9,6
+tld-6957,Autolinee Toscane - Linee Regionali,PGB751_600,V.Senese N.Civ.139-,43.464158,11.154009,bus,1,9,6
+tld-6957,Autolinee Toscane - Linee Regionali,PGB849_600,Colombaio Opposto Edicola,43.46568,11.155892,bus,1,1,0
+tld-6957,Autolinee Toscane - Linee Regionali,PGB850_600,Colombaio,43.466847,11.153146,bus,1,1,0
+tld-6957,Autolinee Toscane - Linee Regionali,PIO028_600,Porto Biglietterie Sud,42.928084,10.545029,bus,1,35,34
+tld-6957,Autolinee Toscane - Linee Regionali,PIO030_600,Colmata Sud,42.967392,10.549754,bus,1,18,17
+tld-6957,Autolinee Toscane - Linee Regionali,PIO102_600,Portineria Centrale,42.928958,10.53064,bus,1,1,0
+tld-6957,Autolinee Toscane - Linee Regionali,PIO128_600,Colmata Nord,42.967434,10.549481,bus,1,17,17
+tld-6957,Autolinee Toscane - Linee Regionali,PIO156_600,Deposito At Piombino Est,42.942275,10.536163,bus,1,18,17
+tld-6957,Autolinee Toscane - Linee Regionali,PIO157_600,Deposito At Piombino Ovest,42.942918,10.536615,bus,1,17,17
+tld-6957,Autolinee Toscane - Linee Regionali,PIO168_600,Circolo Acciaierie Nord,42.929152,10.526897,bus,1,18,17
+tld-6957,Autolinee Toscane - Linee Regionali,PIO169_600,Circolo Acciaierie Sud,42.929073,10.526811,bus,1,17,17
+tld-6957,Autolinee Toscane - Linee Regionali,PIO175_600,Via Cavallotti Nord,42.928173,10.530121,bus,1,18,17
+tld-6957,Autolinee Toscane - Linee Regionali,PIO176_600,Via Cavallotti Sud,42.928103,10.530024,bus,1,17,17
+tld-6957,Autolinee Toscane - Linee Regionali,PIO295_600,Via Pisacane Basso,42.925252,10.529247,bus,1,18,17
+tld-6957,Autolinee Toscane - Linee Regionali,PIO410_600,Piombino Stazione Nord,42.924699,10.530167,bus,1,18,17
+tld-6957,Autolinee Toscane - Linee Regionali,PO0116_600,Martini 1,43.878365,11.103057,bus,1,65,14
+tld-6957,Autolinee Toscane - Linee Regionali,PO0117_600,Martini 2,43.878088,11.102779,bus,1,65,14
+tld-6957,Autolinee Toscane - Linee Regionali,PO0722_600,Galcianese 14,43.880715,11.08857,bus,1,1,0
+tld-6957,Autolinee Toscane - Linee Regionali,PO1409_600,Porta Leone 1,43.880214,11.089202,bus,1,1,0
+tld-6957,Autolinee Toscane - Linee Regionali,PO1439_600,Ippodromo,43.870047,11.084015,bus,1,1,0
+tld-6957,Autolinee Toscane - Linee Regionali,PO1442_600,Centro Pecci 1,43.861211,11.107923,bus,1,1,0
+tld-6957,Autolinee Toscane - Linee Regionali,PO1443_600,Delle Fonti 6,43.858268,11.103674,bus,1,62,14
+tld-6957,Autolinee Toscane - Linee Regionali,PO1444_600,Questura - Centro Pecci,43.860311,11.106509,bus,1,66,14
+tld-6957,Autolinee Toscane - Linee Regionali,PO1445_600,Centro Pecci 2,43.861617,11.108651,bus,1,5,0
+tld-6957,Autolinee Toscane - Linee Regionali,PO1446_600,Repubblica 2,43.863695,11.110281,bus,1,5,0
+tld-6957,Autolinee Toscane - Linee Regionali,PO1447_600,Di Gello 3,43.872939,11.076395,bus,1,1,0
+tld-6957,Autolinee Toscane - Linee Regionali,PO2015_600,Ceppo Vecchio,43.87835,11.098225,bus,1,65,14
+tld-6957,Autolinee Toscane - Linee Regionali,PO2016_600,Plesso Scolastico Via Dossetti,43.882061,11.082172,bus,1,2,0
+tld-6957,Autolinee Toscane - Linee Regionali,PO2048_600,Pomeria 1,43.876836,11.101269,bus,1,65,14
+tld-6957,Autolinee Toscane - Linee Regionali,PO2179_600,Prato Stazione Fs 5,43.878745,11.10833,bus,1,130,28
+tld-6957,Autolinee Toscane - Linee Regionali,PO2358_600,Colombo 2,43.881496,11.086688,bus,1,1,0
+tld-6957,Autolinee Toscane - Linee Regionali,PO2403_600,Monnet 1,43.879043,11.087442,bus,1,1,0
+tld-6957,Autolinee Toscane - Linee Regionali,PO2414_600,Roncioni 3,43.873582,11.089794,bus,1,1,0
+tld-6957,Autolinee Toscane - Linee Regionali,PO2418_600,Roncioni 1,43.875088,11.085751,bus,1,1,0
+tld-6957,Autolinee Toscane - Linee Regionali,PO2420_600,Fiordaliso 1,43.871036,11.081965,bus,1,1,0
+tld-6957,Autolinee Toscane - Linee Regionali,PO2428_600,Monnet 3,43.876218,11.085124,bus,1,1,0
+tld-6957,Autolinee Toscane - Linee Regionali,PO2429_600,Pomeria 3,43.876071,11.098793,bus,1,70,14
+tld-6957,Autolinee Toscane - Linee Regionali,PO2430_600,Di Gello 1,43.87168,11.08035,bus,1,1,0
+tld-6957,Autolinee Toscane - Linee Regionali,PO2434_600,Reggiana 1,43.873994,11.073317,bus,1,1,0
+tld-6957,Autolinee Toscane - Linee Regionali,PO2435_600,Galcianese 5,43.878255,11.078609,bus,1,2,0
+tld-6957,Autolinee Toscane - Linee Regionali,PO2466_600,Plesso Scolastico Via Reggiana,43.875924,11.068338,bus,1,1,0
+tld-6957,Autolinee Toscane - Linee Regionali,PO2467_600,Reggiana 3,43.874904,11.070858,bus,1,1,0
+tld-6957,Autolinee Toscane - Linee Regionali,PO2468_600,Plesso Scolastico Via Reggiana,43.87488,11.070726,bus,1,1,0
+tld-6957,Autolinee Toscane - Linee Regionali,PO2470_600,Reggiana 10,43.873898,11.073305,bus,1,1,0
+tld-6957,Autolinee Toscane - Linee Regionali,PO2591_600,Dossetti 2,43.88055,11.079335,bus,1,2,0
+tld-6957,Autolinee Toscane - Linee Regionali,PO2611_600,Di San Giusto 8,43.876585,11.07973,bus,1,2,0
+tld-6957,Autolinee Toscane - Linee Regionali,PO2636_600,Reggiana 6,43.875898,11.068209,bus,1,1,0
+tld-6957,Autolinee Toscane - Linee Regionali,PO2700_600,Roma 1,43.87589,11.092926,bus,1,65,14
+tld-6957,Autolinee Toscane - Linee Regionali,PO2701_600,Roma 3,43.87393,11.091179,bus,1,65,14
+tld-6957,Autolinee Toscane - Linee Regionali,PO2703_600,Zarini 1,43.872453,11.092871,bus,1,1,0
+tld-6957,Autolinee Toscane - Linee Regionali,PO2704_600,Soccorso,43.871224,11.088874,bus,1,66,14
+tld-6957,Autolinee Toscane - Linee Regionali,PO2705_600,Marx,43.870114,11.091727,bus,1,61,14
+tld-6957,Autolinee Toscane - Linee Regionali,PO2727_600,Ferraris 1,43.861647,11.093076,bus,1,63,14
+tld-6957,Autolinee Toscane - Linee Regionali,PO2728_600,Ferraris 6,43.861695,11.093187,bus,1,61,14
+tld-6957,Autolinee Toscane - Linee Regionali,PO2734_600,Fiorentina 3,43.863898,11.092864,bus,1,63,14
+tld-6957,Autolinee Toscane - Linee Regionali,PO2736_600,Fiorentina 1,43.864979,11.093877,bus,1,63,14
+tld-6957,Autolinee Toscane - Linee Regionali,PO2737_600,Pomeria 5,43.875664,11.094773,bus,1,65,14
+tld-6957,Autolinee Toscane - Linee Regionali,PO2740_600,Arcangeli 4,43.874655,11.095215,bus,1,60,14
+tld-6957,Autolinee Toscane - Linee Regionali,PO2742_600,Arcangeli 2,43.87341,11.094278,bus,1,60,14
+tld-6957,Autolinee Toscane - Linee Regionali,PO2745_600,Zarini 3,43.871535,11.095451,bus,1,1,0
+tld-6957,Autolinee Toscane - Linee Regionali,PO2751_600,Ferraris 3,43.86049,11.097348,bus,1,63,14
+tld-6957,Autolinee Toscane - Linee Regionali,PO2752_600,Ferraris 4,43.860605,11.097218,bus,1,61,14
+tld-6957,Autolinee Toscane - Linee Regionali,PO2753_600,Ferraris 5,43.859344,11.101837,bus,1,63,14
+tld-6957,Autolinee Toscane - Linee Regionali,PO2764_600,Ferraris 2,43.859336,11.102189,bus,1,61,14
+tld-6957,Autolinee Toscane - Linee Regionali,PO2770_600,Zarini 11,43.867087,11.107413,bus,1,1,0
+tld-6957,Autolinee Toscane - Linee Regionali,PO2771_600,Zarini 9,43.868279,11.104177,bus,1,1,0
+tld-6957,Autolinee Toscane - Linee Regionali,PO2772_600,Zarini 4,43.868549,11.103633,bus,1,5,0
+tld-6957,Autolinee Toscane - Linee Regionali,PO2773_600,Zarini 5,43.870383,11.098632,bus,1,1,0
+tld-6957,Autolinee Toscane - Linee Regionali,PO2774_600,Zarini 7,43.869133,11.101883,bus,1,1,0
+tld-6957,Autolinee Toscane - Linee Regionali,PO2788_600,Della Francesca,43.863005,11.1076,bus,1,5,0
+tld-6957,Autolinee Toscane - Linee Regionali,PO2823_600,Fiorentina 4,43.864987,11.094194,bus,1,61,14
+tld-6957,Autolinee Toscane - Linee Regionali,PO2826_600,Boni,43.869785,11.102213,bus,1,5,0
+tld-6957,Autolinee Toscane - Linee Regionali,PO2827_600,Meoni,43.871453,11.10094,bus,1,5,0
+tld-6957,Autolinee Toscane - Linee Regionali,PO2840_600,Fiorentina 2,43.863711,11.09288,bus,1,61,14
+tld-6957,Autolinee Toscane - Linee Regionali,PO2852_600,Panziera,43.868616,11.09064,bus,1,65,14
+tld-6957,Autolinee Toscane - Linee Regionali,PO2857_600,Simintendi,43.875542,11.101895,bus,1,5,0
+tld-6957,Autolinee Toscane - Linee Regionali,PO2872_600,Di Ponzano,43.866443,11.109692,bus,1,1,0
+tld-6957,Autolinee Toscane - Linee Regionali,PO2877_600,Zarini 2,43.867415,11.106881,bus,1,5,0
+tld-6957,Autolinee Toscane - Linee Regionali,PO2880_600,Ferrucci 11,43.866194,11.111503,bus,1,1,0
+tld-6957,Autolinee Toscane - Linee Regionali,PO2925_600,Berlinguer - Centro Pecci,43.859618,11.10664,bus,1,62,14
+tld-6957,Autolinee Toscane - Linee Regionali,PO2927_600,Da Vinci 4,43.867058,11.094546,bus,1,61,14
+tld-6957,Autolinee Toscane - Linee Regionali,PO5006_600,Valentini 8,43.873151,11.100524,bus,1,5,0
+tld-6957,Autolinee Toscane - Linee Regionali,PT0362_600,Via Della Costituzione,43.930406,10.913754,bus,1,7,0
+tld-6957,Autolinee Toscane - Linee Regionali,PT0365_600,P.Za Giuseppe Garibaldi,43.930935,10.916585,bus,1,7,0
+tld-6957,Autolinee Toscane - Linee Regionali,PT0705_600,Via Bonellina (Misericordia),43.925522,10.918848,bus,1,7,0
+tld-6957,Autolinee Toscane - Linee Regionali,PT0706_600,Via Bonellina (Misericordia),43.925951,10.919015,bus,1,7,0
+tld-6957,Autolinee Toscane - Linee Regionali,PT0707_600,La Vergine,43.922807,10.918399,bus,2,11,0
+tld-6957,Autolinee Toscane - Linee Regionali,PT0708_600,La Vergine,43.923358,10.918244,bus,1,7,0
+tld-6957,Autolinee Toscane - Linee Regionali,PT1341_600,P.Za Leonardo Da Vinci (Arca),43.928513,10.918203,bus,1,7,0
+tld-6957,Autolinee Toscane - Linee Regionali,PT3083_600,Porta Carratica,43.92948,10.91849,bus,1,7,0
+tld-6957,Autolinee Toscane - Linee Regionali,PT3348_600,P.Za Alighieri (Stazione 3),43.927117,10.914101,bus,1,7,0
+tld-6957,Autolinee Toscane - Linee Regionali,PT3349_600,P.Za Dante Alighieri (Questura),43.927308,10.914107,bus,1,7,0
+tld-6957,Autolinee Toscane - Linee Regionali,RAP138_600,Rapolano-I Piani (Stadio),43.292645,11.60388,bus,1,4,4
+tld-6957,Autolinee Toscane - Linee Regionali,RAP139_600,Rapolano-S.Sebastiano,43.28436,11.604917,bus,1,4,4
+tld-6957,Autolinee Toscane - Linee Regionali,RAP143_600,Bv. Sentino Dir. Serre,43.265007,11.628584,bus,1,1,8
+tld-6957,Autolinee Toscane - Linee Regionali,RAP144_600,Bv. Sentino Dir. Rapolano,43.265182,11.628646,bus,1,8,8
+tld-6957,Autolinee Toscane - Linee Regionali,RAP147_600,Rapolano-S.Sebastiano,43.283951,11.60518,bus,1,2,4
+tld-6957,Autolinee Toscane - Linee Regionali,RAP148_600,Rapolano-I Piani (Opp. Stadio),43.292817,11.603966,bus,1,2,4
+tld-6957,Autolinee Toscane - Linee Regionali,RAP795_600,Serre Parcheggio,43.259538,11.619967,bus,1,1,8
+tld-6957,Autolinee Toscane - Linee Regionali,RAP800_600,Rapolano - P.Za Della Repubblica,43.287361,11.604573,bus,1,2,4
+tld-6957,Autolinee Toscane - Linee Regionali,RAP811_600,Rapolano-P.Zza Della Repubblica,43.287142,11.604416,bus,1,4,4
+tld-6957,Autolinee Toscane - Linee Regionali,RAP817_600,Bv. Armaiolo,43.299709,11.597837,bus,1,6,4
+tld-6957,Autolinee Toscane - Linee Regionali,SCP028_600,Le Masse,43.594972,11.202096,bus,1,1,1
+tld-6957,Autolinee Toscane - Linee Regionali,SCP256_600,La Fornace,43.609913,11.192971,bus,1,1,1
+tld-6957,Autolinee Toscane - Linee Regionali,SCP454_600,Bargino Svincolo Supestrada,43.626588,11.183974,bus,1,1,1
+tld-6957,Autolinee Toscane - Linee Regionali,SCP458_600,Bargino Podere Paladina,43.620386,11.187275,bus,1,1,1
+tld-6957,Autolinee Toscane - Linee Regionali,SCP807_600,Bargino,43.616306,11.190023,bus,1,1,1
+tld-6957,Autolinee Toscane - Linee Regionali,SCP808_600,Palagina 3,43.603724,11.195221,bus,1,1,1
+tld-6957,Autolinee Toscane - Linee Regionali,SCP809_600,L'Olmo,43.600536,11.197482,bus,1,1,1
+tld-6957,Autolinee Toscane - Linee Regionali,SFN047_600,Lucchese Nobel,43.804644,11.18182,bus,1,1,0
+tld-6957,Autolinee Toscane - Linee Regionali,SFN302_600,Centro Direzionale - A1 Fi Nord,43.831938,11.15965,bus,1,2,0
+tld-6957,Autolinee Toscane - Linee Regionali,SFN324_600,Lucchese Righi,43.805174,11.181262,bus,1,1,0
+tld-6957,Autolinee Toscane - Linee Regionali,SFN325_600,Casa Rossa 01,43.806347,11.179137,bus,1,1,0
+tld-6957,Autolinee Toscane - Linee Regionali,SFN400_600,Centro Direzionale - A1 Fi Nord,43.831842,11.159878,bus,1,2,0
+tld-6957,Autolinee Toscane - Linee Regionali,SFN402_600,Centro Direzionale - A1 Fi Nord,43.831832,11.159798,bus,1,6,0
+tld-6957,Autolinee Toscane - Linee Regionali,SFN404_600,Centro Direzionale - A1 Fi Nord,43.831826,11.159967,bus,1,6,0
+tld-6957,Autolinee Toscane - Linee Regionali,SFN504_600,Lucchese Nobel,43.804704,11.18186,bus,1,1,0
+tld-6957,Autolinee Toscane - Linee Regionali,SFN524_600,Lucchese Righi,43.805174,11.181262,bus,1,1,0
+tld-6957,Autolinee Toscane - Linee Regionali,SFN525_600,Casa Rossa 01,43.806343,11.179109,bus,1,1,0
+tld-6957,Autolinee Toscane - Linee Regionali,SFN700_600,Osmannoro,43.810647,11.177375,bus,1,2,0
+tld-6957,Autolinee Toscane - Linee Regionali,SFN819_600,Firenze Nord Casello A1,43.831591,11.160844,bus,1,1,0
+tld-6957,Autolinee Toscane - Linee Regionali,SFN918_600,Uscita Firenze Nord,43.831681,11.159238,bus,1,1,0
+tld-6957,Autolinee Toscane - Linee Regionali,SGM070_600,La Croce,43.471237,11.038111,bus,1,0,0
+tld-6957,Autolinee Toscane - Linee Regionali,SGM694_600,Porta San Giovanni,43.464588,11.042103,bus,1,0,0
+tld-6957,Autolinee Toscane - Linee Regionali,SGM695_600,Porta San Matteo,43.470066,11.04096,bus,1,0,0
+tld-6957,Autolinee Toscane - Linee Regionali,SGM696_600,Porta San Matteo,43.470051,11.040837,bus,1,0,0
+tld-6957,Autolinee Toscane - Linee Regionali,SGM697_600,Piazzale Montemaggio,43.464443,11.041539,bus,1,0,0
+tld-6957,Autolinee Toscane - Linee Regionali,SGM715_600,Martiri Di Citerna,43.473155,11.031865,bus,1,0,0
+tld-6957,Autolinee Toscane - Linee Regionali,SGM737_600,San Gimignano - Strada,43.476651,11.02946,bus,1,0,0
+tld-6957,Autolinee Toscane - Linee Regionali,SGM738_600,Martiri Di Citerna,43.472703,11.032038,bus,1,0,0
+tld-6957,Autolinee Toscane - Linee Regionali,SGM885_600,La Croce,43.471232,11.037826,bus,1,0,0
+tld-6957,Autolinee Toscane - Linee Regionali,SGM978_600,Bivio Borri,43.471229,11.034929,bus,1,0,0
+tld-6957,Autolinee Toscane - Linee Regionali,SGM979_600,Via Dante,43.471151,11.035352,bus,1,0,0
+tld-6957,Autolinee Toscane - Linee Regionali,SGM990_600,Sp69 - Loc. S.Biagio,43.478498,11.018898,bus,1,0,0
+tld-6957,Autolinee Toscane - Linee Regionali,SGM997_600,Sp69 - Loc. S.Biagio,43.478436,11.018821,bus,1,0,0
+tld-6957,Autolinee Toscane - Linee Regionali,SI0011_600,Viale Cavour,43.330242,11.318919,bus,2,25,7
+tld-6957,Autolinee Toscane - Linee Regionali,SI0013_600,Palazzo Diavoli,43.33235,11.313048,bus,2,25,7
+tld-6957,Autolinee Toscane - Linee Regionali,SI0048_600,Palazzo Diavoli,43.332154,11.313685,bus,2,26,7
+tld-6957,Autolinee Toscane - Linee Regionali,SI0050_600,Cavour,43.329964,11.319302,bus,2,26,7
+tld-6957,Autolinee Toscane - Linee Regionali,SI0063_600,Antiporto Camollìa,43.328877,11.321968,bus,2,25,7
+tld-6957,Autolinee Toscane - Linee Regionali,SI0064_600,Antiporto Camollìa,43.328711,11.322036,bus,2,26,7
+tld-6957,Autolinee Toscane - Linee Regionali,SI0065_600,Porta Camollìa,43.328111,11.32418,bus,2,26,7
+tld-6957,Autolinee Toscane - Linee Regionali,SI0066_600,Montluc,43.327065,11.324688,bus,1,7,4
+tld-6957,Autolinee Toscane - Linee Regionali,SI0067_600,Montluc,43.325758,11.325251,bus,3,33,11
+tld-6957,Autolinee Toscane - Linee Regionali,SI0070_600,Aretina Due Ponti,43.315988,11.354856,bus,1,7,4
+tld-6957,Autolinee Toscane - Linee Regionali,SI0073_600,Porta Pispini,43.317114,11.343696,bus,1,7,4
+tld-6957,Autolinee Toscane - Linee Regionali,SI0076_600,Porta Ovile,43.323635,11.333975,bus,1,7,4
+tld-6957,Autolinee Toscane - Linee Regionali,SI0094_600,Fortezza Medicea,43.322847,11.321804,bus,4,47,16
+tld-6957,Autolinee Toscane - Linee Regionali,SI0095_600,Veneto,43.320692,11.322655,bus,4,47,16
+tld-6957,Autolinee Toscane - Linee Regionali,SI0096_600,San Domenico,43.320276,11.326338,bus,3,33,11
+tld-6957,Autolinee Toscane - Linee Regionali,SI0102_600,Porta Pispini,43.31708,11.34324,bus,1,8,4
+tld-6957,Autolinee Toscane - Linee Regionali,SI0105_600,Aretina Due Ponti,43.315914,11.355017,bus,1,8,4
+tld-6957,Autolinee Toscane - Linee Regionali,SI0120_600,Biagio Di Montluc,43.325799,11.325496,bus,1,8,4
+tld-6957,Autolinee Toscane - Linee Regionali,SI0121_600,Montluc 18,43.326972,11.324788,bus,1,8,4
+tld-6957,Autolinee Toscane - Linee Regionali,SI0123_600,Le Lupe,43.325098,11.331482,bus,1,8,4
+tld-6957,Autolinee Toscane - Linee Regionali,SI0135_600,Le Lupe,43.325379,11.331083,bus,1,7,4
+tld-6957,Autolinee Toscane - Linee Regionali,SI0222_600,Colonna San Marco,43.309943,11.316544,bus,1,14,5
+tld-6957,Autolinee Toscane - Linee Regionali,SI0245_600,Colonna San Marco,43.310204,11.317106,bus,1,14,5
+tld-6957,Autolinee Toscane - Linee Regionali,SI0260_600,Fontebecci,43.342338,11.305879,bus,2,26,7
+tld-6957,Autolinee Toscane - Linee Regionali,SI0262_600,Torre Fiorentina,43.336893,11.307553,bus,2,26,7
+tld-6957,Autolinee Toscane - Linee Regionali,SI0275_600,Nazario Sauro,43.325307,11.324783,bus,3,39,12
+tld-6957,Autolinee Toscane - Linee Regionali,SI0299_600,Policlinico Le Scotte,43.342885,11.326689,bus,1,2,0
+tld-6957,Autolinee Toscane - Linee Regionali,SI0373_600,Nazario Sauro,43.32522,11.324978,bus,1,14,5
+tld-6957,Autolinee Toscane - Linee Regionali,SI0380_600,Torre Fiorentina,43.337117,11.307465,bus,2,25,7
+tld-6957,Autolinee Toscane - Linee Regionali,SI0382_600,Fontebecci,43.34255,11.306032,bus,2,25,7
+tld-6957,Autolinee Toscane - Linee Regionali,SI0384_600,Porta Ovile,43.32361,11.333304,bus,1,8,4
+tld-6957,Autolinee Toscane - Linee Regionali,SI0730_600,Bivio Europa,43.308968,11.361381,bus,1,8,4
+tld-6957,Autolinee Toscane - Linee Regionali,SI0769_600,Bivio Europa,43.307077,11.363117,bus,1,7,4
+tld-6957,Autolinee Toscane - Linee Regionali,SI0980_600,Presciano Muratori,43.297087,11.402669,bus,1,1,0
+tld-6957,Autolinee Toscane - Linee Regionali,SI0981_600,Casone,43.314114,11.358364,bus,1,7,4
+tld-6957,Autolinee Toscane - Linee Regionali,SI0982_600,Casone,43.313103,11.358855,bus,1,8,4
+tld-6957,Autolinee Toscane - Linee Regionali,SI0983_600,Via Fiorentina,43.335046,11.308806,bus,2,26,7
+tld-6957,Autolinee Toscane - Linee Regionali,SI0984_600,Via Fiorentina,43.334114,11.309813,bus,2,25,7
+tld-6957,Autolinee Toscane - Linee Regionali,SI1111_600,Viale Cavour 76,43.330242,11.318919,bus,2,22,10
+tld-6957,Autolinee Toscane - Linee Regionali,SI1113_600,Palazzo Diavoli,43.33235,11.313048,bus,2,22,10
+tld-6957,Autolinee Toscane - Linee Regionali,SI1148_600,Palazzo Diavoli,43.332154,11.313685,bus,2,22,10
+tld-6957,Autolinee Toscane - Linee Regionali,SI1150_600,V.Le C.B.Di Cavour.N.83,43.329964,11.319302,bus,2,22,10
+tld-6957,Autolinee Toscane - Linee Regionali,SI1163_600,Siena-V.Le V.Emanuele Ii,43.328877,11.321968,bus,2,22,10
+tld-6957,Autolinee Toscane - Linee Regionali,SI1164_600,Siena-Antiporto Camollia V.Vitto,43.328711,11.322036,bus,2,22,10
+tld-6957,Autolinee Toscane - Linee Regionali,SI1165_600,P.Camollia,43.327995,11.324296,bus,2,22,10
+tld-6957,Autolinee Toscane - Linee Regionali,SI1167_600,Siena-Bv .Montluc.,43.325758,11.325251,bus,2,22,10
+tld-6957,Autolinee Toscane - Linee Regionali,SI1195_600,Siena-V Le V.Veneto N.5,43.320692,11.322655,bus,2,22,10
+tld-6957,Autolinee Toscane - Linee Regionali,SI1196_600,Siena-P.Za San Domenico,43.320276,11.326338,bus,2,22,10
+tld-6957,Autolinee Toscane - Linee Regionali,SI1260_600,Fontebecci,43.342338,11.305879,bus,2,22,10
+tld-6957,Autolinee Toscane - Linee Regionali,SI1262_600,T.Fiorentina,43.336873,11.307513,bus,2,22,10
+tld-6957,Autolinee Toscane - Linee Regionali,SI1275_600,Nazario Sauro,43.325307,11.324783,bus,2,22,10
+tld-6957,Autolinee Toscane - Linee Regionali,SI1369_600,Siena-V.Le R.Franci,43.323785,11.324894,bus,2,22,10
+tld-6957,Autolinee Toscane - Linee Regionali,SI1380_600,Torre Fiorentina,43.337117,11.307465,bus,2,22,10
+tld-6957,Autolinee Toscane - Linee Regionali,SI1382_600,Fontebecci,43.34255,11.306032,bus,2,22,10
+tld-6957,Autolinee Toscane - Linee Regionali,SI2000_600,Siena-Via Tozzi,43.322844,11.327696,bus,4,93,32
+tld-6957,Autolinee Toscane - Linee Regionali,SI2100_600,Siena-Via Tozzi,43.322842,11.327684,bus,2,22,10
+tld-6957,Autolinee Toscane - Linee Regionali,SI2369_600,Rinaldo Franci,43.323785,11.324894,bus,3,33,11
+tld-6957,Autolinee Toscane - Linee Regionali,SI2531_600,Box 1 Terminal Pescaia,43.323995,11.319302,bus,1,1,0
+tld-6957,Autolinee Toscane - Linee Regionali,SI2532_600,Box 2 Terminal Pescaia,43.323942,11.319888,bus,1,1,0
+tld-6957,Autolinee Toscane - Linee Regionali,SI3000_600,Siena-Via Tozzi,43.322844,11.327696,bus,2,22,10
+tld-6957,Autolinee Toscane - Linee Regionali,SI3987_600,Risalita San Francesco,43.323454,11.335813,bus,1,7,4
+tld-6957,Autolinee Toscane - Linee Regionali,SI3988_600,Risalita San Francesco,43.323239,11.336091,bus,1,8,4
+tld-6957,Autolinee Toscane - Linee Regionali,SI5002_600,Due Ponti,43.315911,11.356336,bus,1,1,0
+tld-6957,Autolinee Toscane - Linee Regionali,SI8001_600,Uscita Acquacalda,43.338685,11.29336,bus,2,2,0
+tld-6957,Autolinee Toscane - Linee Regionali,SI9001_600,Uscita Acquacalda,43.338765,11.293456,bus,2,3,0
+tld-6957,Autolinee Toscane - Linee Regionali,SIN189_600,Rigomagno Stazione,43.256959,11.70676,bus,1,7,4
+tld-6957,Autolinee Toscane - Linee Regionali,SIN208_600,Rigomagno,43.257103,11.706559,bus,1,6,4
+tld-6957,Autolinee Toscane - Linee Regionali,SOV099_600,Montioni,43.183759,11.27663,bus,2,20,8
+tld-6957,Autolinee Toscane - Linee Regionali,VOL006_600,S.Lazzaro (Dir.Centro),43.399748,10.870559,bus,1,0,0
+tld-6957,Autolinee Toscane - Linee Regionali,VOL009_600,S.Lazzaro (Lato Macello),43.39966,10.870449,bus,1,0,0
+tld-6957,Autolinee Toscane - Linee Regionali,VOL011_600,Monumenti V.Carducci,43.399278,10.866571,bus,1,0,0
+tld-6957,Autolinee Toscane - Linee Regionali,VOL046_600,Monumenti V.Carducci,43.399225,10.86669,bus,1,0,0
+tld-6957,Autolinee Toscane - Linee Regionali,VOL095_600,Cozzano Bivio,43.452289,10.85058,bus,1,0,0
+tld-6957,Autolinee Toscane - Linee Regionali,VOL111_600,Podere San Valentino (Dir.Villamagna),43.455598,10.837809,bus,1,0,0
+tld-6957,Autolinee Toscane - Linee Regionali,VOL112_600,Podere Fagiano (Dir.Villamagna),43.453755,10.841394,bus,1,0,0
+tld-6957,Autolinee Toscane - Linee Regionali,VOL121_600,Podere Cotone,43.452166,10.847634,bus,1,0,0
+tld-6957,Autolinee Toscane - Linee Regionali,VOL229_600,Palagione Bivio,43.399932,10.892515,bus,1,0,0
+tld-6957,Autolinee Toscane - Linee Regionali,VOL246_600,Pian Dei Gelsi,43.425346,10.875739,bus,1,0,0
+tld-6957,Autolinee Toscane - Linee Regionali,VOL295_600,Podere Massera (Dir.Villamagna),43.457159,10.832928,bus,1,0,0
+tld-6957,Autolinee Toscane - Linee Regionali,VOL296_600,Podere San Valentino (Dir.Volterra),43.455547,10.837732,bus,1,0,0
+tld-6957,Autolinee Toscane - Linee Regionali,VOL297_600,Podere Fagiano (Dir.Volterra),43.453659,10.841488,bus,1,0,0
+tld-6957,Autolinee Toscane - Linee Regionali,VOL298_600,Cozzano Bivio,43.45222,10.850529,bus,1,0,0
+tld-6957,Autolinee Toscane - Linee Regionali,VOL301_600,Pretenzano Bivio (Dir.Villamagna),43.448084,10.852837,bus,1,0,0
+tld-6957,Autolinee Toscane - Linee Regionali,VOL302_600,Podere Pavone (Dir.Volterra),43.443467,10.854632,bus,1,0,0
+tld-6957,Autolinee Toscane - Linee Regionali,VOL303_600,Srt439 Dir Cantoniera (Dir.Villamagna),43.439791,10.858292,bus,1,0,0
+tld-6957,Autolinee Toscane - Linee Regionali,VOL304_600,Bivio Montaperti (Dir.Villamagna),43.436189,10.861845,bus,1,0,0
+tld-6957,Autolinee Toscane - Linee Regionali,VOL305_600,Podere Il Cipresso (Dir.Villamagna),43.40443,10.892404,bus,1,0,0
+tld-6957,Autolinee Toscane - Linee Regionali,VOL306_600,Podere Marchi (Dir.Villamagna),43.402012,10.892448,bus,1,0,0
+tld-6957,Autolinee Toscane - Linee Regionali,VOL307_600,Roncolla Bivio,43.393165,10.89591,bus,1,0,0
+tld-6957,Autolinee Toscane - Linee Regionali,VOL308_600,Loc.Strada Srt68 (Dir Colle),43.396581,10.885228,bus,1,0,0
+tld-6957,Autolinee Toscane - Linee Regionali,VOL310_600,Pian Dei Gelsi,43.42518,10.876001,bus,1,0,0
+tld-6957,Autolinee Toscane - Linee Regionali,VOL311_600,Palagione Bivio (Dir.Volterra),43.399722,10.892616,bus,1,0,0
+tld-6957,Autolinee Toscane - Linee Regionali,VOL323_600,S.Quirico (Dir.Volterra),43.430536,10.865005,bus,1,0,0
+tld-6957,Autolinee Toscane - Linee Regionali,VOL324_600,Pian Dei Noci (Dir.Volterra),43.420077,10.878931,bus,1,0,0
+tld-6957,Autolinee Toscane - Linee Regionali,VOL325_600,Podere Rossi (Dir.Volterra),43.411928,10.884067,bus,1,0,0
+tld-6957,Autolinee Toscane - Linee Regionali,VOL326_600,Podere Il Cipresso (Dir.Volterra),43.404263,10.892247,bus,1,0,0
+tld-6957,Autolinee Toscane - Linee Regionali,VOL327_600,Podere Marchi (Dir.Volterra),43.401984,10.892344,bus,1,0,0
+tld-6957,Autolinee Toscane - Linee Regionali,VOL328_600,Roncolla Bivio,43.392773,10.895834,bus,1,0,0
+tld-6957,Autolinee Toscane - Linee Regionali,VOL329_600,Srt 68 Roncolla,43.393606,10.893604,bus,1,0,0
+tld-6957,Autolinee Toscane - Linee Regionali,VOL377_600,Volterra,43.400928,10.859492,bus,1,0,0
+tld-6957,Autolinee Toscane - Linee Regionali,VOL543_600,Pretenzano Bivio Srt439 (Dir Volterra),43.448381,10.852548,bus,1,0,0
+tld-6957,Autolinee Toscane - Linee Regionali,VOL545_600,Pian Dei Noci (Dir.Villamagna),43.420221,10.878903,bus,1,0,0
+tld-6957,Autolinee Toscane - Linee Regionali,VOL846_600,Loc.Strada Srt68 (Dir.Volterra),43.396884,10.884873,bus,1,0,0
+tld-6957,Autolinee Toscane - Linee Regionali,VOL848_600,Srt68 Roncolla,43.393206,10.893817,bus,1,0,0
+tld-6957,Autolinee Toscane - Linee Regionali,VOL849_600,Podere Rossi (Fronte),43.412108,10.883597,bus,1,0,0
+tld-6957,Autolinee Toscane - Linee Regionali,VOL850_600,S.Quirico (Dir.Villamagna),43.43061,10.865033,bus,1,0,0
+tld-6957,Autolinee Toscane - Linee Regionali,VOL851_600,Bivio Montaperti (Dir.Volterra),43.436127,10.861814,bus,1,0,0
+tld-6957,Autolinee Toscane - Linee Regionali,VOL852_600,Srt439dir Cantoniera (Dir.Volterra),43.439641,10.8583,bus,1,0,0
+tld-6957,Autolinee Toscane - Linee Regionali,VOL853_600,Podere Pavone (Dir.Villamagna),43.443369,10.854724,bus,1,0,0
+tld-6957,Autolinee Toscane - Linee Regionali,VOL854_600,Podere Massera (Dir.Volterra),43.45711,10.832909,bus,1,0,0

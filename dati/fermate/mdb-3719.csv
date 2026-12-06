@@ -1,0 +1,64 @@
+id_feed,gestore,id_fermata,nome,lat,lon,mezzi,linee,partenze_feriale,partenze_domenica
+mdb-3719,Italo - Nuovo Trasporto Viaggiatori,IT::ScheduledStopPoint:AAV,Reggio Emilia AV,44.72437,10.654888,treno,42,50,49
+mdb-3719,Italo - Nuovo Trasporto Viaggiatori,IT::ScheduledStopPoint:AGR,Agropoli,40.351517,15.002049,treno,8,5,7
+mdb-3719,Italo - Nuovo Trasporto Viaggiatori,IT::ScheduledStopPoint:AVR,Aversa,40.973324,14.218566,treno,2,2,2
+mdb-3719,Italo - Nuovo Trasporto Viaggiatori,IT::ScheduledStopPoint:BAC,Bari Centrale,41.11774,16.869598,treno,4,4,4
+mdb-3719,Italo - Nuovo Trasporto Viaggiatori,IT::ScheduledStopPoint:BC-,Bologna Centrale,44.50626,11.342268,treno,84,125,120
+mdb-3719,Italo - Nuovo Trasporto Viaggiatori,IT::ScheduledStopPoint:BEN,Benevento,41.141907,14.769983,treno,7,7,7
+mdb-3719,Italo - Nuovo Trasporto Viaggiatori,IT::ScheduledStopPoint:BIG,Bisceglie,41.23545,16.499483,treno,5,5,5
+mdb-3719,Italo - Nuovo Trasporto Viaggiatori,IT::ScheduledStopPoint:BLT,Barletta,41.31523,16.27886,treno,5,5,5
+mdb-3719,Italo - Nuovo Trasporto Viaggiatori,IT::ScheduledStopPoint:BLZ,Bolzano,46.496338,11.358574,treno,4,4,4
+mdb-3719,Italo - Nuovo Trasporto Viaggiatori,IT::ScheduledStopPoint:BSC,Brescia,45.53231,10.212845,treno,15,24,26
+mdb-3719,Italo - Nuovo Trasporto Viaggiatori,IT::ScheduledStopPoint:CDZ,Cortina D'Ampezzo BUS,46.539173,12.138057,bus,2,0,0
+mdb-3719,Italo - Nuovo Trasporto Viaggiatori,IT::ScheduledStopPoint:CEA,Caserta,41.068657,14.328444,treno,9,9,9
+mdb-3719,Italo - Nuovo Trasporto Viaggiatori,IT::ScheduledStopPoint:CON,Conegliano,45.884697,12.298926,treno,4,4,4
+mdb-3719,Italo - Nuovo Trasporto Viaggiatori,IT::ScheduledStopPoint:DSG,Desenzano,45.462677,10.536332,treno,10,16,16
+mdb-3719,Italo - Nuovo Trasporto Viaggiatori,IT::ScheduledStopPoint:F--,Ferrara,44.843037,11.603609,treno,16,36,36
+mdb-3719,Italo - Nuovo Trasporto Viaggiatori,IT::ScheduledStopPoint:FG-,Foggia,41.46601,15.555804,treno,5,5,5
+mdb-3719,Italo - Nuovo Trasporto Viaggiatori,IT::ScheduledStopPoint:G--,Genova Piazza Principe,44.41778,8.920709,treno,4,2,2
+mdb-3719,Italo - Nuovo Trasporto Viaggiatori,IT::ScheduledStopPoint:GB-,Genova Brignole,44.40721,8.947558,treno,6,4,4
+mdb-3719,Italo - Nuovo Trasporto Viaggiatori,IT::ScheduledStopPoint:LGZ,Longarone-Zoldo,46.267456,12.301965,bus,2,0,0
+mdb-3719,Italo - Nuovo Trasporto Viaggiatori,IT::ScheduledStopPoint:LON,Lamezia Terme C,38.92135,16.255575,treno,8,5,7
+mdb-3719,Italo - Nuovo Trasporto Viaggiatori,IT::ScheduledStopPoint:LTL,Latisana-Lignano-Bibione,45.77772,13.0011,treno,3,3,3
+mdb-3719,Italo - Nuovo Trasporto Viaggiatori,IT::ScheduledStopPoint:MC-,Milano Centrale,45.486347,9.204545,treno,72,105,103
+mdb-3719,Italo - Nuovo Trasporto Viaggiatori,IT::ScheduledStopPoint:ML-,Molfetta,41.196014,16.596788,treno,5,5,5
+mdb-3719,Italo - Nuovo Trasporto Viaggiatori,IT::ScheduledStopPoint:MNF,Monfalcone,45.807663,13.542948,treno,3,3,3
+mdb-3719,Italo - Nuovo Trasporto Viaggiatori,IT::ScheduledStopPoint:MRT,Maratea,39.99503,15.709749,treno,5,4,4
+mdb-3719,Italo - Nuovo Trasporto Viaggiatori,IT::ScheduledStopPoint:NAC,Napoli Centrale,40.852932,14.272898,treno,50,58,62
+mdb-3719,Italo - Nuovo Trasporto Viaggiatori,IT::ScheduledStopPoint:NAF,Napoli Afragola,40.930695,14.331179,treno,29,39,40
+mdb-3719,Italo - Nuovo Trasporto Viaggiatori,IT::ScheduledStopPoint:OUE,Torino Porta Susa,45.0741,7.66725,treno,27,30,28
+mdb-3719,Italo - Nuovo Trasporto Viaggiatori,IT::ScheduledStopPoint:P3-,Pavia,45.188843,9.144686,treno,3,1,1
+mdb-3719,Italo - Nuovo Trasporto Viaggiatori,IT::ScheduledStopPoint:PAR,Paola,39.359444,16.033085,treno,8,5,7
+mdb-3719,Italo - Nuovo Trasporto Viaggiatori,IT::ScheduledStopPoint:PD-,Padua,45.417843,11.880797,treno,28,47,52
+mdb-3719,Italo - Nuovo Trasporto Viaggiatori,IT::ScheduledStopPoint:PGR,Portogruaro-Caorle,45.78142,12.832384,treno,3,3,3
+mdb-3719,Italo - Nuovo Trasporto Viaggiatori,IT::ScheduledStopPoint:PNE,Pordenone,45.956272,12.654143,treno,4,4,4
+mdb-3719,Italo - Nuovo Trasporto Viaggiatori,IT::ScheduledStopPoint:PSY,Peschiera,45.4385,10.702516,treno,7,12,15
+mdb-3719,Italo - Nuovo Trasporto Viaggiatori,IT::ScheduledStopPoint:R--,Rovigo,45.076992,11.780912,treno,5,6,6
+mdb-3719,Italo - Nuovo Trasporto Viaggiatori,IT::ScheduledStopPoint:RCE,Reggio Calabria,38.10389,15.635844,treno,8,5,7
+mdb-3719,Italo - Nuovo Trasporto Viaggiatori,IT::ScheduledStopPoint:RG-,Milano Rogoredo,45.43386,9.23911,treno,36,53,52
+mdb-3719,Italo - Nuovo Trasporto Viaggiatori,IT::ScheduledStopPoint:RHA,Trieste Airport,45.81961,13.486277,treno,3,3,3
+mdb-3719,Italo - Nuovo Trasporto Viaggiatori,IT::ScheduledStopPoint:RMT,Roma Termini,41.900635,12.502013,treno,88,110,108
+mdb-3719,Italo - Nuovo Trasporto Viaggiatori,IT::ScheduledStopPoint:RRO,Milano Rho Fiera,45.52126,9.088039,treno,12,11,11
+mdb-3719,Italo - Nuovo Trasporto Viaggiatori,IT::ScheduledStopPoint:RTB,Roma Tiburtina,41.910904,12.530735,treno,49,59,55
+mdb-3719,Italo - Nuovo Trasporto Viaggiatori,IT::ScheduledStopPoint:RUT,Rosarno,38.4886,15.97015,treno,8,5,7
+mdb-3719,Italo - Nuovo Trasporto Viaggiatori,IT::ScheduledStopPoint:RVR,Rovereto,45.890976,11.033537,treno,5,6,6
+mdb-3719,Italo - Nuovo Trasporto Viaggiatori,IT::ScheduledStopPoint:SAL,Salerno,40.675133,14.77281,treno,19,17,20
+mdb-3719,Italo - Nuovo Trasporto Viaggiatori,IT::ScheduledStopPoint:SDC,Scalea,39.8083,15.801389,treno,3,3,3
+mdb-3719,Italo - Nuovo Trasporto Viaggiatori,IT::ScheduledStopPoint:SDP,San Donà -Jesolo,45.639828,12.559799,treno,3,3,3
+mdb-3719,Italo - Nuovo Trasporto Viaggiatori,IT::ScheduledStopPoint:SDX,San Vito di Cadore BUS,46.463985,12.204753,bus,2,0,0
+mdb-3719,Italo - Nuovo Trasporto Viaggiatori,IT::ScheduledStopPoint:SGM,Villa San Giovanni Marittima,38.21004,15.635136,treno,8,5,7
+mdb-3719,Italo - Nuovo Trasporto Viaggiatori,IT::ScheduledStopPoint:SMN,Firenze S.M.Novella,43.776894,11.247388,treno,63,72,71
+mdb-3719,Italo - Nuovo Trasporto Viaggiatori,IT::ScheduledStopPoint:SRI,Sapri,40.078014,15.627202,treno,8,5,7
+mdb-3719,Italo - Nuovo Trasporto Viaggiatori,IT::ScheduledStopPoint:TCN,Trento,46.072407,11.118964,treno,5,6,6
+mdb-3719,Italo - Nuovo Trasporto Viaggiatori,IT::ScheduledStopPoint:TDX,Tai di Cadore BUS,46.42249,12.359924,bus,2,0,0
+mdb-3719,Italo - Nuovo Trasporto Viaggiatori,IT::ScheduledStopPoint:TOP,Torino Porta Nuova,45.06097,7.67747,treno,27,30,28
+mdb-3719,Italo - Nuovo Trasporto Viaggiatori,IT::ScheduledStopPoint:TR-,Trani,41.272697,16.417648,treno,5,5,5
+mdb-3719,Italo - Nuovo Trasporto Viaggiatori,IT::ScheduledStopPoint:TRX,Treviso Centrale,45.65219,12.306419,treno,4,4,4
+mdb-3719,Italo - Nuovo Trasporto Viaggiatori,IT::ScheduledStopPoint:TSC,Trieste Centrale,45.65744,13.771876,treno,3,3,3
+mdb-3719,Italo - Nuovo Trasporto Viaggiatori,IT::ScheduledStopPoint:UDN,Udine,46.055782,13.242027,treno,4,4,4
+mdb-3719,Italo - Nuovo Trasporto Viaggiatori,IT::ScheduledStopPoint:VEM,Venezia Mestre,45.482124,12.232075,bus|treno,28,40,43
+mdb-3719,Italo - Nuovo Trasporto Viaggiatori,IT::ScheduledStopPoint:VIC,Vicenza,45.541092,11.540767,treno,11,23,28
+mdb-3719,Italo - Nuovo Trasporto Viaggiatori,IT::ScheduledStopPoint:VIP,Vibo-Pizzo,38.714596,16.139885,treno,5,2,4
+mdb-3719,Italo - Nuovo Trasporto Viaggiatori,IT::ScheduledStopPoint:VLH,Vallo della Lucania,40.229614,15.158047,treno,8,5,7
+mdb-3719,Italo - Nuovo Trasporto Viaggiatori,IT::ScheduledStopPoint:VPN,Verona Porta Nuova,45.428604,10.982384,treno,19,29,32
+mdb-3719,Italo - Nuovo Trasporto Viaggiatori,IT::ScheduledStopPoint:VSL,Venezia S.Lucia,45.441574,12.320878,treno,18,32,35

@@ -1,0 +1,51 @@
+id_feed,gestore,id_fermata,nome,lat,lon,mezzi,linee,partenze_feriale,partenze_domenica
+tld-7013,Autolinee Toscane - Urbano Montepulciano,MPU173_600,"Via Calamandrei, 30",43.105016,11.786003,bus,1,12,4
+tld-7013,Autolinee Toscane - Urbano Montepulciano,MPU229_600,Le Grazie,43.106865,11.786059,bus,1,12,4
+tld-7013,Autolinee Toscane - Urbano Montepulciano,MPU299_600,Montepulciano Ospedale,43.101599,11.785667,bus,1,12,4
+tld-7013,Autolinee Toscane - Urbano Montepulciano,MPU370_600,Opposta S.Biagio,43.087498,11.776335,bus,1,11,5
+tld-7013,Autolinee Toscane - Urbano Montepulciano,MPU430_600,Montepulciano-S.Biagio,43.087682,11.776983,bus,1,11,5
+tld-7013,Autolinee Toscane - Urbano Montepulciano,MPU431_600,P.Ta Delle Farine Opp.,43.091695,11.782632,bus,1,11,5
+tld-7013,Autolinee Toscane - Urbano Montepulciano,MPU432_600,Viale I Maggio (Bar Cacciatore),43.095122,11.78445,bus,1,25,10
+tld-7013,Autolinee Toscane - Urbano Montepulciano,MPU453_600,Bv. Spinella,43.106494,11.78613,bus,1,12,4
+tld-7013,Autolinee Toscane - Urbano Montepulciano,MPU454_600,Bv. Corolle,43.109689,11.788789,bus,1,12,4
+tld-7013,Autolinee Toscane - Urbano Montepulciano,MPU556_600,Le Corolle (Capolinea),43.109391,11.793174,bus,1,12,4
+tld-7013,Autolinee Toscane - Urbano Montepulciano,MPU557_600,"Via Delle Corolle,1",43.109753,11.790024,bus,1,12,4
+tld-7013,Autolinee Toscane - Urbano Montepulciano,MPU558_600,Cimitero Le Grazie,43.108471,11.785003,bus,1,2,2
+tld-7013,Autolinee Toscane - Urbano Montepulciano,MPU559_600,"Via Galimberti, 48",43.106008,11.787962,bus,1,12,4
+tld-7013,Autolinee Toscane - Urbano Montepulciano,MPU560_600,"Via Galimberti, 18",43.104159,11.787738,bus,1,12,4
+tld-7013,Autolinee Toscane - Urbano Montepulciano,MPU561_600,"Via Galimberti, 1",43.103151,11.786964,bus,1,12,4
+tld-7013,Autolinee Toscane - Urbano Montepulciano,MPU562_600,Via Galimberti (Giardino),43.102507,11.787333,bus,1,12,4
+tld-7013,Autolinee Toscane - Urbano Montepulciano,MPU563_600,"Via Marino, 27",43.101721,11.787991,bus,1,12,4
+tld-7013,Autolinee Toscane - Urbano Montepulciano,MPU564_600,Via Mencattelli (Piazzetta),43.100126,11.786219,bus,1,12,4
+tld-7013,Autolinee Toscane - Urbano Montepulciano,MPU565_600,"Via Mencattelli,11",43.099073,11.787303,bus,1,12,4
+tld-7013,Autolinee Toscane - Urbano Montepulciano,MPU567_600,Via Bernabei (Conad),43.098462,11.786956,bus,1,37,14
+tld-7013,Autolinee Toscane - Urbano Montepulciano,MPU568_600,Viale Sangallo (S.Agnese),43.097769,11.785205,bus,1,25,10
+tld-7013,Autolinee Toscane - Urbano Montepulciano,MPU569_600,"Via Di Gracciano, 95",43.096308,11.785099,bus,1,25,10
+tld-7013,Autolinee Toscane - Urbano Montepulciano,MPU570_600,"Via Di Gracciano, 57",43.095523,11.783701,bus,1,25,10
+tld-7013,Autolinee Toscane - Urbano Montepulciano,MPU571_600,Piazza Delle Erbe,43.094882,11.782494,bus,1,31,13
+tld-7013,Autolinee Toscane - Urbano Montepulciano,MPU572_600,"Via Di Voltaia, 44",43.094047,11.782006,bus,1,31,13
+tld-7013,Autolinee Toscane - Urbano Montepulciano,MPU573_600,"Via Di Voltaia, 86",43.093238,11.782058,bus,1,31,13
+tld-7013,Autolinee Toscane - Urbano Montepulciano,MPU574_600,"Via Dell'Opio Nel Corso, 38",43.09172,11.781626,bus,1,31,13
+tld-7013,Autolinee Toscane - Urbano Montepulciano,MPU575_600,Santa Maria,43.090186,11.779534,bus,1,31,13
+tld-7013,Autolinee Toscane - Urbano Montepulciano,MPU576_600,"Via Di San Donato, 19",43.091569,11.780022,bus,1,25,10
+tld-7013,Autolinee Toscane - Urbano Montepulciano,MPU577_600,Piazza Grande,43.092579,11.78071,bus,1,25,10
+tld-7013,Autolinee Toscane - Urbano Montepulciano,MPU578_600,"Via Del Teatro, 28",43.091243,11.781327,bus,1,56,23
+tld-7013,Autolinee Toscane - Urbano Montepulciano,MPU579_600,"Via Di Collazzi, 87",43.091521,11.779048,bus,1,6,3
+tld-7013,Autolinee Toscane - Urbano Montepulciano,MPU580_600,"Via Di Collazzi, 61",43.092081,11.779342,bus,1,6,3
+tld-7013,Autolinee Toscane - Urbano Montepulciano,MPU581_600,"Via Di Collazzi, 3",43.093815,11.780617,bus,1,6,3
+tld-7013,Autolinee Toscane - Urbano Montepulciano,MPU582_600,"Via Del Paolino, 2",43.094979,11.780706,bus,1,6,3
+tld-7013,Autolinee Toscane - Urbano Montepulciano,MPU583_600,Piazza Di Santa Lucia,43.095335,11.782533,bus,1,6,3
+tld-7013,Autolinee Toscane - Urbano Montepulciano,MPU584_600,P.Ta Farina (Sopra),43.091362,11.782305,bus,1,14,5
+tld-7013,Autolinee Toscane - Urbano Montepulciano,MPU585_600,"Via Di Sanpietro, 6",43.090206,11.781865,bus,1,11,5
+tld-7013,Autolinee Toscane - Urbano Montepulciano,MPU586_600,Via San Biagio (Casa Riposo),43.089218,11.775458,bus,1,10,5
+tld-7013,Autolinee Toscane - Urbano Montepulciano,MPU587_600,Basilica San Biagio,43.090419,11.775142,bus,1,10,5
+tld-7013,Autolinee Toscane - Urbano Montepulciano,MPU588_600,Cimitero Santa Chiara,43.092651,11.77645,bus,1,4,2
+tld-7013,Autolinee Toscane - Urbano Montepulciano,MPU589_600,"Via Del Prato, 7 (Eurospin)",43.086659,11.775146,bus,1,15,7
+tld-7013,Autolinee Toscane - Urbano Montepulciano,MPU590_600,Piazza Dell'Amicizia,43.086551,11.773868,bus,1,15,7
+tld-7013,Autolinee Toscane - Urbano Montepulciano,MPU591_600,V.Bernabei,43.098913,11.790316,bus,1,5,0
+tld-7013,Autolinee Toscane - Urbano Montepulciano,MPU593_600,San Martino,43.099402,11.793504,bus,1,6,0
+tld-7013,Autolinee Toscane - Urbano Montepulciano,MPU620_600,Via Ponti Secchi,43.102486,11.788018,bus,1,12,4
+tld-7013,Autolinee Toscane - Urbano Montepulciano,MPU635_600,"Via Del Teatro, 11",43.092066,11.781263,bus,1,25,10
+tld-7013,Autolinee Toscane - Urbano Montepulciano,MPU860_600,"Via Calamandrei,21",43.098588,11.785404,bus,1,12,4
+tld-7013,Autolinee Toscane - Urbano Montepulciano,MPU869_600,Montepulciano Autostazione,43.096413,11.787382,bus,1,37,14
+tld-7013,Autolinee Toscane - Urbano Montepulciano,MPU869_A_600,Montepulciano Autostazione (Arrivo),43.096413,11.787382,bus,1,37,14

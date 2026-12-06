@@ -1,0 +1,1052 @@
+{
+ "mdb-854": {
+  "sha256": "96c1d71a06ea84583d5272be4657f08c480c86de48d7244af9ef58359f9b1ba4",
+  "gestore": "Azienda Trasporti Automobilistici Pubblici delle Province di Biella e Vercelli (ATAP)",
+  "area": "Piemont / Biella",
+  "licenza": "",
+  "aggiornato": "2026-12-06",
+  "validita_da": "2026-01-01",
+  "validita_a": "2027-12-31",
+  "fermate": 2311
+ },
+ "mdb-855": {
+  "sha256": "b4296f145b42ccb35c26085470ff4b3fd5dffe533251c0aab312312a73820ad6",
+  "gestore": "Trenord",
+  "area": "Lombardy / Milan",
+  "licenza": "",
+  "aggiornato": "2026-12-06",
+  "validita_da": "2026-07-26",
+  "validita_a": "2026-12-12",
+  "fermate": 520
+ },
+ "mdb-891": {
+  "sha256": "1c01fbe23c5d5b32a4867ec488145815b2d1da022e4862f82c0076d85834aadf",
+  "gestore": "Alilaguna",
+  "area": "Veneto / Venice",
+  "licenza": "",
+  "aggiornato": "2026-12-06",
+  "validita_da": "2026-10-28",
+  "validita_a": "2027-04-30",
+  "fermate": 25
+ },
+ "mdb-893": {
+  "sha256": "d8566713c270cc83b691bc46e3f2c6e26edac728de64004ab1f0f0d58b9674ae",
+  "gestore": "Azienda Napoletana Mobilità",
+  "area": "Campania / Naples",
+  "licenza": "",
+  "aggiornato": "2026-12-06",
+  "validita_da": "2026-12-07",
+  "validita_a": "2026-12-31",
+  "fermate": 2369
+ },
+ "mdb-895": {
+  "sha256": "e1bc6af9ebdc8a442d952e33d44d6eaad228f718067b0331054e6fb0f7e4b4a4",
+  "gestore": "ARST SpA - Trasporti Regionali Della Sardegna",
+  "area": "Sardinia / Aristanis/Oristano",
+  "licenza": "",
+  "aggiornato": "2026-12-06",
+  "validita_da": "2026-01-01",
+  "validita_a": "2026-12-31",
+  "fermate": 3442
+ },
+ "mdb-912": {
+  "sha256": "0ae4a53993cd1636647f02244215ff467bf91e8bae5ac70581af60610f5affc2",
+  "gestore": "Miccolis S.p.A.",
+  "area": "Apulia",
+  "licenza": "",
+  "aggiornato": "2026-12-06",
+  "validita_da": "2022-01-01",
+  "validita_a": "2022-12-31",
+  "fermate": 326
+ },
+ "mdb-978": {
+  "sha256": "92a213956dc4f10236025d74d76fa2e2b56f74f7dd9d8aeb4ac02140a9973f41",
+  "gestore": "Trentino Trasporti SpA (TT)",
+  "area": "Trentino-Alto Adige/Südtirol / Trento",
+  "licenza": "",
+  "aggiornato": "2026-12-06",
+  "validita_da": "2026-09-10",
+  "validita_a": "2027-06-08",
+  "fermate": 1116
+ },
+ "mdb-991": {
+  "sha256": "e331634d5aa58cdde1c05fd1cfe2466253d52cd4c3048ecb6ca2fc2fd04b6b0e",
+  "gestore": "ATP Nuoro",
+  "area": "Sardinia / Nùgoro/Nuoro",
+  "licenza": "https://creativecommons.org/licenses/by/4.0/deed.it",
+  "aggiornato": "2026-12-06",
+  "validita_da": "2026-01-01",
+  "validita_a": "2026-12-31",
+  "fermate": 315
+ },
+ "mdb-1047": {
+  "sha256": "87767a773c423c32f2a0fbccdf08298345ab54f99915ee19c20280a883ce6a65",
+  "gestore": "Delcomar",
+  "area": "Sardinia / Câdesédda/Calasetta",
+  "licenza": "https://creativecommons.org/licenses/by/4.0/deed.it",
+  "aggiornato": "2026-12-06",
+  "validita_da": "2026-01-01",
+  "validita_a": "2027-03-28",
+  "fermate": 7
+ },
+ "mdb-1052": {
+  "sha256": "455e232cbf62d7ffb8987a6d422114e624a570668ba7a402b3798603827a47bc",
+  "gestore": "TRENITALIA",
+  "area": "Sardinia / Figari/Golfo Aranci",
+  "licenza": "",
+  "aggiornato": "2026-12-06",
+  "validita_da": "2026-06-06",
+  "validita_a": "2026-12-12",
+  "fermate": 42
+ },
+ "mdb-1059": {
+  "sha256": "4ac1571443d1f1972e20a107510dbffa13e0b7c9539a3ed2499b5d2516dc9975",
+  "gestore": "Autolinee Varesine",
+  "area": "Lombardy / Varese",
+  "licenza": "",
+  "aggiornato": "2026-12-06",
+  "validita_da": "2026-11-19",
+  "validita_a": "2027-06-08",
+  "fermate": 1758
+ },
+ "mdb-1062": {
+  "sha256": "78663ac7198f9970de1b31ba878c803d4920db907cebaf1ee1713781a6b58349",
+  "gestore": "Automobilistico",
+  "area": "Veneto / Venice",
+  "licenza": "",
+  "aggiornato": "2026-12-06",
+  "validita_da": "2026-12-07",
+  "validita_a": "2027-01-10",
+  "fermate": 2206
+ },
+ "mdb-1063": {
+  "sha256": "7eb331d31197697cc9baa380b74da3821adb7f467e0772047fa9d1bcb24e3450",
+  "gestore": "Azienda del Consorzio Trasporti Veneziano (ACTV) Navigazione",
+  "area": "Veneto / Cavallino-Treporti",
+  "licenza": "https://actv.avmspa.it/it/content/catalogo-dei-dati-metadati-e-banche-dati-actv",
+  "aggiornato": "2026-12-06",
+  "validita_da": "2026-11-20",
+  "validita_a": "2026-12-23",
+  "fermate": 139
+ },
+ "mdb-1068": {
+  "sha256": "37b731d316208ac032643518d95d17568026ac4d9818ef85ee44b6c771aa4309",
+  "gestore": "Toremar Toscana Regionale Marittima",
+  "area": "Tuscany / Isola del Giglio",
+  "licenza": "",
+  "aggiornato": "2026-12-06",
+  "validita_da": "2026-01-14",
+  "validita_a": "2026-12-31",
+  "fermate": 10
+ },
+ "mdb-1294": {
+  "sha256": "6a5f3a511d256ba76d4f9f3c1191beb8e53952c8e6dec7985677f014fd8fde12",
+  "gestore": "Roma Servizi per la Mobilità",
+  "area": "Lazio / Rome",
+  "licenza": "https://romamobilita.it/it/tecnologie/open-data/dataset",
+  "aggiornato": "2026-12-06",
+  "validita_da": "2026-11-30",
+  "validita_a": "2027-01-06",
+  "fermate": 8336
+ },
+ "mdb-1319": {
+  "sha256": "a262c5bdfccd98a5c7e7ae08eea8eecb3189222f34c1015f5d4608faf3efc152",
+  "gestore": "Trenitalia",
+  "area": "Liguria / Genoa",
+  "licenza": "http://www.opendefinition.org/licenses/cc-by",
+  "aggiornato": "2026-12-06",
+  "validita_da": "2026-01-15",
+  "validita_a": "2026-12-12",
+  "fermate": 313
+ },
+ "mdb-2008": {
+  "sha256": "003278f32ac43d90a69bc4e603f124d261b80345c300fefa658ad8f0195cb382",
+  "gestore": "ASPO Olbia",
+  "area": "Sardinia / Olbia",
+  "licenza": "https://www.sardegnamobilita.it/open-data",
+  "aggiornato": "2026-12-06",
+  "validita_da": "2026-10-27",
+  "validita_a": "2026-12-31",
+  "fermate": 422
+ },
+ "mdb-2020": {
+  "sha256": "456e750387ab4b60b4a2e5ead2aa4899a777acf09b659633b1902ec8304e40a1",
+  "gestore": "STP Brindisi",
+  "area": "Apulia / Ostuni",
+  "licenza": "https://www.stpbrindisi.it/index.php/linee-e-orari/open-data-esercizio",
+  "aggiornato": "2026-12-06",
+  "validita_da": "2026-12-01",
+  "validita_a": "2026-12-31",
+  "fermate": 58
+ },
+ "mdb-2021": {
+  "sha256": "57cc61b272416396c0c1ec9b3e0d46a85ddce8d745d4b404d9bd638fc1fe2a63",
+  "gestore": "STP Brindisi",
+  "area": "Apulia / Brindisi",
+  "licenza": "https://www.stpbrindisi.it/index.php/linee-e-orari/open-data-esercizio",
+  "aggiornato": "2026-12-06",
+  "validita_da": "2026-12-01",
+  "validita_a": "2026-12-31",
+  "fermate": 798
+ },
+ "mdb-2022": {
+  "sha256": "64c773594a60fbab229b9ae2f7ede75b0e48c78543177b3b8c35c28bcdc0d428",
+  "gestore": "STP Brindisi",
+  "area": "Apulia / Brindisi",
+  "licenza": "https://www.stpbrindisi.it/index.php/linee-e-orari/open-data-esercizio",
+  "aggiornato": "2026-12-06",
+  "validita_da": "2026-12-01",
+  "validita_a": "2026-12-31",
+  "fermate": 355
+ },
+ "mdb-2023": {
+  "sha256": "75969f35f54e0284be7ac6024220a18cdb71be2502bbe277aa02e72de198f5a7",
+  "gestore": "STP Brindisi",
+  "area": "Apulia / Francavilla Fontana",
+  "licenza": "https://www.stpbrindisi.it/index.php/linee-e-orari/open-data-esercizio",
+  "aggiornato": "2026-12-06",
+  "validita_da": "2026-12-01",
+  "validita_a": "2026-12-31",
+  "fermate": 62
+ },
+ "mdb-2666": {
+  "sha256": "a6b935bed6b414e55dc635ae85321c5fe11aa69a4703c986753dbf9c025a40a6",
+  "gestore": "Azienda Trasporti MIlanesi (ATM)",
+  "area": "Lombardy / Milan",
+  "licenza": "https://dati.comune.milano.it/dataset/ds929-orari-del-trasporto-pubblico-locale-nel-comune-di-milano-in-formato-gtfs",
+  "aggiornato": "2026-12-06",
+  "validita_da": "2026-12-01",
+  "validita_a": "2027-01-04",
+  "fermate": 4913
+ },
+ "mdb-2668": {
+  "sha256": "c14f000d4d864cf0abf6b2ef107a64eb764dc396fea94b6ee16784fca7965490",
+  "gestore": "Centrale Operativa REgionale (CORE) Calabria",
+  "area": "Calabria / Rende",
+  "licenza": "https://dati.regione.calabria.it/catalogo/percorsi-linee-trasporto-pubblico/",
+  "aggiornato": "2026-12-06",
+  "validita_da": "1970-01-01",
+  "validita_a": "2027-12-31",
+  "fermate": 6243
+ },
+ "mdb-2687": {
+  "sha256": "e3b2fc8d4e71c8db69ff33c382209285b280e79a667184b1be662abfb916c954",
+  "gestore": "Gruppo Torinese Trasporti (GTT)",
+  "area": "Piemont / Agliè",
+  "licenza": "https://www.gtt.to.it/gtt_gtfs_license.html",
+  "aggiornato": "2026-12-06",
+  "validita_da": "2026-10-22",
+  "validita_a": "2027-01-31",
+  "fermate": 7054
+ },
+ "mdb-2993": {
+  "sha256": "dc9a4d6de8d8dfdbed03eab547e0da2e165f5cf4eb53e6259f5ba56ab7a76f2b",
+  "gestore": "ASARA GIUSEPPE EREDI AUTOSERVIZI S.R.L.",
+  "area": "Sardinia / Quartu Sant'Aleni/Quartu Sant'Elena",
+  "licenza": "",
+  "aggiornato": "2026-12-06",
+  "validita_da": "2026-01-01",
+  "validita_a": "2027-06-30",
+  "fermate": 1973
+ },
+ "mdb-3041": {
+  "sha256": "b1bbceabfc4ba0a2a17baf4f13834be2bb4c075bc595a439ddba498e6d1a3a5b",
+  "gestore": "Trasporto Passeggeri Emilia-Romagna",
+  "area": "Emilia-Romagna / Bologna",
+  "licenza": "https://solweb.tper.it/web/tools/open-data/open-data.aspx",
+  "aggiornato": "2026-12-06",
+  "validita_da": "2025-12-23",
+  "validita_a": "2026-12-31",
+  "fermate": 3
+ },
+ "mdb-3386": {
+  "sha256": "752bd04c2615c937c3415c498c9894d412c44a3877ef6633c911ca213a808978",
+  "gestore": "Cotral S.p.A.",
+  "area": "Lazio / Rome",
+  "licenza": "https://proxy.busone.app/cotral/readme",
+  "aggiornato": "2026-12-06",
+  "validita_da": "2026-11-30",
+  "validita_a": "2027-01-03",
+  "fermate": 13614
+ },
+ "mdb-3548": {
+  "sha256": "b944b012bfdd4672bc231e9c30034f0b4b5c0298dcb4eb395646fc48d2fcf0bc",
+  "gestore": "Azienda del Consorzio Trasporti Veneziano (ACTV) Navigazione",
+  "area": "Veneto / Cavallino-Treporti",
+  "licenza": "https://proxy.busone.app/actv-nav/readme",
+  "aggiornato": "2026-12-06",
+  "validita_da": "2026-09-12",
+  "validita_a": "2026-12-13",
+  "fermate": 142
+ },
+ "mdb-3551": {
+  "sha256": "f11ed20e230613b0b43f6a5f8c324832d4d355de7ebf53094e6e4a75cce77d97",
+  "gestore": "TEP S.p.A.",
+  "area": "Emilia-Romagna / Parma",
+  "licenza": "https://proxy.busone.app/tep/readme",
+  "aggiornato": "2026-12-06",
+  "validita_da": "2026-10-07",
+  "validita_a": "2027-06-05",
+  "fermate": 4600
+ },
+ "mdb-3554": {
+  "sha256": "2be14be2e0a910a3e3ced472066bb7de4efdafc7f16c91e727adcdd98d23baa7",
+  "gestore": "SETA S.p.A. - Modena",
+  "area": "Emilia-Romagna / Baiso",
+  "licenza": "https://proxy.busone.app/seta-mo/readme",
+  "aggiornato": "2026-12-06",
+  "validita_da": "2026-11-03",
+  "validita_a": "2026-12-23",
+  "fermate": 4770
+ },
+ "mdb-3557": {
+  "sha256": "6595872200175aeee37449969ec71cdfdf3721c58c812e9242978870f46f7419",
+  "gestore": "SETA S.p.A. - Reggio Emilia",
+  "area": "Emilia-Romagna / Albinea",
+  "licenza": "https://proxy.busone.app/seta-re/readme",
+  "aggiornato": "2026-12-06",
+  "validita_da": "2026-11-03",
+  "validita_a": "2026-12-23",
+  "fermate": 3153
+ },
+ "mdb-3560": {
+  "sha256": "275a68949cb140d80c2b48bad55d0cb9ea6c39ffbc81e995e908b78853e2f4c0",
+  "gestore": "SETA S.p.A. - Piacenza",
+  "area": "Emilia-Romagna / Agazzano",
+  "licenza": "https://proxy.busone.app/seta-pc/readme",
+  "aggiornato": "2026-12-06",
+  "validita_da": "2026-11-03",
+  "validita_a": "2026-12-23",
+  "fermate": 1761
+ },
+ "mdb-3563": {
+  "sha256": "0a9672816ee5ae3d6ffb75c3f3fecce6be4e7b37e984cb2d164894e427d26073",
+  "gestore": "Autolinee Toscane S.p.A.",
+  "area": "Tuscany / Florence",
+  "licenza": "https://proxy.busone.app/toscana/readme",
+  "aggiornato": "2026-12-06",
+  "validita_da": "2026-12-05",
+  "validita_a": "2026-12-25",
+  "fermate": 33713
+ },
+ "mdb-3566": {
+  "sha256": "76d09b43580a9a5326b6bd8bcd4c85a0d4c017f59b128a021a2670a254a4b5de",
+  "gestore": "TPL FVG",
+  "area": "Friuli-Venezia Giulia / Trieste",
+  "licenza": "https://proxy.busone.app/TPLFVG/readme",
+  "aggiornato": "2026-12-06",
+  "validita_da": "2026-11-02",
+  "validita_a": "2027-02-28",
+  "fermate": 7944
+ },
+ "mdb-3569": {
+  "sha256": "619e1fec06dca5dfe4de0c87ebc6a5fa80db9b7f22bb943e4fb11e0b5298ff03",
+  "gestore": "TRENITALIA S.p.A.",
+  "area": "",
+  "licenza": "https://proxy.busone.app/trenitalia/readme",
+  "aggiornato": "2026-12-06",
+  "validita_da": "2026-10-17",
+  "validita_a": "2027-12-11",
+  "fermate": 1909
+ },
+ "mdb-3571": {
+  "sha256": "d8f149504ad5f7b4eccd2173f6d8d2af5b6ced8f0492aafa97eebb639e1ae459",
+  "gestore": "Italo",
+  "area": "Calabria / Villa San Giovanni",
+  "licenza": "https://proxy.busone.app/italo/readme",
+  "aggiornato": "2026-12-06",
+  "validita_da": "2026-12-04",
+  "validita_a": "2027-06-12",
+  "fermate": 68
+ },
+ "mdb-3573": {
+  "sha256": "3a06621bc9fba6423830be7a870e40e2178e559d84a1005a1b16b18948eb7075",
+  "gestore": "STA - Südtiroler Transportstrukturen AG",
+  "area": "Trentino-Alto Adige/Südtirol / Bolzano - Bozen",
+  "licenza": "https://proxy.busone.app/sta/readme",
+  "aggiornato": "2026-12-06",
+  "validita_da": "2025-12-14",
+  "validita_a": "2027-08-31",
+  "fermate": 6335
+ },
+ "mdb-3576": {
+  "sha256": "da5b9bbb8f894d2c2f9d04227e6b61a73b3c62d68674e5eea8e4db3e1b9c5832",
+  "gestore": "START Romagna S.p.A.",
+  "area": "Emilia-Romagna / Ravenna",
+  "licenza": "https://proxy.busone.app/start/readme",
+  "aggiornato": "2026-12-06",
+  "validita_da": "2026-11-18",
+  "validita_a": "2027-01-03",
+  "fermate": 8446
+ },
+ "mdb-3579": {
+  "sha256": "6770c9768afd18194ae49714494fd10c8e37344c2cf69dcd7bb64741deb0c218",
+  "gestore": "AMTAB S.p.A.",
+  "area": "Apulia / Bari",
+  "licenza": "https://proxy.busone.app/amtab/readme",
+  "aggiornato": "2026-12-06",
+  "validita_da": "2026-11-30",
+  "validita_a": "2026-12-22",
+  "fermate": 1107
+ },
+ "mdb-3582": {
+  "sha256": "22bf6ee30eb63dfa472f913382d74bd701e89b1bc47a113b003d43c501ca5718",
+  "gestore": "Trentino trasporti S.p.A.",
+  "area": "Lombardy / Anfo",
+  "licenza": "https://proxy.busone.app/trentino/readme",
+  "aggiornato": "2026-12-06",
+  "validita_da": "2026-09-10",
+  "validita_a": "2027-06-25",
+  "fermate": 3973
+ },
+ "mdb-3584": {
+  "sha256": "f6985321cca8c52318000a809da22d1e7ffc15f3e03f861c13f1fbbb237360aa",
+  "gestore": "Busitalia Veneto S.p.A.",
+  "area": "Veneto / Padua",
+  "licenza": "https://proxy.busone.app/biv/readme",
+  "aggiornato": "2026-12-06",
+  "validita_da": "2026-11-23",
+  "validita_a": "2027-01-04",
+  "fermate": 3877
+ },
+ "mdb-3587": {
+  "sha256": "703d097ba7d81fac9fa70df6044e28c457525eb2fea9cb68583680083e25704e",
+  "gestore": "Gruppo Torinese Trasporti (GTT)",
+  "area": "Piemont / Turin",
+  "licenza": "https://proxy.busone.app/gtt/readme",
+  "aggiornato": "2026-12-06",
+  "validita_da": "2026-12-04",
+  "validita_a": "2027-12-31",
+  "fermate": 7025
+ },
+ "mdb-3590": {
+  "sha256": "6be191ba2fab81a2adbc0068b05f7da4ea125c376afac90ab5cda4042972ec2c",
+  "gestore": "Azienda del Consorzio Trasporti Veneziano (ACTV) Automobilistico",
+  "area": "Veneto / Venice",
+  "licenza": "https://proxy.busone.app/actv-aut/readme",
+  "aggiornato": "2026-12-06",
+  "validita_da": "2026-09-07",
+  "validita_a": "2026-12-13",
+  "fermate": 2207
+ },
+ "mdb-3659": {
+  "sha256": "3bb1ca3ad148eacd10ebd07cca6348679ec1962d68173e175149f080a6baedb3",
+  "gestore": "STC Società Trasporti Cerignola",
+  "area": "Apulia / Cerignola",
+  "licenza": "https://creativecommons.org/licenses/by/4.0/",
+  "aggiornato": "2026-12-06",
+  "validita_da": "2026-10-01",
+  "validita_a": "2027-12-31",
+  "fermate": 41
+ },
+ "mdb-3718": {
+  "sha256": "bf015d86802400f7ac76a48eae85a96083c2b5dbad2899a520188d1ce28d3dda",
+  "gestore": "Trenitalia",
+  "area": "Lazio / Rome",
+  "licenza": "",
+  "aggiornato": "2026-12-06",
+  "validita_da": "2026-11-21",
+  "validita_a": "2027-12-11",
+  "fermate": 1940
+ },
+ "mdb-3719": {
+  "sha256": "4e34eeb6cf0556adb59c454be2bcbbda748333ec88573247c058e2b9753e5015",
+  "gestore": "Italo - Nuovo Trasporto Viaggiatori",
+  "area": "Lazio / Rome",
+  "licenza": "",
+  "aggiornato": "2026-12-06",
+  "validita_da": "2026-11-21",
+  "validita_a": "2027-02-02",
+  "fermate": 63
+ },
+ "mdb-3722": {
+  "sha256": "5df573f259e70bf8d91eb90293dfceeff17005e5fdea21e111334b78fd2ecc6f",
+  "gestore": "Comune di Marsala",
+  "area": "Sicily / Marsala",
+  "licenza": "",
+  "aggiornato": "2026-12-06",
+  "validita_da": "2026-11-02",
+  "validita_a": "2027-06-13",
+  "fermate": 572
+ },
+ "tld-47": {
+  "sha256": "d8566713c270cc83b691bc46e3f2c6e26edac728de64004ab1f0f0d58b9674ae",
+  "gestore": "Azienda Napoletana Mobilità, Trenitalia",
+  "area": "Campania / Naples",
+  "licenza": "",
+  "aggiornato": "2026-12-06",
+  "validita_da": "2026-12-07",
+  "validita_a": "2026-12-31",
+  "fermate": 2369
+ },
+ "tld-576": {
+  "sha256": "85f5a9cab8faa207ce21b3d0dc6e3a0dfc8f9ba1f7e7ca0b5111ab58b6595651",
+  "gestore": "CTM SpA Cagliari",
+  "area": "Sardinia / Cagliari - Casteddu",
+  "licenza": "",
+  "aggiornato": "2026-12-06",
+  "validita_da": "2026-12-06",
+  "validita_a": "2027-01-31",
+  "fermate": 967
+ },
+ "tld-958": {
+  "sha256": "20e7bba2a3c259c25d7a46e701bf6969b5964b36334b9fa5ed3bde25f1fb0d98",
+  "gestore": "Azienda Mobilità e Trasporti",
+  "area": "Liguria / Genoa",
+  "licenza": "",
+  "aggiornato": "2026-12-06",
+  "validita_da": "2026-12-03",
+  "validita_a": "2027-01-22",
+  "fermate": 2751
+ },
+ "tld-4833": {
+  "sha256": "e7515c0f60b67d6f1eaface2be8e35f407a0368dad0de01d63fa31852d9f1355",
+  "gestore": "Ente Autonomo Volturno  S.r.l., Prova",
+  "area": "Campania / Naples",
+  "licenza": "",
+  "aggiornato": "2026-12-06",
+  "validita_da": "2025-09-15",
+  "validita_a": "2030-12-31",
+  "fermate": 4210
+ },
+ "tld-6952": {
+  "sha256": "e22866a55f21886280299ef7a058ba1f366863a8cfd8e075dcde822031c67896",
+  "gestore": "Autolinee Toscane - ExtraUrbano Arezzo",
+  "area": "Tuscany / Arezzo",
+  "licenza": "",
+  "aggiornato": "2026-12-06",
+  "validita_da": "2026-03-25",
+  "validita_a": "2026-12-31",
+  "fermate": 3300
+ },
+ "tld-6953": {
+  "sha256": "5f10502d6de87cf7777c5c28bdd78612f7855ce2e8665b80ee05ae317fd4940c",
+  "gestore": "Autolinee Toscane - ExtraUrbano Firenze",
+  "area": "Tuscany / Florence",
+  "licenza": "",
+  "aggiornato": "2026-12-06",
+  "validita_da": "2026-03-24",
+  "validita_a": "2026-12-31",
+  "fermate": 3128
+ },
+ "tld-6955": {
+  "sha256": "5f36bef53ede64f92e2a580b661a9e9322b980d135081034fbbae488cd632afa",
+  "gestore": "Autolinee Toscane - ExtraUrbano Siena",
+  "area": "Tuscany / Siena",
+  "licenza": "",
+  "aggiornato": "2026-12-06",
+  "validita_da": "2026-03-25",
+  "validita_a": "2026-12-31",
+  "fermate": 2977
+ },
+ "tld-6956": {
+  "sha256": "97d18a9d9eae546fd21526244106b56891bef6dbb7db0846b20c0f9f6bd5ad13",
+  "gestore": "GEST S.p.A.",
+  "area": "Tuscany / Florence",
+  "licenza": "",
+  "aggiornato": "2026-12-06",
+  "validita_da": "2026-08-10",
+  "validita_a": "2026-12-30",
+  "fermate": 61
+ },
+ "tld-6957": {
+  "sha256": "7a447d1cd32eae2a8e0ce51e23d834d1538282cf50405aba2ee50cc3ecf7f023",
+  "gestore": "Autolinee Toscane - Linee Regionali",
+  "area": "Tuscany / Prato",
+  "licenza": "",
+  "aggiornato": "2026-12-06",
+  "validita_da": "2026-03-25",
+  "validita_a": "2026-12-31",
+  "fermate": 537
+ },
+ "tld-6958": {
+  "sha256": "1c194fb0ac7eb8727dc1f3f8053a49162472873ffea32244aae2339365d9b317",
+  "gestore": "Autolinee Toscane - Servizi Sostitutivi Ferro",
+  "area": "Tuscany / Arezzo",
+  "licenza": "",
+  "aggiornato": "2026-12-06",
+  "validita_da": "2025-12-22",
+  "validita_a": "2026-12-31",
+  "fermate": 97
+ },
+ "tld-6959": {
+  "sha256": "40e43675a63331c55af456d241e7d94a1d2574b430e8e3700d069403f9e92a77",
+  "gestore": "Autolinee Toscane - Urbano Area Metropolitana Fiorentina",
+  "area": "Tuscany / Florence",
+  "licenza": "",
+  "aggiornato": "2026-12-06",
+  "validita_da": "2026-03-26",
+  "validita_a": "2026-12-31",
+  "fermate": 2422
+ },
+ "tld-6960": {
+  "sha256": "20cc1a58a3fad185cfb5c335824cd684c44291cf10b2bfc3e92f93c6da2528a7",
+  "gestore": "Autolinee Toscane - Debole Extraurbano CEV",
+  "area": "Tuscany / Montelupo Fiorentino",
+  "licenza": "",
+  "aggiornato": "2026-12-06",
+  "validita_da": "2026-03-25",
+  "validita_a": "2026-12-31",
+  "fermate": 114
+ },
+ "tld-6963": {
+  "sha256": "b76fa2278a275ae29e3a5adaae68fc674ff08713df585331a9fda21d8520d00b",
+  "gestore": "Autolinee Toscane - Emg Extraurbano Pisa",
+  "area": "Tuscany / San Miniato",
+  "licenza": "",
+  "aggiornato": "2026-12-06",
+  "validita_da": "2026-03-25",
+  "validita_a": "2026-12-31",
+  "fermate": 1750
+ },
+ "tld-6966": {
+  "sha256": "0aa73b74fa4fc5a8e3e66d54a2c0eaf7aaf7de625c60d7cf2be03e4408cbd0ca",
+  "gestore": "Autolinee Toscane - ExtraUrbano Massa Carrara",
+  "area": "Tuscany / Carrara",
+  "licenza": "",
+  "aggiornato": "2026-12-06",
+  "validita_da": "2026-03-30",
+  "validita_a": "2026-12-31",
+  "fermate": 938
+ },
+ "tld-6967": {
+  "sha256": "1085b0518b1ff3128e6a47431347b505031c6d5e40f5bb16f246eec656da9e44",
+  "gestore": "Autolinee Toscane - ExtraUrbano Pisa",
+  "area": "Tuscany / Casciana Terme Lari",
+  "licenza": "",
+  "aggiornato": "2026-12-06",
+  "validita_da": "2026-03-24",
+  "validita_a": "2026-12-31",
+  "fermate": 1739
+ },
+ "tld-6969": {
+  "sha256": "0c87ff49caac28f50791f9dc61739101e6302735ab3e8c019f7498b8bcb29c64",
+  "gestore": "Autolinee Toscane - Urbano Livorno",
+  "area": "Tuscany / Livorno",
+  "licenza": "",
+  "aggiornato": "2026-12-06",
+  "validita_da": "2026-03-25",
+  "validita_a": "2026-12-31",
+  "fermate": 503
+ },
+ "tld-6970": {
+  "sha256": "13e3fa3fce9f134641b520c0ecfbc87bbabcbd17bf34d74dc9dddd98298b3536",
+  "gestore": "Autolinee Toscane - Urbano Pisa",
+  "area": "Tuscany / Pisa",
+  "licenza": "",
+  "aggiornato": "2026-12-06",
+  "validita_da": "2026-03-25",
+  "validita_a": "2026-12-31",
+  "fermate": 773
+ },
+ "tld-6972": {
+  "sha256": "b41b09ec28c0486ce5fa819901bb321ef3315ffbde702c222cce4f35d591c6d2",
+  "gestore": "Autolinee Toscane - Servizi Area Poggibonsi",
+  "area": "Tuscany / Poggibonsi",
+  "licenza": "",
+  "aggiornato": "2026-12-06",
+  "validita_da": "2026-03-25",
+  "validita_a": "2026-12-31",
+  "fermate": 200
+ },
+ "tld-6973": {
+  "sha256": "9375ff90f4d5dc88a79eec5abd5d699e814bd5fa3ef926aaa17b640a1ef4431c",
+  "gestore": "Autolinee Toscane - Urbano Cecina",
+  "area": "Tuscany / Cecina",
+  "licenza": "",
+  "aggiornato": "2026-12-06",
+  "validita_da": "2026-03-25",
+  "validita_a": "2026-12-31",
+  "fermate": 277
+ },
+ "tld-6974": {
+  "sha256": "60c4ec8e5856f86f6627000d4c5ea808ff36e1bee18d7a94e2eb315f648c8290",
+  "gestore": "Autolinee Toscane - Urbano Colle Valdelsa",
+  "area": "Tuscany / Colle di Val d'Elsa",
+  "licenza": "",
+  "aggiornato": "2026-12-06",
+  "validita_da": "2026-03-25",
+  "validita_a": "2026-12-31",
+  "fermate": 127
+ },
+ "tld-6975": {
+  "sha256": "c369827829e0a4cca7cf364417a1656e9c943165c98093066855bf75e8b3f88d",
+  "gestore": "Autolinee Toscane - Urbano Piombino",
+  "area": "Tuscany / Piombino",
+  "licenza": "",
+  "aggiornato": "2026-12-06",
+  "validita_da": "2026-03-25",
+  "validita_a": "2026-12-31",
+  "fermate": 222
+ },
+ "tld-6976": {
+  "sha256": "d94e1e618d49eab8b2d0ef0a0269db2faf9339821ca40f9b1feb4b7fb39edcbd",
+  "gestore": "Autolinee Toscane - Urbano Rosignano Marittimo",
+  "area": "Tuscany / Rosignano Marittimo",
+  "licenza": "",
+  "aggiornato": "2026-12-06",
+  "validita_da": "2026-03-25",
+  "validita_a": "2026-12-31",
+  "fermate": 437
+ },
+ "tld-6977": {
+  "sha256": "7af6e587e1e3f59afa31bdde58dea522a5f8e742e828b330499f285c8ad35396",
+  "gestore": "Autolinee Toscane - Urbano San Gimignano",
+  "area": "Tuscany / San Gimignano",
+  "licenza": "",
+  "aggiornato": "2026-12-06",
+  "validita_da": "2026-03-25",
+  "validita_a": "2026-12-31",
+  "fermate": 91
+ },
+ "tld-6978": {
+  "sha256": "a1fa8bea88d204d7622f0cd70f32eca20c5693d8314e2224a3a01408957e4212",
+  "gestore": "Autolinee Toscane - Urbano Portoferraio",
+  "area": "Tuscany / Portoferraio",
+  "licenza": "",
+  "aggiornato": "2026-12-06",
+  "validita_da": "2026-03-25",
+  "validita_a": "2026-12-31",
+  "fermate": 143
+ },
+ "tld-6979": {
+  "sha256": "34bac677ef5afa8e840a7d2c6a046a213fe962372e01705bab7c226c9477bbc9",
+  "gestore": "Autolinee Toscane - Urbano Grosseto",
+  "area": "Tuscany / Grosseto",
+  "licenza": "",
+  "aggiornato": "2026-12-06",
+  "validita_da": "2026-03-25",
+  "validita_a": "2026-12-31",
+  "fermate": 206
+ },
+ "tld-6980": {
+  "sha256": "afbd6983f27a4943d0953aee9115c131ae5f65804c1887777671768405ede7f9",
+  "gestore": "Autolinee Toscane - Urbano Follonica",
+  "area": "Tuscany / Follonica",
+  "licenza": "",
+  "aggiornato": "2026-12-06",
+  "validita_da": "2026-03-25",
+  "validita_a": "2026-12-31",
+  "fermate": 96
+ },
+ "tld-6981": {
+  "sha256": "dc896e633ba207eb6759d17f5e60daf3c0554aa3c1a243551d6be3ab11914075",
+  "gestore": "Autolinee Toscane - Emg Urbano Volterra",
+  "area": "Tuscany / Volterra",
+  "licenza": "",
+  "aggiornato": "2026-12-06",
+  "validita_da": "2026-03-25",
+  "validita_a": "2026-12-31",
+  "fermate": 62
+ },
+ "tld-6982": {
+  "sha256": "361df800919b5781037a38d7105a03933714e78ae4f2a4b393cd4b1334f7d590",
+  "gestore": "Autolinee Toscane - Urbano Certaldo",
+  "area": "Tuscany / Certaldo",
+  "licenza": "",
+  "aggiornato": "2026-12-06",
+  "validita_da": "2026-03-25",
+  "validita_a": "2026-12-31",
+  "fermate": 118
+ },
+ "tld-6983": {
+  "sha256": "8e8fdf11357faaeedcda20e2c6e7e65de611dadc84eb5da3501817e3eb604144",
+  "gestore": "Autolinee Toscane - Debole Extraurbano Pistoia",
+  "area": "Tuscany / San Marcello Piteglio",
+  "licenza": "",
+  "aggiornato": "2026-12-06",
+  "validita_da": "2026-03-25",
+  "validita_a": "2026-12-31",
+  "fermate": 507
+ },
+ "tld-6984": {
+  "sha256": "c9f9d919f710dbf90a0c1f1dbaa0918b8e0836b96c0be7953b1f332d6410c23a",
+  "gestore": "Autolinee Toscane - Debole Extraurbano Prato",
+  "area": "Tuscany / Carmignano",
+  "licenza": "",
+  "aggiornato": "2026-12-06",
+  "validita_da": "2026-03-25",
+  "validita_a": "2026-12-31",
+  "fermate": 360
+ },
+ "tld-6985": {
+  "sha256": "49acfe4f67b114566e1ad59297f7e11d8f2d556dcd04777c3a96c4c3c3073ae1",
+  "gestore": "Autolinee Toscane - Debole Urbano Pisa",
+  "area": "Tuscany / Pisa",
+  "licenza": "",
+  "aggiornato": "2026-12-06",
+  "validita_da": "2026-03-25",
+  "validita_a": "2026-12-31",
+  "fermate": 418
+ },
+ "tld-6986": {
+  "sha256": "90e5c4068874f57124d929a16592ab6b5426b9e5788645217dbe4376ab0b7045",
+  "gestore": "Autolinee Toscane - Emg Extraurbano Lucca",
+  "area": "Tuscany / Capannori",
+  "licenza": "",
+  "aggiornato": "2026-12-06",
+  "validita_da": "2026-03-25",
+  "validita_a": "2026-12-31",
+  "fermate": 2985
+ },
+ "tld-6987": {
+  "sha256": "1f0aa149ef44d55e03153f62d7bceed57d79a4ca817ec14c95d289ea76d3e215",
+  "gestore": "Autolinee Toscane - ExtraUrbano Lucca",
+  "area": "Tuscany / Lucca",
+  "licenza": "",
+  "aggiornato": "2026-12-06",
+  "validita_da": "2026-03-24",
+  "validita_a": "2026-12-31",
+  "fermate": 3566
+ },
+ "tld-6988": {
+  "sha256": "450bc2e197541f4658041b4ba45d747f0c3b8912bb0538f8224de1c93a27db7b",
+  "gestore": "Autolinee Toscane - ExtraUrbano Pistoia",
+  "area": "Tuscany / Pistoia",
+  "licenza": "",
+  "aggiornato": "2026-12-06",
+  "validita_da": "2026-03-24",
+  "validita_a": "2026-12-31",
+  "fermate": 1953
+ },
+ "tld-6989": {
+  "sha256": "8a4382e86c3c25fbfa22f8859682a383ab7fc7396da7b33ab112bb3655ec4dca",
+  "gestore": "Autolinee Toscane - ExtraUrbano Prato",
+  "area": "Tuscany / Prato",
+  "licenza": "",
+  "aggiornato": "2026-12-06",
+  "validita_da": "2026-03-24",
+  "validita_a": "2026-12-31",
+  "fermate": 924
+ },
+ "tld-6990": {
+  "sha256": "8df37003b839c1af656b1bd846b5846f1fae77dd9df2ec463523c9a8f2a5c5e6",
+  "gestore": "Autolinee Toscane - Urbano Empoli",
+  "area": "Tuscany / Empoli",
+  "licenza": "",
+  "aggiornato": "2026-12-06",
+  "validita_da": "2026-03-25",
+  "validita_a": "2026-12-31",
+  "fermate": 234
+ },
+ "tld-6991": {
+  "sha256": "6be65e19350e47f107c9dd2120c58805ea5a6add3b6f29dcf460811515793c40",
+  "gestore": "Autolinee Toscane - Urbano Lucca",
+  "area": "Tuscany / Lucca",
+  "licenza": "",
+  "aggiornato": "2026-12-06",
+  "validita_da": "2026-03-25",
+  "validita_a": "2026-12-31",
+  "fermate": 739
+ },
+ "tld-6992": {
+  "sha256": "c69cb96ab29015f91ee48709e3fea3a7ce882dd832a2afcc51fd68e214e6de90",
+  "gestore": "Autolinee Toscane - Urbano Massa",
+  "area": "Tuscany / Massa",
+  "licenza": "",
+  "aggiornato": "2026-12-06",
+  "validita_da": "2026-03-25",
+  "validita_a": "2026-12-31",
+  "fermate": 353
+ },
+ "tld-6993": {
+  "sha256": "ce32cb7771c407b70e971d6ad87a749a7c81ea0b228f7c1299ddeeac769456d1",
+  "gestore": "Autolinee Toscane - Urbano Pistoia",
+  "area": "Tuscany / Pistoia",
+  "licenza": "",
+  "aggiornato": "2026-12-06",
+  "validita_da": "2026-03-25",
+  "validita_a": "2026-12-31",
+  "fermate": 1049
+ },
+ "tld-6994": {
+  "sha256": "25601d10e31ebb9d4f639902f3086a1e57f85cda52b34809c40adaa3fa5985b0",
+  "gestore": "Autolinee Toscane - Urbano Viareggio",
+  "area": "Tuscany / Viareggio",
+  "licenza": "",
+  "aggiornato": "2026-12-06",
+  "validita_da": "2026-03-25",
+  "validita_a": "2026-12-31",
+  "fermate": 220
+ },
+ "tld-6995": {
+  "sha256": "5bae7f6fb7eab09f6e1be5636f004a2aabaa5013c98c7167ce7030bf4c720bae",
+  "gestore": "Autolinee Toscane - Urbano Carrara",
+  "area": "Tuscany / Carrara",
+  "licenza": "",
+  "aggiornato": "2026-12-06",
+  "validita_da": "2026-03-25",
+  "validita_a": "2026-12-31",
+  "fermate": 300
+ },
+ "tld-6996": {
+  "sha256": "e3c4a034b4a148d134fa685c046f001160934d1c836b3dd3cad61614588cd77c",
+  "gestore": "Autolinee Toscane - Urbano Massa e Carrara",
+  "area": "Tuscany / Massa",
+  "licenza": "",
+  "aggiornato": "2026-12-06",
+  "validita_da": "2026-03-25",
+  "validita_a": "2026-12-31",
+  "fermate": 271
+ },
+ "tld-6997": {
+  "sha256": "57bbd65ef79af31d38df3094d43a9dcaeba9f6ba82130898121fa61a200c2cd3",
+  "gestore": "Autolinee Toscane - Emg Urbano Pontedera",
+  "area": "Tuscany / Pontedera",
+  "licenza": "",
+  "aggiornato": "2026-12-06",
+  "validita_da": "2026-03-25",
+  "validita_a": "2026-12-31",
+  "fermate": 126
+ },
+ "tld-6998": {
+  "sha256": "c7f52a7c3bdade1da4564c7487f7cf5ef3376060f4ed55b000c5e883547defcf",
+  "gestore": "Autolinee Toscane - Emg Urbano San Miniato",
+  "area": "Tuscany / San Miniato",
+  "licenza": "",
+  "aggiornato": "2026-12-06",
+  "validita_da": "2026-03-25",
+  "validita_a": "2026-12-31",
+  "fermate": 53
+ },
+ "tld-6999": {
+  "sha256": "49abfb51cd6af2b6bcfe6ee3ebd5bf2dc7fd32afc99870b904e4e798142eb276",
+  "gestore": "Autolinee Toscane - Urbano Montecatini Terme",
+  "area": "Tuscany / Montecatini-Terme",
+  "licenza": "",
+  "aggiornato": "2026-12-06",
+  "validita_da": "2026-03-25",
+  "validita_a": "2026-12-31",
+  "fermate": 42
+ },
+ "tld-7000": {
+  "sha256": "c412aa871426e1199a51545cb5a46eeebbc2549ad1d5924ebfe0cadc20ea8b29",
+  "gestore": "Autolinee Toscane - Urbano Pescia",
+  "area": "Tuscany / Pescia",
+  "licenza": "",
+  "aggiornato": "2026-12-06",
+  "validita_da": "2026-03-30",
+  "validita_a": "2026-12-31",
+  "fermate": 58
+ },
+ "tld-7002": {
+  "sha256": "5ecedd20aace61e495469c0334064c283c0c78461aa0d7bc8726cd3f06eae88e",
+  "gestore": "Autolinee Toscane - Emg Extraurbano Sansepolcro",
+  "area": "Tuscany / Sansepolcro",
+  "licenza": "",
+  "aggiornato": "2026-12-06",
+  "validita_da": "2026-03-25",
+  "validita_a": "2026-12-31",
+  "fermate": 214
+ },
+ "tld-7004": {
+  "sha256": "295a86462c1fdbf2ae23d7155e51b5ff03b8561889a925ae8337427313a2bb45",
+  "gestore": "Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino",
+  "area": "Tuscany / Caprese Michelangelo",
+  "licenza": "",
+  "aggiornato": "2026-12-06",
+  "validita_da": "2026-03-25",
+  "validita_a": "2026-12-31",
+  "fermate": 803
+ },
+ "tld-7005": {
+  "sha256": "c21c70f7e3f583dee024595d6edd6d5f44b30d08475992c5f8fb481256e722b5",
+  "gestore": "Trasporto Ferroviario Toscano",
+  "area": "Tuscany / Arezzo",
+  "licenza": "",
+  "aggiornato": "2026-12-06",
+  "validita_da": "2026-09-08",
+  "validita_a": "2026-12-12",
+  "fermate": 25
+ },
+ "tld-7006": {
+  "sha256": "48333f0841b9f1a1d0116fc710f853df9cdecad7836066ad658f3854f8da8b05",
+  "gestore": "Autolinee Toscane - Urbano Intercomunale Valdarno Aretino",
+  "area": "Tuscany / Montevarchi",
+  "licenza": "",
+  "aggiornato": "2026-12-06",
+  "validita_da": "2026-03-25",
+  "validita_a": "2026-12-31",
+  "fermate": 587
+ },
+ "tld-7007": {
+  "sha256": "bc8ab145ee750704be968724b257299d586e5535a28367de8c3b962522dd672c",
+  "gestore": "Autolinee Toscane - Emg Extraurbano Civitella in Val di Chiana",
+  "area": "Tuscany / Civitella in Val di Chiana",
+  "licenza": "",
+  "aggiornato": "2026-12-06",
+  "validita_da": "",
+  "validita_a": "",
+  "fermate": 0
+ },
+ "tld-7009": {
+  "sha256": "f43014ed9cfa8db86c5a8bf850ffd32ce5d176c93fd09781e31406753c8d4fea",
+  "gestore": "Autolinee Toscane - Emg Extraurbano Siena",
+  "area": "Tuscany / Montepulciano",
+  "licenza": "",
+  "aggiornato": "2026-12-06",
+  "validita_da": "2026-03-26",
+  "validita_a": "2026-12-31",
+  "fermate": 1033
+ },
+ "tld-7010": {
+  "sha256": "efbf36d510b97223ee1c7376706aa54ae9bd197a4b843750669f07dac1c8be88",
+  "gestore": "Autolinee Toscane - Urbano Arezzo",
+  "area": "Tuscany / Arezzo",
+  "licenza": "",
+  "aggiornato": "2026-12-06",
+  "validita_da": "2026-03-25",
+  "validita_a": "2026-12-31",
+  "fermate": 857
+ },
+ "tld-7011": {
+  "sha256": "44852b34d088d8f31d38fcc8f0867036d307e5428293e4b6e9c8f26b8552998b",
+  "gestore": "Autolinee Toscane - Urbano Chiusi",
+  "area": "Tuscany / Chiusi",
+  "licenza": "",
+  "aggiornato": "2026-12-06",
+  "validita_da": "2026-03-25",
+  "validita_a": "2026-12-31",
+  "fermate": 65
+ },
+ "tld-7012": {
+  "sha256": "f783e93fc9e20a98db1916f06f5f95dc9186c88392568c419f09abe5b6173311",
+  "gestore": "Autolinee Toscane - Urbano Chianciano Terme",
+  "area": "Tuscany / Chianciano Terme",
+  "licenza": "",
+  "aggiornato": "2026-12-06",
+  "validita_da": "2026-03-25",
+  "validita_a": "2026-12-31",
+  "fermate": 59
+ },
+ "tld-7013": {
+  "sha256": "0712a0a440fa1baae397fa1983370dd8e282d1d74b3eb7b936c8c028826f5a8a",
+  "gestore": "Autolinee Toscane - Urbano Montepulciano",
+  "area": "Tuscany / Montepulciano",
+  "licenza": "",
+  "aggiornato": "2026-12-06",
+  "validita_da": "2026-03-25",
+  "validita_a": "2026-12-31",
+  "fermate": 50
+ },
+ "tld-7014": {
+  "sha256": "7cc68c1664a6118d6fcc84c53b9525bad0d57ccbf910113d3cf24437dc473107",
+  "gestore": "Autolinee Toscane - Urbano Siena",
+  "area": "Tuscany / Siena",
+  "licenza": "",
+  "aggiornato": "2026-12-06",
+  "validita_da": "2026-03-25",
+  "validita_a": "2026-12-31",
+  "fermate": 770
+ },
+ "tld-7015": {
+  "sha256": "e1157a4fdd65381af0f44e01a27910dce6dd95d4490b0aac8b02f7af13a79b0d",
+  "gestore": "Autolinee Toscane - Emg Extraurbano Monte San Savino",
+  "area": "Tuscany / Monte San Savino",
+  "licenza": "",
+  "aggiornato": "2026-12-06",
+  "validita_da": "2026-03-25",
+  "validita_a": "2026-12-31",
+  "fermate": 153
+ }
+}

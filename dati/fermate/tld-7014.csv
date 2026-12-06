@@ -1,0 +1,771 @@
+id_feed,gestore,id_fermata,nome,lat,lon,mezzi,linee,partenze_feriale,partenze_domenica
+tld-7014,Autolinee Toscane - Urbano Siena,ASC044_600,Bivio Campania,43.292473,11.413541,bus,2,50,22
+tld-7014,Autolinee Toscane - Urbano Siena,ASC052_600,Piazza Repubblica,43.290766,11.410733,bus,2,58,32
+tld-7014,Autolinee Toscane - Urbano Siena,ASC054_600,Campania,43.291866,11.41193,bus,2,49,22
+tld-7014,Autolinee Toscane - Urbano Siena,ASC055_600,Via Lauretana,43.29426,11.410224,bus,2,49,22
+tld-7014,Autolinee Toscane - Urbano Siena,ASC056_600,Arbia Scalo Bar,43.294924,11.408772,bus,2,49,22
+tld-7014,Autolinee Toscane - Urbano Siena,ASC065_600,Campania,43.291899,11.412248,bus,2,50,22
+tld-7014,Autolinee Toscane - Urbano Siena,ASC066_600,Lauretana,43.294328,11.410424,bus,2,50,22
+tld-7014,Autolinee Toscane - Urbano Siena,ASC070_600,Bivio Campania,43.292389,11.413124,bus,2,49,22
+tld-7014,Autolinee Toscane - Urbano Siena,ASC737_600,Campo Sportivo,43.295474,11.40501,bus,2,32,16
+tld-7014,Autolinee Toscane - Urbano Siena,ASC739_600,Arbia Scalo Laterizi,43.295303,11.408636,bus,1,24,6
+tld-7014,Autolinee Toscane - Urbano Siena,ASC740_600,Casanova Pansarine,43.301392,11.424003,bus,1,24,6
+tld-7014,Autolinee Toscane - Urbano Siena,ASC759_600,Casanova Pansarine,43.301389,11.423783,bus,1,21,6
+tld-7014,Autolinee Toscane - Urbano Siena,ASC760_600,Arbia Scalo,43.295669,11.407288,bus,2,30,16
+tld-7014,Autolinee Toscane - Urbano Siena,ASC970_600,Cimitero Arbia,43.29826,11.414743,bus,1,21,6
+tld-7014,Autolinee Toscane - Urbano Siena,ASC971_600,Fornaci,43.296615,11.410749,bus,1,21,6
+tld-7014,Autolinee Toscane - Urbano Siena,ASC986_600,Fornaci,43.296585,11.41085,bus,1,24,6
+tld-7014,Autolinee Toscane - Urbano Siena,ASC987_600,Cimitero Arbia,43.298214,11.41487,bus,1,24,6
+tld-7014,Autolinee Toscane - Urbano Siena,CBG085_600,Calleno,43.359135,11.431277,bus,1,1,0
+tld-7014,Autolinee Toscane - Urbano Siena,CBG315_600,San Piero In Barca,43.356066,11.438521,bus,1,11,3
+tld-7014,Autolinee Toscane - Urbano Siena,CBG316_600,Casa Cantoniera,43.357425,11.438586,bus,1,11,3
+tld-7014,Autolinee Toscane - Urbano Siena,CBG317_600,Casa Cantoniera,43.357578,11.43842,bus,1,10,3
+tld-7014,Autolinee Toscane - Urbano Siena,CBG318_600,San Piero In Barca,43.356019,11.438357,bus,1,10,3
+tld-7014,Autolinee Toscane - Urbano Siena,CBG319_600,San Piero 32,43.34508,11.435653,bus,1,11,3
+tld-7014,Autolinee Toscane - Urbano Siena,CBG320_600,San Piero 32,43.345086,11.435551,bus,1,10,3
+tld-7014,Autolinee Toscane - Urbano Siena,CBG451_600,Campo Sportivo,43.295497,11.404839,bus,2,30,16
+tld-7014,Autolinee Toscane - Urbano Siena,CBG559_600,Acqua Borra,43.307159,11.426179,bus,1,17,4
+tld-7014,Autolinee Toscane - Urbano Siena,CBG560_600,Acqua Borra,43.30715,11.426302,bus,1,19,4
+tld-7014,Autolinee Toscane - Urbano Siena,CBG703_600,Bocca Degli Abati,43.325985,11.431372,bus,1,19,4
+tld-7014,Autolinee Toscane - Urbano Siena,CBG704_600,Caspreno,43.335945,11.43199,bus,1,11,3
+tld-7014,Autolinee Toscane - Urbano Siena,CBG705_600,Caspreno,43.335928,11.431887,bus,1,10,3
+tld-7014,Autolinee Toscane - Urbano Siena,CBG706_600,Bocca Degli Abati,43.325995,11.431275,bus,1,17,4
+tld-7014,Autolinee Toscane - Urbano Siena,CBG707_600,Il Bagnaccio,43.309811,11.422803,bus,1,17,4
+tld-7014,Autolinee Toscane - Urbano Siena,CBG708_600,Il Bagnaccio,43.309588,11.423132,bus,1,19,4
+tld-7014,Autolinee Toscane - Urbano Siena,CBG710_600,Monteaperti Capolinea,43.328595,11.431582,bus,1,15,2
+tld-7014,Autolinee Toscane - Urbano Siena,CBG741_600,Casetta,43.303644,11.427244,bus,1,24,6
+tld-7014,Autolinee Toscane - Urbano Siena,CBG742_600,Sant'Ansano A Dofana,43.311829,11.424875,bus,1,19,4
+tld-7014,Autolinee Toscane - Urbano Siena,CBG743_600,Fonte Al Pino,43.315654,11.428463,bus,1,19,4
+tld-7014,Autolinee Toscane - Urbano Siena,CBG744_600,Martiri Di Monteaperti,43.322608,11.430705,bus,1,19,4
+tld-7014,Autolinee Toscane - Urbano Siena,CBG745_600,Monteaperti,43.328679,11.432269,bus,1,11,3
+tld-7014,Autolinee Toscane - Urbano Siena,CBG746_600,Podere Ligure,43.332815,11.432965,bus,1,11,3
+tld-7014,Autolinee Toscane - Urbano Siena,CBG747_600,La Fornace,43.347309,11.437552,bus,1,11,3
+tld-7014,Autolinee Toscane - Urbano Siena,CBG748_600,Falegnameria,43.354537,11.438158,bus,1,11,3
+tld-7014,Autolinee Toscane - Urbano Siena,CBG749_600,Bv.Bossi,43.358502,11.436058,bus,1,1,0
+tld-7014,Autolinee Toscane - Urbano Siena,CBG750_600,Bivio Bossi,43.358375,11.436253,bus,1,20,6
+tld-7014,Autolinee Toscane - Urbano Siena,CBG751_600,Falegnameria,43.354535,11.438067,bus,1,10,3
+tld-7014,Autolinee Toscane - Urbano Siena,CBG752_600,La Fornace,43.347362,11.437484,bus,1,10,3
+tld-7014,Autolinee Toscane - Urbano Siena,CBG753_600,Podere Ligure,43.332914,11.432932,bus,1,10,3
+tld-7014,Autolinee Toscane - Urbano Siena,CBG754_600,Monteaperti,43.328696,11.432178,bus,1,10,3
+tld-7014,Autolinee Toscane - Urbano Siena,CBG755_600,Martiri Di Monteaperti,43.322586,11.430629,bus,1,17,4
+tld-7014,Autolinee Toscane - Urbano Siena,CBG756_600,Fonte Al Pino,43.315742,11.428359,bus,1,17,4
+tld-7014,Autolinee Toscane - Urbano Siena,CBG757_600,Sant'Ansano A Dofana,43.311866,11.424779,bus,1,17,4
+tld-7014,Autolinee Toscane - Urbano Siena,CBG758_600,Casetta,43.303685,11.427165,bus,1,21,6
+tld-7014,Autolinee Toscane - Urbano Siena,CBG780_600,Piazzale Pianella,43.356653,11.417272,bus,1,1,0
+tld-7014,Autolinee Toscane - Urbano Siena,CBG967_600,Bivio Castelnuovo,43.351498,11.439786,bus,1,10,3
+tld-7014,Autolinee Toscane - Urbano Siena,CBG968_600,Carpineta,43.318586,11.429213,bus,1,17,4
+tld-7014,Autolinee Toscane - Urbano Siena,CBG989_600,Carpineta,43.318597,11.429296,bus,1,19,4
+tld-7014,Autolinee Toscane - Urbano Siena,CBG990_600,Bivio Castelnuovo,43.351227,11.440062,bus,1,11,3
+tld-7014,Autolinee Toscane - Urbano Siena,GAI818_600,Borgo Frastà .,43.355434,11.421295,bus,1,1,0
+tld-7014,Autolinee Toscane - Urbano Siena,MNR001_600,Fornacelle Pino,43.352,11.277508,bus,3,29,0
+tld-7014,Autolinee Toscane - Urbano Siena,MNR004_600,Ferrini,43.344446,11.282243,bus,4,30,16
+tld-7014,Autolinee Toscane - Urbano Siena,MNR008_600,Repubblica 3,43.34512,11.281527,bus,4,30,16
+tld-7014,Autolinee Toscane - Urbano Siena,MNR009_600,Casetta Dell'Acqua,43.344395,11.285488,bus,4,30,16
+tld-7014,Autolinee Toscane - Urbano Siena,MNR025_600,San Dalmazio,43.345547,11.294171,bus,5,31,19
+tld-7014,Autolinee Toscane - Urbano Siena,MNR026_600,Bivio Abbadia,43.344365,11.289368,bus,5,31,19
+tld-7014,Autolinee Toscane - Urbano Siena,MNR028_600,Fornacelle Parcheggio,43.349215,11.275359,bus,1,1,19
+tld-7014,Autolinee Toscane - Urbano Siena,MNR031_600,San Martino,43.34828,11.28015,bus,2,13,9
+tld-7014,Autolinee Toscane - Urbano Siena,MNR034_600,San Martino,43.347978,11.280739,bus,4,45,24
+tld-7014,Autolinee Toscane - Urbano Siena,MNR098_600,Clinica Rugani,43.359404,11.314104,bus,1,14,14
+tld-7014,Autolinee Toscane - Urbano Siena,MNR188_600,Montarioso Seminario,43.350693,11.311298,bus,3,16,14
+tld-7014,Autolinee Toscane - Urbano Siena,MNR271_600,Rotatoria Montarioso,43.347206,11.308848,bus,1,29,0
+tld-7014,Autolinee Toscane - Urbano Siena,MNR279_600,Giovanni Paolo Ii,43.344413,11.305876,bus,1,14,0
+tld-7014,Autolinee Toscane - Urbano Siena,MNR280_600,Montecelso 8,43.345603,11.30528,bus,1,14,0
+tld-7014,Autolinee Toscane - Urbano Siena,MNR294_600,Belverde,43.346633,11.305164,bus,3,63,27
+tld-7014,Autolinee Toscane - Urbano Siena,MNR304_600,Via Sardegna,43.345227,11.306575,bus,3,32,14
+tld-7014,Autolinee Toscane - Urbano Siena,MNR305_600,Belverde Scuola,43.348657,11.303919,bus,3,32,14
+tld-7014,Autolinee Toscane - Urbano Siena,MNR307_600,La Tognazza,43.343852,11.283134,bus,5,31,19
+tld-7014,Autolinee Toscane - Urbano Siena,MNR326_600,Repubblica,43.346858,11.281596,bus,4,30,16
+tld-7014,Autolinee Toscane - Urbano Siena,MNR327_600,Via Del Pozzo,43.346134,11.280972,bus,4,28,17
+tld-7014,Autolinee Toscane - Urbano Siena,MNR338_600,Montecelso,43.345454,11.304,bus,1,28,0
+tld-7014,Autolinee Toscane - Urbano Siena,MNR374_600,Montecelso 8,43.34555,11.305294,bus,1,14,0
+tld-7014,Autolinee Toscane - Urbano Siena,MNR426_600,Montecelso Banca,43.344287,11.305691,bus,1,14,0
+tld-7014,Autolinee Toscane - Urbano Siena,MNR431_600,Via Val D'Aosta,43.348036,11.305562,bus,3,32,14
+tld-7014,Autolinee Toscane - Urbano Siena,MNR618_600,Str. Chiantigiana 47,43.356408,11.314608,bus,1,14,14
+tld-7014,Autolinee Toscane - Urbano Siena,MNR621_600,Uopini Civico 8,43.347935,11.298473,bus,2,32,3
+tld-7014,Autolinee Toscane - Urbano Siena,MNR652_600,Uopini Tabernacolo,43.352187,11.297177,bus,1,29,0
+tld-7014,Autolinee Toscane - Urbano Siena,MNR653_600,Uopini,43.350886,11.298297,bus,1,29,0
+tld-7014,Autolinee Toscane - Urbano Siena,MNR654_600,Via Uopini,43.349372,11.298307,bus,1,29,0
+tld-7014,Autolinee Toscane - Urbano Siena,MNR655_600,V. Maestri Del Lavoro,43.35177,11.295223,bus,1,29,0
+tld-7014,Autolinee Toscane - Urbano Siena,MNR920_600,Giovanni Xxiii,43.34886,11.308909,bus,1,56,28
+tld-7014,Autolinee Toscane - Urbano Siena,MNR939_600,Bivio Rinfusola,43.353851,11.312945,bus,2,15,14
+tld-7014,Autolinee Toscane - Urbano Siena,MNR940_600,Montarioso,43.352974,11.311697,bus,2,15,14
+tld-7014,Autolinee Toscane - Urbano Siena,MNR941_600,Montarioso,43.353068,11.31182,bus,2,15,14
+tld-7014,Autolinee Toscane - Urbano Siena,MNR942_600,Bivio Rinfusola,43.353737,11.312871,bus,2,15,14
+tld-7014,Autolinee Toscane - Urbano Siena,SI0001_600,Piazza Gramsci,43.322779,11.327871,bus,35,212,99
+tld-7014,Autolinee Toscane - Urbano Siena,SI0001_A_600,Piazza Gramsci (Arrivo),43.322779,11.327871,bus,2,29,14
+tld-7014,Autolinee Toscane - Urbano Siena,SI0002_600,Campansi,43.325177,11.328154,bus,11,149,101
+tld-7014,Autolinee Toscane - Urbano Siena,SI0003_600,Piazza Del Sale,43.324254,11.32854,bus,2,56,28
+tld-7014,Autolinee Toscane - Urbano Siena,SI0004_600,Garibaldi,43.324741,11.330619,bus,14,232,52
+tld-7014,Autolinee Toscane - Urbano Siena,SI0005_600,Vecchia Stazione,43.32596,11.331938,bus,21,205,74
+tld-7014,Autolinee Toscane - Urbano Siena,SI0006_600,Mazzini 58,43.327786,11.3293,bus,21,205,74
+tld-7014,Autolinee Toscane - Urbano Siena,SI0007_600,Mazzini 76,43.329451,11.326945,bus,21,205,74
+tld-7014,Autolinee Toscane - Urbano Siena,SI0008_600,Ferrovia,43.331559,11.322624,bus,27,215,75
+tld-7014,Autolinee Toscane - Urbano Siena,SI0009_600,Viale Sclavo,43.332687,11.317996,bus,12,79,30
+tld-7014,Autolinee Toscane - Urbano Siena,SI0010_600,Caduti Di Vicobello,43.330785,11.318791,bus,7,19,1
+tld-7014,Autolinee Toscane - Urbano Siena,SI0011_600,Viale Cavour,43.330242,11.318919,bus,10,96,49
+tld-7014,Autolinee Toscane - Urbano Siena,SI0012_600,Bivio Montebello,43.331409,11.316523,bus,10,96,49
+tld-7014,Autolinee Toscane - Urbano Siena,SI0013_600,Palazzo Diavoli,43.33235,11.313048,bus,10,96,49
+tld-7014,Autolinee Toscane - Urbano Siena,SI0014_600,Uncinello,43.335508,11.307709,bus,9,99,64
+tld-7014,Autolinee Toscane - Urbano Siena,SI0015_600,Cittadini,43.336782,11.305426,bus,6,35,16
+tld-7014,Autolinee Toscane - Urbano Siena,SI0016_600,Tolomei,43.33726,11.301784,bus,6,35,16
+tld-7014,Autolinee Toscane - Urbano Siena,SI0017_600,Tolomei 74,43.336281,11.29999,bus,5,33,14
+tld-7014,Autolinee Toscane - Urbano Siena,SI0018_600,Acquacalda,43.338182,11.297961,bus,8,97,48
+tld-7014,Autolinee Toscane - Urbano Siena,SI0019_600,Aldobrandino,43.340224,11.297669,bus,8,97,48
+tld-7014,Autolinee Toscane - Urbano Siena,SI0020_600,Baviera,43.340219,11.298915,bus,7,68,34
+tld-7014,Autolinee Toscane - Urbano Siena,SI0021_600,Province 17,43.339946,11.301599,bus,7,69,35
+tld-7014,Autolinee Toscane - Urbano Siena,SI0022_600,Province 1,43.341346,11.303658,bus,7,69,35
+tld-7014,Autolinee Toscane - Urbano Siena,SI0023_600,Province,43.342292,11.304947,bus,7,69,35
+tld-7014,Autolinee Toscane - Urbano Siena,SI0024_600,Vecchietta 30,43.326085,11.33628,bus,1,14,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI0025_600,Vecchietta 130,43.325023,11.338592,bus,1,14,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI0026_600,Piazza Matteotti,43.321503,11.329045,bus,1,74,55
+tld-7014,Autolinee Toscane - Urbano Siena,SI0027_600,Prato Sant'Agostino,43.314572,11.330892,bus,1,3,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI0037_600,San Dalmazio,43.345412,11.293848,bus,5,34,20
+tld-7014,Autolinee Toscane - Urbano Siena,SI0038_600,Fornace Vecchia Est,43.296353,11.340852,bus,1,45,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI0039_600,Province Parcheggio,43.342516,11.304901,bus,6,64,30
+tld-7014,Autolinee Toscane - Urbano Siena,SI0040_600,Province 2,43.341335,11.303443,bus,6,64,30
+tld-7014,Autolinee Toscane - Urbano Siena,SI0041_600,Province 46,43.339923,11.301254,bus,6,64,30
+tld-7014,Autolinee Toscane - Urbano Siena,SI0042_600,Baviera,43.340416,11.29896,bus,6,64,30
+tld-7014,Autolinee Toscane - Urbano Siena,SI0043_600,Aldobrandino,43.339995,11.297607,bus,7,93,44
+tld-7014,Autolinee Toscane - Urbano Siena,SI0044_600,Acquacalda,43.338146,11.297862,bus,7,93,44
+tld-7014,Autolinee Toscane - Urbano Siena,SI0045_600,Tolomei,43.337183,11.301968,bus,5,34,15
+tld-7014,Autolinee Toscane - Urbano Siena,SI0046_600,Cittadini,43.336765,11.305914,bus,5,34,15
+tld-7014,Autolinee Toscane - Urbano Siena,SI0047_600,Uncinello,43.335348,11.307916,bus,9,94,59
+tld-7014,Autolinee Toscane - Urbano Siena,SI0048_600,Palazzo Diavoli,43.332154,11.313685,bus,10,120,59
+tld-7014,Autolinee Toscane - Urbano Siena,SI0049_600,Bivio Montebello,43.331159,11.316802,bus,10,120,59
+tld-7014,Autolinee Toscane - Urbano Siena,SI0050_600,Cavour,43.329964,11.319302,bus,10,120,59
+tld-7014,Autolinee Toscane - Urbano Siena,SI0051_600,Caduti Di Vicobello,43.331122,11.318207,bus,3,16,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI0052_600,Sclavo,43.332515,11.318395,bus,12,84,33
+tld-7014,Autolinee Toscane - Urbano Siena,SI0053_600,Ferrovia,43.331089,11.32257,bus,20,241,81
+tld-7014,Autolinee Toscane - Urbano Siena,SI0054_600,Mazzini,43.329043,11.327335,bus,24,247,80
+tld-7014,Autolinee Toscane - Urbano Siena,SI0055_600,Mazzini 73,43.32759,11.329264,bus,24,218,66
+tld-7014,Autolinee Toscane - Urbano Siena,SI0056_600,Vecchia Stazione,43.325814,11.331872,bus,24,217,66
+tld-7014,Autolinee Toscane - Urbano Siena,SI0057_600,Garibaldi,43.324836,11.330515,bus,21,294,89
+tld-7014,Autolinee Toscane - Urbano Siena,SI0058_600,Piazza Del Sale,43.324114,11.328289,bus,12,118,66
+tld-7014,Autolinee Toscane - Urbano Siena,SI0059_600,Gazzani,43.324327,11.32712,bus,6,8,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI0060_600,Boninsegna 19,43.324528,11.337905,bus,2,29,14
+tld-7014,Autolinee Toscane - Urbano Siena,SI0061_600,Mentana,43.331561,11.313082,bus,6,61,28
+tld-7014,Autolinee Toscane - Urbano Siena,SI0062_600,Porta Camollìa,43.32822,11.324012,bus,7,65,46
+tld-7014,Autolinee Toscane - Urbano Siena,SI0063_600,Antiporto Camollìa,43.328877,11.321968,bus,10,82,48
+tld-7014,Autolinee Toscane - Urbano Siena,SI0064_600,Antiporto Camollìa,43.328711,11.322036,bus,13,109,59
+tld-7014,Autolinee Toscane - Urbano Siena,SI0065_600,Porta Camollìa,43.328111,11.32418,bus,11,107,59
+tld-7014,Autolinee Toscane - Urbano Siena,SI0066_600,Montluc,43.327065,11.324688,bus,21,149,78
+tld-7014,Autolinee Toscane - Urbano Siena,SI0067_600,Montluc,43.325758,11.325251,bus,21,149,78
+tld-7014,Autolinee Toscane - Urbano Siena,SI0068_600,Fratelli Cadorna,43.323715,11.324756,bus,22,141,75
+tld-7014,Autolinee Toscane - Urbano Siena,SI0070_600,Aretina Due Ponti,43.315988,11.354856,bus,8,96,49
+tld-7014,Autolinee Toscane - Urbano Siena,SI0071_600,Aretina 127,43.315228,11.352049,bus,8,96,49
+tld-7014,Autolinee Toscane - Urbano Siena,SI0072_600,Aretina 65,43.315095,11.347343,bus,8,96,49
+tld-7014,Autolinee Toscane - Urbano Siena,SI0073_600,Porta Pispini,43.317114,11.343696,bus,15,117,48
+tld-7014,Autolinee Toscane - Urbano Siena,SI0074_600,Vivaldi,43.318017,11.342355,bus,11,40,14
+tld-7014,Autolinee Toscane - Urbano Siena,SI0075_600,Peruzzi,43.319005,11.339437,bus,10,38,14
+tld-7014,Autolinee Toscane - Urbano Siena,SI0076_600,Porta Ovile,43.323635,11.333975,bus,10,38,14
+tld-7014,Autolinee Toscane - Urbano Siena,SI0080_600,Quinto Settano,43.335971,11.305518,bus,4,64,48
+tld-7014,Autolinee Toscane - Urbano Siena,SI0081_600,Alessandro Piccolomini,43.335482,11.302834,bus,4,64,48
+tld-7014,Autolinee Toscane - Urbano Siena,SI0082_600,Colombini 60,43.334346,11.300261,bus,4,64,48
+tld-7014,Autolinee Toscane - Urbano Siena,SI0083_600,Dante 3,43.333021,11.298107,bus,4,63,20
+tld-7014,Autolinee Toscane - Urbano Siena,SI0084_600,Via Dante,43.332029,11.296189,bus,4,63,20
+tld-7014,Autolinee Toscane - Urbano Siena,SI0085_600,Bivio Cavalcanti,43.330889,11.296509,bus,4,63,20
+tld-7014,Autolinee Toscane - Urbano Siena,SI0086_600,Cozzarelli 8,43.318903,11.342593,bus,1,2,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI0087_600,Piazza Petriccio,43.331805,11.300405,bus,6,122,35
+tld-7014,Autolinee Toscane - Urbano Siena,SI0088_600,Bivio Cavalcanti,43.331343,11.296949,bus,5,59,15
+tld-7014,Autolinee Toscane - Urbano Siena,SI0089_600,Via Dante,43.331984,11.296652,bus,5,59,15
+tld-7014,Autolinee Toscane - Urbano Siena,SI0090_600,Dante 3,43.333107,11.298309,bus,5,59,15
+tld-7014,Autolinee Toscane - Urbano Siena,SI0091_600,Colombini,43.334348,11.300495,bus,4,60,44
+tld-7014,Autolinee Toscane - Urbano Siena,SI0092_600,Alessandro Piccolomini,43.335469,11.303016,bus,4,60,44
+tld-7014,Autolinee Toscane - Urbano Siena,SI0093_600,Quinto Settano,43.335834,11.305368,bus,4,60,44
+tld-7014,Autolinee Toscane - Urbano Siena,SI0094_600,Fortezza Medicea,43.322847,11.321804,bus,10,53,30
+tld-7014,Autolinee Toscane - Urbano Siena,SI0095_600,Veneto,43.320692,11.322655,bus,10,53,30
+tld-7014,Autolinee Toscane - Urbano Siena,SI0096_600,San Domenico,43.320276,11.326338,bus,15,136,71
+tld-7014,Autolinee Toscane - Urbano Siena,SI0099_600,Raimondo Da Capua,43.336161,11.299295,bus,5,33,14
+tld-7014,Autolinee Toscane - Urbano Siena,SI0100_600,Peruzzi,43.31891,11.339313,bus,4,33,15
+tld-7014,Autolinee Toscane - Urbano Siena,SI0101_600,Vivaldi,43.318149,11.342207,bus,5,35,15
+tld-7014,Autolinee Toscane - Urbano Siena,SI0102_600,Porta Pispini,43.31708,11.34324,bus,9,113,49
+tld-7014,Autolinee Toscane - Urbano Siena,SI0103_600,Aretina 100,43.315092,11.347141,bus,5,94,49
+tld-7014,Autolinee Toscane - Urbano Siena,SI0104_600,Aretina 158,43.315213,11.352314,bus,5,94,49
+tld-7014,Autolinee Toscane - Urbano Siena,SI0105_600,Aretina Due Ponti,43.315914,11.355017,bus,5,94,49
+tld-7014,Autolinee Toscane - Urbano Siena,SI0107_600,Esterna Fontebranda 35,43.315893,11.320745,bus,4,27,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI0108_600,Avignone Giardini,43.330448,11.315216,bus,6,33,14
+tld-7014,Autolinee Toscane - Urbano Siena,SI0109_600,Luglie 6,43.306304,11.340107,bus,1,3,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI0110_600,Luglie,43.30327,11.346303,bus,1,5,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI0111_600,Avignone,43.329213,11.318642,bus,7,34,14
+tld-7014,Autolinee Toscane - Urbano Siena,SI0112_600,Pisacane Istituti Scolastici,43.326341,11.317656,bus,8,35,14
+tld-7014,Autolinee Toscane - Urbano Siena,SI0113_600,Pisacane,43.324508,11.318886,bus,8,35,14
+tld-7014,Autolinee Toscane - Urbano Siena,SI0114_600,Fonti Di Pescaia,43.325132,11.321852,bus,4,31,14
+tld-7014,Autolinee Toscane - Urbano Siena,SI0115_600,Battisti,43.323528,11.32169,bus,4,55,27
+tld-7014,Autolinee Toscane - Urbano Siena,SI0116_600,Montesanto,43.322119,11.320076,bus,4,55,27
+tld-7014,Autolinee Toscane - Urbano Siena,SI0117_600,Residenza 24 Maggio,43.320264,11.319825,bus,4,55,27
+tld-7014,Autolinee Toscane - Urbano Siena,SI0118_600,24 Maggio 19,43.318305,11.321952,bus,4,55,27
+tld-7014,Autolinee Toscane - Urbano Siena,SI0119_600,Fruschelli,43.319488,11.323202,bus,4,55,27
+tld-7014,Autolinee Toscane - Urbano Siena,SI0120_600,Biagio Di Montluc,43.325799,11.325496,bus,7,7,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI0121_600,Montluc 18,43.326972,11.324788,bus,7,7,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI0122_600,Don Minzoni,43.32684,11.327544,bus,16,128,75
+tld-7014,Autolinee Toscane - Urbano Siena,SI0123_600,Le Lupe,43.325098,11.331482,bus,16,128,75
+tld-7014,Autolinee Toscane - Urbano Siena,SI0124_600,Lippo Memmi,43.325924,11.332701,bus,1,28,14
+tld-7014,Autolinee Toscane - Urbano Siena,SI0125_600,Valdambrino 4,43.32525,11.334976,bus,1,14,14
+tld-7014,Autolinee Toscane - Urbano Siena,SI0126_600,Lorenzetti,43.323774,11.33888,bus,1,14,14
+tld-7014,Autolinee Toscane - Urbano Siena,SI0127_600,Boninsegna 56,43.322396,11.341507,bus,1,28,14
+tld-7014,Autolinee Toscane - Urbano Siena,SI0128_600,Massetana Distributore,43.302602,11.324041,bus,6,57,13
+tld-7014,Autolinee Toscane - Urbano Siena,SI0129_600,Ravacciano,43.321913,11.343001,bus,2,57,28
+tld-7014,Autolinee Toscane - Urbano Siena,SI0130_600,Boninsegna 53,43.322562,11.341356,bus,2,29,14
+tld-7014,Autolinee Toscane - Urbano Siena,SI0131_600,Bivio Lippo Vanni,43.323818,11.339083,bus,2,29,14
+tld-7014,Autolinee Toscane - Urbano Siena,SI0132_600,Bivio Maitani,43.325609,11.335518,bus,2,29,14
+tld-7014,Autolinee Toscane - Urbano Siena,SI0133_600,Simone Martini,43.325403,11.333622,bus,2,30,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI0135_600,Le Lupe,43.325379,11.331083,bus,16,50,25
+tld-7014,Autolinee Toscane - Urbano Siena,SI0136_600,Don Minzoni,43.326946,11.327498,bus,16,79,39
+tld-7014,Autolinee Toscane - Urbano Siena,SI0137_600,Via Tozzi,43.322005,11.327807,bus,11,146,70
+tld-7014,Autolinee Toscane - Urbano Siena,SI0137_A_600,Via Tozzi (Arrivo),43.322005,11.327807,bus,2,29,15
+tld-7014,Autolinee Toscane - Urbano Siena,SI0138_600,Curtatone,43.320779,11.327108,bus,10,118,58
+tld-7014,Autolinee Toscane - Urbano Siena,SI0139_600,Pannilunghi,43.319865,11.322793,bus,7,85,43
+tld-7014,Autolinee Toscane - Urbano Siena,SI0140_600,24 Maggio,43.318528,11.321828,bus,7,85,43
+tld-7014,Autolinee Toscane - Urbano Siena,SI0141_600,Residenza 24 Maggio,43.320407,11.319925,bus,6,57,29
+tld-7014,Autolinee Toscane - Urbano Siena,SI0142_600,Montesanto,43.322102,11.320248,bus,6,57,29
+tld-7014,Autolinee Toscane - Urbano Siena,SI0143_600,Battisti,43.323864,11.322097,bus,8,61,29
+tld-7014,Autolinee Toscane - Urbano Siena,SI0144_600,Fonti Di Pescaia,43.325177,11.3221,bus,1,28,14
+tld-7014,Autolinee Toscane - Urbano Siena,SI0145_600,Pisacane,43.324711,11.319528,bus,7,34,14
+tld-7014,Autolinee Toscane - Urbano Siena,SI0146_600,Pisacane Istituti Scolastici,43.326752,11.317813,bus,7,34,14
+tld-7014,Autolinee Toscane - Urbano Siena,SI0147_600,Mameli 46,43.32973,11.318205,bus,4,31,14
+tld-7014,Autolinee Toscane - Urbano Siena,SI0148_600,Mameli 82,43.3313,11.315303,bus,4,31,14
+tld-7014,Autolinee Toscane - Urbano Siena,SI0149_600,Poggiarello,43.328198,11.314847,bus,1,28,14
+tld-7014,Autolinee Toscane - Urbano Siena,SI0150_600,Mentana Di Sotto,43.330768,11.314475,bus,1,28,14
+tld-7014,Autolinee Toscane - Urbano Siena,SI0151_600,Bivio Vestri,43.329043,11.315327,bus,1,28,14
+tld-7014,Autolinee Toscane - Urbano Siena,SI0152_600,Bivio Custoza,43.329259,11.314512,bus,1,28,14
+tld-7014,Autolinee Toscane - Urbano Siena,SI0153_600,Mentana Hotel Garden,43.330604,11.313052,bus,1,28,14
+tld-7014,Autolinee Toscane - Urbano Siena,SI0154_600,Luglie 6,43.306316,11.340166,bus,1,3,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI0155_600,Ponte Di Romana,43.316899,11.337803,bus,5,71,35
+tld-7014,Autolinee Toscane - Urbano Siena,SI0156_600,Via Roma,43.315226,11.339682,bus,5,71,35
+tld-7014,Autolinee Toscane - Urbano Siena,SI0157_600,Bivio Gigli,43.31146,11.339288,bus,4,67,35
+tld-7014,Autolinee Toscane - Urbano Siena,SI0158_600,Piccolomini,43.308964,11.338961,bus,4,67,35
+tld-7014,Autolinee Toscane - Urbano Siena,SI0159_600,Valli,43.306394,11.338937,bus,4,66,35
+tld-7014,Autolinee Toscane - Urbano Siena,SI0160_600,Bellemme,43.303033,11.337411,bus,4,66,35
+tld-7014,Autolinee Toscane - Urbano Siena,SI0161_600,Bivio Arbiola,43.300097,11.337188,bus,4,66,35
+tld-7014,Autolinee Toscane - Urbano Siena,SI0162_600,Limite Del Suburbio,43.298022,11.338012,bus,4,66,35
+tld-7014,Autolinee Toscane - Urbano Siena,SI0163_600,Fornace Vecchia,43.296278,11.340726,bus,4,66,35
+tld-7014,Autolinee Toscane - Urbano Siena,SI0164_600,Cassia Sud Distributore,43.292978,11.343359,bus,5,123,63
+tld-7014,Autolinee Toscane - Urbano Siena,SI0165_600,Bivio Tressa,43.289055,11.34392,bus,3,3,1
+tld-7014,Autolinee Toscane - Urbano Siena,SI0166_600,Cassia Sud 37,43.292645,11.343603,bus,7,122,62
+tld-7014,Autolinee Toscane - Urbano Siena,SI0167_600,Bivio Cipresso,43.299694,11.328609,bus,7,57,13
+tld-7014,Autolinee Toscane - Urbano Siena,SI0168_600,Massetana Negozi,43.304186,11.32208,bus,8,58,13
+tld-7014,Autolinee Toscane - Urbano Siena,SI0169_600,Massetana Romana,43.305511,11.31908,bus,8,58,13
+tld-7014,Autolinee Toscane - Urbano Siena,SI0171_600,Bivio Giuggiolo,43.309328,11.320192,bus,3,63,28
+tld-7014,Autolinee Toscane - Urbano Siena,SI0172_600,San Marco 22,43.309997,11.326307,bus,3,63,28
+tld-7014,Autolinee Toscane - Urbano Siena,SI0173_600,Porta San Marco,43.311887,11.324751,bus,4,90,28
+tld-7014,Autolinee Toscane - Urbano Siena,SI0174_600,Bivio Gigli,43.316672,11.344498,bus,1,1,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI0175_600,Cerchia,43.314676,11.330666,bus,5,88,28
+tld-7014,Autolinee Toscane - Urbano Siena,SI0176_600,Mattioli,43.3124,11.332407,bus,6,91,28
+tld-7014,Autolinee Toscane - Urbano Siena,SI0177_600,Porta Tufi,43.311539,11.33278,bus,8,94,41
+tld-7014,Autolinee Toscane - Urbano Siena,SI0178_600,Cimitero,43.309182,11.331898,bus,6,92,41
+tld-7014,Autolinee Toscane - Urbano Siena,SI0179_600,Tufi 18,43.307281,11.330778,bus,5,91,41
+tld-7014,Autolinee Toscane - Urbano Siena,SI0180_600,Vecchia Tufi,43.305451,11.32938,bus,5,91,41
+tld-7014,Autolinee Toscane - Urbano Siena,SI0181_600,Bivio Cipresso,43.302443,11.32991,bus,5,91,41
+tld-7014,Autolinee Toscane - Urbano Siena,SI0182_600,Hotel Ai Tufi,43.298072,11.331609,bus,7,57,13
+tld-7014,Autolinee Toscane - Urbano Siena,SI0183_600,Parcheggio Tufi 2,43.295897,11.334836,bus,4,84,28
+tld-7014,Autolinee Toscane - Urbano Siena,SI0184_600,Parcheggio Tufi 2,43.296029,11.334823,bus,6,80,27
+tld-7014,Autolinee Toscane - Urbano Siena,SI0186_600,Fornace Vecchia,43.296532,11.340276,bus,5,68,35
+tld-7014,Autolinee Toscane - Urbano Siena,SI0187_600,Limite Del Suburbio,43.297826,11.338466,bus,5,68,35
+tld-7014,Autolinee Toscane - Urbano Siena,SI0188_600,Bivio Arbiola,43.300135,11.337296,bus,5,68,35
+tld-7014,Autolinee Toscane - Urbano Siena,SI0189_600,Bellemme,43.303159,11.337445,bus,5,68,35
+tld-7014,Autolinee Toscane - Urbano Siena,SI0190_600,Valli,43.306569,11.339201,bus,5,68,35
+tld-7014,Autolinee Toscane - Urbano Siena,SI0191_600,Piccolomini,43.308709,11.339046,bus,5,70,35
+tld-7014,Autolinee Toscane - Urbano Siena,SI0192_600,Bivio Gigli,43.311542,11.339424,bus,5,70,35
+tld-7014,Autolinee Toscane - Urbano Siena,SI0194_600,Cozzarelli,43.319272,11.344304,bus,1,2,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI0195_600,Coroncina Capolinea,43.288916,11.343611,bus,4,238,122
+tld-7014,Autolinee Toscane - Urbano Siena,SI0196_600,Simone Martini,43.325787,11.333784,bus,8,64,3
+tld-7014,Autolinee Toscane - Urbano Siena,SI0197_600,Madonnina Rossa,43.327671,11.340203,bus,5,61,16
+tld-7014,Autolinee Toscane - Urbano Siena,SI0198_600,Poggio Ai Pini,43.329357,11.342532,bus,5,61,16
+tld-7014,Autolinee Toscane - Urbano Siena,SI0199_600,Bottega Nuova,43.332038,11.344158,bus,5,61,16
+tld-7014,Autolinee Toscane - Urbano Siena,SI0200_600,Bivio Le Tolfe,43.334414,11.344827,bus,5,61,16
+tld-7014,Autolinee Toscane - Urbano Siena,SI0201_600,Osservanza,43.335466,11.341353,bus,5,61,16
+tld-7014,Autolinee Toscane - Urbano Siena,SI0202_600,Istituto Agrario,43.336391,11.339364,bus,8,64,16
+tld-7014,Autolinee Toscane - Urbano Siena,SI0203_600,Villa Scacciapensieri,43.336179,11.336677,bus,8,64,16
+tld-7014,Autolinee Toscane - Urbano Siena,SI0204_600,Scacciapensieri,43.336481,11.332613,bus,8,64,16
+tld-7014,Autolinee Toscane - Urbano Siena,SI0205_600,Campeggio,43.337866,11.329322,bus,6,63,17
+tld-7014,Autolinee Toscane - Urbano Siena,SI0206_600,Bivio Rossini,43.338226,11.327882,bus,6,62,16
+tld-7014,Autolinee Toscane - Urbano Siena,SI0207_600,Via Verdi,43.337365,11.327518,bus,3,33,2
+tld-7014,Autolinee Toscane - Urbano Siena,SI0208_600,Malizia 59,43.335072,11.329261,bus,5,35,2
+tld-7014,Autolinee Toscane - Urbano Siena,SI0209_600,Malizia 33,43.331656,11.328933,bus,5,35,2
+tld-7014,Autolinee Toscane - Urbano Siena,SI0210_600,Malizia 5,43.331624,11.326818,bus,5,35,2
+tld-7014,Autolinee Toscane - Urbano Siena,SI0211_600,Via Gabrielli,43.337179,11.296285,bus,2,59,29
+tld-7014,Autolinee Toscane - Urbano Siena,SI0212_600,Gabrielli 3,43.339628,11.29624,bus,2,30,15
+tld-7014,Autolinee Toscane - Urbano Siena,SI0213_600,Bivio Bargagli,43.340803,11.297262,bus,2,30,15
+tld-7014,Autolinee Toscane - Urbano Siena,SI0214_600,Hotel Anna,43.345106,11.307337,bus,7,52,5
+tld-7014,Autolinee Toscane - Urbano Siena,SI0215_600,Incrocio Chiantigiana,43.346917,11.309665,bus,7,66,19
+tld-7014,Autolinee Toscane - Urbano Siena,SI0216_600,Vico Alto,43.343997,11.310599,bus,7,66,19
+tld-7014,Autolinee Toscane - Urbano Siena,SI0217_600,Vico Alto Edicola,43.341157,11.312705,bus,9,69,21
+tld-7014,Autolinee Toscane - Urbano Siena,SI0218_600,Bivio Emilia,43.339359,11.314375,bus,8,36,17
+tld-7014,Autolinee Toscane - Urbano Siena,SI0219_600,Vico Alto,43.337297,11.315603,bus,8,36,17
+tld-7014,Autolinee Toscane - Urbano Siena,SI0220_600,Terminal Pescaia,43.324195,11.319678,bus,8,97,56
+tld-7014,Autolinee Toscane - Urbano Siena,SI0221_600,Casone,43.317718,11.316486,bus,7,68,41
+tld-7014,Autolinee Toscane - Urbano Siena,SI0222_600,Colonna San Marco,43.309943,11.316544,bus,11,153,41
+tld-7014,Autolinee Toscane - Urbano Siena,SI0223_600,Strada Massetana,43.306895,11.316997,bus,5,55,13
+tld-7014,Autolinee Toscane - Urbano Siena,SI0224_600,Massetana Romana,43.305451,11.319,bus,5,55,13
+tld-7014,Autolinee Toscane - Urbano Siena,SI0225_600,Massetana Negozi,43.304157,11.322011,bus,5,55,13
+tld-7014,Autolinee Toscane - Urbano Siena,SI0226_600,Porta Laterina,43.314693,11.324624,bus,2,36,18
+tld-7014,Autolinee Toscane - Urbano Siena,SI0227_600,Esterna Fontebranda 35,43.315785,11.320354,bus,4,31,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI0228_600,Tufi 55,43.299229,11.332275,bus,5,84,40
+tld-7014,Autolinee Toscane - Urbano Siena,SI0229_600,Bivio Mandorlo,43.30261,11.32975,bus,5,84,40
+tld-7014,Autolinee Toscane - Urbano Siena,SI0230_600,Vecchia Dei Tufi,43.305486,11.32952,bus,5,84,40
+tld-7014,Autolinee Toscane - Urbano Siena,SI0231_600,Tufi 18,43.307208,11.330802,bus,5,84,40
+tld-7014,Autolinee Toscane - Urbano Siena,SI0232_600,Cimitero,43.309241,11.332031,bus,6,85,40
+tld-7014,Autolinee Toscane - Urbano Siena,SI0233_600,Porta Tufi,43.311535,11.332988,bus,5,86,40
+tld-7014,Autolinee Toscane - Urbano Siena,SI0234_600,Mattioli,43.312203,11.332617,bus,4,82,27
+tld-7014,Autolinee Toscane - Urbano Siena,SI0235_600,Sant'Agostino,43.314715,11.3309,bus,4,82,27
+tld-7014,Autolinee Toscane - Urbano Siena,SI0236_600,Via Del Colle,43.317842,11.319244,bus,1,28,14
+tld-7014,Autolinee Toscane - Urbano Siena,SI0237_600,Mascagni,43.315395,11.327565,bus,2,58,28
+tld-7014,Autolinee Toscane - Urbano Siena,SI0238_600,Due Porte,43.315461,11.327526,bus,2,55,27
+tld-7014,Autolinee Toscane - Urbano Siena,SI0239_600,Bastianini,43.314699,11.325982,bus,1,55,27
+tld-7014,Autolinee Toscane - Urbano Siena,SI0240_600,Monticchiello,43.318895,11.32112,bus,1,28,14
+tld-7014,Autolinee Toscane - Urbano Siena,SI0241_600,Pozzo Di San Marco,43.31281,11.327149,bus,2,82,27
+tld-7014,Autolinee Toscane - Urbano Siena,SI0242_600,Porta San Marco,43.311993,11.3247,bus,2,82,27
+tld-7014,Autolinee Toscane - Urbano Siena,SI0243_600,San Marco 22,43.309939,11.326127,bus,1,55,27
+tld-7014,Autolinee Toscane - Urbano Siena,SI0244_600,Bivio Giuggiolo,43.30927,11.319867,bus,1,55,27
+tld-7014,Autolinee Toscane - Urbano Siena,SI0245_600,Colonna San Marco,43.310204,11.317106,bus,11,148,40
+tld-7014,Autolinee Toscane - Urbano Siena,SI0246_600,Parcheggio Fagiolone,43.314438,11.317824,bus,9,95,40
+tld-7014,Autolinee Toscane - Urbano Siena,SI0247_600,Casone,43.317314,11.316837,bus,6,64,40
+tld-7014,Autolinee Toscane - Urbano Siena,SI0248_600,Pescaia Alta,43.324205,11.320946,bus,6,65,40
+tld-7014,Autolinee Toscane - Urbano Siena,SI0249_600,Vico Alto,43.337271,11.31582,bus,5,31,14
+tld-7014,Autolinee Toscane - Urbano Siena,SI0250_600,Bivio Emilia,43.33934,11.314618,bus,5,31,14
+tld-7014,Autolinee Toscane - Urbano Siena,SI0251_600,Regioni,43.340804,11.313878,bus,5,31,14
+tld-7014,Autolinee Toscane - Urbano Siena,SI0252_600,Vico Alto,43.344072,11.31063,bus,4,59,14
+tld-7014,Autolinee Toscane - Urbano Siena,SI0253_600,Incrocio Chiantigiana,43.347097,11.309594,bus,4,59,14
+tld-7014,Autolinee Toscane - Urbano Siena,SI0255_600,Bivio Bargagli,43.340831,11.297014,bus,2,30,15
+tld-7014,Autolinee Toscane - Urbano Siena,SI0256_600,Gabrielli 6,43.339486,11.296111,bus,2,30,15
+tld-7014,Autolinee Toscane - Urbano Siena,SI0257_600,Santa  Lucia,43.313933,11.328706,bus,2,30,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI0258_600,Piazza Calabria,43.342733,11.312892,bus,8,63,16
+tld-7014,Autolinee Toscane - Urbano Siena,SI0259_600,Parcheggio Palasport,43.333283,11.317551,bus,8,36,17
+tld-7014,Autolinee Toscane - Urbano Siena,SI0260_600,Fontebecci,43.342338,11.305879,bus,4,29,1
+tld-7014,Autolinee Toscane - Urbano Siena,SI0261_600,Lo Stellino,43.340232,11.305872,bus,4,29,1
+tld-7014,Autolinee Toscane - Urbano Siena,SI0262_600,Torre Fiorentina,43.336893,11.307553,bus,4,29,1
+tld-7014,Autolinee Toscane - Urbano Siena,SI0263_600,Gallori,43.317785,11.313625,bus,2,30,15
+tld-7014,Autolinee Toscane - Urbano Siena,SI0264_600,Gallori 30,43.316735,11.312053,bus,2,30,15
+tld-7014,Autolinee Toscane - Urbano Siena,SI0265_600,Michelangelo,43.317798,11.312282,bus,2,30,15
+tld-7014,Autolinee Toscane - Urbano Siena,SI0266_600,Poggio Al Vento,43.319342,11.313401,bus,2,30,15
+tld-7014,Autolinee Toscane - Urbano Siena,SI0267_600,Osservatorio,43.321367,11.312998,bus,2,30,15
+tld-7014,Autolinee Toscane - Urbano Siena,SI0268_600,Fracassi,43.324192,11.312893,bus,2,30,15
+tld-7014,Autolinee Toscane - Urbano Siena,SI0269_600,Custoza,43.327383,11.311813,bus,2,30,15
+tld-7014,Autolinee Toscane - Urbano Siena,SI0270_600,Cappuccini,43.331677,11.311702,bus,2,30,15
+tld-7014,Autolinee Toscane - Urbano Siena,SI0272_600,Lippo Memmi,43.326007,11.333272,bus,2,29,14
+tld-7014,Autolinee Toscane - Urbano Siena,SI0273_600,Veneto,43.321104,11.321992,bus,3,33,15
+tld-7014,Autolinee Toscane - Urbano Siena,SI0274_600,Fortezza Medicea,43.323115,11.322294,bus,1,29,15
+tld-7014,Autolinee Toscane - Urbano Siena,SI0275_600,Nazario Sauro,43.325307,11.324783,bus,6,82,43
+tld-7014,Autolinee Toscane - Urbano Siena,SI0276_600,Ricasoli 45,43.327066,11.324096,bus,2,15,2
+tld-7014,Autolinee Toscane - Urbano Siena,SI0277_600,Liguria,43.342685,11.311722,bus,9,67,19
+tld-7014,Autolinee Toscane - Urbano Siena,SI0278_600,Santa Lucia,43.31387,11.328404,bus,3,59,28
+tld-7014,Autolinee Toscane - Urbano Siena,SI0279_600,Sperandie,43.31153,11.327005,bus,4,32,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI0281_600,San Marco 16,43.311158,11.32635,bus,3,63,28
+tld-7014,Autolinee Toscane - Urbano Siena,SI0282_600,San Marco 16,43.310961,11.326517,bus,1,55,27
+tld-7014,Autolinee Toscane - Urbano Siena,SI0283_600,Piazzetta Tolomei,43.33559,11.299863,bus,4,66,36
+tld-7014,Autolinee Toscane - Urbano Siena,SI0284_600,Xxiv Maggio 90,43.31965,11.319777,bus,1,28,14
+tld-7014,Autolinee Toscane - Urbano Siena,SI0285_600,Ciacci 38,43.317878,11.318476,bus,1,28,14
+tld-7014,Autolinee Toscane - Urbano Siena,SI0286_600,Piazzetta,43.319258,11.346021,bus,1,2,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI0287_600,Piazzetta Colle,43.316231,11.318388,bus,1,56,28
+tld-7014,Autolinee Toscane - Urbano Siena,SI0288_600,Mencattelli,43.318602,11.320462,bus,1,28,14
+tld-7014,Autolinee Toscane - Urbano Siena,SI0289_600,Martiri Di Scalvaia,43.31782,11.320417,bus,1,28,14
+tld-7014,Autolinee Toscane - Urbano Siena,SI0290_600,Bivio Scaletta,43.317409,11.322274,bus,1,28,14
+tld-7014,Autolinee Toscane - Urbano Siena,SI0291_600,Bonci,43.318158,11.323615,bus,1,28,14
+tld-7014,Autolinee Toscane - Urbano Siena,SI0292_600,25 Aprile,43.320933,11.324301,bus,1,28,14
+tld-7014,Autolinee Toscane - Urbano Siena,SI0293_600,Piazzetta Tolomei,43.335463,11.299682,bus,4,62,32
+tld-7014,Autolinee Toscane - Urbano Siena,SI0294_600,Scotte 4,43.344252,11.328914,bus,1,54,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI0295_600,Bracci Coop,43.332108,11.3262,bus,18,160,44
+tld-7014,Autolinee Toscane - Urbano Siena,SI0296_600,Bracci,43.336479,11.325468,bus,18,160,44
+tld-7014,Autolinee Toscane - Urbano Siena,SI0297_600,Bracci Bivio Orlandi,43.34035,11.324464,bus,17,157,44
+tld-7014,Autolinee Toscane - Urbano Siena,SI0298_600,Policlinico Le Scotte,43.342771,11.32656,bus,14,152,44
+tld-7014,Autolinee Toscane - Urbano Siena,SI0299_600,Policlinico Le Scotte,43.342885,11.326689,bus,11,122,43
+tld-7014,Autolinee Toscane - Urbano Siena,SI0300_600,Mario Bracci,43.341829,11.324981,bus,18,269,87
+tld-7014,Autolinee Toscane - Urbano Siena,SI0301_600,Bracci,43.336441,11.32529,bus,12,150,45
+tld-7014,Autolinee Toscane - Urbano Siena,SI0302_600,Bivio Giuseppe Pietri,43.33344,11.325588,bus,12,150,45
+tld-7014,Autolinee Toscane - Urbano Siena,SI0303_600,Bracci Coop,43.332119,11.326005,bus,12,150,45
+tld-7014,Autolinee Toscane - Urbano Siena,SI0306_600,Busseto,43.319303,11.342441,bus,1,2,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI0309_600,Certosa,43.310742,11.344686,bus,1,15,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI0310_600,Linaiolo,43.31222,11.348129,bus,1,15,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI0311_600,Il Canto,43.310757,11.350004,bus,1,15,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI0312_600,Peruzza,43.309273,11.353796,bus,1,15,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI0313_600,Certosa 79,43.309375,11.357186,bus,1,15,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI0314_600,Certosa 83,43.306654,11.360187,bus,1,15,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI0315_600,Certosa 126,43.305031,11.361742,bus,1,15,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI0316_600,Certosa 134,43.302846,11.363928,bus,1,15,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI0317_600,Certosa 107,43.300741,11.365712,bus,1,15,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI0318_600,Bivio La Torre,43.298697,11.368027,bus,1,15,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI0319_600,Certosa,43.294652,11.369159,bus,1,14,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI0320_600,Linaiolo,43.312306,11.348087,bus,1,16,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI0321_600,S.Pietrino,43.290164,11.371486,bus,1,14,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI0322_600,San Pietrino 162,43.289906,11.37169,bus,1,14,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI0323_600,Strada Di Certosa,43.294713,11.369209,bus,1,14,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI0325_600,Bivio La Torre,43.298753,11.367984,bus,1,16,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI0326_600,Certosa 107,43.300807,11.365767,bus,1,16,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI0327_600,Certosa 134,43.302888,11.363982,bus,1,16,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI0328_600,Certosa 95,43.305149,11.361799,bus,1,16,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI0329_600,Certosa 85,43.306746,11.360119,bus,1,16,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI0330_600,Certosa 79,43.309432,11.357163,bus,1,16,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI0331_600,Peruzza,43.309307,11.353771,bus,1,16,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI0332_600,Il Canto,43.310822,11.350078,bus,1,16,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI0333_600,Certosa,43.31083,11.344572,bus,1,16,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI0334_600,Certosa 166,43.288035,11.378764,bus,1,12,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI0335_600,Strada Di Certosa 166,43.288071,11.378909,bus,1,12,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI0337_600,Abbadia Ruffolo,43.296382,11.379101,bus,4,28,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI0339_600,Renaccio 31,43.294976,11.37953,bus,3,16,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI0340_600,Bivio San Pietrino,43.287758,11.37963,bus,4,5,1
+tld-7014,Autolinee Toscane - Urbano Siena,SI0341_600,Zona Industriale,43.282807,11.377841,bus,4,5,1
+tld-7014,Autolinee Toscane - Urbano Siena,SI0342_600,Fattoria Di Renaccio,43.282356,11.372314,bus,4,5,1
+tld-7014,Autolinee Toscane - Urbano Siena,SI0343_600,Renaccio,43.283491,11.368051,bus,4,5,1
+tld-7014,Autolinee Toscane - Urbano Siena,SI0344_600,Renaccio 19,43.282769,11.365822,bus,4,5,1
+tld-7014,Autolinee Toscane - Urbano Siena,SI0345_600,Renaccio 1,43.283928,11.359097,bus,4,5,1
+tld-7014,Autolinee Toscane - Urbano Siena,SI0346_600,Bivio Dei Fuochi,43.285128,11.354436,bus,4,5,1
+tld-7014,Autolinee Toscane - Urbano Siena,SI0347_600,Cassia Sud 125,43.285497,11.350945,bus,3,3,1
+tld-7014,Autolinee Toscane - Urbano Siena,SI0348_600,Gigli 41,43.313233,11.341589,bus,6,21,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI0349_600,Gigli 27,43.315236,11.342472,bus,6,21,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI0350_600,Istituti Biologici,43.342099,11.321112,bus,13,65,32
+tld-7014,Autolinee Toscane - Urbano Siena,SI0351_600,Bivio De Gasperi,43.345599,11.323005,bus,11,42,34
+tld-7014,Autolinee Toscane - Urbano Siena,SI0352_600,Aldo Moro Mps,43.349602,11.325117,bus,11,42,34
+tld-7014,Autolinee Toscane - Urbano Siena,SI0353_600,Di Vittorio,43.348069,11.328028,bus,7,34,31
+tld-7014,Autolinee Toscane - Urbano Siena,SI0354_600,Via Nenni,43.349045,11.328033,bus,5,5,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI0355_600,Berlinguer,43.347401,11.327387,bus,10,40,32
+tld-7014,Autolinee Toscane - Urbano Siena,SI0356_600,Bivio Scotte,43.344149,11.325029,bus,10,40,32
+tld-7014,Autolinee Toscane - Urbano Siena,SI0357_600,Residenza Universitaria,43.342402,11.323962,bus,10,40,32
+tld-7014,Autolinee Toscane - Urbano Siena,SI0358_600,Gigli 12,43.315156,11.342407,bus,5,20,1
+tld-7014,Autolinee Toscane - Urbano Siena,SI0359_600,Gigli 44,43.313097,11.341382,bus,5,20,1
+tld-7014,Autolinee Toscane - Urbano Siena,SI0360_600,Bivio Tressa,43.288934,11.343795,bus,1,1,1
+tld-7014,Autolinee Toscane - Urbano Siena,SI0361_600,Cassia Sud 194,43.285367,11.351062,bus,1,1,1
+tld-7014,Autolinee Toscane - Urbano Siena,SI0369_600,Renaccio 42,43.2946,11.379889,bus,3,13,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI0370_600,V.Orlandi Lato Inc.Via,43.339539,11.325263,bus,3,3,1
+tld-7014,Autolinee Toscane - Urbano Siena,SI0371_600,Renaccio 13,43.292519,11.380829,bus,3,13,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI0372_600,Porta Laterina,43.314665,11.32474,bus,2,94,46
+tld-7014,Autolinee Toscane - Urbano Siena,SI0373_600,Nazario Sauro,43.32522,11.324978,bus,11,46,27
+tld-7014,Autolinee Toscane - Urbano Siena,SI0375_600,Renaccio 13,43.291645,11.380281,bus,3,16,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI0376_600,Piazza Mario Cioni,43.317421,11.341999,bus,5,80,34
+tld-7014,Autolinee Toscane - Urbano Siena,SI0377_600,Toselli Mercati,43.325231,11.343295,bus,7,33,13
+tld-7014,Autolinee Toscane - Urbano Siena,SI0378_600,Toselli Mps,43.323922,11.345105,bus,8,88,13
+tld-7014,Autolinee Toscane - Urbano Siena,SI0379_600,Piazza Mario Cioni,43.317357,11.342086,bus,6,82,34
+tld-7014,Autolinee Toscane - Urbano Siena,SI0380_600,Torre Fiorentina,43.337117,11.307465,bus,2,26,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI0381_600,Lo Stellino,43.340323,11.305918,bus,2,26,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI0382_600,Fontebecci,43.34255,11.306032,bus,2,26,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI0384_600,Porta Ovile,43.32361,11.333304,bus,4,33,15
+tld-7014,Autolinee Toscane - Urbano Siena,SI0385_600,Siena - Ferrovia,43.331382,11.323167,bus,8,8,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI0386_600,Le Cannelle,43.303818,11.313424,bus,3,30,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI0387_600,Costafabbri,43.30221,11.311304,bus,3,30,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI0406_600,Costafabbri,43.302368,11.311308,bus,1,27,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI0407_600,Le Cannelle,43.303778,11.31355,bus,1,27,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI0408_600,La Pellegrina,43.298268,11.308812,bus,2,28,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI0409_600,Pantanino,43.302242,11.29876,bus,1,2,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI0410_600,La Villa,43.303385,11.295722,bus,1,2,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI0411_600,Belcaro,43.306144,11.291269,bus,1,2,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI0412_600,Terrenzano Cantina,43.308217,11.288885,bus,1,2,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI0413_600,Montalbuccio,43.313283,11.286113,bus,1,2,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI0414_600,Galignano,43.31373,11.287879,bus,1,2,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI0415_600,Galignano 50,43.311778,11.293277,bus,1,2,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI0416_600,Villa Agostoli,43.310152,11.300399,bus,1,2,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI0417_600,Il Gallinaio,43.307212,11.306033,bus,1,2,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI0418_600,Tre Cancelli,43.305837,11.309,bus,1,2,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI0419_600,Str. Di Pieve A Bozzone,43.316015,11.35646,bus,1,1,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI0420_600,La Colonia,43.320412,11.364516,bus,1,2,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI0421_600,Quattro Torri,43.32104,11.368309,bus,1,1,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI0422_600,Strada Pieve A Bozzone,43.318554,11.360897,bus,1,1,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI0423_600,La Buca,43.320447,11.376385,bus,1,1,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI0424_600,La Pieve A Bozzone,43.319706,11.38618,bus,1,1,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI0425_600,Bivio Mociano,43.320249,11.390886,bus,1,2,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI0427_600,Guido Da Siena,43.331552,11.298597,bus,5,59,15
+tld-7014,Autolinee Toscane - Urbano Siena,SI0428_600,Guido Da Siena,43.331473,11.29885,bus,4,63,20
+tld-7014,Autolinee Toscane - Urbano Siena,SI0429_600,Tinello,43.306629,11.315023,bus,1,27,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI0430_600,Bivio Tinello,43.306472,11.315119,bus,3,30,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI0432_600,Aldo Moro Palestra,43.344107,11.321449,bus,11,43,35
+tld-7014,Autolinee Toscane - Urbano Siena,SI0433_600,Via Tegliacci,43.332866,11.299972,bus,1,1,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI0434_600,Via Tegliacci,43.332958,11.299874,bus,1,5,5
+tld-7014,Autolinee Toscane - Urbano Siena,SI0436_600,Laterino,43.314014,11.32247,bus,2,72,36
+tld-7014,Autolinee Toscane - Urbano Siena,SI0437_600,Cancello Whirlpool,43.318306,11.353243,bus,1,1,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI0438_600,Toselli Mercati,43.325238,11.343421,bus,5,83,13
+tld-7014,Autolinee Toscane - Urbano Siena,SI0439_600,La Veloce,43.316362,11.35759,bus,1,1,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI0440_600,Toselli Whirlpool,43.31771,11.353689,bus,6,8,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI0441_600,Porta Romana,43.314947,11.339747,bus,4,5,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI0442_600,Bivio Mociano,43.320204,11.39099,bus,1,1,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI0443_600,La Pieve A Bozzone,43.319807,11.386181,bus,1,2,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI0444_600,La Buca,43.320505,11.376233,bus,1,2,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI0445_600,Quattro Torri,43.321088,11.368207,bus,1,2,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI0446_600,Villa Colonia,43.320408,11.364371,bus,1,2,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI0447_600,Str. Di Pieve A Bozzone,43.316077,11.356395,bus,1,1,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI0448_600,La Veloce,43.316345,11.357771,bus,1,1,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI0449_600,Toselli Mps,43.324074,11.344944,bus,5,83,13
+tld-7014,Autolinee Toscane - Urbano Siena,SI0451_600,Porta Romana,43.312934,11.339529,bus,3,68,35
+tld-7014,Autolinee Toscane - Urbano Siena,SI0452_600,Rotonda Madonnina Rossa,43.327539,11.338207,bus,8,82,26
+tld-7014,Autolinee Toscane - Urbano Siena,SI0453_600,Ellera,43.314883,11.299851,bus,1,2,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI0454_600,Montalbuccio Circolo,43.315472,11.290835,bus,1,2,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI0456_600,Montalbuccio Bottega,43.316275,11.293332,bus,1,2,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI0460_600,Galoppatoio,43.296341,11.308666,bus,1,27,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI0461_600,Toscana 37,43.342392,11.314131,bus,3,30,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI0464_600,Pian Delle Fornaci,43.295143,11.308249,bus,2,28,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI0465_600,Costalpino,43.291741,11.304011,bus,2,28,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI0466_600,Tabernacolo,43.287419,11.303933,bus,2,28,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI0467_600,Circolo Sant'Andrea,43.282973,11.303532,bus,2,28,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI0469_600,Sant' Andrea A Montecchio,43.280106,11.297972,bus,1,1,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI0488_600,Circolo Sant'Andrea,43.28333,11.303668,bus,1,27,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI0489_600,Tabernacolo,43.28722,11.304388,bus,1,27,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI0490_600,Costalpino,43.291686,11.30412,bus,1,27,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI0491_600,Pian Delle Fornaci,43.294398,11.307703,bus,1,27,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI0492_600,La Pellegrina,43.298251,11.308922,bus,1,27,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI0494_600,Toscana 17,43.341403,11.314776,bus,4,32,2
+tld-7014,Autolinee Toscane - Urbano Siena,SI0496_600,Via Banchi - Cus,43.338296,11.299631,bus,1,1,1
+tld-7014,Autolinee Toscane - Urbano Siena,SI0501_600,Bozzone 28,43.319169,11.362303,bus,1,2,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI0502_600,Santa Regina,43.316867,11.363097,bus,1,2,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI0513_600,Santa Regina,43.316795,11.363217,bus,1,2,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI0514_600,Bivio Santa Regina,43.319212,11.362193,bus,1,2,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI0515_600,Villa Colonia,43.322472,11.36612,bus,1,1,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI0516_600,Villa Pergola,43.325011,11.366185,bus,1,1,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI0517_600,Villa Fabbri,43.329235,11.362933,bus,1,1,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI0518_600,Vignano,43.330128,11.3607,bus,1,1,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI0523_600,Bottega Nuova,43.332023,11.34401,bus,5,32,14
+tld-7014,Autolinee Toscane - Urbano Siena,SI0524_600,Chiantigiana 5,43.329286,11.342384,bus,4,31,13
+tld-7014,Autolinee Toscane - Urbano Siena,SI0525_600,Chiantigiana 3,43.328033,11.341105,bus,4,31,13
+tld-7014,Autolinee Toscane - Urbano Siena,SI0596_600,Chiantigiana Montarioso,43.353841,11.313346,bus,1,10,14
+tld-7014,Autolinee Toscane - Urbano Siena,SI0674_600,Sardegna 42,43.326809,11.333262,bus,2,30,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI0711_600,Nino Bixio,43.327292,11.327931,bus,1,29,14
+tld-7014,Autolinee Toscane - Urbano Siena,SI0712_600,Montalbuccio Cappella,43.314061,11.287755,bus,1,2,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI0713_600,Chiesa,43.282102,11.301121,bus,1,1,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI0714_600,Ropole,43.295524,11.391395,bus,3,30,15
+tld-7014,Autolinee Toscane - Urbano Siena,SI0730_600,Bivio Europa,43.308968,11.361381,bus,5,34,16
+tld-7014,Autolinee Toscane - Urbano Siena,SI0731_600,Fangonero,43.304957,11.366121,bus,3,33,16
+tld-7014,Autolinee Toscane - Urbano Siena,SI0732_600,Il Molino,43.302979,11.370564,bus,3,33,16
+tld-7014,Autolinee Toscane - Urbano Siena,SI0733_600,Arpat,43.30221,11.374195,bus,3,33,16
+tld-7014,Autolinee Toscane - Urbano Siena,SI0734_600,Ruffolo,43.301883,11.380128,bus,3,33,16
+tld-7014,Autolinee Toscane - Urbano Siena,SI0735_600,Le Ropole,43.29709,11.389153,bus,2,32,16
+tld-7014,Autolinee Toscane - Urbano Siena,SI0736_600,Bivio Renaldini,43.29432,11.396849,bus,2,32,16
+tld-7014,Autolinee Toscane - Urbano Siena,SI0762_600,Taverne D'Arbia,43.295209,11.399691,bus,3,30,15
+tld-7014,Autolinee Toscane - Urbano Siena,SI0763_600,Via Principale 23,43.294742,11.397102,bus,3,30,15
+tld-7014,Autolinee Toscane - Urbano Siena,SI0764_600,Le Ropole,43.297339,11.388975,bus,3,30,15
+tld-7014,Autolinee Toscane - Urbano Siena,SI0765_600,Ruffolo,43.301992,11.380153,bus,3,30,15
+tld-7014,Autolinee Toscane - Urbano Siena,SI0766_600,Arpat,43.302233,11.37385,bus,3,30,15
+tld-7014,Autolinee Toscane - Urbano Siena,SI0767_600,Il Molino,43.303025,11.370615,bus,3,30,15
+tld-7014,Autolinee Toscane - Urbano Siena,SI0768_600,Fangonero,43.305087,11.366073,bus,3,30,15
+tld-7014,Autolinee Toscane - Urbano Siena,SI0769_600,Bivio Europa,43.307077,11.363117,bus,3,30,15
+tld-7014,Autolinee Toscane - Urbano Siena,SI0775_600,Ropole,43.295496,11.391249,bus,2,32,16
+tld-7014,Autolinee Toscane - Urbano Siena,SI0776_600,Porta Romana,43.312727,11.339382,bus,3,66,34
+tld-7014,Autolinee Toscane - Urbano Siena,SI0792_600,Ruffolo,43.300727,11.383883,bus,3,30,15
+tld-7014,Autolinee Toscane - Urbano Siena,SI0801_600,Ruffolo,43.300778,11.383611,bus,2,32,16
+tld-7014,Autolinee Toscane - Urbano Siena,SI0806_600,Montechiaro,43.326659,11.409771,bus,1,1,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI0823_600,Vittorio Bardini,43.281789,11.304657,bus,1,27,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI0832_600,Costafabbri Rotonda,43.302008,11.310051,bus,1,2,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI0837_600,Cassia Sud 352,43.25755,11.381043,bus,1,1,1
+tld-7014,Autolinee Toscane - Urbano Siena,SI0861_600,Circolo Di Coroncina,43.290079,11.343527,bus,3,3,1
+tld-7014,Autolinee Toscane - Urbano Siena,SI0893_600,Orlandi,43.339518,11.325171,bus,10,39,14
+tld-7014,Autolinee Toscane - Urbano Siena,SI0894_600,Bivio Rossini,43.338133,11.327929,bus,9,38,14
+tld-7014,Autolinee Toscane - Urbano Siena,SI0895_600,Campeggio,43.337575,11.330128,bus,9,38,14
+tld-7014,Autolinee Toscane - Urbano Siena,SI0896_600,Scacciapensieri,43.335912,11.333437,bus,9,38,14
+tld-7014,Autolinee Toscane - Urbano Siena,SI0897_600,Villa Scacciapensieri,43.336128,11.336808,bus,9,38,14
+tld-7014,Autolinee Toscane - Urbano Siena,SI0898_600,Istituto Agrario,43.336287,11.339426,bus,9,38,14
+tld-7014,Autolinee Toscane - Urbano Siena,SI0899_600,Osservanza,43.335379,11.341328,bus,6,33,14
+tld-7014,Autolinee Toscane - Urbano Siena,SI0900_600,Bivio Fontebenedetta,43.334103,11.344629,bus,6,33,14
+tld-7014,Autolinee Toscane - Urbano Siena,SI0901_600,Isola D'Arbia Zona Industriale,43.26591,11.37581,bus,1,2,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI0902_600,Le Fornaci,43.28315,11.353616,bus,2,4,2
+tld-7014,Autolinee Toscane - Urbano Siena,SI0903_600,Cassia Sud 236,43.278709,11.352695,bus,2,4,2
+tld-7014,Autolinee Toscane - Urbano Siena,SI0904_600,Cassia Sud 158,43.275683,11.353913,bus,2,4,2
+tld-7014,Autolinee Toscane - Urbano Siena,SI0905_600,Bivio Radi,43.273221,11.355905,bus,2,4,2
+tld-7014,Autolinee Toscane - Urbano Siena,SI0906_600,Colle Di Malamerenda,43.270414,11.360296,bus,2,4,2
+tld-7014,Autolinee Toscane - Urbano Siena,SI0907_600,Cassia Sud,43.266455,11.36614,bus,2,4,2
+tld-7014,Autolinee Toscane - Urbano Siena,SI0909_600,Isola D'Arbia,43.259524,11.378558,bus,1,2,2
+tld-7014,Autolinee Toscane - Urbano Siena,SI0910_600,Aldo Moro Palestra,43.34408,11.321288,bus,2,35,1
+tld-7014,Autolinee Toscane - Urbano Siena,SI0911_600,Isola D'Arbia,43.259679,11.37869,bus,1,1,1
+tld-7014,Autolinee Toscane - Urbano Siena,SI0912_600,Cassia Sud,43.266464,11.366235,bus,1,1,1
+tld-7014,Autolinee Toscane - Urbano Siena,SI0913_600,Colle Di Malamerenda,43.270482,11.360305,bus,1,1,1
+tld-7014,Autolinee Toscane - Urbano Siena,SI0914_600,Bivio Radi,43.273385,11.355879,bus,1,1,1
+tld-7014,Autolinee Toscane - Urbano Siena,SI0915_600,Cassia Sud 158,43.275583,11.354031,bus,1,1,1
+tld-7014,Autolinee Toscane - Urbano Siena,SI0916_600,Le Fornaci,43.282919,11.353693,bus,1,1,1
+tld-7014,Autolinee Toscane - Urbano Siena,SI0931_600,Fornicchiaia,43.31182,11.284635,bus,1,2,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI0936_600,V.Le Sardegna Dir. Ferrovia,43.32791,11.330257,bus,8,34,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI0938_600,Bivio Radi 173,43.271945,11.357487,bus,1,1,1
+tld-7014,Autolinee Toscane - Urbano Siena,SI0940_600,V Le Sardegna Dir. Ovile,43.327748,11.330298,bus,5,33,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI0944_600,Strada Di Montalbuccio,43.315913,11.295896,bus,1,2,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI0945_600,Montalbuccio,43.313702,11.303074,bus,1,2,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI0946_600,Montalbuccio 43,43.313856,11.306504,bus,1,2,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI0947_600,Palazzo Dei Priori,43.311249,11.313119,bus,1,2,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI0952_600,Luglie 13,43.304779,11.342205,bus,1,3,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI0953_600,Luglie 13,43.304949,11.341986,bus,1,3,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI0975_600,Presciano Muratori,43.297207,11.402748,bus,1,1,1
+tld-7014,Autolinee Toscane - Urbano Siena,SI0981_600,Casone,43.314114,11.358364,bus,3,30,15
+tld-7014,Autolinee Toscane - Urbano Siena,SI0982_600,Casone,43.313103,11.358855,bus,5,34,16
+tld-7014,Autolinee Toscane - Urbano Siena,SI0983_600,Via Fiorentina,43.335046,11.308806,bus,4,29,1
+tld-7014,Autolinee Toscane - Urbano Siena,SI0984_600,Via Fiorentina,43.334114,11.309813,bus,11,97,49
+tld-7014,Autolinee Toscane - Urbano Siena,SI1002_600,Bivio Peragna,43.334427,11.310083,bus,1,30,15
+tld-7014,Autolinee Toscane - Urbano Siena,SI1003_600,Sclavo 33,43.334039,11.310937,bus,4,33,16
+tld-7014,Autolinee Toscane - Urbano Siena,SI1024_600,Braccio,43.344558,11.300228,bus,5,31,19
+tld-7014,Autolinee Toscane - Urbano Siena,SI1027_600,Rotatoria Tognazza,43.344101,11.286333,bus,5,31,19
+tld-7014,Autolinee Toscane - Urbano Siena,SI1029_600,Fornacelle,43.348766,11.27626,bus,3,16,2
+tld-7014,Autolinee Toscane - Urbano Siena,SI1033_600,Fornacelle,43.348704,11.276302,bus,3,18,3
+tld-7014,Autolinee Toscane - Urbano Siena,SI1035_600,Rotatoria Tognazza,43.344102,11.285406,bus,3,4,4
+tld-7014,Autolinee Toscane - Urbano Siena,SI1036_600,Bivio Abbadia,43.344318,11.289595,bus,5,34,20
+tld-7014,Autolinee Toscane - Urbano Siena,SI1038_600,Braccio,43.344491,11.300272,bus,5,34,20
+tld-7014,Autolinee Toscane - Urbano Siena,SI1074_600,Via Cassia 2,43.345023,11.296949,bus,5,34,20
+tld-7014,Autolinee Toscane - Urbano Siena,SI1075_600,Cassia 2,43.3452,11.296358,bus,5,31,19
+tld-7014,Autolinee Toscane - Urbano Siena,SI1118_600,Ficareto,43.3524,11.318749,bus,1,4,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI1119_600,Ficareto,43.350342,11.321201,bus,1,4,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI1120_600,Ficareto,43.352412,11.318835,bus,1,4,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI1129_600,Busseto,43.321025,11.354562,bus,1,1,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI1130_600,Cerchiaia,43.294394,11.343046,bus,7,122,62
+tld-7014,Autolinee Toscane - Urbano Siena,SI1131_600,Cerchiaia,43.294283,11.342956,bus,5,123,63
+tld-7014,Autolinee Toscane - Urbano Siena,SI1134_600,Fontebecci Chiantibanca,43.343639,11.305276,bus,5,31,19
+tld-7014,Autolinee Toscane - Urbano Siena,SI1193_600,Fontebecci Chiantibanca,43.343544,11.305335,bus,5,34,20
+tld-7014,Autolinee Toscane - Urbano Siena,SI1199_600,Toselli Parcheggio,43.31709,11.35429,bus,4,16,36
+tld-7014,Autolinee Toscane - Urbano Siena,SI1200_600,Bivio Busseto,43.321563,11.349422,bus,7,33,13
+tld-7014,Autolinee Toscane - Urbano Siena,SI1201_600,Tre Cancelli,43.305754,11.309214,bus,1,2,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI1208_600,Bivio Busseto,43.3217,11.34936,bus,5,83,13
+tld-7014,Autolinee Toscane - Urbano Siena,SI1214_600,Il Gallinaio,43.307126,11.306134,bus,1,2,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI1234_600,Villa Agostoli,43.310181,11.30054,bus,1,2,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI1235_600,Galignano 50,43.311788,11.293456,bus,1,2,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI1241_600,Pescaia,43.321979,11.316768,bus,7,68,41
+tld-7014,Autolinee Toscane - Urbano Siena,SI1242_600,Parcheggio Fagiolone,43.314016,11.31715,bus,10,99,41
+tld-7014,Autolinee Toscane - Urbano Siena,SI1243_600,Pescaia,43.32152,11.317443,bus,6,65,40
+tld-7014,Autolinee Toscane - Urbano Siena,SI1254_600,Hotel Anna,43.345103,11.307167,bus,4,45,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI1270_600,San Marco,43.30922,11.323712,bus,1,55,27
+tld-7014,Autolinee Toscane - Urbano Siena,SI1271_600,San Marco,43.309095,11.323449,bus,3,63,28
+tld-7014,Autolinee Toscane - Urbano Siena,SI1306_600,La Tognazza,43.343977,11.283885,bus,3,4,4
+tld-7014,Autolinee Toscane - Urbano Siena,SI1321_600,Bivio San Martino,43.344686,11.280766,bus,5,31,19
+tld-7014,Autolinee Toscane - Urbano Siena,SI1360_600,San Bernardino,43.355198,11.31452,bus,1,4,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI1361_600,Bivio San Martino,43.344476,11.280792,bus,3,4,4
+tld-7014,Autolinee Toscane - Urbano Siena,SI1362_600,San Bernardino,43.355207,11.314669,bus,1,4,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI1365_600,Vittorio Bardini,43.281844,11.30471,bus,1,27,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI1507_600,Avignone Scuole,43.329682,11.316481,bus,7,34,14
+tld-7014,Autolinee Toscane - Urbano Siena,SI1527_600,Montechiaro,43.32637,11.40996,bus,1,2,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI1536_600,Casabianca,43.32311,11.392173,bus,1,1,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI1537_600,Casabianca,43.322923,11.392024,bus,1,2,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI1538_600,Montechiaro Scuole,43.329068,11.406815,bus,1,1,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI1539_600,Montechiaro Scuole,43.328888,11.406911,bus,1,2,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI1540_600,Montechiaro Villa,43.331744,11.405289,bus,1,1,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI1541_600,Montechiaro Villa,43.331623,11.405203,bus,1,2,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI1542_600,Montechiaro,43.333058,11.404574,bus,1,1,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI1543_600,Montechiaro,43.33282,11.404602,bus,1,2,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI1595_600,Bivio Vico Alto,43.348836,11.312169,bus,2,15,14
+tld-7014,Autolinee Toscane - Urbano Siena,SI1620_600,Montarioso,43.350529,11.312471,bus,2,15,14
+tld-7014,Autolinee Toscane - Urbano Siena,SI1632_600,Via Principale,43.295816,11.401411,bus,2,29,15
+tld-7014,Autolinee Toscane - Urbano Siena,SI1636_600,Grotte,43.317033,11.323301,bus,4,31,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI1637_600,Grotte,43.316899,11.323229,bus,4,27,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI1658_600,Piazza D'Armi,43.327756,11.322249,bus,3,3,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI1725_600,Logge Del Papa Bibo,43.319005,11.333205,bus,1,1,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI2000_600,Siena-Via Tozzi,43.322844,11.327696,bus,6,6,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI2002_600,Autostazione [2],43.331843,11.325183,bus,1,1,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI2003_600,Autostazione [3],43.331896,11.325011,bus,1,2,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI2004_600,Autostazione [4],43.331944,11.324852,bus,1,1,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI2005_600,Autostazione [5],43.331998,11.324674,bus,1,1,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI2007_600,Autostazione [7],43.332103,11.324326,bus,1,1,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI2016_600,Santa Lucia Inizio,43.31394,11.328445,bus,3,82,27
+tld-7014,Autolinee Toscane - Urbano Siena,SI2045_600,Sclavo Palasport,43.333419,11.313794,bus,8,49,16
+tld-7014,Autolinee Toscane - Urbano Siena,SI2046_600,Sclavo Palasport,43.33336,11.313526,bus,6,48,16
+tld-7014,Autolinee Toscane - Urbano Siena,SI2047_600,Bivio Marciano,43.332372,11.310236,bus,1,29,15
+tld-7014,Autolinee Toscane - Urbano Siena,SI2048_600,Bivio Marciano,43.332159,11.310481,bus,1,29,15
+tld-7014,Autolinee Toscane - Urbano Siena,SI2049_600,Taverne,43.294553,11.393754,bus,2,32,16
+tld-7014,Autolinee Toscane - Urbano Siena,SI2050_600,Taverne,43.294478,11.394988,bus,3,30,15
+tld-7014,Autolinee Toscane - Urbano Siena,SI2051_600,Strozzi,43.333187,11.307961,bus,1,29,15
+tld-7014,Autolinee Toscane - Urbano Siena,SI2058_600,Parcheggio Viale Toselli,43.317291,11.354326,bus,4,82,13
+tld-7014,Autolinee Toscane - Urbano Siena,SI2060_600,Simone Martini 132,43.326774,11.338644,bus,3,33,3
+tld-7014,Autolinee Toscane - Urbano Siena,SI2061_600,San Miniato,43.348557,11.328277,bus,3,120,62
+tld-7014,Autolinee Toscane - Urbano Siena,SI2062_600,Aldo Moro Mps,43.349918,11.325053,bus,2,35,1
+tld-7014,Autolinee Toscane - Urbano Siena,SI2063_600,Via Moro,43.345979,11.323452,bus,2,35,1
+tld-7014,Autolinee Toscane - Urbano Siena,SI2064_600,Ugo La Malfa,43.341741,11.32124,bus,5,60,1
+tld-7014,Autolinee Toscane - Urbano Siena,SI2076_600,Aldo Moro,43.350043,11.326695,bus,2,35,1
+tld-7014,Autolinee Toscane - Urbano Siena,SI2077_600,Aldo Moro,43.349686,11.326924,bus,11,42,34
+tld-7014,Autolinee Toscane - Urbano Siena,SI2087_600,Due Ponti,43.315685,11.356154,bus,7,40,19
+tld-7014,Autolinee Toscane - Urbano Siena,SI2089_600,Residenza Universitaria,43.342217,11.323911,bus,2,34,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI2090_600,Bivio Scotte,43.344184,11.325602,bus,2,34,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI2091_600,Berlinguer,43.347429,11.327483,bus,2,34,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI2217_600,Cassia Sud 161,43.27965,11.352755,bus,1,1,1
+tld-7014,Autolinee Toscane - Urbano Siena,SI2218_600,Belvedere,43.286787,11.346833,bus,3,3,1
+tld-7014,Autolinee Toscane - Urbano Siena,SI2242_600,Via Della Mercanzia,43.258043,11.379312,bus,1,2,2
+tld-7014,Autolinee Toscane - Urbano Siena,SI2243_600,Via Della Mercanzia,43.256918,11.380754,bus,1,3,3
+tld-7014,Autolinee Toscane - Urbano Siena,SI2282_600,Belvedere,43.286731,11.346474,bus,1,1,1
+tld-7014,Autolinee Toscane - Urbano Siena,SI2364_600,San Girolamo,43.316763,11.337274,bus,3,17,18
+tld-7014,Autolinee Toscane - Urbano Siena,SI2366_600,Collinella,43.316728,11.313992,bus,1,29,15
+tld-7014,Autolinee Toscane - Urbano Siena,SI2367_600,Bivio Collinella,43.321899,11.316525,bus,1,29,15
+tld-7014,Autolinee Toscane - Urbano Siena,SI2369_600,Rinaldo Franci,43.323785,11.324894,bus,11,59,28
+tld-7014,Autolinee Toscane - Urbano Siena,SI2371_600,Piazza Del Mercato,43.31715,11.332878,bus,5,153,94
+tld-7014,Autolinee Toscane - Urbano Siena,SI2371_A_600,Piazza Del Mercato (Arrivo),43.31715,11.332878,bus,1,2,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI2372_600,San Girolamo,43.316466,11.337194,bus,4,73,40
+tld-7014,Autolinee Toscane - Urbano Siena,SI2373_600,Via Roma,43.315159,11.33956,bus,4,67,34
+tld-7014,Autolinee Toscane - Urbano Siena,SI2374_600,Bar Dell'Artigiano,43.322217,11.346978,bus,1,55,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI2375_600,Parcheggio Viale Toselli,43.317145,11.354358,bus,8,90,42
+tld-7014,Autolinee Toscane - Urbano Siena,SI2376_600,Pispini,43.317895,11.339752,bus,5,80,34
+tld-7014,Autolinee Toscane - Urbano Siena,SI2377_600,Pantaneto,43.317466,11.336313,bus,4,60,11
+tld-7014,Autolinee Toscane - Urbano Siena,SI2379_600,Logge Del Papa,43.318772,11.333382,bus,5,119,22
+tld-7014,Autolinee Toscane - Urbano Siena,SI2380_600,San Martino,43.317249,11.335449,bus,3,60,11
+tld-7014,Autolinee Toscane - Urbano Siena,SI2381_600,Oliviera,43.317027,11.337726,bus,6,82,34
+tld-7014,Autolinee Toscane - Urbano Siena,SI2382_600,Pispini,43.317808,11.339704,bus,6,82,34
+tld-7014,Autolinee Toscane - Urbano Siena,SI2383_600,Zona Artigianale,43.322998,11.347147,bus,5,83,13
+tld-7014,Autolinee Toscane - Urbano Siena,SI2387_600,Malizia 50,43.333435,11.328658,bus,5,35,2
+tld-7014,Autolinee Toscane - Urbano Siena,SI2389_600,Strada Di Cerchiaia,43.294845,11.338261,bus,3,25,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI2392_600,Piazza Postierla,43.316214,11.329717,bus,2,2,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI2396_600,Cerchiaia Massetana,43.295631,11.341309,bus,5,79,27
+tld-7014,Autolinee Toscane - Urbano Siena,SI2397_600,Cerchiaia,43.295599,11.341395,bus,2,60,28
+tld-7014,Autolinee Toscane - Urbano Siena,SI2401_600,Via Lombardi,43.33213,11.324595,bus,12,126,44
+tld-7014,Autolinee Toscane - Urbano Siena,SI2402_600,Di Vittorio 14,43.347555,11.33086,bus,7,34,31
+tld-7014,Autolinee Toscane - Urbano Siena,SI2403_600,Di Vittorio 31,43.348209,11.332444,bus,7,34,31
+tld-7014,Autolinee Toscane - Urbano Siena,SI2404_600,Nenni 17,43.348234,11.33035,bus,7,34,31
+tld-7014,Autolinee Toscane - Urbano Siena,SI2405_600,Via Lombardi,43.332297,11.324277,bus,9,152,47
+tld-7014,Autolinee Toscane - Urbano Siena,SI2412_600,Valdambrino 9,43.324618,11.336344,bus,1,14,14
+tld-7014,Autolinee Toscane - Urbano Siena,SI2413_600,Taverne D'Arbia,43.293807,11.399035,bus,2,32,16
+tld-7014,Autolinee Toscane - Urbano Siena,SI2418_600,Massetana Farmacia,43.299239,11.3296,bus,4,54,13
+tld-7014,Autolinee Toscane - Urbano Siena,SI2419_600,Strada Massetana,43.306918,11.317117,bus,7,56,13
+tld-7014,Autolinee Toscane - Urbano Siena,SI2423_600,Salicotto,43.316583,11.336081,bus,5,77,47
+tld-7014,Autolinee Toscane - Urbano Siena,SI2424_600,Zona Agroalimentare,43.325082,11.343189,bus,2,99,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI2450_600,Sant'Isidoro,43.295381,11.40178,bus,2,32,16
+tld-7014,Autolinee Toscane - Urbano Siena,SI2458_600,Ponte Bianchi Bandinelli,43.332985,11.319722,bus,14,128,44
+tld-7014,Autolinee Toscane - Urbano Siena,SI2459_600,Ponte Bianchi Bandinelli,43.332824,11.31952,bus,9,152,47
+tld-7014,Autolinee Toscane - Urbano Siena,SI2467_600,Piazza Chigi,43.327463,11.325797,bus,11,149,101
+tld-7014,Autolinee Toscane - Urbano Siena,SI2468_600,Hotel Ai Tufi,43.297969,11.331613,bus,4,54,13
+tld-7014,Autolinee Toscane - Urbano Siena,SI2470_600,Artigianato,43.321175,11.348285,bus,1,55,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI2471_600,Toselli 106,43.320277,11.350559,bus,9,89,13
+tld-7014,Autolinee Toscane - Urbano Siena,SI2472_600,Zani,43.318476,11.352342,bus,9,89,13
+tld-7014,Autolinee Toscane - Urbano Siena,SI2473_600,Zani,43.318654,11.352269,bus,5,83,13
+tld-7014,Autolinee Toscane - Urbano Siena,SI2474_600,Toselli 106,43.320446,11.350609,bus,6,84,13
+tld-7014,Autolinee Toscane - Urbano Siena,SI2475_600,Via Del Sole,43.316362,11.335666,bus,5,78,47
+tld-7014,Autolinee Toscane - Urbano Siena,SI2476_600,Coroncina,43.290838,11.344011,bus,7,122,62
+tld-7014,Autolinee Toscane - Urbano Siena,SI2477_600,Strada D'Istieto,43.29559,11.343252,bus,1,3,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI2478_600,Istieto 8,43.295826,11.348746,bus,1,3,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI2479_600,Istieto 20,43.296004,11.352442,bus,1,3,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI2480_600,Istieto 40,43.296255,11.356022,bus,1,3,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI2482_600,Istieto 40,43.29632,11.355744,bus,1,3,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI2483_600,Istieto 20,43.296024,11.352214,bus,1,3,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI2484_600,Istieto 37,43.295855,11.348828,bus,1,3,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI2485_600,Strada D'Istieto,43.295624,11.343213,bus,1,3,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI2487_600,Fonti Di Fontebranda,43.319042,11.327091,bus,4,31,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI2488_600,Parcheggio Santa Caterina,43.318315,11.325408,bus,4,31,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI2490_600,Esterna Fontebranda 33,43.315018,11.319098,bus,4,31,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI2491_600,Parcheggio Duomo,43.313334,11.32593,bus,1,58,28
+tld-7014,Autolinee Toscane - Urbano Siena,SI2493_600,Tufi 62,43.299197,11.33219,bus,5,91,41
+tld-7014,Autolinee Toscane - Urbano Siena,SI2494_600,Parcheggio Tufi 1,43.296993,11.333352,bus,5,91,41
+tld-7014,Autolinee Toscane - Urbano Siena,SI2495_600,Parcheggio Tufi 1,43.297044,11.333377,bus,5,84,40
+tld-7014,Autolinee Toscane - Urbano Siena,SI2496_600,Pescaia 55,43.313766,11.317831,bus,4,27,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI2497_600,Esterna Fontebranda 33,43.315017,11.319161,bus,4,27,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI2499_600,Parcheggio Santa Caterina,43.318186,11.32539,bus,4,27,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI2500_600,Risalita Fontebranda,43.318697,11.326422,bus,4,27,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI2507_600,Angolo  Via Delle Terme,43.318898,11.330808,bus,1,1,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI2511_600,Coroncina,43.290759,11.343891,bus,5,123,63
+tld-7014,Autolinee Toscane - Urbano Siena,SI2512_600,Tufi,43.303399,11.328305,bus,5,84,40
+tld-7014,Autolinee Toscane - Urbano Siena,SI2514_600,Piazza Indipendenza,43.319195,11.330425,bus,4,55,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI2514_A_600,Piazza Indipendenza (Arrivo),43.319195,11.330425,bus,2,3,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI2520_600,Ascarello,43.327132,11.359323,bus,1,1,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI2521_600,Villa Brandi,43.323262,11.359965,bus,1,1,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI2526_600,Pieve A Bozzone,43.318462,11.360903,bus,1,1,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI2527_600,Bv. Lucherino,43.295398,11.336966,bus,4,84,28
+tld-7014,Autolinee Toscane - Urbano Siena,SI2528_600,Bv. Lucherino,43.295748,11.337164,bus,5,79,27
+tld-7014,Autolinee Toscane - Urbano Siena,SI2532_600,Box 2 Terminal Pescaia,43.323942,11.319888,bus,9,10,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI2574_600,Piazza Del Sale,43.324323,11.328503,bus,16,282,26
+tld-7014,Autolinee Toscane - Urbano Siena,SI2574_A_600,Piazza Del Sale (Arrivo),43.324323,11.328503,bus,1,33,1
+tld-7014,Autolinee Toscane - Urbano Siena,SI3905_600,Stufa Secca,43.321994,11.330286,bus,2,112,56
+tld-7014,Autolinee Toscane - Urbano Siena,SI3908_600,Istieto,43.295928,11.35769,bus,1,6,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI3917_600,Vignali,43.280273,11.304596,bus,1,54,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI3922_600,Zona Commerciale,43.293549,11.338549,bus,3,25,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI3929_600,Massetana Parcheggio,43.302731,11.323932,bus,6,56,13
+tld-7014,Autolinee Toscane - Urbano Siena,SI3935_600,Valle,43.279235,11.304296,bus,1,27,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI3936_600,Strada Di Cerchiaia,43.29475,11.33816,bus,3,25,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI3943_600,Orlandi Giardini,43.340308,11.324901,bus,6,117,43
+tld-7014,Autolinee Toscane - Urbano Siena,SI3946_600,Orlandi Giardini,43.340288,11.324774,bus,2,6,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI3955_600,Tufi 56,43.303384,11.328245,bus,5,91,41
+tld-7014,Autolinee Toscane - Urbano Siena,SI3987_600,Risalita San Francesco,43.323454,11.335813,bus,10,38,14
+tld-7014,Autolinee Toscane - Urbano Siena,SI3988_600,Risalita San Francesco,43.323239,11.336091,bus,4,33,15
+tld-7014,Autolinee Toscane - Urbano Siena,SI3996_600,La Colonna,43.308314,11.317242,bus,3,61,28
+tld-7014,Autolinee Toscane - Urbano Siena,SI3997_600,La Colonna,43.308733,11.31748,bus,1,55,27
+tld-7014,Autolinee Toscane - Urbano Siena,SI3998_600,Toscana,43.341245,11.315227,bus,3,30,0
+tld-7014,Autolinee Toscane - Urbano Siena,SI5002_600,Due Ponti,43.315911,11.356336,bus,7,88,43
+tld-7014,Autolinee Toscane - Urbano Siena,SI9795_600,Misericordia,43.310333,11.333101,bus,6,85,40
+tld-7014,Autolinee Toscane - Urbano Siena,SI9796_600,Misericordia,43.310526,11.33304,bus,6,92,41
+tld-7014,Autolinee Toscane - Urbano Siena,SOV470_600,Bivio Fogliano,43.27526,11.294659,bus,1,1,0
+tld-7014,Autolinee Toscane - Urbano Siena,SOV499_600,San Rocco Incrocio Coop,43.259763,11.286261,bus,1,1,0
+tld-7014,Autolinee Toscane - Urbano Siena,SOV526_600,Montespecchio,43.272016,11.293832,bus,1,1,0
+tld-7014,Autolinee Toscane - Urbano Siena,SOV527_600,Caggio,43.268539,11.290639,bus,1,1,0
+tld-7014,Autolinee Toscane - Urbano Siena,SOV528_600,Il Borghetto,43.264427,11.288156,bus,1,1,0
+tld-7014,Autolinee Toscane - Urbano Siena,SOV529_600,Bivio Ampugnano,43.261879,11.286798,bus,1,1,0
+tld-7014,Autolinee Toscane - Urbano Siena,SOV540_600,Piazza Repubblica,43.257364,11.285524,bus,1,1,0

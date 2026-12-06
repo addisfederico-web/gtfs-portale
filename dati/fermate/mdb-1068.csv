@@ -1,0 +1,11 @@
+id_feed,gestore,id_fermata,nome,lat,lon,mezzi,linee,partenze_feriale,partenze_domenica
+mdb-1068,Toremar Toscana Regionale Marittima,CP_24,Isola Di Capraia,43.050353,9.835619,traghetto,1,3,2
+mdb-1068,Toremar Toscana Regionale Marittima,D_24,Cavo,42.85909,10.422558,traghetto,1,7,9
+mdb-1068,Toremar Toscana Regionale Marittima,GI_24,Isola Del Giglio,42.359609,10.921009,traghetto,1,6,8
+mdb-1068,Toremar Toscana Regionale Marittima,GN_24,Isola Di Giannutri,42.255288,11.112906,traghetto,1,2,0
+mdb-1068,Toremar Toscana Regionale Marittima,LPM_24,Livorno P. Mediceo,43.553337,10.300575,traghetto,1,3,2
+mdb-1068,Toremar Toscana Regionale Marittima,PF_24,Portoferraio,42.812764,10.323304,traghetto,2,22,22
+mdb-1068,Toremar Toscana Regionale Marittima,PI_24,Piombino,42.929427,10.545687,traghetto,3,28,32
+mdb-1068,Toremar Toscana Regionale Marittima,PN_24,Isola Di Pianosa,42.589328,10.098884,traghetto,1,2,0
+mdb-1068,Toremar Toscana Regionale Marittima,PS_24,Porto S.Stefano,42.435742,11.122263,traghetto,2,8,8
+mdb-1068,Toremar Toscana Regionale Marittima,RM_24,Rio Marina,42.815359,10.431035,traghetto,1,4,6

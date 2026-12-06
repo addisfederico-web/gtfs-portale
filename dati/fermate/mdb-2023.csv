@@ -1,0 +1,63 @@
+id_feed,gestore,id_fermata,nome,lat,lon,mezzi,linee,partenze_feriale,partenze_domenica
+mdb-2023,STP Brindisi,1,Francavilla F.na - Via De Reggio - n. 69 - Dir. Francavilla,40.526403,17.592585,bus,1,2,0
+mdb-2023,STP Brindisi,10,Francavilla F.na - via Filippo D'Angiò ang. S.P.52,40.524029,17.58206,bus,2,12,8
+mdb-2023,STP Brindisi,11,Francavilla F.na - viale Lilla (Stazione),40.523851,17.584653,bus,2,25,19
+mdb-2023,STP Brindisi,12,Francavilla F.na - viale Lilla (Villa Comunale),40.525803,17.584004,bus,2,25,19
+mdb-2023,STP Brindisi,13,Francavilla F.na - via San Francesco ang. via M. Imperiali,40.526864,17.58443,bus,2,12,8
+mdb-2023,STP Brindisi,14,Francavilla F.na - via San Francesco ang. via Quinto Ennio,40.525888,17.588631,bus,2,14,8
+mdb-2023,STP Brindisi,15,Francavilla F.na - via Aldo Moro,40.536857,17.584352,bus,1,20,19
+mdb-2023,STP Brindisi,16,Francavilla F.na - via Capitano di Castri ang.vico Battaglia,40.526966,17.588361,bus,2,12,8
+mdb-2023,STP Brindisi,17,Francavilla F.na - via Baracca ang. via Fabio Filzi,40.529407,17.586485,bus,2,12,8
+mdb-2023,STP Brindisi,18,Francavilla F.na - via Savoia ang. via Vittorio Veneto,40.531947,17.58753,bus,1,8,5
+mdb-2023,STP Brindisi,19,Francavilla F.na - via Savoia ang. via Trieste,40.53177,17.590661,bus,1,8,5
+mdb-2023,STP Brindisi,2,Francavilla F.na - Pretura,40.534704,17.577884,bus,1,2,0
+mdb-2023,STP Brindisi,20,Francavilla F.na - via Pio la Torre ang. via Ferruccio Parri,40.532243,17.596179,bus,1,8,5
+mdb-2023,STP Brindisi,21,Francavilla F.na - via Pio la Torre ang. via Massimiano,40.532667,17.60044,bus,1,8,5
+mdb-2023,STP Brindisi,22,Francavilla F.na - viale G. Abbadessa ang. via Ugo la Malfa,40.531094,17.603268,bus,2,12,5
+mdb-2023,STP Brindisi,23,Francavilla F.na - via Pietro Nenni ang. viale G. Abbadessa,40.531625,17.601298,bus,2,11,5
+mdb-2023,STP Brindisi,24,Francavilla F.na - via Pietro di Castri ang. via G. Amendola,40.53214,17.5997,bus,2,11,5
+mdb-2023,STP Brindisi,25,Francavilla F.na - viale G. Abbadessa ang. via dalla Chiesa,40.531475,17.596232,bus,2,13,5
+mdb-2023,STP Brindisi,26,Francavilla F.na - via San Lorenzo ang. via Pompeo Pisciotta,40.532239,17.591351,bus,2,11,5
+mdb-2023,STP Brindisi,27,Francavilla F.na - via San Lorenzo ang. via Trieste,40.532336,17.589706,bus,2,11,5
+mdb-2023,STP Brindisi,28,Francavilla F.na - via San Lorenzo ang. via Flora Francesco,40.532472,17.587301,bus,2,11,5
+mdb-2023,STP Brindisi,29,Francavilla F.na - piazza Guglielmo Marconi,40.533082,17.58478,bus,2,21,16
+mdb-2023,STP Brindisi,3,Francavilla F.na - Ospedale Camberlingo,40.539666,17.578784,bus,2,25,16
+mdb-2023,STP Brindisi,30,Francavilla F.na - via Barbaro Forleo ang. via Cotogno,40.533994,17.580708,bus,1,8,5
+mdb-2023,STP Brindisi,31,Francavilla F.na - via San Vito ang. via Luigi Andriani,40.535194,17.588217,bus,1,13,11
+mdb-2023,STP Brindisi,32,Francavilla F.na - via San Vito ang. via Sette Dolori,40.53321,17.58621,bus,1,10,11
+mdb-2023,STP Brindisi,33,Francavilla F.na - corso Umberto I ang. via Bottari,40.531218,17.583944,bus,1,13,11
+mdb-2023,STP Brindisi,34,Francavilla F.na - via Regina Elena ang. via Sant'Eligio,40.52988,17.583576,bus,1,13,11
+mdb-2023,STP Brindisi,35,Francavilla F.na - via Regina Elena (Porta della Croce),40.528907,17.58618,bus,1,13,11
+mdb-2023,STP Brindisi,36,Francavilla F.na - via Capitano di Castri,40.527045,17.58797,bus,1,13,11
+mdb-2023,STP Brindisi,37,Francavilla F.na - via Mulini ang. via Virgilio,40.524531,17.587355,bus,1,13,11
+mdb-2023,STP Brindisi,38,Francavilla F.na - corso Garibaldi ang. piazza V.Emanuele II,40.531142,17.58136,bus,1,8,8
+mdb-2023,STP Brindisi,39,Francavilla F.na - via Barbaro Forleo ang. vicolo Salerno,40.533898,17.580813,bus,1,8,8
+mdb-2023,STP Brindisi,4,Francavilla F.na - via Ugo Foscolo ang. via Danimarca,40.53692,17.581806,bus,2,13,8
+mdb-2023,STP Brindisi,40,Francavilla F.na - via Cotogno ang. via Eugenio Montale,40.535363,17.581171,bus,1,8,8
+mdb-2023,STP Brindisi,41,Francavilla F.na - via San Francesco ang. via Marrucci,40.527579,17.581639,bus,1,7,3
+mdb-2023,STP Brindisi,42,Francavilla F.na - via San Francesco ang. via G. Di Summa,40.528279,17.578623,bus,1,5,3
+mdb-2023,STP Brindisi,43,Francavilla F.na - via San Francesco (autolavaggio),40.529518,17.573324,bus,1,5,3
+mdb-2023,STP Brindisi,44,Francavilla F.na - viale dell'Artigianato (Z.I.),40.535416,17.558963,bus,1,9,6
+mdb-2023,STP Brindisi,45,Francavilla F.na - viale del Commercio 1 (Z.I.),40.535451,17.551188,bus,1,4,3
+mdb-2023,STP Brindisi,46,Francavilla F.na - contrada Bax,40.583933,17.565813,bus,1,2,0
+mdb-2023,STP Brindisi,47,Francavilla F.na - contrada Palmarino,40.57267,17.53632,bus,1,2,0
+mdb-2023,STP Brindisi,48,Francavilla F.na - via San Francesco (distributore),40.529537,17.572827,bus,1,4,3
+mdb-2023,STP Brindisi,49,Francavilla F.na - viale G. Abbadessa ang. via G. Amendola,40.531176,17.599728,bus,1,3,0
+mdb-2023,STP Brindisi,5,Francavilla F.na - via G. di Vagno ang. via Lupo,40.532841,17.578102,bus,1,8,5
+mdb-2023,STP Brindisi,50,Francavilla F.na - contrada Bax - Chiesa,40.5833,17.55253,bus,1,2,0
+mdb-2023,STP Brindisi,51,Francavilla F.na - SP 26 dir. Francavilla F.na,40.571583,17.55865,bus,1,1,0
+mdb-2023,STP Brindisi,52,Francavilla F.na - SP 26 dir. Ceglie Messapica,40.5712,17.559002,bus,1,1,0
+mdb-2023,STP Brindisi,53,Francavilla F.na - viale dell'Industria (Z.I.),40.53399,17.552926,bus,1,9,6
+mdb-2023,STP Brindisi,54,Francavilla F.na - viale del Commercio 2 (Z.I.),40.536952,17.555552,bus,1,9,6
+mdb-2023,STP Brindisi,55,Francavilla F.na - viale del Commercio 3 (Z.I.),40.537176,17.539831,bus,1,9,6
+mdb-2023,STP Brindisi,56,Francavilla F.na - via Carella ang. via Occhi Bianchi,40.52972,17.576259,bus,1,2,0
+mdb-2023,STP Brindisi,57,Francavilla F.na - via San Vito ang. via Confalonieri,40.532985,17.58619,bus,1,4,3
+mdb-2023,STP Brindisi,58,Francavilla F.na - via San Vito ang. via Gioberti,40.534973,17.588132,bus,1,4,3
+mdb-2023,STP Brindisi,59,Francavilla F.na - via Aldo Moro dir. Ospedale,40.537,17.584128,bus,1,4,3
+mdb-2023,STP Brindisi,6,Francavilla F.na - via G. di Vagno ang. via Occhi Bianchi,40.53013,17.577832,bus,1,8,5
+mdb-2023,STP Brindisi,60,Francavilla F.na - Via Abbadessa - Chiesa,40.531502,17.594804,bus,1,2,0
+mdb-2023,STP Brindisi,61,Francavilla F.na - Via S. Francesco n°152,40.528278,17.578634,bus,1,2,0
+mdb-2023,STP Brindisi,62,Francavilla F.na - Via Renato Imperiali n°103,40.532738,17.575444,bus,1,2,0
+mdb-2023,STP Brindisi,7,Francavilla F.na - via San Francesco ang. via Conciliazione,40.528265,17.578346,bus,2,12,8
+mdb-2023,STP Brindisi,8,Francavilla F.na - via San Francesco ang. via Luigi Raggio,40.527511,17.581599,bus,2,12,8
+mdb-2023,STP Brindisi,9,Francavilla F.na - via Luigi Raggio ang. via Giordano,40.525912,17.581592,bus,2,12,8

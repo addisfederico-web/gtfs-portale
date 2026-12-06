@@ -1,0 +1,66 @@
+id_feed,gestore,id_fermata,nome,lat,lon,mezzi,linee,partenze_feriale,partenze_domenica
+tld-7011,Autolinee Toscane - Urbano Chiusi,CHI002_600,"Via Cassia Aurelia, 71",43.004234,11.956727,bus,2,19,8
+tld-7011,Autolinee Toscane - Urbano Chiusi,CHI003_600,"Via Cassia Aurelia, 55",43.005828,11.954167,bus,2,19,8
+tld-7011,Autolinee Toscane - Urbano Chiusi,CHI004_600,Fontina,43.007287,11.950172,bus,2,19,8
+tld-7011,Autolinee Toscane - Urbano Chiusi,CHI005_600,Bv. Nenni,43.008989,11.949282,bus,2,19,8
+tld-7011,Autolinee Toscane - Urbano Chiusi,CHI006_600,Pozzarelli,43.010626,11.948799,bus,2,19,8
+tld-7011,Autolinee Toscane - Urbano Chiusi,CHI007_600,Cassia Aurelia (Rione Carducci),43.013747,11.946344,bus,2,19,8
+tld-7011,Autolinee Toscane - Urbano Chiusi,CHI008_600,"Chiusi-Via Cassia Aurelia Ii, 67",43.015272,11.945858,bus,2,19,8
+tld-7011,Autolinee Toscane - Urbano Chiusi,CHI019_600,Via Dei Mille,43.004334,11.947009,bus,1,4,0
+tld-7011,Autolinee Toscane - Urbano Chiusi,CHI099_600,Cassia Aurelia (Rione Carducci),43.013087,11.946073,bus,2,20,8
+tld-7011,Autolinee Toscane - Urbano Chiusi,CHI100_600,Pozzarelli,43.011027,11.948622,bus,2,20,8
+tld-7011,Autolinee Toscane - Urbano Chiusi,CHI101_600,Bv. Nenni,43.009273,11.949085,bus,2,20,8
+tld-7011,Autolinee Toscane - Urbano Chiusi,CHI102_600,Fontina,43.006961,11.950291,bus,2,20,8
+tld-7011,Autolinee Toscane - Urbano Chiusi,CHI103_600,"Via Cassia Aurelia, 26",43.005679,11.95435,bus,2,20,8
+tld-7011,Autolinee Toscane - Urbano Chiusi,CHI104_600,Chiusi-P.Zza Matteotti Ang Via Da Vinci,43.004351,11.956097,bus,2,20,8
+tld-7011,Autolinee Toscane - Urbano Chiusi,CHI105_600,Chiusi Scalo-(Edilcentro)S.S.321,42.993179,11.953927,bus,1,16,8
+tld-7011,Autolinee Toscane - Urbano Chiusi,CHI280_600,P.Za Xxvi Giugno,43.003385,11.952016,bus,1,12,2
+tld-7011,Autolinee Toscane - Urbano Chiusi,CHI281_600,Via Enrico Toti,43.004298,11.949603,bus,1,12,2
+tld-7011,Autolinee Toscane - Urbano Chiusi,CHI282_600,Via Iv Novembre,43.007513,11.955819,bus,1,8,0
+tld-7011,Autolinee Toscane - Urbano Chiusi,CHI283_600,Bagnolo,43.009698,11.955639,bus,1,8,0
+tld-7011,Autolinee Toscane - Urbano Chiusi,CHI287_600,Fermata Umbria Mobilità .,42.989537,11.954749,bus,1,5,0
+tld-7011,Autolinee Toscane - Urbano Chiusi,CHI288_600,Chiusi Scalo-Centro Comm.Le,42.980849,11.952942,bus,1,5,0
+tld-7011,Autolinee Toscane - Urbano Chiusi,CHI289_600,Fermata Umbria Mobilità .,42.989581,11.954758,bus,1,5,0
+tld-7011,Autolinee Toscane - Urbano Chiusi,CHI322_600,"Chiusi-Via Mazzini, 50",43.000912,11.956271,bus,1,16,8
+tld-7011,Autolinee Toscane - Urbano Chiusi,CHI323_600,Chiusi-Portovecchio-Via Trieste,42.998162,11.953101,bus,1,18,9
+tld-7011,Autolinee Toscane - Urbano Chiusi,CHI324_600,Chiusi-Portovecchio-Via Trento,42.998543,11.952451,bus,1,18,9
+tld-7011,Autolinee Toscane - Urbano Chiusi,CHI325_600,"Chiusi-Portovecchio-Via Trieste, 77",42.999118,11.954073,bus,1,18,9
+tld-7011,Autolinee Toscane - Urbano Chiusi,CHI326_600,Chiusi-Via Mazzini (Consorzio),42.997634,11.956114,bus,1,16,8
+tld-7011,Autolinee Toscane - Urbano Chiusi,CHI327_600,"Chiusi-Via Mazzini, 112",42.995096,11.955204,bus,1,16,8
+tld-7011,Autolinee Toscane - Urbano Chiusi,CHI328_600,Le Biffe-Via Fondovalle (Capolinea),42.991539,11.953995,bus,1,31,16
+tld-7011,Autolinee Toscane - Urbano Chiusi,CHI329_600,Chiusi Scalo-Via Mazzini,42.992876,11.953823,bus,1,15,8
+tld-7011,Autolinee Toscane - Urbano Chiusi,CHI330_600,"Chiusi-Via Mazzini, 55",42.995562,11.955628,bus,1,15,8
+tld-7011,Autolinee Toscane - Urbano Chiusi,CHI331_600,Chiusi-Via Mazzini (Consorzio),42.998271,11.956199,bus,1,15,8
+tld-7011,Autolinee Toscane - Urbano Chiusi,CHI332_600,"Chiusi-Via Oslavia, 7",43.000687,11.955223,bus,1,15,8
+tld-7011,Autolinee Toscane - Urbano Chiusi,CHI333_600,"Chiusi-Via Oslavia, 40",43.002523,11.953838,bus,1,15,8
+tld-7011,Autolinee Toscane - Urbano Chiusi,CHI334_600,"Chiusi-Via Oslavia, 72",43.003262,11.953123,bus,1,15,2
+tld-7011,Autolinee Toscane - Urbano Chiusi,CHI335_600,"Chiusi-Via Mameli, 53",43.003131,11.954542,bus,1,15,8
+tld-7011,Autolinee Toscane - Urbano Chiusi,CHI336_600,Piazza Dante,43.002645,11.95742,bus,2,39,16
+tld-7011,Autolinee Toscane - Urbano Chiusi,CHI337_600,"Via Poggio Gallina, 12",43.006288,11.955885,bus,1,8,0
+tld-7011,Autolinee Toscane - Urbano Chiusi,CHI338_600,"Via Poggio Gallina, 54",43.007205,11.956459,bus,1,8,0
+tld-7011,Autolinee Toscane - Urbano Chiusi,CHI339_600,"Via Poggio Gallina, 107",43.007545,11.95504,bus,1,16,0
+tld-7011,Autolinee Toscane - Urbano Chiusi,CHI340_600,Piazzale Aurelio Melizio,43.007958,11.951731,bus,1,8,0
+tld-7011,Autolinee Toscane - Urbano Chiusi,CHI341_600,Bv. Concordia,43.007527,11.952882,bus,1,8,0
+tld-7011,Autolinee Toscane - Urbano Chiusi,CHI342_600,"Via Santa Caterina, 7",43.005958,11.954533,bus,1,8,0
+tld-7011,Autolinee Toscane - Urbano Chiusi,CHI343_600,Via Ferrer,43.012997,11.945046,bus,1,8,0
+tld-7011,Autolinee Toscane - Urbano Chiusi,CHI344_600,"Via Rosselli, 24 (V.Grande)",43.011633,11.94574,bus,1,8,0
+tld-7011,Autolinee Toscane - Urbano Chiusi,CHI345_600,Via Allende,43.009588,11.945605,bus,1,8,0
+tld-7011,Autolinee Toscane - Urbano Chiusi,CHI346_600,Via Allende,43.008563,11.945542,bus,1,8,0
+tld-7011,Autolinee Toscane - Urbano Chiusi,CHI348_600,Via Ferrer Nc. 2 (V.Grande),43.01318,11.945377,bus,1,8,0
+tld-7011,Autolinee Toscane - Urbano Chiusi,CHI349_600,Chiusi Citta'-La Pesa,43.014792,11.947364,bus,2,19,8
+tld-7011,Autolinee Toscane - Urbano Chiusi,CHI351_600,Chiusi Citta'-Scuola Media,43.014465,11.950317,bus,2,20,8
+tld-7011,Autolinee Toscane - Urbano Chiusi,CHI352_600,"Chiusi Citta'-Via Del Fornello, 10",43.015574,11.952648,bus,2,19,8
+tld-7011,Autolinee Toscane - Urbano Chiusi,CHI353_600,Chiusi Citta'-Cimitero,43.016321,11.955616,bus,2,2,2
+tld-7011,Autolinee Toscane - Urbano Chiusi,CHI354_600,Chiusi Citta'-Ang. Via Per Cimitero,43.017476,11.953623,bus,2,18,8
+tld-7011,Autolinee Toscane - Urbano Chiusi,CHI355_600,"Chiusi Citta'-Via Della Torre, 28",43.018962,11.954806,bus,2,18,8
+tld-7011,Autolinee Toscane - Urbano Chiusi,CHI356_600,"Chiusi Citta'-Via Della Torre, 56",43.019985,11.955649,bus,2,18,8
+tld-7011,Autolinee Toscane - Urbano Chiusi,CHI357_600,Chiusi Citta'-Cim. Vecchio (S.Mustiola),43.02238,11.958797,bus,2,36,16
+tld-7011,Autolinee Toscane - Urbano Chiusi,CHI358_600,Chiusi Citta'-Via Della Torre Nc.17,43.019508,11.955262,bus,2,18,8
+tld-7011,Autolinee Toscane - Urbano Chiusi,CHI359_600,Chiusi Citta'-V.D.Torre Ang V.Pietriccia,43.017301,11.953429,bus,2,19,8
+tld-7011,Autolinee Toscane - Urbano Chiusi,CHI360_600,"Chiusi Citta'-Via Pietriccia, 26",43.015865,11.949796,bus,2,19,8
+tld-7011,Autolinee Toscane - Urbano Chiusi,CHI361_600,"Chiusi Citta'-Via Garibaldi, 9",43.015318,11.946671,bus,2,20,8
+tld-7011,Autolinee Toscane - Urbano Chiusi,CHI362_600,Chiusi Citta'-V.Carbone Ang V. C.Aurelia,43.015606,11.945281,bus,2,20,8
+tld-7011,Autolinee Toscane - Urbano Chiusi,CHI644_600,Piazzale Grieco - Vigna Grande,43.008392,11.9445,bus,1,8,0
+tld-7011,Autolinee Toscane - Urbano Chiusi,CHI645_600,Via Ferrer (Accesso Jovanovich),43.010277,11.944696,bus,1,8,0
+tld-7011,Autolinee Toscane - Urbano Chiusi,CHI656_600,Via Talamone,43.008302,11.954208,bus,1,8,0
+tld-7011,Autolinee Toscane - Urbano Chiusi,CHI657_600,Chiusi-Via Redi Opp. 11 (Centro Medico),43.005669,11.958103,bus,1,7,0

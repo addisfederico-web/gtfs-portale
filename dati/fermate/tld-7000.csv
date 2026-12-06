@@ -1,0 +1,59 @@
+id_feed,gestore,id_fermata,nome,lat,lon,mezzi,linee,partenze_feriale,partenze_domenica
+tld-7000,Autolinee Toscane - Urbano Pescia,PES000_600,Pescia (P.Za Xx Settembre),43.901026,10.688397,bus,2,54,0
+tld-7000,Autolinee Toscane - Urbano Pescia,PES000_A_600,Pescia Xx Settembre (Arrivo),43.900989,10.688467,bus,2,42,0
+tld-7000,Autolinee Toscane - Urbano Pescia,PES001_600,Pescia (Ospedale),43.903554,10.690861,bus,1,20,0
+tld-7000,Autolinee Toscane - Urbano Pescia,PES002_600,Torre Dell'Orologio,43.904216,10.689219,bus,1,7,0
+tld-7000,Autolinee Toscane - Urbano Pescia,PES080_600,Torre Dell'Orologio,43.904053,10.689098,bus,1,20,0
+tld-7000,Autolinee Toscane - Urbano Pescia,PES230_600,Ponte Europa,43.897314,10.691013,bus,1,7,0
+tld-7000,Autolinee Toscane - Urbano Pescia,PES256_600,Casacce,43.890866,10.68948,bus,2,21,0
+tld-7000,Autolinee Toscane - Urbano Pescia,PES258_600,Ponte Marchi,43.893319,10.689511,bus,2,21,0
+tld-7000,Autolinee Toscane - Urbano Pescia,PES260_600,V.Le Garibaldi (P.Za Dei Fiori),43.896377,10.688802,bus,2,21,0
+tld-7000,Autolinee Toscane - Urbano Pescia,PES262_600,V.Le Garibaldi (P.Za Dei Fiori),43.896428,10.688747,bus,1,15,0
+tld-7000,Autolinee Toscane - Urbano Pescia,PES264_600,Ponte Marchi,43.893365,10.689425,bus,1,15,0
+tld-7000,Autolinee Toscane - Urbano Pescia,PES266_600,Casacce (Esselunga),43.889949,10.688164,bus,1,15,0
+tld-7000,Autolinee Toscane - Urbano Pescia,PES268_600,Istituto Marchi,43.888434,10.687742,bus,2,26,0
+tld-7000,Autolinee Toscane - Urbano Pescia,PES284_600,P.Za Guido Rossa,43.905027,10.692225,bus,1,7,0
+tld-7000,Autolinee Toscane - Urbano Pescia,PES286_600,"Via Dei Colli Per Uzzano, 28",43.900661,10.694592,bus,1,7,0
+tld-7000,Autolinee Toscane - Urbano Pescia,PES288_600,"Via Dei Colli Per Uzzano, 44",43.898824,10.696694,bus,1,7,0
+tld-7000,Autolinee Toscane - Urbano Pescia,PES290_600,Querceta,43.896819,10.698635,bus,1,7,0
+tld-7000,Autolinee Toscane - Urbano Pescia,PES292_600,V.Le Ricciano,43.895751,10.696748,bus,1,7,0
+tld-7000,Autolinee Toscane - Urbano Pescia,PES294_600,V.Le Ricciano (Parcheggio),43.89452,10.696123,bus,1,7,0
+tld-7000,Autolinee Toscane - Urbano Pescia,PES298_600,P.Za Giulio Cesare Pupilli,43.893568,10.687742,bus,1,6,0
+tld-7000,Autolinee Toscane - Urbano Pescia,PES300_600,Via Leopoldo Galeotti (Via Kennedy),43.890029,10.687711,bus,1,6,0
+tld-7000,Autolinee Toscane - Urbano Pescia,PES314_600,Mercato Dei Fiori (Via Degli Alberghi),43.884906,10.687651,bus,1,5,0
+tld-7000,Autolinee Toscane - Urbano Pescia,PES318_600,Via Mentana,43.881093,10.68552,bus,1,5,0
+tld-7000,Autolinee Toscane - Urbano Pescia,PES322_600,Via Squarciabocconi (Cimitero),43.878947,10.680811,bus,1,5,0
+tld-7000,Autolinee Toscane - Urbano Pescia,PES324_600,Via Squarciabocconi (Via Santovecchio),43.878595,10.678446,bus,1,5,0
+tld-7000,Autolinee Toscane - Urbano Pescia,PES326_600,Portici,43.877045,10.672106,bus,1,5,0
+tld-7000,Autolinee Toscane - Urbano Pescia,PES328_600,Via Delle Molina (Via Leopardi),43.87877,10.67006,bus,1,5,0
+tld-7000,Autolinee Toscane - Urbano Pescia,PES329_600,Via Delle Molina (Via Del Tiro A Segno),43.881487,10.66709,bus,1,5,0
+tld-7000,Autolinee Toscane - Urbano Pescia,PES331_600,Via Delle Molina (Via Del Pierotto),43.884835,10.664934,bus,1,5,0
+tld-7000,Autolinee Toscane - Urbano Pescia,PES336_600,Veneri (Via Delle Molina),43.888414,10.661011,bus,1,5,0
+tld-7000,Autolinee Toscane - Urbano Pescia,PES348_600,Collodi (Via Di Fucina),43.896755,10.656552,bus,1,5,0
+tld-7000,Autolinee Toscane - Urbano Pescia,PES350_600,Collodi (Chiesa),43.898815,10.654969,bus,1,5,0
+tld-7000,Autolinee Toscane - Urbano Pescia,PES352_600,Giardino Garzoni,43.900038,10.653356,bus,1,5,0
+tld-7000,Autolinee Toscane - Urbano Pescia,PES354_600,Parco Di Pinocchio,43.899305,10.651773,bus,1,10,0
+tld-7000,Autolinee Toscane - Urbano Pescia,PES356_600,Collodi (Scuole),43.896613,10.654619,bus,1,5,0
+tld-7000,Autolinee Toscane - Urbano Pescia,PES358_600,Via Delle Cartiere (Essity),43.89521,10.657577,bus,1,5,0
+tld-7000,Autolinee Toscane - Urbano Pescia,PES360_600,Via Delle Cartiere (Ponte All'Abate),43.891541,10.66006,bus,1,5,0
+tld-7000,Autolinee Toscane - Urbano Pescia,PES362_600,Veneri (Via Delle Molina),43.88813,10.660748,bus,1,5,0
+tld-7000,Autolinee Toscane - Urbano Pescia,PES364_600,Veneri,43.884432,10.662767,bus,1,5,0
+tld-7000,Autolinee Toscane - Urbano Pescia,PES366_600,Via Della Pari (Via Della Chiesa),43.880292,10.665249,bus,1,5,0
+tld-7000,Autolinee Toscane - Urbano Pescia,PES368_600,Via Francioni,43.880617,10.666716,bus,1,5,0
+tld-7000,Autolinee Toscane - Urbano Pescia,PES370_600,Via Delle Molina (Via Leopardi),43.878812,10.66977,bus,1,5,0
+tld-7000,Autolinee Toscane - Urbano Pescia,PES372_600,Portici,43.87702,10.672255,bus,1,5,0
+tld-7000,Autolinee Toscane - Urbano Pescia,PES374_600,Via Squarciabocconi (Via Santovecchio),43.878398,10.678069,bus,1,5,0
+tld-7000,Autolinee Toscane - Urbano Pescia,PES376_600,Via Squarciabocconi (Cimitero),43.878886,10.681037,bus,1,5,0
+tld-7000,Autolinee Toscane - Urbano Pescia,PES378_600,Via Mentana,43.88089,10.685545,bus,1,5,0
+tld-7000,Autolinee Toscane - Urbano Pescia,PES380_600,Via Salvo D'Acquisto,43.882905,10.686892,bus,1,5,0
+tld-7000,Autolinee Toscane - Urbano Pescia,PES381_600,Via Salvo D'Acquisto,43.882978,10.687101,bus,1,5,0
+tld-7000,Autolinee Toscane - Urbano Pescia,PES384_600,Via Del Castellare (Chiesa),43.885329,10.681266,bus,1,10,0
+tld-7000,Autolinee Toscane - Urbano Pescia,PES386_600,Via Del Castellare,43.886364,10.679428,bus,1,10,0
+tld-7000,Autolinee Toscane - Urbano Pescia,PES388_600,Via Di Marzalla,43.888631,10.682934,bus,1,11,0
+tld-7000,Autolinee Toscane - Urbano Pescia,PES390_600,Via Benedetto Pagni,43.890472,10.682507,bus,1,11,0
+tld-7000,Autolinee Toscane - Urbano Pescia,PES392_600,Via Mariano Graziadei,43.889059,10.683485,bus,1,11,0
+tld-7000,Autolinee Toscane - Urbano Pescia,PES394_600,Casacce (Esselunga),43.889981,10.688405,bus,2,21,0
+tld-7000,Autolinee Toscane - Urbano Pescia,PES512_600,Pescia (Terminal),43.886735,10.683958,bus,2,27,0
+tld-7000,Autolinee Toscane - Urbano Pescia,PES564_600,Via Panoramica,43.894855,10.662261,bus,1,5,0
+tld-7000,Autolinee Toscane - Urbano Pescia,PES568_600,Ponte All'Abate,43.891062,10.661808,bus,1,5,0
+tld-7000,Autolinee Toscane - Urbano Pescia,PES596_600,Via Leopoldo Galeotti (Via Alighieri),43.895487,10.687851,bus,1,6,0

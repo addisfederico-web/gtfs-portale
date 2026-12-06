@@ -1,0 +1,327 @@
+id_feed,gestore,id_fermata,nome,lat,lon,mezzi,linee,partenze_feriale,partenze_domenica
+mdb-912,Miccolis S.p.A.,04q0,Via 1 Maggio,40.67111,16.573541,bus,3,26,8
+mdb-912,Miccolis S.p.A.,0apr,Via Montescaglioso,40.636712,16.623226,bus,2,14,21
+mdb-912,Miccolis S.p.A.,0fsy,Cimitero,40.685235,16.603872,bus,3,18,14
+mdb-912,Miccolis S.p.A.,0try,Via delle Arti & Via dei Mestieri,40.673714,16.573069,bus,1,2,0
+mdb-912,Miccolis S.p.A.,0yow,Via Cererie,40.674841,16.604515,bus,1,15,21
+mdb-912,Miccolis S.p.A.,12xk,Viale Italia civico 41 coop. Poste,40.669751,16.586346,bus,3,25,24
+mdb-912,Miccolis S.p.A.,1hua,Via Marconi,40.674812,16.59995,bus,2,15,26
+mdb-912,Miccolis S.p.A.,1rmy,Timmari,40.656689,16.473677,bus,2,2,11
+mdb-912,Miccolis S.p.A.,1zbl,Via Granulari,40.683412,16.57514,bus,4,30,25
+mdb-912,Miccolis S.p.A.,2508265045,Via Lucana,40.667782,16.605164,bus,11,120,94
+mdb-912,Miccolis S.p.A.,2508265047,Via Lucana,40.665919,16.60521,bus,13,155,128
+mdb-912,Miccolis S.p.A.,2508265048,Via Passerelli,40.665762,16.605208,bus,8,61,36
+mdb-912,Miccolis S.p.A.,2509490266,Via della Scienza,40.682523,16.586143,bus,5,48,48
+mdb-912,Miccolis S.p.A.,2509490268,Via Dei Peucezi,40.683775,16.584889,bus,5,48,48
+mdb-912,Miccolis S.p.A.,2509490271,Via Dei Peucezi,40.681402,16.587224,bus,5,48,48
+mdb-912,Miccolis S.p.A.,2509490273,Via Dei Peucezi,40.680107,16.588402,bus,5,48,48
+mdb-912,Miccolis S.p.A.,2509490275,Via Nazionale (stazione Villa Longo),40.678354,16.590805,bus,6,91,87
+mdb-912,Miccolis S.p.A.,2509490277,Via San Pardo,40.677817,16.592271,bus,3,46,45
+mdb-912,Miccolis S.p.A.,2509490278,Via San Pardo,40.677816,16.592517,bus,3,28,47
+mdb-912,Miccolis S.p.A.,2509490281,Via Nazionale,40.676197,16.594471,bus,6,70,48
+mdb-912,Miccolis S.p.A.,2510215103,Via Annunziatella,40.671888,16.603943,bus,9,104,73
+mdb-912,Miccolis S.p.A.,2512825355,Via Taranto,40.678377,16.575867,bus,2,23,25
+mdb-912,Miccolis S.p.A.,2512832348,Via Taranto Piazzetta,40.676987,16.576849,bus,2,23,25
+mdb-912,Miccolis S.p.A.,2512836522,Via Passerelli,40.664491,16.602534,bus,8,61,36
+mdb-912,Miccolis S.p.A.,2512836523,Via Passerelli,40.663626,16.600773,bus,8,61,36
+mdb-912,Miccolis S.p.A.,2513665689,Via Sallustio (Piazza),40.679815,16.57616,bus,8,67,49
+mdb-912,Miccolis S.p.A.,2513695158,Via Frangione (Capolinea),40.64979,16.61775,bus,1,0,0
+mdb-912,Miccolis S.p.A.,2513702648,Via Montescalioso,40.652072,16.616714,bus,2,14,21
+mdb-912,Miccolis S.p.A.,2513702931,Via Lucana (Ex Milizia),40.657141,16.615772,bus,10,102,62
+mdb-912,Miccolis S.p.A.,2513703280,Via Lucana,40.659089,16.614577,bus,8,92,48
+mdb-912,Miccolis S.p.A.,2513703429,Via Lucana (Chiesa San Rocco),40.660302,16.612405,bus,8,92,48
+mdb-912,Miccolis S.p.A.,2513703724,Via Lucana,40.663331,16.608402,bus,10,101,62
+mdb-912,Miccolis S.p.A.,2513717445,Via Marconi,40.672909,16.602119,bus,2,31,24
+mdb-912,Miccolis S.p.A.,2513718937,Via Marconi,40.674642,16.600301,bus,2,31,24
+mdb-912,Miccolis S.p.A.,2513719674,Via Marconi (chiesa),40.676126,16.599405,bus,3,46,45
+mdb-912,Miccolis S.p.A.,2513721252,Via San Pardo,40.676751,16.598176,bus,3,46,45
+mdb-912,Miccolis S.p.A.,2513723583,Via San Pardo,40.678033,16.594418,bus,3,46,45
+mdb-912,Miccolis S.p.A.,2513728385,Via Sturzo civico 2,40.67686,16.589651,bus,4,40,32
+mdb-912,Miccolis S.p.A.,2513728941,Via Sturzo,40.676205,16.587919,bus,4,32,24
+mdb-912,Miccolis S.p.A.,2513729393,Via Sturzo,40.675494,16.586542,bus,4,32,24
+mdb-912,Miccolis S.p.A.,2513729870,Via Meucci,40.676526,16.5852,bus,2,30,24
+mdb-912,Miccolis S.p.A.,2513732451,Via Benedetto Croce,40.67399,16.583347,bus,5,44,73
+mdb-912,Miccolis S.p.A.,2513732553,Via Fermi scuola elementare (ex Bice),40.674806,16.582068,bus,10,127,79
+mdb-912,Miccolis S.p.A.,2513733648,Via Mattei (Farmacia),40.678858,16.580833,bus,11,68,51
+mdb-912,Miccolis S.p.A.,2513735331,Via Sallustio,40.681303,16.576221,bus,8,67,49
+mdb-912,Miccolis S.p.A.,2513737498,Via dei Peucezi civico 99,40.683729,16.584698,bus,10,66,50
+mdb-912,Miccolis S.p.A.,2513737938,Via dei Peucezi Antincendio Bar,40.680069,16.5883,bus,10,67,52
+mdb-912,Miccolis S.p.A.,2513738090,Via Nazionale fronte Stazione Villa Longo,40.678512,16.590368,bus,11,93,69
+mdb-912,Miccolis S.p.A.,2513740168,Via Nazionale,40.672643,16.601984,bus,7,73,49
+mdb-912,Miccolis S.p.A.,2513749341,Via Lucana,40.659163,16.614578,bus,10,101,62
+mdb-912,Miccolis S.p.A.,2513749458,Via Lucana (Milizia),40.657111,16.61566,bus,7,76,48
+mdb-912,Miccolis S.p.A.,269,Via Gravina,40.680638,16.58442,bus,4,17,22
+mdb-912,Miccolis S.p.A.,2694161520,Via Annunziatella Civico 5 Edicola,40.670662,16.605653,bus,15,125,109
+mdb-912,Miccolis S.p.A.,2694161531,Via Annunziatella Civico 81,40.671772,16.604,bus,13,123,107
+mdb-912,Miccolis S.p.A.,2694161535,Via Annunziatella Civico 153 La Murrina,40.672558,16.602074,bus,11,108,83
+mdb-912,Miccolis S.p.A.,2694161539,Via Cappuccini,40.652478,16.618496,bus,3,18,0
+mdb-912,Miccolis S.p.A.,2694161545,Via Cappuccini,40.654276,16.617608,bus,4,19,0
+mdb-912,Miccolis S.p.A.,2694161549,Via Cappuccini,40.654355,16.617682,bus,9,79,50
+mdb-912,Miccolis S.p.A.,2694161553,Via Farina,40.645533,16.621609,bus,4,46,24
+mdb-912,Miccolis S.p.A.,2694161557,Via Farina,40.645545,16.622323,bus,3,17,0
+mdb-912,Miccolis S.p.A.,2694161561,Via Farina,40.646158,16.620084,bus,1,0,0
+mdb-912,Miccolis S.p.A.,2694161566,Via Farina,40.646312,16.623244,bus,8,79,50
+mdb-912,Miccolis S.p.A.,2694161570,Via Farina,40.648473,16.618775,bus,1,0,0
+mdb-912,Miccolis S.p.A.,2694161574,Via Fermi,40.676094,16.582601,bus,10,81,51
+mdb-912,Miccolis S.p.A.,2694161582,Via Frangione (Scuola),40.647372,16.621529,bus,3,17,0
+mdb-912,Miccolis S.p.A.,2694161586,Via Frangione,40.647457,16.621633,bus,8,79,50
+mdb-912,Miccolis S.p.A.,2694161588,Via Gravina Snam Caseificio,40.681635,16.580522,bus,14,77,79
+mdb-912,Miccolis S.p.A.,2694161589,Via Guida,40.64882,16.619897,bus,3,18,0
+mdb-912,Miccolis S.p.A.,2694161590,Via Guida,40.648736,16.620025,bus,8,79,50
+mdb-912,Miccolis S.p.A.,2694161591,Via Lucana (Boschetto),40.665151,16.606667,bus,14,154,111
+mdb-912,Miccolis S.p.A.,2694161594,Via Lucana (Inail),40.664301,16.60768,bus,13,138,87
+mdb-912,Miccolis S.p.A.,2694161601,Via Lucana (Provincia),40.661823,16.609735,bus,8,92,48
+mdb-912,Miccolis S.p.A.,2694161609,Via Lucana,40.663499,16.60817,bus,8,92,48
+mdb-912,Miccolis S.p.A.,2694161614,Via Lucana,40.668397,16.605806,bus,15,137,129
+mdb-912,Miccolis S.p.A.,2694161618,Via Nazionale fronte Farmacia Motta Uva,40.674652,16.597491,bus,14,121,83
+mdb-912,Miccolis S.p.A.,2694161623,Via Nazionale Civico 33,40.673601,16.599821,bus,11,108,83
+mdb-912,Miccolis S.p.A.,2694161627,Via Nazionale civico 198 Edicola,40.676167,16.594311,bus,11,103,74
+mdb-912,Miccolis S.p.A.,2694161631,Via Nazionale civico 95,40.677131,16.592314,bus,14,106,78
+mdb-912,Miccolis S.p.A.,2694161642,Via dei Dauni Brancaccio,40.682881,16.582053,bus,9,34,30
+mdb-912,Miccolis S.p.A.,2694161646,Via dei Peucezi fine 4 corsie,40.681315,16.587093,bus,10,67,52
+mdb-912,Miccolis S.p.A.,2694161651,Via dei Peucezi civico 93,40.682544,16.585877,bus,10,67,52
+mdb-912,Miccolis S.p.A.,270,Via Gravina,40.681496,16.581577,bus,5,17,22
+mdb-912,Miccolis S.p.A.,2730907033,C.da Quartarella 1,40.680857,16.590238,bus,4,32,18
+mdb-912,Miccolis S.p.A.,2730907034,C.da Quartarella 1,40.680861,16.590147,bus,4,31,18
+mdb-912,Miccolis S.p.A.,284,Via Granulari,40.682786,16.574979,bus,2,10,20
+mdb-912,Miccolis S.p.A.,2879507113,Piazza Matteotti,40.666879,16.602247,bus,25,252,147
+mdb-912,Miccolis S.p.A.,2879516502,Via Nazionale,40.673658,16.599818,bus,7,73,49
+mdb-912,Miccolis S.p.A.,2879516503,Via Olivetti Piazza Olmi,40.674288,16.58819,bus,3,16,13
+mdb-912,Miccolis S.p.A.,2879581847,Ingresso Ospedale,40.654109,16.61168,bus,1,25,0
+mdb-912,Miccolis S.p.A.,2879581848,Ospedale Capolinea,40.655378,16.612927,bus,1,25,0
+mdb-912,Miccolis S.p.A.,2879581849,Via Don Minzoni,40.666581,16.602231,bus,3,26,0
+mdb-912,Miccolis S.p.A.,2879608146,Via Lucana,40.661955,16.60973,bus,10,102,62
+mdb-912,Miccolis S.p.A.,2883502418,Via Lucana,40.660347,16.612433,bus,10,102,62
+mdb-912,Miccolis S.p.A.,2883502421,Via Lucana Inail,40.664321,16.607789,bus,12,139,104
+mdb-912,Miccolis S.p.A.,2883574827,Via Annunziatella,40.670694,16.605719,bus,10,105,73
+mdb-912,Miccolis S.p.A.,2884897951,Via Farina,40.646293,16.623139,bus,3,17,0
+mdb-912,Miccolis S.p.A.,2887907443,Via Nazionale,40.674971,16.597034,bus,10,98,61
+mdb-912,Miccolis S.p.A.,2888234768,Centro Commerciale,40.72183,16.574108,bus,1,32,12
+mdb-912,Miccolis S.p.A.,2888234787,Via Ungheria,40.725431,16.575033,bus,1,32,12
+mdb-912,Miccolis S.p.A.,2889288639,Via La Martella,40.65712,16.552073,bus,3,27,31
+mdb-912,Miccolis S.p.A.,2889288642,Via La Maretella,40.657059,16.54865,bus,3,25,29
+mdb-912,Miccolis S.p.A.,2889288645,Via La Maretella,40.658146,16.54496,bus,3,27,31
+mdb-912,Miccolis S.p.A.,2889288646,Via La Maretella,40.658585,16.54231,bus,2,24,27
+mdb-912,Miccolis S.p.A.,2889288650,Via Arno La Martella,40.659627,16.539813,bus,2,24,27
+mdb-912,Miccolis S.p.A.,2889288651,Via Arno La Martella,40.659674,16.539869,bus,3,26,29
+mdb-912,Miccolis S.p.A.,2889288652,Via Arno La Martella,40.659791,16.533298,bus,2,16,13
+mdb-912,Miccolis S.p.A.,2889288658,Via Tagliamento La Martella,40.660374,16.531147,bus,3,17,13
+mdb-912,Miccolis S.p.A.,2889288660,Piazza Monti Sabotini La Martella,40.660434,16.535654,bus,2,34,45
+mdb-912,Miccolis S.p.A.,2889288663,Via Arno La Martella,40.660555,16.538501,bus,3,28,31
+mdb-912,Miccolis S.p.A.,2889288667,Via Monviso La Martella,40.661557,16.532353,bus,3,17,13
+mdb-912,Miccolis S.p.A.,2889288669,Via Monterosa La Martella,40.661616,16.535242,bus,3,26,29
+mdb-912,Miccolis S.p.A.,2889288671,Via Vesuvio La Martella,40.661845,16.53743,bus,3,27,31
+mdb-912,Miccolis S.p.A.,2889288672,Ecopolis Via Raffaello Sanzio,40.662477,16.535245,bus,3,17,13
+mdb-912,Miccolis S.p.A.,2889288673,Ecopolis Via Raffaello Sanzio,40.663287,16.533628,bus,3,17,13
+mdb-912,Miccolis S.p.A.,2889288676,Via Monterosa La Martella,40.664302,16.53612,bus,3,27,31
+mdb-912,Miccolis S.p.A.,2889288678,Via La Martella,40.664326,16.568203,bus,3,27,31
+mdb-912,Miccolis S.p.A.,2889288681,Ecopolis Via Mantegna,40.666341,16.534243,bus,3,17,13
+mdb-912,Miccolis S.p.A.,2889288683,Via La Martella,40.668465,16.57131,bus,9,37,39
+mdb-912,Miccolis S.p.A.,2889288685,Via La Martella,40.669597,16.577044,bus,12,35,36
+mdb-912,Miccolis S.p.A.,2889288686,Via La Martella Villa Grande,40.669616,16.576767,bus,10,27,24
+mdb-912,Miccolis S.p.A.,2889288688,Via La Martella,40.669836,16.580674,bus,14,37,39
+mdb-912,Miccolis S.p.A.,2889288691,Via La Martella Distr. carb.  Il Baretto,40.669921,16.580873,bus,9,26,24
+mdb-912,Miccolis S.p.A.,2889288692,La Martella,40.671517,16.584018,bus,12,35,37
+mdb-912,Miccolis S.p.A.,2889288695,Via La Martella BPB,40.671382,16.583814,bus,8,25,22
+mdb-912,Miccolis S.p.A.,2889288696,La Martella,40.672986,16.585385,bus,12,36,35
+mdb-912,Miccolis S.p.A.,2889288699,Via La Martella Distr. IP,40.673386,16.585962,bus,11,28,24
+mdb-912,Miccolis S.p.A.,2889288801,Via Olivetti fronte Piazza Olmi,40.674269,16.587737,bus,12,27,24
+mdb-912,Miccolis S.p.A.,2889288803,Via Manzoni,40.674824,16.59472,bus,4,27,19
+mdb-912,Miccolis S.p.A.,2889288806,Via Manzoni,40.674964,16.594868,bus,5,39,23
+mdb-912,Miccolis S.p.A.,2889414679,Via la Martella,40.656845,16.550006,bus,2,25,29
+mdb-912,Miccolis S.p.A.,2889523017,Via Dei Messapi,40.687463,16.585698,bus,3,82,79
+mdb-912,Miccolis S.p.A.,2889736510,Via dei Pesci,40.639854,16.625738,bus,6,68,50
+mdb-912,Miccolis S.p.A.,2889736511,Via Ricciardi,40.642992,16.624281,bus,5,34,26
+mdb-912,Miccolis S.p.A.,2889736513,Via Ricciardi,40.644481,16.624166,bus,5,34,26
+mdb-912,Miccolis S.p.A.,2889736517,Piazza Sant. Agnese,40.649658,16.620166,bus,8,123,74
+mdb-912,Miccolis S.p.A.,2889736519,Via dei Cappuccini,40.652401,16.61867,bus,8,79,50
+mdb-912,Miccolis S.p.A.,2889736522,Via dei Cappuccini,40.655711,16.616677,bus,7,61,26
+mdb-912,Miccolis S.p.A.,2889736524,Via dei Messapi,40.685846,16.585249,bus,3,47,52
+mdb-912,Miccolis S.p.A.,2889736526,Via Dei Messapi,40.686076,16.585302,bus,3,33,51
+mdb-912,Miccolis S.p.A.,2889736527,Via Dei Messapi,40.687775,16.587078,bus,3,47,52
+mdb-912,Miccolis S.p.A.,2889736530,Via Dei Messapi,40.688691,16.586669,bus,3,31,28
+mdb-912,Miccolis S.p.A.,2889910706,Montescaglioso (Ospedale),40.655483,16.614056,bus,6,76,72
+mdb-912,Miccolis S.p.A.,2889910708,Via del Capricorno,40.63923,16.627118,bus,1,0,2
+mdb-912,Miccolis S.p.A.,2889910709,Via dello Scorpione,40.640362,16.626692,bus,1,0,2
+mdb-912,Miccolis S.p.A.,2889910711,Via del Leone,40.641915,16.625424,bus,1,0,2
+mdb-912,Miccolis S.p.A.,2889910714,Via dell'Ariete,40.642139,16.622287,bus,4,17,26
+mdb-912,Miccolis S.p.A.,2889910716,Via Montescaglioso,40.646865,16.617794,bus,5,31,50
+mdb-912,Miccolis S.p.A.,2889910719,Via Montescaglioso,40.649446,16.617158,bus,5,31,50
+mdb-912,Miccolis S.p.A.,2889910720,"Via Frangione, Asm Capolinea",40.64983,16.617512,bus,3,45,24
+mdb-912,Miccolis S.p.A.,2889910722,Via Montescaglioso,40.652027,16.616619,bus,8,76,74
+mdb-912,Miccolis S.p.A.,2890007851,Ospedale,40.655298,16.612973,bus,1,25,0
+mdb-912,Miccolis S.p.A.,2894509170,Via Della Quercia,40.660606,16.60277,bus,8,103,112
+mdb-912,Miccolis S.p.A.,2899546406,Via Trabaci,40.674678,16.584952,bus,12,66,52
+mdb-912,Miccolis S.p.A.,2899546407,Via Lussemburgo,40.72188,16.580537,bus,1,16,6
+mdb-912,Miccolis S.p.A.,2899546408,Via Lussemburgo,40.721899,16.580622,bus,1,16,6
+mdb-912,Miccolis S.p.A.,2899864497,Via Colummella,40.643014,16.622188,bus,2,17,0
+mdb-912,Miccolis S.p.A.,2899864498,Via Colummella,40.644562,16.622145,bus,2,18,0
+mdb-912,Miccolis S.p.A.,2916221161,Via Cererie civico 53,40.674705,16.604435,bus,1,13,21
+mdb-912,Miccolis S.p.A.,2916221163,Via Cererie fronte distr. IP,40.675225,16.600217,bus,1,13,21
+mdb-912,Miccolis S.p.A.,2916221165,Via Sturzo,40.675411,16.586577,bus,5,33,34
+mdb-912,Miccolis S.p.A.,2916221167,Via Sturzo,40.676169,16.58802,bus,5,32,31
+mdb-912,Miccolis S.p.A.,2916221169,Via F. Da Venosa,40.67644,16.58499,bus,1,14,0
+mdb-912,Miccolis S.p.A.,2916221171,Via San Pardo,40.67665,16.598516,bus,3,28,47
+mdb-912,Miccolis S.p.A.,2916221172,Via F. Da Venosa,40.676762,16.583277,bus,1,14,0
+mdb-912,Miccolis S.p.A.,2916221175,Via San Pardo,40.67788,16.594656,bus,3,28,47
+mdb-912,Miccolis S.p.A.,2916226499,Via Levi bretella 1,40.656713,16.613329,bus,1,14,0
+mdb-912,Miccolis S.p.A.,2916228401,Via Levi,40.658729,16.609269,bus,3,36,21
+mdb-912,Miccolis S.p.A.,2916228402,Via dell'Ulivo Piazza Semeria,40.658818,16.604686,bus,5,64,67
+mdb-912,Miccolis S.p.A.,2916259078,"Via Moro, Commerciale",40.664715,16.598916,bus,13,82,80
+mdb-912,Miccolis S.p.A.,2916259079,Via Rosselli civico 93,40.671939,16.605953,bus,1,13,21
+mdb-912,Miccolis S.p.A.,2916259081,Via Rosselli civico 95,40.673366,16.605937,bus,1,13,21
+mdb-912,Miccolis S.p.A.,2916265076,C.Da Quartella,40.68241,16.590907,bus,4,31,18
+mdb-912,Miccolis S.p.A.,2916265079,Via Germana,40.720352,16.58028,bus,1,16,6
+mdb-912,Miccolis S.p.A.,2916265081,Via Germana,40.723004,16.578536,bus,1,16,6
+mdb-912,Miccolis S.p.A.,2916292280,Via Germana,40.720338,16.580376,bus,1,16,6
+mdb-912,Miccolis S.p.A.,2916292281,Via Germana,40.723075,16.578591,bus,1,16,6
+mdb-912,Miccolis S.p.A.,2923525127,Via Lanera Fronte Istituto Magistrale,40.661599,16.603813,bus,6,54,66
+mdb-912,Miccolis S.p.A.,2923525130,Viale Europa Incr. Via Padula,40.664851,16.59352,bus,8,61,38
+mdb-912,Miccolis S.p.A.,2923525134,Viale Europa,40.665849,16.592037,bus,8,61,38
+mdb-912,Miccolis S.p.A.,2923525135,Viale Europa,40.668294,16.591103,bus,8,61,38
+mdb-912,Miccolis S.p.A.,2923525137,Viale Europa,40.668609,16.592756,bus,8,61,38
+mdb-912,Miccolis S.p.A.,2923525140,Viale Italia civico 41 coop. Poste,40.66976,16.586475,bus,6,62,47
+mdb-912,Miccolis S.p.A.,2923525141,Via Lazazzera,40.669827,16.596209,bus,8,62,38
+mdb-912,Miccolis S.p.A.,2923525144,Via Collodi,40.670628,16.587737,bus,6,62,47
+mdb-912,Miccolis S.p.A.,2923525145,Viale Italia coop. Ginestra,40.671288,16.587146,bus,6,62,47
+mdb-912,Miccolis S.p.A.,2923525147,Via Dante,40.671587,16.595115,bus,9,48,28
+mdb-912,Miccolis S.p.A.,2923525149,Via Dante,40.671653,16.595227,bus,15,53,44
+mdb-912,Miccolis S.p.A.,2923525151,Via Dante,40.673155,16.592787,bus,16,54,44
+mdb-912,Miccolis S.p.A.,2923525152,Via Dante,40.673238,16.592422,bus,9,49,31
+mdb-912,Miccolis S.p.A.,2923525153,Via Dante incr. Via Olivetti,40.675495,16.589128,bus,9,39,24
+mdb-912,Miccolis S.p.A.,2923525156,Via Dante,40.677852,16.587163,bus,8,49,54
+mdb-912,Miccolis S.p.A.,2923646465,Via F. Ardeatine,40.657319,16.612644,bus,4,47,26
+mdb-912,Miccolis S.p.A.,2923646467,Via Levi civico 8 bis,40.657835,16.606248,bus,5,48,38
+mdb-912,Miccolis S.p.A.,2923646469,Via Morelli,40.658079,16.611391,bus,4,34,14
+mdb-912,Miccolis S.p.A.,2923646471,Via Levi inc. Via dell'Ulivo,40.658258,16.60418,bus,5,48,38
+mdb-912,Miccolis S.p.A.,2923646472,"Via Levi, civico 12",40.658468,16.609317,bus,5,48,38
+mdb-912,Miccolis S.p.A.,2923646474,Via Levi,40.659728,16.601221,bus,10,76,84
+mdb-912,Miccolis S.p.A.,2923646477,Viale della Quercia fronte civico 8,40.659815,16.604117,bus,5,64,67
+mdb-912,Miccolis S.p.A.,2923646479,Via Lanera Istituto Magistrale,40.661606,16.603702,bus,7,48,38
+mdb-912,Miccolis S.p.A.,2923646482,Via Cappellutti,40.663918,16.598658,bus,7,47,36
+mdb-912,Miccolis S.p.A.,2923646485,Viale Europa Fr. Datacontact,40.664582,16.595278,bus,8,60,57
+mdb-912,Miccolis S.p.A.,2923646487,Viale Europa Incr. Via Padula,40.664816,16.593251,bus,8,60,57
+mdb-912,Miccolis S.p.A.,2923646489,Viale Europa Bar Europa,40.665755,16.592103,bus,7,58,57
+mdb-912,Miccolis S.p.A.,2923646492,Viale Europa fronte civico 28,40.666913,16.590527,bus,8,60,57
+mdb-912,Miccolis S.p.A.,2923646496,Viale Europa,40.667184,16.590485,bus,8,61,38
+mdb-912,Miccolis S.p.A.,2923646498,Viale Europa Pineta,40.668243,16.590923,bus,8,60,57
+mdb-912,Miccolis S.p.A.,2923646901,Viale Europa,40.668645,16.592892,bus,8,60,57
+mdb-912,Miccolis S.p.A.,2923646903,Via Lazazzera,40.669826,16.596055,bus,6,33,12
+mdb-912,Miccolis S.p.A.,2927630759,Via Montescaglioso,40.633602,16.623809,bus,2,28,45
+mdb-912,Miccolis S.p.A.,2927630762,Via Sinni,40.672018,16.581268,bus,6,66,111
+mdb-912,Miccolis S.p.A.,2927780027,Via Farina,40.64638,16.619695,bus,4,46,24
+mdb-912,Miccolis S.p.A.,2927780028,Via Farina,40.64833,16.618747,bus,4,46,24
+mdb-912,Miccolis S.p.A.,2927780033,Via Levi,40.656436,16.615263,bus,3,27,14
+mdb-912,Miccolis S.p.A.,2927780036,Via La Malfa Comune,40.667752,16.59994,bus,5,25,16
+mdb-912,Miccolis S.p.A.,2927780038,Via La Malfa carabinieri bcc,40.668696,16.599284,bus,5,25,16
+mdb-912,Miccolis S.p.A.,293,Viale Aldo Moro,40.664534,16.598926,bus,2,0,0
+mdb-912,Miccolis S.p.A.,294,Via Moro,40.66578,16.600567,bus,2,0,0
+mdb-912,Miccolis S.p.A.,295,Viale Aldo Moro,40.667497,16.601994,bus,4,9,16
+mdb-912,Miccolis S.p.A.,296,Via Sallustio,40.680801,16.577908,bus,2,0,0
+mdb-912,Miccolis S.p.A.,297,ITA-AGEFORA,40.703684,16.58825,bus,2,3,0
+mdb-912,Miccolis S.p.A.,2cn9,Via Ugo La Malfa,40.668001,16.600117,bus,7,7,2
+mdb-912,Miccolis S.p.A.,2i0i,Borgo Picciano B,40.692809,16.459311,bus,1,8,6
+mdb-912,Miccolis S.p.A.,2ldd,Via dei Dauni Brancaccio,40.683177,16.582049,bus,3,4,3
+mdb-912,Miccolis S.p.A.,2u8v,Via Sallustio Piazza,40.679784,16.575902,bus,5,16,24
+mdb-912,Miccolis S.p.A.,2yje,Via Conversi,40.672623,16.582929,bus,8,32,47
+mdb-912,Miccolis S.p.A.,3vuy,Borgo Picciano A,40.708499,16.488172,bus,2,9,8
+mdb-912,Miccolis S.p.A.,42zy,Contrada La Palomba,40.681378,16.60767,bus,1,13,12
+mdb-912,Miccolis S.p.A.,4622,Via Agri,40.672632,16.579861,bus,3,31,56
+mdb-912,Miccolis S.p.A.,4dsq,Via Collodi,40.669861,16.594044,bus,1,14,24
+mdb-912,Miccolis S.p.A.,593g,Via Collodi,40.670923,16.593325,bus,1,14,21
+mdb-912,Miccolis S.p.A.,5bsj,Via delle Fiere & Via Granulari,40.679853,16.574577,bus,1,9,16
+mdb-912,Miccolis S.p.A.,5n3i,Via della Tecnica,40.67233,16.573788,bus,3,3,7
+mdb-912,Miccolis S.p.A.,5ovo,Via Trabaci Edicola,40.674186,16.585611,bus,5,30,48
+mdb-912,Miccolis S.p.A.,6dud,Via Marconi,40.672794,16.602058,bus,2,15,26
+mdb-912,Miccolis S.p.A.,7eh3,Via Granulari,40.679849,16.574367,bus,3,22,19
+mdb-912,Miccolis S.p.A.,7kgo,Via dei Normanni,40.671822,16.590074,bus,4,39,24
+mdb-912,Miccolis S.p.A.,7oj4,Via Sturzo,40.676777,16.58971,bus,5,40,60
+mdb-912,Miccolis S.p.A.,82qw,Via Giuseppe Gattini,40.672273,16.607632,bus,1,15,21
+mdb-912,Miccolis S.p.A.,83oy,Via A. di Francia,40.659232,16.597955,bus,5,14,21
+mdb-912,Miccolis S.p.A.,9bfm,Via Collodi,40.670117,16.59399,bus,1,14,21
+mdb-912,Miccolis S.p.A.,IPSIA,IPSIA,40.697112,16.591362,bus,1,2,0
+mdb-912,Miccolis S.p.A.,Mob1,Via Saragat,40.666732,16.596844,bus,1,0,0
+mdb-912,Miccolis S.p.A.,Mob10,Via Rosselli,40.669747,16.605583,bus,1,0,0
+mdb-912,Miccolis S.p.A.,Mob11,Viale Aldo Moro,40.667611,16.601758,bus,1,0,0
+mdb-912,Miccolis S.p.A.,Mob12,Via Giuseppe Saragat,40.666878,16.596919,bus,1,0,0
+mdb-912,Miccolis S.p.A.,Mob2,Via Roselli,40.669995,16.60546,bus,1,0,0
+mdb-912,Miccolis S.p.A.,Mob3,Via Giovanni Amendola,40.669189,16.606683,bus,1,0,0
+mdb-912,Miccolis S.p.A.,Mob4,Via D'Addozio,40.670479,16.609429,bus,1,0,0
+mdb-912,Miccolis S.p.A.,Mob5,Via Sant'Antonio Abate,40.669002,16.610255,bus,1,0,0
+mdb-912,Miccolis S.p.A.,Mob6,Via Madonna delle Virtù,40.667607,16.612229,bus,1,0,0
+mdb-912,Miccolis S.p.A.,Mob7,Porta Pistola,40.666886,16.613678,bus,1,0,0
+mdb-912,Miccolis S.p.A.,Mob8,Porta Pistola,40.666349,16.613646,bus,1,0,0
+mdb-912,Miccolis S.p.A.,Mob9,Piazza San Pietro Caveoso,40.664681,16.611779,bus,1,0,0
+mdb-912,Miccolis S.p.A.,ac5z,Borgo Picciano A,40.7098,16.486305,bus,2,10,8
+mdb-912,Miccolis S.p.A.,afjr,Via 1 Maggio & Via dei Mestieri,40.672013,16.56822,bus,2,2,7
+mdb-912,Miccolis S.p.A.,afzs,Via Livantino,40.687676,16.574839,bus,4,11,0
+mdb-912,Miccolis S.p.A.,bcv3,Via Agri,40.671525,16.578407,bus,3,31,56
+mdb-912,Miccolis S.p.A.,bywe,Via 1 Maggio & Via dei Mestieri,40.672013,16.568488,bus,1,2,0
+mdb-912,Miccolis S.p.A.,c4t7,Viale Europa,40.664665,16.595342,bus,8,62,38
+mdb-912,Miccolis S.p.A.,cbqf,Viale Italia Murales,40.670597,16.587832,bus,3,25,24
+mdb-912,Miccolis S.p.A.,ci27,Via Benedetto Croce,40.674068,16.583251,bus,11,80,51
+mdb-912,Miccolis S.p.A.,deyq,Via Castello,40.661605,16.599376,bus,2,15,25
+mdb-912,Miccolis S.p.A.,di75,Rotatorio Arco,40.686773,16.576942,bus,4,14,26
+mdb-912,Miccolis S.p.A.,dm5y,Via Dei Messapi,40.684291,16.58441,bus,3,49,51
+mdb-912,Miccolis S.p.A.,f7mz,Via Granulari,40.677302,16.574968,bus,3,22,19
+mdb-912,Miccolis S.p.A.,fct1,Via Carlo Alberto Dalla Chiesa,40.685788,16.575751,bus,7,25,26
+mdb-912,Miccolis S.p.A.,fkqp,Via Niccolò Paganini,40.685617,16.577146,bus,6,11,2
+mdb-912,Miccolis S.p.A.,fs15,Via Castello,40.662777,16.602745,bus,2,15,25
+mdb-912,Miccolis S.p.A.,fzdy,Timmari,40.665369,16.485377,bus,2,2,11
+mdb-912,Miccolis S.p.A.,go8d,Borgo Picciano B,40.694745,16.457466,bus,2,10,8
+mdb-912,Miccolis S.p.A.,grw3,Contrada La Vaglia,40.681907,16.604891,bus,2,15,12
+mdb-912,Miccolis S.p.A.,gz59,Via Lazazzera,40.672273,16.597831,bus,3,24,12
+mdb-912,Miccolis S.p.A.,h6rh,Via Enrico Fermi,40.674792,16.581931,bus,6,17,25
+mdb-912,Miccolis S.p.A.,hi6b,Via Dante,40.675577,16.589345,bus,7,12,16
+mdb-912,Miccolis S.p.A.,huso,Via delle Arti & Via dell'Artigianato,40.669954,16.573691,bus,1,9,16
+mdb-912,Miccolis S.p.A.,i46i,Via Livantino,40.688721,16.575204,bus,4,11,0
+mdb-912,Miccolis S.p.A.,i7tg,Via Levi,40.656135,16.613066,bus,1,14,21
+mdb-912,Miccolis S.p.A.,i81e,Viale Nazioni Unite,40.665503,16.596404,bus,3,27,42
+mdb-912,Miccolis S.p.A.,ie6y,Contrada La Vaglia,40.682566,16.596887,bus,2,16,14
+mdb-912,Miccolis S.p.A.,inqs,Via A. di Francia,40.65933,16.597874,bus,3,14,0
+mdb-912,Miccolis S.p.A.,j8th,Via Enrico Fermi,40.676183,16.582532,bus,5,16,24
+mdb-912,Miccolis S.p.A.,ks77,Via Borsellino,40.686492,16.575387,bus,4,11,0
+mdb-912,Miccolis S.p.A.,kt59,Via Giuseppe Gattini,40.670548,16.606146,bus,1,15,21
+mdb-912,Miccolis S.p.A.,ktez,Piazzetta Vivaldi,40.684096,16.577554,bus,6,11,2
+mdb-912,Miccolis S.p.A.,ldy1,Via delle Comunicazioni & Via Granulari,40.6774,16.575258,bus,1,9,16
+mdb-912,Miccolis S.p.A.,lfdw,Via Cecere,40.674178,16.60627,bus,1,15,21
+mdb-912,Miccolis S.p.A.,lq24,Borgo Picciano A,40.698275,16.473742,bus,1,8,6
+mdb-912,Miccolis S.p.A.,lwmo,Via Montescaglioso,40.646945,16.618012,bus,1,14,21
+mdb-912,Miccolis S.p.A.,mobNassirya1,Via Caduti di Nassiriya,40.686162,16.579228,bus,1,14,24
+mdb-912,Miccolis S.p.A.,mobNassirya2,Via Nassirya,40.687204,16.578777,bus,1,14,24
+mdb-912,Miccolis S.p.A.,mobNassirya3,Via Nassirya,40.687,16.577843,bus,1,14,24
+mdb-912,Miccolis S.p.A.,mobRota,Via Nino Rota,40.685381,16.579807,bus,1,14,24
+mdb-912,Miccolis S.p.A.,mobToro2,Via del Toro,40.638992,16.624771,bus,5,35,24
+mdb-912,Miccolis S.p.A.,mobiToro1,via del Toro,40.640832,16.623548,bus,5,35,24
+mdb-912,Miccolis S.p.A.,nkzr,Via 1 Maggio,40.671199,16.572983,bus,1,11,0
+mdb-912,Miccolis S.p.A.,nrh1,Borgo Picciano B,40.693818,16.458474,bus,1,8,6
+mdb-912,Miccolis S.p.A.,nxp3,Via Gravina,40.680508,16.584222,bus,5,43,49
+mdb-912,Miccolis S.p.A.,opqk,Contrada La Vaglia,40.68364,16.592553,bus,3,14,10
+mdb-912,Miccolis S.p.A.,pd02,Via Lazazzera,40.673169,16.5987,bus,2,24,12
+mdb-912,Miccolis S.p.A.,q0o3,Bretella Via Pecci,40.660457,16.598153,bus,1,15,25
+mdb-912,Miccolis S.p.A.,r7k7,Via Timmari,40.663456,16.595879,bus,6,26,33
+mdb-912,Miccolis S.p.A.,r9hf,Contrada La Vaglia,40.68281,16.596909,bus,3,14,10
+mdb-912,Miccolis S.p.A.,rup6,Timmari,40.657519,16.477121,bus,2,2,11
+mdb-912,Miccolis S.p.A.,rvhp,Contrada La Vaglia,40.683429,16.592692,bus,2,16,14
+mdb-912,Miccolis S.p.A.,s1al,Via Gaio Sallustio Crispo,40.681964,16.577414,bus,5,16,24
+mdb-912,Miccolis S.p.A.,s1rl,Via Collodi,40.670874,16.593202,bus,1,14,24
+mdb-912,Miccolis S.p.A.,slm5,Viale Nazioni Unite,40.66783,16.594302,bus,4,28,42
+mdb-912,Miccolis S.p.A.,t6hi,Via Enrico Mattei,40.67871,16.580612,bus,7,16,24
+mdb-912,Miccolis S.p.A.,t9yb,Via delle Arti,40.669922,16.573477,bus,4,27,21
+mdb-912,Miccolis S.p.A.,trjp,Via Giovanni Falcone,40.687741,16.576974,bus,4,11,0
+mdb-912,Miccolis S.p.A.,tv09,Via La Maretella,40.657438,16.546612,bus,2,24,27
+mdb-912,Miccolis S.p.A.,u4j9,Via delle Arti & Via dei Mestieri,40.673909,16.573112,bus,1,1,4
+mdb-912,Miccolis S.p.A.,us7z,Via Lazazzera,40.673246,16.598566,bus,1,11,0
+mdb-912,Miccolis S.p.A.,vnat,Via Lazazzera,40.672408,16.597778,bus,1,11,0
+mdb-912,Miccolis S.p.A.,w11y,Viale Italia fronte coop. GInestra,40.671423,16.587076,bus,3,25,24
+mdb-912,Miccolis S.p.A.,wmdk,Timmari,40.653221,16.468753,bus,2,2,11
+mdb-912,Miccolis S.p.A.,ws6d,Via Dante,40.677725,16.587499,bus,5,18,22
+mdb-912,Miccolis S.p.A.,xf60,Via Conversi,40.673022,16.579426,bus,3,30,53
+mdb-912,Miccolis S.p.A.,y9re,Via Ugo La Malfa,40.668758,16.599548,bus,7,7,2
+mdb-912,Miccolis S.p.A.,ya42,Via La Maretella,40.657495,16.546998,bus,3,18,15
+mdb-912,Miccolis S.p.A.,ye0h,Via Conversi,40.672599,16.581255,bus,6,34,55
+mdb-912,Miccolis S.p.A.,ygs5,Via La Maretella,40.658154,16.544048,bus,2,16,13
+mdb-912,Miccolis S.p.A.,z0jw,Fraz. Timmari,40.665491,16.485297,bus,2,2,11
+mdb-912,Miccolis S.p.A.,z6z3,Via Montescaglioso,40.642094,16.621918,bus,1,14,21
+mdb-912,Miccolis S.p.A.,zek5,Via Livantino,40.68903,16.57625,bus,4,11,0
+mdb-912,Miccolis S.p.A.,zgax,Via Benedetto Croce,40.672684,16.583052,bus,5,33,51

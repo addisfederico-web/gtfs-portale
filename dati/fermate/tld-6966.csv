@@ -1,0 +1,939 @@
+id_feed,gestore,id_fermata,nome,lat,lon,mezzi,linee,partenze_feriale,partenze_domenica
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,AUL001_600,Aulla,44.209567,9.967423,bus,9,128,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,AUL002_600,Surrogati Bv Dir.Aulla,44.208513,9.976897,bus,2,9,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,AUL011_600,Caprigliola Fs Dir.Sarzana,44.173775,9.92697,bus,2,11,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,AUL012_600,Caprigliola Fs Dir.Aulla,44.173637,9.927026,bus,2,11,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,AUL015_600,Surrogati Edicola Dir.Fivizzano,44.20665,9.979213,bus,2,7,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,AUL017_600,Ss62 Bv Chiamici Dir.Aulla,44.185381,9.936465,bus,2,11,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,AUL018_600,Ss62 Bv Calamazza Dir.Aulla,44.196033,9.951939,bus,2,11,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,AUL019_600,Ss62 Bv Calamazza Dir.Sarzana,44.195899,9.951609,bus,2,11,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,AUL021_600,Ss62 Bv Stadano Dir.Sarzana,44.183499,9.926095,bus,2,11,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,AUL022_600,Ss62 Bv Stadano Dir.Aulla,44.18366,9.926092,bus,2,11,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,AUL032_600,Bivio Bibola Dir.Aulla,44.205101,9.969152,bus,2,11,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,AUL033_600,Bibola Bv Dir. Sarzana,44.205048,9.968803,bus,2,11,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,AUL041_600,Scuole Iti Dir.Aulla,44.205639,9.979795,bus,2,9,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,AUL042_600,Scuole Iti Dir.Fivizzano,44.205473,9.979817,bus,2,7,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,AUL051_600,Pallerone Chiesa Dir.Fivizzano,44.205338,10.003133,bus,2,7,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,AUL053_600,Gorasco Bivio Dir.Aulla,44.20243,9.993809,bus,2,9,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,AUL054_600,Gorasco Bivio,44.202341,9.993768,bus,2,7,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,AUL061_600,Canova Bv Dir.Aulla,44.204309,10.016118,bus,2,9,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,AUL062_600,Canova Bv Dir.Fivizzano,44.204143,10.01608,bus,2,7,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,AUL071_600,Serricciolo Bivio,44.203148,10.029106,bus,2,8,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,AUL072_600,Serricciolo Bivio,44.203061,10.03043,bus,3,8,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,AUL082_600,Canalescuro Bv Dir. Comano,44.22333,9.969911,bus,1,7,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,AUL091_600,Pallerone Dir.Aulla,44.20464,10.001159,bus,2,9,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,AUL092_600,Pallerone Dir.Fivizzano,44.204521,10.001061,bus,2,7,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,AUL101_600,Ragnaia Bv Dir.Aulla,44.218421,9.971826,bus,3,14,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,AUL102_600,Bivio Cerri Dir.Fs,44.218263,9.971658,bus,1,5,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,AUL111_600,Fs Aulla,44.219275,9.97631,bus,3,14,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,AUL132_600,Ragnaia Dir.Aulla,44.220128,9.969264,bus,4,40,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,AUL163_600,Via Nazionale Carabinieri Dir.Ragnaia,44.21118,9.969556,bus,1,8,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,AUL191_600,Via Resistenza Demy Hotel,44.214526,9.967178,bus,4,28,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,AUL192_600,Via Nazionale/Via Barcara Dir. Centro,44.214355,9.968097,bus,1,1,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,AUL241_600,Canova Dir.Aulla,44.193045,10.03092,bus,2,2,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,AUL481_600,Centrale Enel Dir.Aulla,44.215749,9.977343,bus,2,9,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,AUL491_600,Viale Lunigiana Asilo,44.21169,9.966916,bus,6,47,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,AUL511_600,Surrogati Bv Dir.Fivizzano,44.208449,9.976551,bus,2,7,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,AUL512_600,Surrogati Edicola Dir.Aulla,44.206779,9.97904,bus,2,9,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,AUL521_600,Agriturismo Dir.Fivizzano,44.201325,9.9862,bus,2,7,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,AUL522_600,Agriturismo Dir.Aulla,44.20141,9.986121,bus,2,9,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,AUL531_600,Tavernetta Dir.Fivizzano,44.202502,9.991509,bus,2,7,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,AUL532_600,Tavernetta Dir.Aulla,44.202573,9.991525,bus,2,9,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,AUL541_600,Pallerone Asilo Dir.Fivizzano,44.204325,9.999743,bus,2,7,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,AUL542_600,Pallerone Asilo Dir.Aulla,44.204313,9.999238,bus,2,9,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,AUL552_600,Pallerone Chiesa Dir.Aulla,44.205392,10.002928,bus,2,9,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,AUL561_600,Pallerone Case Nuove Dir.Fivizzano,44.206149,10.008436,bus,2,7,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,AUL562_600,Pallerone Case Nuove Dir.Aulla,44.206195,10.008183,bus,2,9,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,AUL571_600,Passaggio A Livello Dir.Fivizzano,44.205746,10.015292,bus,2,7,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,AUL572_600,Passaggio Livello Dir.Aulla,44.205613,10.015521,bus,2,9,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,AUL621_600,Ragnaia Dir.Pontremoli,44.218973,9.970091,bus,6,48,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,AUL631_600,Ss62 Ragnaia Dir.Pontremoli,44.220311,9.969476,bus,4,36,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,AUL642_600,Viale Lunigiana Supermercato,44.210477,9.967122,bus,6,47,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,AUL661_600,Via Resistenza Aci,44.212807,9.967987,bus,4,28,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,AUL662_600,Via Nazionale Carabinieri Dir.Centro,44.211117,9.969401,bus,2,2,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,AUL681_600,Via Resistenza Farmacia,44.210379,9.968538,bus,4,28,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,AUL741_600,Case Popolari Dir.Comano,44.224469,9.974735,bus,1,7,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,AUL761_600,Felegnana Dir.Comano,44.237939,9.997149,bus,1,7,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,AUL771_600,Caprigliola Bv Dir.Aulla,44.176853,9.929001,bus,2,11,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,AUL772_600,Caprigliola Bv Dir.Sarzana,44.176751,9.928929,bus,2,11,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,AUL782_600,Ss62 Bv Chiamici Dir.Sarzana,44.185526,9.936523,bus,2,11,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,AUL801_600,Ss62 Lungomagra Dir.Aulla,44.203176,9.965,bus,2,11,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,AUL802_600,Ss62 Lungomagra Dir.Sarzana,44.203266,9.965024,bus,2,11,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,AUL811_600,Giardini Aulla Dir.Centro,44.207094,9.969768,bus,4,5,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,AUL821_600,Liceo Aulla,44.206844,9.968155,bus,4,13,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,AUL951_600,Ss62 Isola Dir.Sarzana,44.179934,9.927971,bus,2,11,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,AUL962_600,Canova1 Dir.Aulla,44.19353,10.028215,bus,2,2,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,AUL971_600,Distributore Dir.Fivizzano,44.201436,10.019953,bus,3,8,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,AUL972_600,Distributore Dir.Aulla,44.201512,10.020034,bus,2,8,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,AUL981_600,Serricciolo Fs Dir.Fivizzano,44.202124,10.025516,bus,3,8,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,AUL982_600,Serricciolo Fs Dir.Aulla,44.202201,10.025525,bus,2,8,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,AUL991_600,Serricciolo Vecchio Dir.Fivizzano,44.200681,10.037033,bus,3,8,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,AUL992_600,Serricciolo Vecchio Dir.Aulla,44.200867,10.036858,bus,2,8,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,BAG001_600,Bagnone,44.319688,9.991906,bus,2,35,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,BAG011_600,Merizzo Bv Dir.Villafranca,44.277273,9.994067,bus,1,1,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,BAG012_600,Merizzo Bv Dir.Licciana,44.277339,9.993936,bus,1,1,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,BAG021_600,S.Caterina Dir.Capolinea,44.318328,9.994541,bus,1,5,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,BAG111_600,Bivio Virgoletta Nord,44.31172,9.986214,bus,2,18,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,BAG112_600,Bivio Virgoletta Nord,44.311776,9.986177,bus,2,17,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,BAG113_600,Bivio Virgoletta Nord,44.311559,9.985837,bus,1,0,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,BAG151_600,Bagnone Bv Dir.Licciana,44.293123,9.982268,bus,1,1,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,BAG152_600,Bagnone Bv Dir.Villafranca,44.293247,9.982197,bus,1,1,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,BAG161_600,Bagnone Ponte Dir.Villafranca,44.315715,9.995391,bus,2,17,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,BAG162_600,Bagnone Ponte Dir.Bagnone,44.315857,9.99543,bus,2,18,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,BAG251_600,Bagnone Piazza Dir.Villafranca,44.314306,9.994028,bus,2,17,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,BAG252_600,Bagnone Piazza Dir.Bagnone,44.314372,9.994389,bus,2,18,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,BAG261_600,Bagnone Distributore Dir.Villafranca,44.31351,9.990532,bus,2,17,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,BAG262_600,Bagnone Distributore Dir.Bagnone,44.31338,9.990436,bus,2,18,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,BAG271_600,Quartiere Nezzana Dir.Villafranca,44.312595,9.987916,bus,2,17,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,BAG272_600,Quartiere Nezzana Dir.Bagnone,44.312489,9.987902,bus,2,18,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,BAG281_600,Ca' Ilaria Dir.Villafranca,44.311213,9.982987,bus,2,17,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,BAG282_600,Ca' Ilaria Dir.Bagnone,44.311121,9.982871,bus,2,18,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,BAG291_600,Casina Rossa Dir.Villafranca,44.310723,9.979331,bus,2,17,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,BAG292_600,Casina Rossa Dir.Bagnone,44.310634,9.979161,bus,2,18,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA0021_600,Piazza Matteotti,44.076194,10.097545,bus,3,24,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA0031_600,Piazza Tenderini,44.074873,10.095315,bus,3,24,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA0041_600,Carrara Poste,44.074868,10.096457,bus,3,21,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA0051_600,San Ceccardo Dir.Mare,44.071107,10.09046,bus,3,24,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA0052_600,San Ceccardo Dir.Monti,44.071076,10.09113,bus,3,21,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA0081_600,Piazza Monzoni,44.079086,10.101672,bus,4,35,2
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA0091_600,Carrara Ospedale,44.079788,10.103529,bus,4,68,4
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA0111_600,Piazza Allende Dir.Monti,44.07581,10.100142,bus,4,33,2
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA0112_600,Piazza Allende Dir.Mare,44.075792,10.099553,bus,3,24,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA0121_600,Mercato Coperto Dir.Mare,44.079739,10.095232,bus,1,8,2
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA0131_600,Apuana/Beccheria,44.079589,10.096767,bus,1,11,2
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA0141_600,Gragnana/Potrignano Dir.Mare,44.081439,10.09644,bus,1,12,2
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA0181_600,Via Vii Luglio Comune,44.077259,10.097014,bus,1,12,2
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA0211_600,Gragnana/Potrignano Dir.Monti,44.081942,10.097245,bus,1,11,2
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA0311_600,Gragnana Park,44.1003,10.084832,bus,1,12,2
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA0312_600,Gragnana Park,44.100367,10.085057,bus,1,11,2
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA0321_600,Noceto,44.103853,10.077312,bus,1,5,2
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA0322_600,Noceto Bivio Dir.Monti,44.110921,10.076707,bus,1,11,2
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA0323_600,Noceto Bivio Dir.Mare,44.111353,10.076658,bus,1,12,2
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA0331_600,Castelpoggio,44.113225,10.073614,bus,1,12,2
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA0332_600,Castelpoggio,44.113239,10.073812,bus,1,11,2
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA0361_600,Viale Monzoni Dir.Mare,44.050019,10.052011,bus,1,1,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA0362_600,Viale Monzoni Dir.Monti,44.04981,10.051971,bus,2,2,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA1011_600,Fabbrica Dir.Mare,44.07052,10.087038,bus,3,24,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA1012_600,Fabbrica Dir.Monti,44.070575,10.088132,bus,3,21,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA1031_600,Stadio Carrara Dir.Mare,44.065344,10.074394,bus,2,19,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA1032_600,Stadio Carrara Dir.Monti,44.065727,10.074958,bus,2,16,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA1051_600,Gildona Dir.Mare,44.062905,10.071649,bus,2,19,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA1052_600,Gildona Dir.Monti,44.063216,10.072169,bus,2,16,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA1112_600,Marciaso Bivio Dir.Carrara,44.12165,10.054311,bus,1,3,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA1141_600,Ss1/Provinciale Nazzano Dir.Ovest,44.052269,10.070409,bus,1,2,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA1151_600,Ss1/Provinciale Nazzano Dir.Est,44.051603,10.07125,bus,1,5,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA1161_600,Ss1 Ferroleghe Dir.Est,44.048731,10.076951,bus,1,5,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA1162_600,Ss1 Ferroleghe Dir.Ovest,44.048706,10.077239,bus,1,2,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA1171_600,Ss1/Ilice Dir.Est,44.052985,10.068893,bus,1,5,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA1172_600,Ss1/Ilice Dir. Ovest,44.053319,10.068608,bus,1,2,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA1181_600,Turigliano Dir.Mare,44.056855,10.064878,bus,2,19,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA1182_600,Turigliano Dir.Monti,44.056565,10.064713,bus,2,16,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA1242_600,Pelucara/Ss1 Dir.Mare,44.061336,10.042587,bus,1,8,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA1251_600,Ss1 Baudoni Dir.Est,44.059159,10.047117,bus,2,18,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA1252_600,Ss1 Baudoni Dir.Ovest,44.0596,10.045662,bus,2,22,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA1272_600,Ss1 Turigliano,44.055402,10.062272,bus,3,23,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA1281_600,Via Campo D'Appio Itis,44.053772,10.047683,bus,1,1,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA1282_600,Via Campo D'Appio Itis,44.053886,10.047949,bus,2,3,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA1311_600,Cavallotti Dir.Ovest,44.041741,10.038375,bus,1,3,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA1312_600,Cavallotti Dir.Est,44.041593,10.0383,bus,1,1,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA1321_600,Capitan Fiorillo Dir.Monti,44.040992,10.044707,bus,1,1,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA1331_600,Lunense Magistrali Dir.Est,44.041604,10.043773,bus,1,1,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA1332_600,Lunense Magistrali Dir.Ovest,44.041719,10.043707,bus,2,4,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA2022_600,Provinciale/Fiaschi Dir.Ovest,44.050823,10.057536,bus,1,1,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA2031_600,Xx Settembre/Petacchi Dir.Mare,44.052131,10.059585,bus,2,5,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA2032_600,Xx Settembre/Petacchi Dir.Monti,44.052094,10.059726,bus,2,3,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA2132_600,Verrazzano/Cadorna Dir.Ovest,44.033554,10.050634,bus,1,1,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA2142_600,Garibaldi/Savonarola,44.036204,10.048838,bus,1,1,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA2151_600,Piazza Menconi,44.037331,10.044709,bus,2,6,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA2152_600,Piazza Menconi,44.037841,10.045348,bus,2,8,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA2161_600,Avenza Angolo Covetta Dir.Mare,44.047483,10.054337,bus,2,5,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA2162_600,Avenza Angolo Covetta Dir.Monti,44.04776,10.054945,bus,2,4,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA2171_600,Avenza Centrale Dir.Mare,44.05031,10.057547,bus,2,4,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA2172_600,Avenza Centrale Dir.Monti,44.0501,10.057567,bus,2,4,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA2181_600,Club Nautico Dir.Est,44.037162,10.040547,bus,1,1,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA2182_600,Club Nautico Dir.Ovest,44.036947,10.041508,bus,1,0,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA2191_600,Colombo/Rinchiosa Dir.Est,44.038304,10.037495,bus,1,1,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA2192_600,Colombo/Rinchiosa Dir.Ovest,44.038587,10.037121,bus,1,0,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA2201_600,Colombo/Parma Dir.Est,44.039377,10.034742,bus,1,1,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA2202_600,Colombo/Parma Dir.Ovest,44.039816,10.033852,bus,1,0,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA2222_600,Bertoloni/Bassa Dir.Monti,44.043145,10.047386,bus,1,1,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA2232_600,Bertoloni/Covetta Dir.Monti,44.047297,10.052712,bus,1,1,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA2241_600,Campo D'Appio Coop Dir.Est,44.051372,10.052254,bus,1,1,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA2242_600,Campo D'Appio Coop Dir.Ovest,44.051493,10.052487,bus,2,3,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA2251_600,Campo D'Appio/Mulazzo Dir.Est,44.055001,10.046128,bus,1,1,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA2252_600,Campo D'Appio/Mulazzo Dir.Ovest,44.055142,10.046322,bus,2,3,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA2261_600,Galilei Fornace Dir.Mare,44.057774,10.045569,bus,2,3,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA2262_600,Galilei Fornace Dir.Monti,44.05717,10.045538,bus,2,6,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA2271_600,Galilei/Covetta Dir.Mare,44.053344,10.040653,bus,2,4,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA2272_600,Galilei/Covetta Dir.Monti,44.053125,10.04065,bus,2,5,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA2281_600,Galilei/Genova Dir.Mare,44.041724,10.030881,bus,1,1,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA2282_600,Galilei/Genova Dir.Monti,44.041261,10.030878,bus,1,0,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA2291_600,Paradiso,44.041336,10.029483,bus,1,0,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA2292_600,Paradiso,44.04148,10.029503,bus,1,0,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA2301_600,Fossa Maestra Imm Dir.Est,44.042243,10.02694,bus,1,0,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA2302_600,Fossa Maestra Imm Dir.Ovest,44.043195,10.024833,bus,1,0,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA2321_600,Viale Colombo Morgana Dir.Est,44.040735,10.031034,bus,1,1,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA2342_600,Pinete/Alberti Dir.Ovest,44.032548,10.056856,bus,1,1,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA3021_600,Ss1/Villafranca Dir.Ovest,44.05867,10.054565,bus,3,23,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA3022_600,Ss1/Villafranca Dir.Est,44.058491,10.055015,bus,3,26,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA3031_600,Covetta/Bigioni Dir.Ovest,44.050342,10.049209,bus,1,2,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA3032_600,Covetta/Bigioni Dir.Est,44.050203,10.0492,bus,1,2,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA3041_600,Covetta/Vico Fiaschi Dir.Ovest,44.048765,10.052479,bus,1,2,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA3042_600,Covetta/Vico Fiaschi Dir.Est,44.04864,10.052484,bus,1,1,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA3061_600,Ortomurano Dir.Mare,44.070339,10.085519,bus,3,24,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA3062_600,Ortomurano Dir.Monti,44.070223,10.08572,bus,3,21,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA3071_600,Fossola Dir.Mare,44.069754,10.082195,bus,3,24,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA3072_600,Fossola Dir.Monti,44.069611,10.082241,bus,3,21,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA3081_600,Tramonti Dir.Mare,44.068186,10.078053,bus,2,19,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA3082_600,Tramonti Dir.Monti,44.068239,10.078547,bus,2,16,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA3091_600,S.Antonio Dir.Mare,44.059825,10.068229,bus,2,19,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA3092_600,S.Antonio Dir.Monti,44.060335,10.06893,bus,2,16,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA3101_600,Turigliano Supermercato,44.054504,10.062206,bus,3,6,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA3111_600,Doganella Dir.Mare,44.045339,10.051985,bus,2,5,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA3112_600,Doganella Dir.Monti,44.045424,10.052283,bus,2,4,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA3121_600,Gianpaoli Dir.Mare,44.040741,10.047257,bus,2,6,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA3122_600,Gianpaoli Dir.Monti,44.040983,10.047645,bus,2,7,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA3141_600,Fossa Maestra Beach,44.043318,10.024114,bus,1,0,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA3151_600,Ss1/Pelucara Dir.Ovest,44.061496,10.041304,bus,2,22,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA3152_600,Ss1/Pelucara Dir.Est,44.061487,10.041105,bus,2,21,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA3511_600,Ss1 Canaletto Dir.Ovest,44.042683,10.088533,bus,1,2,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA3512_600,Ss1 Canaletto Dir.Est,44.042507,10.08848,bus,1,5,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA3521_600,Ss1  Strada Marmi Dir.Ovest,44.045249,10.083414,bus,1,2,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA3522_600,Ss1 Strada Marmi Dir.Est,44.045214,10.083192,bus,1,5,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA3751_600,Galilei/Battilana Dir.Mare,44.049618,10.035548,bus,2,2,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA3752_600,Galilei/Battilana Dir.Monti,44.04998,10.036277,bus,2,3,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA3761_600,Galilei/Bassagrande Dir.Mare,44.046134,10.032795,bus,2,2,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA3762_600,Galilei/Bassagrande Dir.Monti,44.04647,10.033178,bus,2,3,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA3772_600,Parma/Cavallotti Dir.Ovest,44.042404,10.035864,bus,1,3,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA3781_600,Via Muttini Scuole Dir.Est,44.040567,10.042346,bus,1,1,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA3791_600,Campo D'Appio/Podenzana Dir.Ovest,44.052595,10.050715,bus,2,3,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA3792_600,Campo D'Appio/Podenzana Dir.Est,44.05238,10.050494,bus,1,1,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA4001_600,Carriona Frati Dir.Mare,44.07994,10.095432,bus,1,4,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA5101_600,Ss1 Enistation Dir.Est,44.049809,10.074726,bus,1,5,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA5102_600,Ss1 Enistation Dir.Ovest,44.049897,10.074802,bus,1,2,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA5121_600,Ss1 Battilana Dir.Est,44.062672,10.038442,bus,2,21,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA5171_600,Mulino Di Sorgnano Dir.Monti,44.087349,10.096343,bus,1,11,2
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA5172_600,Mulino Di Sorgnano Dir.Mare,44.087179,10.09626,bus,1,12,2
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA5181_600,Linara Dir.Monti,44.090275,10.095353,bus,1,11,2
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA5182_600,Linara Dir.Mare,44.090181,10.095288,bus,1,12,2
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA5191_600,Linara 2 Dir.Monti,44.092438,10.092751,bus,1,11,2
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA5192_600,Linara 2 Dir.Mare,44.092348,10.092924,bus,1,12,2
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA5201_600,Gragnana Inizio Paese Dir.Monti,44.098149,10.086172,bus,1,11,2
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA5202_600,Gragnana Inizio Paese Dir.Mare,44.098161,10.086001,bus,1,12,2
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA5211_600,Gragnana Cimitero Dir.Monti,44.108084,10.085465,bus,1,11,2
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA5212_600,Gragnana Cimitero Dir.Mare,44.107604,10.085278,bus,1,12,2
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA5221_600,Ponte Storto Dir.Monti,44.113375,10.086633,bus,1,11,2
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA5222_600,Ponte Storto Dir.Mare,44.113474,10.086615,bus,1,12,2
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA5231_600,Fermata Panoramica Dir.Monti,44.109685,10.082704,bus,1,11,2
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA5232_600,Fermata Panoramica Dir.Mare,44.109563,10.082621,bus,1,12,2
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA5241_600,Castelpoggio Salita Dir.Monti,44.111842,10.0755,bus,1,11,2
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA5242_600,Castelpoggio Salita Dir.Mare,44.111733,10.075531,bus,1,12,2
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA5251_600,Gragnana Dir.Monti,44.099656,10.084685,bus,1,11,2
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA5252_600,Gragnana Dir.Mare,44.099709,10.08458,bus,1,12,2
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA5271_600,Noceto 1 Dir.Mare,44.107439,10.07598,bus,1,5,2
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA5272_600,Noceto 1 Dir.Monti,44.107332,10.07614,bus,1,5,2
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA5281_600,Castelpoggio Parcheggio,44.11426,10.072542,bus,1,6,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA5481_600,Xx Settembre/Molina Dir.Monti,44.057933,10.066246,bus,1,9,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA5491_600,Campocecina,44.119906,10.121887,bus,1,0,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA5591_600,Fossola Via Del Pino Dir.Monti,44.068932,10.077751,bus,1,5,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA5592_600,Fossola Via Del Pino Dir.Mare,44.068839,10.077668,bus,1,5,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA5601_600,Fossola Piazza Biggi Dir.Monti,44.070599,10.077229,bus,1,5,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA5602_600,Fossola Piazza Biggi Dir.Mare,44.07051,10.077129,bus,1,5,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA5603_600,Fossola Via Magenta Dir.Monti,44.072483,10.076579,bus,1,5,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA5604_600,Fossola Via Magenta Dir.Mare,44.072424,10.076519,bus,1,5,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA5611_600,Fossola Cimitero Dir.Monti,44.07654,10.074206,bus,1,5,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA5612_600,Fossola Cimitero Dir.Mare,44.076523,10.074113,bus,1,5,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA5621_600,Fontia Bassa Dir.Monti,44.073636,10.065399,bus,1,5,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA5622_600,Fontia Bassa Dir.Mare,44.073525,10.065292,bus,1,5,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA5623_600,Fontia Bivio Santa Lucia,44.074621,10.064439,bus,1,5,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA5631_600,Fontia,44.075565,10.065816,bus,1,5,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA5632_600,Fontia,44.075661,10.066324,bus,1,5,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA5642_600,Ss1 Turigliano,44.055407,10.061902,bus,3,24,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA5651_600,Fossone/Cavaiola Dir.Ovest,44.063656,10.04992,bus,1,7,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA5661_600,Cavaiola/Pelucara Dir.Ovest,44.066025,10.048314,bus,1,7,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA5671_600,Fossone Basso,44.067155,10.046794,bus,1,7,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA5672_600,Fossone Basso,44.067014,10.046868,bus,1,8,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA5681_600,Isola Osteria Cacciatori Dir.Ovest,44.068768,10.044284,bus,1,7,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA5682_600,Isola Osteria Cacciatori Dir.Est,44.068718,10.044074,bus,1,8,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA5791_600,Ss1 Battilana Dir.Ovest,44.062847,10.038315,bus,2,22,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA5811_600,Viale Galilei Nautico Dir.Mare,44.044154,10.031946,bus,2,2,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CA5812_600,Viale Galilei Nautico Dir.Monti,44.044072,10.032148,bus,2,3,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CMG211_600,Bivio Castelnuovo,44.091793,9.994642,bus,1,1,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CMG381_600,Luni Via Aurelia 6,44.075062,10.015679,bus,1,7,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CMG921_600,Mulino Castelnuovo Dir.Ovest,44.078862,10.011584,bus,2,22,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CMG922_600,Mulino Castelnuovo Dir.Est,44.078645,10.011553,bus,2,21,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CMG931_600,Molicciara Dir.Ovest,44.082215,10.008794,bus,2,22,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CMG932_600,Molicciara Dir.Est,44.082078,10.008776,bus,2,21,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CMG941_600,Molicciara Fornaci Dir.Ovest,44.086086,10.004537,bus,2,22,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CMG942_600,Molicciara Fornaci Dir.Est,44.085905,10.004615,bus,2,21,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,CMG951_600,Bivio Castelnuovo Dir.Ovest,44.090004,9.999076,bus,2,22,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,COM001_600,Comano Castello,44.297972,10.140243,bus,2,20,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,COM011_600,Crespiano Dir.Aulla,44.286972,10.093958,bus,1,10,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,COM012_600,Crespiano Dir.Comano,44.286888,10.093938,bus,2,10,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,COM021_600,Comano Dir.Aulla,44.291057,10.128812,bus,1,10,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,COM022_600,Comano Dir.Castello,44.290966,10.12876,bus,2,10,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,COM031_600,Piano Di Comano Bv Dir.Aulla,44.293625,10.13067,bus,1,10,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,COM032_600,Piano Di Comano Bv Dir.Castello,44.293678,10.130915,bus,2,10,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,COM041_600,Piano Di Comano,44.300521,10.128539,bus,2,5,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,COM051_600,Montale Bv Dir.Comano,44.286691,10.086672,bus,2,10,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,COM052_600,Montale Bv Dir.Aulla,44.286726,10.086373,bus,1,10,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,COM061_600,Crespiano Bv Prota Dir.Comano,44.288086,10.09756,bus,2,10,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,COM062_600,Crespiano Bv Prota Dir.Aulla,44.288153,10.097482,bus,1,10,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,COM081_600,Cà  Domenichelli Dir.Piano,44.295313,10.130045,bus,2,5,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,COM082_600,Cà  Domenichelli Dir.Aulla,44.297473,10.131006,bus,2,5,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,COM091_600,Bar Asti Dir.Piano,44.299336,10.1294,bus,2,5,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,COM092_600,Bar Asti Dir.Aulla,44.299483,10.129285,bus,2,5,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,FDN001_600,Fosdinovo,44.137203,10.022796,bus,1,9,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,FDN011_600,Ristorante Il Falco Dir.Fosdinovo,44.123008,10.039752,bus,1,3,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,FDN012_600,Ristorante Il Falco Dir.Carrara,44.122805,10.039905,bus,1,3,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,FDN041_600,Cucco 2 Dir.Fosdinovo,44.146399,10.024469,bus,1,3,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,FDN042_600,Cucco 2 Dir.Ceserano,44.146341,10.02466,bus,1,1,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,FDN051_600,Tendola 2 Dir.Fosdinovo,44.161851,10.039267,bus,1,3,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,FDN052_600,Tendola 2 Dir.Ceserano,44.161738,10.039253,bus,1,1,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,FDN061_600,Tendola 3 Dir.Fosdinovo,44.167388,10.044005,bus,1,3,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,FDN062_600,Tendola 3 Dir.Ceserano,44.167281,10.044115,bus,1,1,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,FDN111_600,Marciaso Bivio Dir.Fosdinovo,44.121719,10.05427,bus,1,3,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,FDN211_600,Ponte Isolone Ss1,44.097077,9.986601,bus,2,22,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,FDN221_600,San Lazzaro Dir.Ovest,44.093394,9.992599,bus,2,22,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,FDN231_600,Fosdinovo Cimitero Dir.Fosdinovo,44.139128,10.022957,bus,1,6,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,FDN232_600,Fosdinovo Cimitero Dir.San Terenzo,44.139269,10.022976,bus,1,1,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,FDN241_600,Cucco Dir.Ceserano,44.144159,10.022599,bus,1,1,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,FDN242_600,Cucco Dir.Fosdinovo,44.144257,10.022715,bus,1,3,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,FDN251_600,Tendola 1 Dir.Ceserano,44.159822,10.037457,bus,1,1,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,FDN252_600,Tendola 1  Dir.Fosdinovo,44.159902,10.037456,bus,1,3,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,FIL021_600,Scorcetoli Fs Dir. Aulla,44.345468,9.911616,bus,3,20,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,FIL022_600,Scorcetoli Fs Dir.Pontremoli,44.345919,9.911667,bus,2,18,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,FIL031_600,Scorcetoli Bv Dir.Aulla,44.349161,9.907579,bus,4,22,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,FIL032_600,Scorcetoli Bv Dir.Pontremoli,44.349948,9.90718,bus,3,20,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,FIL121_600,Pala Di Scorcetoli Dir.Aulla,44.356543,9.903032,bus,3,20,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,FIL122_600,Pala Di Scorcetoli Dir.Pontremoli,44.356662,9.903072,bus,2,18,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,FIL131_600,Mandressi Dir.Aulla,44.353744,9.905077,bus,3,20,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,FIL132_600,Mandressi Dir.Pontremoli,44.353945,9.90503,bus,2,18,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,FIL141_600,Migliarina Dir.Aulla,44.337073,9.916391,bus,3,20,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,FIL142_600,Migliarina Dir.Pontremoli,44.337222,9.916221,bus,2,18,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,FIL151_600,Via Volpino Dir.Aulla,44.334986,9.921718,bus,3,20,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,FIL152_600,Via Volpino Dir.Pontremoli,44.335201,9.921544,bus,2,18,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,FIL161_600,Ponte Di Sotto Dir.Aulla,44.326873,9.938964,bus,3,20,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,FIL162_600,Ponte Di Sotto Dir.Pontremoli,44.327049,9.938962,bus,2,18,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,FIL171_600,Dalla Regina,44.321109,9.941851,bus,3,20,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,FIL172_600,Dalla Regina,44.321214,9.941897,bus,2,18,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,FIL182_600,Pieve Dir.Pontremoli,44.331766,9.930495,bus,2,18,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,FIL211_600,Filattiera Ss 62,44.330522,9.932842,bus,4,22,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,FIL212_600,Filattiera Ss 62,44.330594,9.932997,bus,3,20,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,FVZ001_600,Fivizzano Capolinea,44.23844,10.126029,bus,3,22,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,FVZ002_600,Bivio S.Terenzo,44.171032,10.045745,bus,1,3,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,FVZ011_600,Posara Dir.Aulla,44.227187,10.108138,bus,1,3,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,FVZ012_600,Posara Dir.Fivizzano,44.227101,10.108143,bus,1,1,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,FVZ013_600,Bivio S.Terenzo,44.171189,10.046234,bus,1,1,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,FVZ014_600,Rometta Cimitero Dir. Fivizzano,44.198785,10.048001,bus,3,8,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,FVZ015_600,Rometta Cimitero Dir.Aulla,44.198901,10.04816,bus,2,8,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,FVZ016_600,Fivizzano Porta Dir.Aulla,44.235869,10.122269,bus,1,3,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,FVZ017_600,Fivizzano Porta,44.235969,10.122092,bus,1,1,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,FVZ018_600,Posara Cimitero Dir.Aulla,44.225047,10.10497,bus,1,3,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,FVZ019_600,Posara Cimitero Dir.Fivizzano,44.22501,10.105056,bus,1,1,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,FVZ020_600,Moncigoli 2 Dir.Aulla,44.223383,10.09523,bus,1,3,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,FVZ021_600,Bivio Bardine Dir.Fosdinovo,44.190369,10.053345,bus,1,3,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,FVZ022_600,Bivio Bardine Dir.Ceserano,44.190398,10.053659,bus,1,1,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,FVZ023_600,Moncigoli Chiesa Dir.Fivizzano,44.221903,10.090664,bus,1,1,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,FVZ024_600,Praduscella Bv Dir.Aulla,44.220622,10.08888,bus,1,3,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,FVZ025_600,Praduscella Bv Dir.Fivizzano,44.220495,10.088853,bus,1,1,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,FVZ026_600,Vendaso Bivio,44.259586,10.178991,bus,1,2,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,FVZ027_600,Vendaso Bivio,44.259741,10.178811,bus,1,2,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,FVZ028_600,Castelletto Bivio,44.252244,10.174363,bus,1,2,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,FVZ029_600,Castelletto Bivio,44.252299,10.174149,bus,1,2,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,FVZ031_600,La Ferriera Dir.Aulla,44.232635,10.117472,bus,1,3,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,FVZ032_600,La Ferriera Dir.Fivizz.,44.232504,10.117458,bus,1,1,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,FVZ033_600,Casina Rossa Dir.Fivizzano,44.203649,10.068775,bus,2,7,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,FVZ034_600,Casina Rossa Dir.Aulla,44.203796,10.068716,bus,3,12,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,FVZ035_600,Soliera Bivio Dir.Aulla,44.211332,10.074495,bus,1,3,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,FVZ036_600,Bivio Soliera Chiesa Dir.Posara,44.204053,10.069265,bus,2,1,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,FVZ037_600,Soliera,44.206598,10.069762,bus,2,3,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,FVZ038_600,Soliera,44.206505,10.069822,bus,2,1,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,FVZ040_600,Soliera Bivio Dir.Posara,44.210743,10.074794,bus,1,1,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,FVZ041_600,Bivio Cormezzano,44.211356,10.091418,bus,2,9,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,FVZ042_600,Bivio Cormezzano,44.213271,10.092285,bus,2,9,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,FVZ044_600,Bivio Cormezzano,44.211225,10.091422,bus,1,4,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,FVZ046_600,Cormezzano Piscine Dir.Fivizzano,44.207548,10.082859,bus,2,7,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,FVZ048_600,Posara Bv Dir.Fivizzano,44.234978,10.122952,bus,3,10,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,FVZ049_600,Monzone,44.166033,10.124049,bus,1,6,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,FVZ050_600,Groppoli Bv Dir.Equi,44.205556,10.098032,bus,1,5,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,FVZ051_600,Debicò Bv Dir.Aulla,44.223434,10.102659,bus,2,10,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,FVZ052_600,Debicò Bv Dir.Fivizzano,44.223324,10.102262,bus,2,9,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,FVZ053_600,Monzone,44.166024,10.123924,bus,1,6,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,FVZ054_600,Groppoli Bv Dir.Cormezzano,44.205631,10.097883,bus,1,6,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,FVZ055_600,Gassano S.Chiara Dir.Equi,44.202883,10.10429,bus,1,5,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,FVZ056_600,Gragnola Bv Dir.Equi,44.195157,10.109839,bus,1,5,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,FVZ057_600,Gragnola Bv Dir.Cormezzano,44.195262,10.10976,bus,1,6,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,FVZ059_600,Gragnola Pass. Livello Dir.Equi,44.192755,10.108299,bus,1,5,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,FVZ060_600,Gragnola Pas.Liv. Dir.Cormezzano,44.192879,10.108464,bus,1,6,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,FVZ061_600,Pieve San Paolo,44.256707,10.173074,bus,1,2,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,FVZ062_600,Pieve San Paolo,44.25682,10.173014,bus,1,2,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,FVZ065_600,Piandimolino Cavalcavia,44.182694,10.113855,bus,1,5,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,FVZ066_600,Equi Terme Molina,44.170076,10.150382,bus,1,4,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,FVZ067_600,Equi Terme Molina,44.170029,10.150821,bus,1,5,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,FVZ068_600,Gragnola Prima Passaggio Livello,44.194237,10.109616,bus,1,5,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,FVZ071_600,Sassalbo Bivio,44.28003,10.19875,bus,1,2,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,FVZ072_600,Casa Giannino,44.28127,10.198911,bus,1,2,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,FVZ073_600,Sassalbo Bivio,44.27994,10.198847,bus,1,1,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,FVZ074_600,Casa Giannino,44.28135,10.198711,bus,1,2,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,FVZ080_600,Frignoli,44.272103,10.180829,bus,1,1,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,FVZ081_600,Passo Cerreto,44.304202,10.217749,bus,1,4,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,FVZ082_600,Frignoli,44.272341,10.180515,bus,1,2,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,FVZ091_600,Rometta Dir.Aulla,44.200596,10.051468,bus,2,8,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,FVZ092_600,Rometta Dir.Fivizzano,44.200654,10.051998,bus,3,8,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,FVZ101_600,Soliera Fs,44.202674,10.06084,bus,3,9,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,FVZ102_600,Soliera Fs,44.202455,10.060667,bus,3,9,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,FVZ103_600,Moncigoli 2 Dir.Fivizzano,44.223312,10.095258,bus,1,1,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,FVZ104_600,Moncigoli Chiesa Dir.Aulla,44.221831,10.090486,bus,1,3,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,FVZ111_600,Gassano,44.205243,10.094064,bus,1,5,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,FVZ112_600,Gassano,44.20535,10.094069,bus,1,6,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,FVZ121_600,Fivizzano Ospedale,44.239587,10.130218,bus,3,10,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,FVZ122_600,Cormezzano Piscine Dir.Aulla,44.207487,10.082673,bus,2,9,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,FVZ131_600,Fivizzano Scuole,44.241751,10.13063,bus,3,12,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,FVZ141_600,Piandimolino,44.179121,10.115146,bus,1,6,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,FVZ142_600,Posara Bv Dir.Aulla,44.234903,10.122763,bus,2,10,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,FVZ144_600,Piandimolino,44.179158,10.115033,bus,1,5,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,FVZ161_600,Equi Terme,44.168726,10.152736,bus,1,9,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,FVZ162_600,Gassano S.Chiara Dir.Cormezz.,44.203021,10.104311,bus,1,6,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,FVZ171_600,Gassano Demolitore,44.197801,10.106423,bus,1,5,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,FVZ172_600,Gassano Demolitore,44.197913,10.106475,bus,1,6,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,FVZ181_600,Bivio Ceserano Dir.Fosdinovo,44.191796,10.054385,bus,1,3,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,FVZ182_600,Ceserano,44.191412,10.052026,bus,1,1,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,FVZ183_600,Bivio Ceserano Dir.Ceserano,44.191826,10.054097,bus,1,1,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,FVZ191_600,Moncigoli 1 Dir.Aulla,44.222404,10.092128,bus,1,3,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,FVZ192_600,Moncigoli 1 Dir.Fivizzano,44.222332,10.092137,bus,1,1,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,FVZ201_600,Collegnago Bivio,44.242292,10.157325,bus,1,2,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,FVZ202_600,Collegnago Bivio,44.242383,10.15726,bus,1,2,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,FVZ221_600,Bivio Agnino,44.230346,10.111604,bus,1,1,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,FVZ223_600,Bivio Agnino,44.230424,10.111605,bus,1,3,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,FVZ251_600,Gragnola Dir.Equi,44.187848,10.109274,bus,1,5,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,FVZ252_600,Gragnola,44.187942,10.109275,bus,1,6,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,FVZ261_600,Piandimolino P.Te Dir.Equi,44.186009,10.11142,bus,1,5,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,FVZ262_600,Piandimolino Ponte,44.186124,10.111414,bus,1,6,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,FVZ272_600,Piandimolino Cavalcavia,44.182581,10.113933,bus,1,6,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,FVZ281_600,Piandimolino Tre Case,44.176134,10.114418,bus,1,5,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,FVZ282_600,Piandimolino Tre Case,44.176353,10.114419,bus,1,6,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,FVZ291_600,Monzone Fornace,44.170598,10.117934,bus,1,5,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,FVZ292_600,Monzone Fornace,44.170723,10.1178,bus,1,6,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,FVZ301_600,Monzone Segheria,44.168641,10.121477,bus,1,5,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,FVZ302_600,Monzone Segheria,44.168545,10.12163,bus,1,6,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,FVZ311_600,Cariggio,44.165038,10.132871,bus,1,4,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,FVZ312_600,Cariggio,44.165143,10.132981,bus,1,5,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,FVZ321_600,Bivio Aiola,44.166118,10.1366,bus,1,4,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,FVZ322_600,Bivio Aiola,44.166217,10.1366,bus,1,5,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,FVZ352_600,Ceserano,44.192415,10.047695,bus,2,2,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,FVZ361_600,Colla,44.186447,10.066565,bus,1,3,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,FVZ371_600,Bardine,44.175062,10.063627,bus,1,3,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,FVZ372_600,Bardine,44.174925,10.063984,bus,1,1,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,FVZ381_600,San Terenzo,44.173138,10.050556,bus,1,3,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,FVZ382_600,San Terenzo,44.173097,10.050594,bus,1,1,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,FVZ391_600,Sassalbo,44.287599,10.197593,bus,1,2,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,FVZ431_600,Ponte Bertoli,44.173112,10.115538,bus,1,6,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,FVZ432_600,Ponte Bertoli,44.173001,10.115397,bus,1,5,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,FVZ481_600,Po' Bivio,44.244708,10.16454,bus,1,2,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,FVZ482_600,Po' Bivio,44.244795,10.164411,bus,1,2,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,FVZ501_600,Gragnola Fs,44.190023,10.108765,bus,1,5,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,FVZ502_600,Gragnola Fs,44.189888,10.108879,bus,1,6,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,FVZ511_600,Verrucola,44.242768,10.138299,bus,1,2,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,FVZ512_600,Verrucola,44.24284,10.138305,bus,1,2,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,FVZ521_600,Mommio Bivio,44.248015,10.173323,bus,1,2,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,FVZ522_600,Mommio Bivio,44.248064,10.173053,bus,1,2,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,LCN011_600,Bivio Masero,44.22632,9.968349,bus,2,6,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,LCN012_600,Bivio Masero,44.226185,9.968419,bus,2,7,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,LCN021_600,Terrarossa Castello Dir.Aulla,44.230767,9.963764,bus,4,31,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,LCN022_600,Terrarossa Castello Dir.Villafranca,44.230564,9.964483,bus,4,27,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,LCN023_600,Campo Di Sopra,44.245073,10.009293,bus,2,8,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,LCN024_600,Quercia Bivio,44.234138,9.991641,bus,1,7,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,LCN025_600,Quercia Bivio,44.234077,9.991371,bus,2,8,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,LCN026_600,Piano Di Monti,44.247864,10.006831,bus,2,13,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,LCN027_600,Ponte Bosio,44.252882,10.019639,bus,3,10,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,LCN028_600,Ponte Bosio,44.25281,10.019265,bus,3,14,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,LCN029_600,Via Massese/Via San Martino,44.254528,10.021406,bus,3,14,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,LCN031_600,Via Marco Polo,44.231603,9.957459,bus,1,4,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,LCN032_600,Via Magra,44.230893,9.959321,bus,1,4,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,LCN041_600,Terrarossa Fs,44.236817,9.958896,bus,1,4,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,LCN042_600,Terrarossa Fs,44.236923,9.958776,bus,1,2,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,LCN052_600,Terrarossa Limone Dir.Barbarasco,44.232049,9.959579,bus,1,4,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,LCN061_600,Canalescuro,44.229538,9.985745,bus,2,8,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,LCN062_600,Canalescuro,44.229411,9.98582,bus,1,7,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,LCN081_600,Canalescuro Bv Dir. Aulla,44.223414,9.969872,bus,2,8,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,LCN082_600,Campo Di Sopra,44.244974,10.00928,bus,1,7,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,LCN091_600,Monti Di Licciana,44.250032,10.012893,bus,3,14,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,LCN092_600,Monti Di Licciana,44.249931,10.012923,bus,3,16,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,LCN101_600,Licciana,44.26454,10.036657,bus,3,14,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,LCN102_600,Licciana,44.264573,10.036801,bus,3,14,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,LCN111_600,Bivio Tavernelle,44.284284,10.073519,bus,1,11,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,LCN112_600,Bivio Tavernelle,44.284183,10.073789,bus,3,8,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,LCN113_600,Bivio Tavernelle,44.284085,10.073764,bus,2,10,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,LCN122_600,Masero,44.227414,9.970862,bus,2,7,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,LCN123_600,Via Dei Pini Scuole,44.23389,9.963759,bus,1,3,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,LCN131_600,Tavernelle,44.301419,10.074672,bus,3,9,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,LCN141_600,Terrarossa Dir.Aulla,44.228588,9.965227,bus,3,30,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,LCN142_600,Terrarossa Dir.Pontremoli,44.228675,9.965369,bus,3,26,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,LCN181_600,Terrarossa Bv Masero Dir.Villafranca,44.226204,9.967571,bus,3,26,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,LCN182_600,Terrarossa Bv Masero Dir.Aulla,44.226079,9.967592,bus,3,30,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,LCN201_600,Terrarossa Vialone,44.236895,9.960079,bus,3,25,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,LCN202_600,Terrarossa Vialone,44.236678,9.960006,bus,3,30,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,LCN211_600,Bivio Via Cocca,44.24163,9.959501,bus,3,25,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,LCN212_600,Bivio Via Cocca,44.241432,9.959424,bus,3,30,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,LCN221_600,Ripa Superiore,44.240311,10.00116,bus,1,7,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,LCN222_600,Ripa Superiore,44.240436,10.00121,bus,2,8,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,LCN231_600,Ponterotto,44.242381,10.003418,bus,1,7,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,LCN233_600,Ponterotto,44.242204,10.00327,bus,2,8,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,LCN241_600,Piano Di Monti,44.247905,10.007151,bus,2,12,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,LCN242_600,Case Popolari Dir.Aulla,44.22455,9.974812,bus,2,8,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,LCN251_600,Edilizia  Belli Dir.Comano,44.231443,9.98764,bus,1,7,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,LCN252_600,Edilizia  Belli Dir.Aulla,44.231591,9.987704,bus,2,8,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,LCN261_600,Via Massese/Via San Martino,44.254677,10.021669,bus,3,10,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,LCN262_600,Felegnana Dir.Aulla,44.238025,9.99711,bus,2,8,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,LCN271_600,Monti Da Guerrieri,44.255605,10.024127,bus,3,14,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,LCN272_600,Monti Da Guerrieri,44.25559,10.023888,bus,3,14,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,LCN281_600,Monti Falegnameria,44.258782,10.029495,bus,3,14,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,LCN282_600,Monti Falegnameria,44.258875,10.029509,bus,3,14,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,LCN291_600,Licciana Rettilineo,44.260447,10.031267,bus,2,9,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,LCN292_600,Licciana Rettilineo,44.260699,10.031421,bus,3,14,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,LCN301_600,Monti Carabinieri,44.263501,10.035158,bus,2,9,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,LCN302_600,Monti Carabinieri,44.263925,10.035525,bus,3,14,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,LCN311_600,Licciana Croce Verde,44.266293,10.040059,bus,2,9,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,LCN312_600,Licciana Croce Verde,44.266503,10.040161,bus,2,12,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,LCN313_600,Licciana Scuole,44.265792,10.040929,bus,2,4,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,LCN321_600,Via Massese/Via Ariella,44.27021,10.044292,bus,3,11,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,LCN322_600,Via Massese/Via Ariella,44.270312,10.044345,bus,1,11,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,LCN331_600,Via Massese Campogrande,44.280489,10.062404,bus,3,11,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,LCN332_600,Via Massese Campogrande,44.280582,10.062428,bus,1,11,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,LCN341_600,Via Massese Le Casette,44.283441,10.068773,bus,3,11,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,LCN342_600,Via Massese Le Casette,44.283551,10.068851,bus,1,11,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,LCN351_600,La Maestà Dei Saldi,44.283403,10.07038,bus,3,11,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,LCN352_600,La Maestà Dei Saldi,44.283529,10.070414,bus,1,11,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,LCN361_600,Via Varano,44.286189,10.078785,bus,3,8,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,LCN362_600,Via Varano,44.28605,10.078698,bus,2,8,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,LCN371_600,Varano Bivio,44.294052,10.075578,bus,3,8,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,LCN372_600,Varano Bivio,44.293922,10.075485,bus,2,8,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,LCN381_600,Costamala,44.232147,9.980736,bus,2,7,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,LCN382_600,Costamala,44.232286,9.980774,bus,2,6,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,LCN391_600,Via Cadrecca,44.244911,9.994544,bus,2,7,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,LCN392_600,Via Cadrecca,44.24499,9.994644,bus,2,6,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,LCN401_600,Via Costamala,44.244777,9.998569,bus,2,7,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,LCN402_600,Via Costamala,44.244795,9.997879,bus,2,6,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,LCN411_600,Piano Di Monti Via Resistenza,44.245627,10.000905,bus,2,7,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,LCN412_600,Piano Di Monti Via Resistenza,44.245754,10.000995,bus,2,6,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,LCN421_600,Via Costamala/Via Paolo,44.247287,10.0054,bus,2,7,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,LCN422_600,Via Costamala/Via Paolo,44.247415,10.005541,bus,2,6,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,LCN424_600,Via Costamala/Via Colombo,44.24894,10.009757,bus,3,14,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,LCN431_600,Via Massese/Via Ariella,44.273943,10.050458,bus,3,11,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,LCN432_600,Via Massese/Via Ariella,44.273769,10.050057,bus,1,11,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,LCN441_600,Via Massese Campogrande,44.278202,10.057021,bus,3,11,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,LCN442_600,Via Massese Campogrande,44.278307,10.057,bus,1,11,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,LUN011_600,Dogana Di Ortonovo Dir.Est,44.06752,10.028929,bus,2,21,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,LUN012_600,Dogana Di Ortonovo Dir.Ovest,44.067171,10.029845,bus,2,22,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,LUN021_600,Luni Fs Dir.Est,44.07475,10.016359,bus,2,21,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,LUN022_600,Luni Fs Dir.Ovest,44.074897,10.016245,bus,2,22,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,LUN140_600,Ortonovo,44.089461,10.054434,bus,1,8,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,LUN141_600,Larga/Madonnina Dir.Monti,44.074579,10.027508,bus,1,7,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,LUN151_600,Casano Serravalle,44.075487,10.028627,bus,1,7,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,LUN152_600,Casano Serravalle,44.077271,10.029996,bus,1,8,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,LUN160_600,Casano,44.084338,10.040771,bus,1,15,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,LUN711_600,Ponte Isola Dir.Ovest,44.072333,10.036857,bus,1,7,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,LUN712_600,Ponte Isola Dir.Est,44.072341,10.036519,bus,1,8,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,LUN731_600,Europa/Olmarello Dir.Ovest,44.070044,10.029314,bus,1,7,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,LUN732_600,Europa/Olmarello Dir.Est,44.069932,10.029247,bus,1,8,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,LUN741_600,Europa/Cafaggiola Dir.Ovest,44.071966,10.025483,bus,1,7,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,LUN742_600,Europa/Cafaggiola Dir.Est,44.071864,10.025445,bus,1,8,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,LUN751_600,Larga/Savona Dir.Monti,44.073473,10.026533,bus,1,7,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,LUN752_600,Larga/Savona Dir.Mare,44.073666,10.026451,bus,1,8,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,LUN911_600,Bivio Casano,44.070959,10.023565,bus,2,22,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,LUN912_600,Bivio Casano,44.070805,10.023578,bus,2,21,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MA0001_600,(Tmp) Via Aurelia Sud/Via Spallanzani,44.026187,10.14472,bus,1,15,2
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MA0002_600,(Tmp) Via Aurelia Sud/Via Sottomonte,44.027097,10.14478,bus,1,15,2
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MA0011_600,Viale Fs Piazza Misericordia,44.033934,10.137942,bus,1,15,2
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MA0012_600,Viale Fs Piazza Misericordia,44.033838,10.138039,bus,1,15,2
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MA0021_600,Massa Via Europa,44.037153,10.138946,bus,2,29,2
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MA0041_600,Centro Comm. Carrefour Dir.Ovest,44.021914,10.109495,bus,1,2,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MA0051_600,Massa Fs,44.024485,10.135821,bus,1,30,4
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MA0068_600,Marina/Cannicce Dir.Monti,43.991549,10.152371,bus,1,8,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MA0069_600,Marina/Cannicce Dir.Mare,43.991446,10.152181,bus,1,8,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MA0070_600,Cinquale Aereoporto Dir.Mare,43.984795,10.144215,bus,1,8,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MA0102_600,Marina Vecchia Itis Dir.Mare,44.028527,10.129167,bus,1,1,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MA0121_600,Marina Vecchia Oviesse Dir.Monti,44.03411,10.137393,bus,1,1,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MA0122_600,Marina Vecchia Oviesse Dir.Mare,44.034182,10.137338,bus,1,3,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MA0201_600,Stadio Massa,44.031756,10.115569,bus,1,2,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MA0202_600,Stadio Massa Dir.Mare,44.031561,10.115194,bus,1,2,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MA0261_600,Ss1/Via Sforza,44.037307,10.137112,bus,1,2,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MA0281_600,Ss1/Sede Alberghiero,44.040288,10.122656,bus,1,2,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MA0282_600,Ss1/Sede Alberghiero,44.040226,10.124439,bus,1,5,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MA0301_600,Ss1/Albania Dir.Ovest,44.038488,10.1148,bus,1,2,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MA0302_600,Ss1/Albania Dir.Est,44.038546,10.115674,bus,1,5,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MA0321_600,Ss1/Istria Dir.Ovest,44.037676,10.111413,bus,1,2,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MA0322_600,Ss1/Istria Dir.Est,44.037657,10.112023,bus,1,5,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MA0341_600,Ss1/Via Catagnina Dir.Ovest,44.037243,10.107443,bus,1,2,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MA0342_600,Ss1/Via Catagnina Dir.Est,44.037134,10.107248,bus,1,5,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MA0421_600,Liceo Classico Direzione Est,44.034549,10.140349,bus,1,15,2
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MA0422_600,Democrazia/Patriota Dir.Ovest,44.034069,10.141119,bus,1,15,2
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MA0441_600,Turano Dir.Est,44.023157,10.14695,bus,1,15,2
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MA0442_600,Turano Dir.Ovest,44.023277,10.146986,bus,1,15,2
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MA0461_600,Ospedale Vecchio Dir.Est,44.029235,10.144167,bus,1,15,2
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MA0462_600,Ospedale Vecchio Dir.Ovest,44.02962,10.1443,bus,1,15,2
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MA0471_600,Ss1/Pomezia Dir.Est,44.040022,10.131991,bus,1,5,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MA0472_600,Ss1/Pomezia Dir.Ovest,44.040191,10.131491,bus,1,2,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MA0491_600,Marina Vecchia/Tacca Dir.Monti,44.032246,10.134557,bus,1,1,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MA0492_600,Marina Vecchia/Tacca Dir.Mare,44.031499,10.133283,bus,1,3,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MA0501_600,Catagnina/Tinelli Dir.Est,44.032949,10.122978,bus,1,1,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MA0502_600,Catagnina/Tinelli Dir.Ovest,44.032957,10.123613,bus,1,2,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MA0521_600,Catagnina,44.034651,10.114612,bus,1,0,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MA2141_600,Marina/Pardini Dir.Mare,43.987918,10.149335,bus,1,8,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MA3050_600,Pignone Direzione Ovest,44.023647,10.114443,bus,1,1,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MA3082_600,Marina Vecchia/Dorsale Dir.Mare,44.022185,10.117358,bus,1,1,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MA3102_600,Ospedale Delle Apuane,44.017638,10.099786,bus,2,5,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MA3121_600,Massa Avenza/Motorizzazione Dir.Ovest,44.027553,10.096782,bus,1,2,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MA3122_600,Massa Avenza Motorizzazione Dir.Est,44.027202,10.096124,bus,1,1,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MA3181_600,Pignone Direzione Est,44.02314,10.115174,bus,1,1,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MA3211_600,Massa Avenza/Baracchini Dir.Ovest,44.037053,10.078007,bus,1,1,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MA3212_600,Massa Avenza/Baracchini Dir.Est,44.037082,10.077689,bus,1,0,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MA3241_600,Ss1 Candia Dir.Est,44.039736,10.094056,bus,1,5,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MA3242_600,Ss1 Candia Dir.Ovest,44.039797,10.094209,bus,1,2,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MA3251_600,Oliveti/Massa Avenza Dir.Mare,44.02328,10.107184,bus,1,0,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MA3252_600,Oliveti/Massa Avenza Dir.Monti,44.023282,10.107256,bus,1,0,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MA3261_600,Massa Avenza/Unni Dir.Ovest,44.033393,10.085822,bus,1,1,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MA3262_600,Massa Avenza/Unni Dir.Est,44.03324,10.085835,bus,1,0,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MA3271_600,Dorsale/Martiri Cefalonia Dir. Est,44.031597,10.097588,bus,1,1,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MA3272_600,Dorsale/Martiri Cefalonia Dir. Ovest,44.031723,10.097503,bus,1,1,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MA3281_600,Via Dorsale Cinema Direzione Est,44.02755,10.106531,bus,1,1,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MA3282_600,Via Dorsale Cinema Direzione Ovest,44.027679,10.10647,bus,1,1,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MA3292_600,Pinete/Bondano Dir.Ovest,44.014349,10.093198,bus,1,1,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MA3302_600,Ricortola,44.018197,10.086885,bus,1,1,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MA3312_600,Alberghiero,44.021111,10.081457,bus,1,1,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MA3322_600,Pinete/Baracchini Dir.Ovest,44.02754,10.068416,bus,1,1,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MA3331_600,Massa Avenza/Bozzone Dir.Ovest,44.030632,10.091172,bus,1,2,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MA3332_600,Massa Avenza/Bozzone Dir.Est,44.030003,10.090598,bus,1,0,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MA3341_600,Alteta Dir.Est,44.034407,10.090641,bus,1,1,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MA3342_600,Alteta Dir.Ovest,44.03457,10.090499,bus,1,1,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MA5131_600,Ss1 Codupino Dir.Est,44.03695,10.100336,bus,1,5,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MA5132_600,Ss1 Codupino Dir.Ovest,44.037067,10.101674,bus,1,2,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MA5151_600,Ss1 Romagnano Dir.Est,44.039498,10.119704,bus,1,5,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MA5152_600,Ss1 Romagnano Dir.Ovest,44.039293,10.118292,bus,1,2,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MA5161_600,Carducci/Celi Direzione Ovest,44.030041,10.128936,bus,1,2,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MA5162_600,Carducci/Celi Direzione Est,44.02995,10.128813,bus,1,1,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MA5842_600,Pinete Ostello Dir.Ovest,44.029756,10.063618,bus,1,1,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MA6152_600,Pinete/S.Francesco Dir.Ovest,44.024015,10.075973,bus,1,1,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MA6332_600,Carducci Mazzi Direzione Est,44.033711,10.118959,bus,1,0,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MA6581_600,Ss1/Carbonia Dir.Est,44.040176,10.128367,bus,1,5,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MA6582_600,Ss1/Carbonia Dir.Ovest,44.040337,10.128497,bus,1,2,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MA6611_600,Viale Stazione Liceo Pascoli,44.030593,10.137359,bus,1,15,2
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MA6612_600,Viale Stazione Liceo Pascoli,44.030604,10.137449,bus,1,15,2
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MA6631_600,Viale Stazione/Via Alfieri,44.027638,10.13685,bus,1,15,2
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MA6632_600,Viale Stazione/Via Alfieri,44.027671,10.136966,bus,1,15,2
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MA6782_600,Marina Vecchia/Gioconda Dir.Mare,44.022668,10.120769,bus,1,1,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MA6792_600,Marina Vecchia Ponte Fs Dir.Mare,44.024939,10.12427,bus,1,1,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MA6801_600,Elementari Carducci Dir.Monti,44.02927,10.130532,bus,1,1,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MA6802_600,Elementari Carducci Dir.Mare,44.029951,10.131244,bus,1,3,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MA6811_600,Marina Vecchia/Poggioletto Dir.Monti,44.030447,10.132099,bus,1,1,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MA6821_600,Oliveti/Catagnina Dir.Mare,44.033647,10.117237,bus,1,2,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MA6822_600,Oliveti/Catagnina Dir.Monti,44.033531,10.117277,bus,1,1,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MA6831_600,Oliveti/Bordigona Dir.Mare,44.028593,10.112333,bus,1,2,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MA6832_600,Oliveti/Bordigona Dir.Monti,44.028657,10.112524,bus,1,1,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MA6931_600,Massa Avenza/Martin Ferraro Ovest,44.035233,10.081737,bus,1,1,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MA6932_600,Massa Avenza/Martin Ferraro Est,44.034997,10.081968,bus,1,0,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MA6961_600,Casa Cantoniera Dir.Ovest,44.02484,10.101152,bus,1,1,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MA6962_600,Casa Cantoniera Dir.Est,44.024842,10.100962,bus,1,0,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MA6991_600,Turano Bagaglione Dir.Est,44.020562,10.149539,bus,1,15,2
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MA6992_600,Turano Bagaglione Dir.Ovest,44.020388,10.149803,bus,1,15,2
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MA7061_600,Ospedale Opa Dir.Est,44.018092,10.154243,bus,1,15,2
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MA7062_600,Ospedale Opa Dir.Ovest,44.018664,10.15206,bus,1,15,2
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MA7101_600,Via Mattei/Via Pontremoli Dir.Mare,44.015411,10.096891,bus,1,1,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MTG001_600,Cinquale Capolinea,43.978763,10.145925,bus,1,14,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MTG002_600,Ss1 Cascinale,44.016741,10.155969,bus,1,3,2
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MTG011_600,Ss1 Casa Cantoniera Dir.Est,44.01264,10.157903,bus,1,15,2
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MTG012_600,Ss1 Casa Cantoniera Dir.Ovest,44.012875,10.157885,bus,1,15,2
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MTG021_600,Via Roma Bar Dir.Mare,44.008902,10.16065,bus,1,16,2
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MTG022_600,Cinquale Gramsci Dir.Ovest,43.982138,10.141705,bus,1,8,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MTG031_600,Montignoso Paese Dir.Mare,44.013667,10.165122,bus,1,16,2
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MTG032_600,Via Scorrimento Panificio Dir.Monti,44.012356,10.162615,bus,1,16,2
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MTG041_600,Montignoso Poste,44.016576,10.173601,bus,1,15,2
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MTG042_600,Cinquale Aereoporto Dir.Monti,43.984726,10.14422,bus,1,8,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MTG051_600,Montignoso/Vietina Dir.Mare,44.020538,10.182319,bus,1,9,2
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MTG052_600,Supermercato Ekom,44.015614,10.158007,bus,1,12,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MTG061_600,Cerreto Di Montignoso Dir.Mare,44.024907,10.169923,bus,1,9,2
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MTG062_600,Cerreto Di Montignoso Dir.Monti,44.02497,10.169946,bus,1,9,2
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MTG071_600,S.Eustachio Piazza Dir.Mare,44.023996,10.178939,bus,1,9,2
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MTG072_600,S.Eustachio Piazza Dir.Monti,44.023863,10.17937,bus,1,9,2
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MTG081_600,Montignoso Piazza Dir.Mare,44.018076,10.176885,bus,1,9,2
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MTG082_600,Montignoso Piazza Dir.Monti,44.018244,10.177071,bus,1,9,2
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MTG091_600,Montignoso Prato Dir.Mare,44.015332,10.168044,bus,1,15,2
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MTG092_600,Montignoso Prato Dir.Monti,44.015381,10.169252,bus,1,15,2
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MTG101_600,Montignoso Cimitero Dir.Mare,44.011676,10.161004,bus,1,16,2
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MTG102_600,Montignoso Capanne Dir.Monti,44.01141,10.161431,bus,1,16,2
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MTG106_600,Cinquale Lungomare,43.980928,10.139594,bus,1,8,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MTG111_600,Bivio Montignoso Dir.Est,44.008591,10.159994,bus,1,15,2
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MTG112_600,Bivio Montignoso Dir.Ovest,44.008712,10.160039,bus,1,15,2
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MTG121_600,Marina/Romana,44.001708,10.15786,bus,1,8,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MTG122_600,Marina/Romana,44.001383,10.157811,bus,1,8,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MTG142_600,Marina/Pardini Dir.Monti,43.987683,10.149131,bus,1,8,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MTG151_600,Corsanico Dir.Mare,44.027491,10.176934,bus,1,9,2
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MTG152_600,Montignoso/Vietina Dir.Monti,44.020446,10.18231,bus,1,9,2
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MTG161_600,Montignoso/Serra Dir.Mare,44.023315,10.176871,bus,1,9,2
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MTG162_600,Montignoso/Serra Dir.Monti,44.023158,10.177026,bus,1,9,2
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MTG171_600,S.Eustachio Poggio Dir.Mare,44.021921,10.17936,bus,1,9,2
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MTG172_600,S.Eustachio Poggio Dir.Monti,44.021808,10.179199,bus,1,9,2
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MTG181_600,Montignoso/Maggioratica Dir.Mare,44.025447,10.17788,bus,1,9,2
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MTG182_600,Montignoso/Maggioratica Dir.Monti,44.025295,10.178018,bus,1,9,2
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MTG191_600,Montignoso/Cantoresa Dir.Mare,44.027982,10.179556,bus,1,9,2
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MTG192_600,Montignoso/Cantoresa Dir.Monti,44.027877,10.179667,bus,1,9,2
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MTG201_600,Crocello,44.029462,10.1712,bus,1,18,4
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MTG202_600,Corsanico Dir.Monti,44.027572,10.17689,bus,1,9,2
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MTG211_600,V.Resistenza Da Nodè Dir.Mare,44.025008,10.171955,bus,1,9,2
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MTG212_600,V.Resistenza Da Nodè Dir.Monti,44.025041,10.17212,bus,1,9,2
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MTG221_600,Marina/Renella Dir.Mare,44.004032,10.158979,bus,1,8,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MTG222_600,Via Roma Bar Dir.Monti,44.00882,10.160742,bus,1,16,2
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MTG242_600,Montignoso Poste,44.016433,10.173521,bus,1,15,2
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MTG301_600,Ss1 Cascinale,44.016634,10.155879,bus,1,15,2
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MTG322_600,Marina/Renella Dir.Monti,44.003865,10.159067,bus,1,8,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MUL001_600,Mulazzo,44.314899,9.888328,bus,1,4,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MUL012_600,Mulazzo Bivio,44.324325,9.910287,bus,1,6,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MUL013_600,Mulazzo Bivio,44.32476,9.909538,bus,1,6,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MUL021_600,Groppoli Stallone,44.301779,9.928538,bus,1,6,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MUL022_600,Groppoli Stallone,44.301974,9.928642,bus,1,6,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MUL031_600,Bivio Castevoli,44.297838,9.930832,bus,1,6,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MUL032_600,Bivio Castevoli,44.298369,9.930508,bus,1,6,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MUL091_600,Ponte Magra,44.292956,9.941671,bus,1,6,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MUL092_600,Ponte Magra,44.293066,9.941182,bus,1,6,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MUL121_600,Arpiola,44.323692,9.908707,bus,1,5,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MUL122_600,Arpiola,44.323693,9.909029,bus,1,6,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MUL141_600,Arpiola Da Abramo,44.335226,9.899591,bus,1,5,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MUL142_600,Arpiola Da Abramo,44.335732,9.899419,bus,1,6,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MUL151_600,Arpiola Carabinieri,44.326694,9.907012,bus,1,5,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MUL152_600,Arpiola Carabinieri,44.326855,9.906997,bus,1,6,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MUL161_600,Via Ceretoli,44.320828,9.915578,bus,1,6,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MUL162_600,Via Ceretoli,44.321238,9.91563,bus,1,6,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MUL171_600,Cravilla Bivio,44.314647,9.918866,bus,1,6,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MUL172_600,Cravilla Bivio,44.315018,9.918739,bus,1,6,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MUL181_600,Groppoli Da Ghironi,44.310677,9.920674,bus,1,6,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MUL182_600,Groppoli Da Ghironi,44.310896,9.920618,bus,1,6,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MUL191_600,Groppoli,44.30668,9.925321,bus,1,6,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MUL192_600,Groppoli,44.306794,9.925368,bus,1,6,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MUL271_600,Arpiola Scuole,44.321722,9.904848,bus,1,5,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MUL272_600,Arpiola Scuole,44.321732,9.904909,bus,1,6,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MUL281_600,Da Vittone,44.321183,9.901791,bus,1,4,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MUL282_600,Da Vittone,44.321115,9.901934,bus,1,4,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MUL291_600,Mulazzo Ponte,44.319789,9.894597,bus,1,4,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MUL292_600,Mulazzo Ponte,44.319908,9.894715,bus,1,4,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MUL301_600,Mulazzo Case Popolari,44.315928,9.894718,bus,1,4,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MUL302_600,Mulazzo Case Popolari,44.316044,9.894797,bus,1,4,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MUL311_600,Oratorio San Rocco,44.315204,9.891494,bus,1,4,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,MUL312_600,Oratorio San Rocco,44.315066,9.891462,bus,1,4,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,PTR001_600,Terriola,44.337591,9.827474,bus,1,0,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,PTR002_600,(Tmp) Piazza Italia,44.375623,9.878498,bus,5,31,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,PTR003_600,Piazza S.Francesco,44.376053,9.881214,bus,5,31,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,PTR004_600,Piazza S.Francesco,44.376145,9.881342,bus,4,31,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,PTR011_600,Dobbiana Bivio,44.361927,9.897649,bus,3,24,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,PTR012_600,Dobbiana Bivio,44.362056,9.897628,bus,2,24,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,PTR021_600,Annunziata Bivio,44.363705,9.888153,bus,3,22,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,PTR022_600,Annunziata Bivio,44.363763,9.888051,bus,2,24,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,PTR023_600,Annunziata,44.363944,9.886205,bus,3,24,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,PTR024_600,Annunziata,44.364064,9.88621,bus,2,24,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,PTR041_600,Cà Nova,44.339616,9.904246,bus,1,4,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,PTR042_600,Cà Nova,44.339512,9.904376,bus,1,6,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,PTR057_600,Bivio Castagnetoli,44.337111,9.899519,bus,1,4,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,PTR059_600,Bivio Castagnetoli,44.337026,9.899394,bus,1,6,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,PTR241_600,Fornace,44.339086,9.834348,bus,1,0,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,PTR242_600,Fornace,44.338998,9.834362,bus,1,0,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,PTR371_600,Distributore Pontremoli,44.375861,9.885575,bus,5,31,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,PTR372_600,Distributore Pontremoli,44.376389,9.885455,bus,4,31,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,PTR500_600,Piazza Italia,44.375746,9.878863,bus,4,31,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,PTR510_600,Pontremoli Fs,44.372808,9.88699,bus,4,31,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,PTR511_600,Pontremoli Fs,44.372482,9.886954,bus,5,36,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,PTR520_600,Pontremoli,44.378096,9.874412,bus,4,29,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,PTR521_600,Pontremoli,44.377905,9.874106,bus,5,30,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,PTR631_600,Gazzola,44.344877,9.902699,bus,1,4,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,PTR632_600,Gazzola,44.344528,9.902907,bus,1,6,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,PTR651_600,Teglia,44.339792,9.891523,bus,1,1,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,PTR652_600,Teglia,44.339663,9.891749,bus,1,2,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,PTR741_600,Monte Galletto Bivio,44.364413,9.891858,bus,3,24,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,PTR742_600,Monte Galletto Bivio,44.364463,9.891211,bus,2,24,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,PTR751_600,Santa Giustina,44.359213,9.900732,bus,3,20,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,PTR752_600,Santa Giustina,44.359469,9.900603,bus,2,18,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,PTR871_600,Bivio Zeri,44.375019,9.874374,bus,4,31,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,PTR872_600,Bivio Zeri,44.374918,9.87443,bus,5,31,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,PTR873_600,Viadotto Autostrada,44.373798,9.86526,bus,1,3,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,PTR874_600,Viadotto Autostrada,44.374613,9.865287,bus,1,4,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,PTR881_600,Valunga Bivio,44.368255,9.861903,bus,1,3,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,PTR882_600,Valunga Bivio,44.368137,9.86197,bus,1,4,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,PTR981_600,Dozzano,44.372124,9.852606,bus,1,3,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,PTR982_600,Dozzano,44.372034,9.852557,bus,1,4,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,PTR991_600,Soglio,44.338248,9.831244,bus,1,0,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,PTR992_600,Soglio,44.338189,9.831224,bus,1,0,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,SP1251_600,La Spezia Muggiano,44.088997,9.877796,bus,1,4,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,SRZ001_600,Sarzana,44.109054,9.957403,bus,2,45,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,SRZ002_600,Sarzana Giardini,44.11016,9.964,bus,2,21,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,SRZ011_600,Sarzana Piazza Martiri,44.111275,9.95791,bus,2,32,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,SRZ012_600,Sarzana Piazza Martiri,44.111259,9.958066,bus,2,21,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,SRZ021_600,Sarzana Farmacia,44.11115,9.955767,bus,1,9,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,SRZ031_600,Sarzana Via Ronzano,44.111071,9.953451,bus,1,9,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,SRZ032_600,Sarzana Giardini,44.110249,9.964003,bus,2,22,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,SRZ033_600,Sarzana Mercato Ortofrutticolo,44.114286,9.949315,bus,1,9,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,SRZ035_600,San Lazzaro Dir.Est,44.093175,9.992685,bus,2,21,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,SRZ041_600,Santa Caterina Bivio,44.122913,9.944,bus,1,10,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,SRZ042_600,Santa Caterina Bivio,44.123056,9.944152,bus,1,9,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,SRZ051_600,Sarzana Ipercoop,44.116798,9.94638,bus,1,9,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,SRZ061_600,Ss 62 Ponte Fs,44.128212,9.942656,bus,1,9,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,SRZ062_600,Ss 62 Ponte Fs,44.128316,9.942528,bus,1,10,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,SRZ101_600,Marinella,44.047346,10.016532,bus,1,0,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,SRZ102_600,Marinella,44.048228,10.014911,bus,1,0,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,SRZ131_600,Marinella Ponte Dir.Ovest,44.047208,10.019789,bus,1,0,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,SRZ132_600,Marinella Ponte Dir.Est,44.047168,10.019396,bus,1,0,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,SRZ141_600,Sarzana Ipercoop,44.120011,9.946777,bus,1,10,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,SRZ151_600,Porta Parma,44.113985,9.957723,bus,1,10,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,SRZ161_600,Marinella V.Le Kennedy,44.050004,10.008499,bus,1,0,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,SRZ212_600,Ponte Isolone Ss1,44.096962,9.986629,bus,2,21,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,SRZ301_600,Mogol,44.0783,9.98246,bus,1,0,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,SRZ302_600,Mogol,44.078229,9.982375,bus,1,0,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,SRZ441_600,Sarzana Giardini,44.110207,9.963301,bus,1,7,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,SRZ952_600,Bivio Castelnuovo Dir.Est,44.089828,9.999254,bus,2,21,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,SRZ971_600,Montecavallo Dir.Ovest,44.101695,9.980195,bus,2,22,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,SRZ972_600,Montecavallo Dir.Est,44.101593,9.9802,bus,2,21,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,SRZ981_600,Ss1/Nave Dir.Ovest,44.106335,9.97273,bus,2,22,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,SRZ982_600,Ss1/Nave Dir.Est,44.106213,9.972815,bus,2,21,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,SRZ991_600,Sarzana Ss1 Bivio Marinella,44.107635,9.969137,bus,2,22,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,SRZ992_600,Sarzana Ss1 Bivio Marinella,44.107563,9.969164,bus,2,21,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,SSM051_600,Madonna Di Ponzano,44.14729,9.923357,bus,1,10,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,SSM052_600,Madonna Di Ponzano,44.147775,9.923131,bus,1,9,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,SSM061_600,Santo Stefano,44.164025,9.915881,bus,2,11,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,SSM062_600,Santo Stefano,44.164322,9.916281,bus,2,11,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,SSM071_600,Ponzano Magra,44.135391,9.936231,bus,1,10,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,SSM072_600,Ponzano Passaggio A Livello,44.131537,9.940712,bus,1,10,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,SSM074_600,Ponzano Passaggio A Livello,44.13223,9.940426,bus,1,9,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,SSM075_600,Ponzano Magra,44.136315,9.935009,bus,1,9,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,SSM081_600,Ponzano Distributore,44.13959,9.930033,bus,1,9,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,SSM082_600,Ponzano Distributore,44.139536,9.929988,bus,1,10,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,SSM091_600,Ponzano Bivio,44.1452,9.924268,bus,1,9,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,SSM092_600,Ponzano Bivio,44.145197,9.924168,bus,1,10,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,SSM101_600,Santo Stefano Uscita Autostrada,44.15536,9.918599,bus,2,4,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,SSM102_600,Santo Stefano Ingresso Autostrada,44.15524,9.918447,bus,2,11,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,SSM111_600,Santo Stefano Fs,44.157506,9.917723,bus,2,4,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,SSM112_600,Santo Stefano Fs,44.157358,9.917704,bus,2,11,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,SSM121_600,Santo Stefano Muraglione,44.166488,9.920179,bus,2,11,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,SSM122_600,Santo Stefano Muraglione,44.166596,9.920133,bus,2,11,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,SSM131_600,Ss62 Centrale Enel,44.168465,9.923369,bus,2,11,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,SSM132_600,Ss62 Centrale Enel,44.168463,9.923186,bus,2,11,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,VEN083_600,Cerreto Laghi,44.297583,10.243646,bus,1,4,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,VLU001_600,Villafranca,44.295581,9.95103,bus,3,17,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,VLU002_600,Villafranca,44.295561,9.951194,bus,2,17,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,VLU011_600,Bivio Fornoli Sud,44.246054,9.96055,bus,2,24,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,VLU012_600,Bivio Fornoli Sud,44.246134,9.960624,bus,2,21,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,VLU021_600,Bivio Fornoli Nord,44.254324,9.958041,bus,1,2,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,VLU022_600,Bivio Fornoli Nord,44.254416,9.957954,bus,2,23,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,VLU023_600,Bivio Fornoli Nord,44.254088,9.958042,bus,2,24,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,VLU024_600,Bivio Malgrate,44.311808,9.970208,bus,1,6,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,VLU025_600,Bivio Malgrate,44.311882,9.970224,bus,1,6,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,VLU031_600,Bivio Virgoletta,44.290423,9.95064,bus,4,27,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,VLU032_600,Bivio Virgoletta,44.290248,9.95048,bus,2,23,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,VLU041_600,Villafranca Direzione Aulla,44.294964,9.950751,bus,4,27,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,VLU042_600,Villafranca Direzione Pontremoli,44.294779,9.950956,bus,3,24,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,VLU051_600,Bivio Mocrone,44.313837,9.945183,bus,3,19,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,VLU052_600,Bivio Mocrone,44.313956,9.945253,bus,2,17,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,VLU061_600,Virgoletta Sud Bivio,44.291184,9.95928,bus,1,1,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,VLU062_600,Virgoletta Sud Bivio,44.29105,9.95939,bus,1,1,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,VLU071_600,Merizzo,44.274253,9.991673,bus,1,2,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,VLU081_600,Fornoli,44.254311,9.967077,bus,1,2,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,VLU091_600,Mocrone,44.313541,9.961528,bus,1,6,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,VLU092_600,Mocrone,44.313653,9.961478,bus,1,6,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,VLU101_600,Villafranca Fs,44.294467,9.948808,bus,3,38,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,VLU102_600,Villafranca Fs,44.294398,9.948424,bus,4,33,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,VLU103_600,Villafranca Fs Panda,44.294239,9.946673,bus,3,30,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,VLU104_600,Villafranca Fs Panda,44.294406,9.946498,bus,4,27,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,VLU121_600,Bivio Filetto Sud,44.30634,9.961295,bus,2,11,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,VLU122_600,Bivio Filetto Sud,44.306276,9.96138,bus,2,12,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,VLU133_600,Bivio Filetto Nord,44.30699,9.966881,bus,2,11,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,VLU141_600,Filetto Arco,44.300753,9.959981,bus,2,17,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,VLU142_600,Filetto Arco,44.300879,9.959917,bus,2,16,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,VLU151_600,Virgoletta Paese,44.295599,9.967662,bus,1,0,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,VLU401_600,Villafranca Bazzali,44.304647,9.947238,bus,3,19,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,VLU402_600,Villafranca Bazzali,44.304423,9.947411,bus,2,17,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,VLU501_600,Villafranca Supermercato,44.284826,9.949132,bus,2,26,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,VLU502_600,Villafranca Supermercato,44.284988,9.949171,bus,2,23,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,VLU511_600,Bivio Chiesaccia,44.257161,9.955822,bus,2,26,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,VLU512_600,Bivio Chiesaccia,44.257298,9.955815,bus,2,23,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,VLU521_600,Via Del Bovino,44.256023,9.966752,bus,1,2,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,VLU522_600,Via Del Bovino,44.256083,9.966789,bus,1,2,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,VLU531_600,Fornoli,44.254828,9.968436,bus,1,2,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,VLU551_600,Fornoli Via Casa Nuova,44.254238,9.960256,bus,1,2,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,VLU552_600,Fornoli Via Casa Nuova,44.254288,9.960271,bus,1,2,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,VLU572_600,Fornoli,44.254194,9.967048,bus,1,2,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,VLU581_600,Fornoli Via Dell'Ara,44.250963,9.967517,bus,1,2,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,VLU582_600,Fornoli Via Dell'Ara,44.250951,9.967597,bus,1,2,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,VLU591_600,Piano Di Virgoletta,44.291233,9.969002,bus,1,1,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,VLU592_600,Piano Di Virgoletta,44.29134,9.969007,bus,1,1,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,VLU601_600,Cortonuovo Bivio,44.26519,9.98917,bus,1,1,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,VLU602_600,Cortonuovo Bivio,44.265305,9.989237,bus,1,1,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,VLU611_600,Saldi,44.26147,9.99293,bus,1,1,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,VLU612_600,Saldi,44.261549,9.993023,bus,1,1,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,VLU621_600,Casa Al Piano,44.310621,9.974028,bus,2,17,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,VLU622_600,Casa Al Piano,44.310531,9.974224,bus,2,18,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,VLU631_600,Ca Degli Agosti,44.307303,9.968089,bus,2,11,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,VLU632_600,Ca Degli Agosti,44.307221,9.968111,bus,2,12,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,VLU661_600,Viale Italia,44.298129,9.95593,bus,2,16,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,VLU662_600,Viale Italia,44.298031,9.955932,bus,2,17,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,VLU671_600,Virgoletta,44.298595,9.973621,bus,1,0,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,VLU672_600,Virgoletta,44.298799,9.973626,bus,1,0,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,VLU681_600,Virgoletta Bivio Somarasco,44.302361,9.98055,bus,1,0,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,VLU682_600,Virgoletta Bivio Somarasco,44.302493,9.980605,bus,1,0,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,VLU691_600,Villafranca Comune,44.292892,9.951484,bus,4,29,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,VLU692_600,Villafranca Comune,44.292795,9.951682,bus,4,26,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,VLU701_600,Villafranca Piscine,44.29963,9.948839,bus,3,8,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,VLU702_600,Villafranca Piscine,44.299881,9.948904,bus,2,17,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,ZER001_600,Coloretta,44.341226,9.761335,bus,1,12,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,ZER001_A_600,Coloretta (Arrivo),44.341226,9.761335,bus,1,1,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,ZER021_600,Bivio Chioso,44.33649,9.790716,bus,1,3,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,ZER022_600,Bivio Chioso,44.336359,9.790776,bus,1,3,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,ZER031_600,Montelama 1,44.326261,9.780398,bus,1,3,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,ZER042_600,Montelama 2,44.322453,9.777325,bus,1,3,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,ZER051_600,Valle,44.324419,9.784948,bus,1,3,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,ZER062_600,Paretola,44.323954,9.788652,bus,1,3,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,ZER072_600,Rossano Chiesa,44.327635,9.791375,bus,1,3,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,ZER082_600,Piagna,44.329278,9.794335,bus,1,3,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,ZER092_600,Piagna Bivio,44.330282,9.797287,bus,1,3,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,ZER102_600,Castoglio Bivio,44.329644,9.797691,bus,1,3,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,ZER121_600,Adelano,44.356093,9.728618,bus,1,0,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,ZER122_600,Adelano,44.35619,9.728754,bus,1,0,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,ZER151_600,Noce 1,44.351826,9.772923,bus,1,4,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,ZER152_600,Noce 1,44.351935,9.772817,bus,1,3,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,ZER161_600,Zeri Cimitero,44.348762,9.766293,bus,1,5,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,ZER162_600,Zeri Cimitero,44.34867,9.766417,bus,1,5,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,ZER171_600,Patigno,44.352833,9.76318,bus,1,0,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,ZER172_600,Patigno,44.352913,9.763142,bus,1,5,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,ZER181_600,Valditermine Bivio,44.357828,9.755954,bus,1,0,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,ZER191_600,Antara,44.356972,9.747204,bus,1,0,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,ZER211_600,Bergugliara,44.351225,9.737971,bus,1,0,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,ZER221_600,Rastrello Bivio,44.343649,9.742196,bus,1,0,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,ZER231_600,Castello,44.345721,9.751144,bus,1,0,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,ZER241_600,Codolo Inferiore,44.371498,9.847121,bus,1,3,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,ZER242_600,Codolo Inferiore,44.37138,9.847308,bus,1,4,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,ZER251_600,Codolo Chiesa,44.37222,9.841389,bus,1,3,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,ZER252_600,Codolo Chiesa,44.372358,9.841673,bus,1,4,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,ZER261_600,Noce Vecchio Bivio,44.350722,9.770942,bus,1,3,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,ZER262_600,Noce Vecchio Bivio,44.350872,9.770985,bus,1,4,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,ZER271_600,Noce Bar,44.349096,9.770621,bus,1,3,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,ZER272_600,Noce Bar,44.349153,9.770433,bus,1,4,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,ZER281_600,Zeri Case Popolari,44.350601,9.7643,bus,1,5,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,ZER282_600,Zeri Case Popolari,44.350597,9.76414,bus,1,5,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,ZER291_600,Zeri Alimentari,44.351304,9.763712,bus,1,5,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,ZER292_600,Zeri Alimentari,44.351179,9.763673,bus,1,5,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,ZER301_600,Casa Conti,44.352074,9.764193,bus,1,5,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,ZER302_600,Casa Conti,44.351954,9.764053,bus,1,5,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,ZER311_600,Casa Bianchinotti,44.346509,9.756865,bus,1,3,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,ZER312_600,Casa Bianchinotti,44.34674,9.756939,bus,1,4,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,ZER321_600,Coloretta Distributore,44.343504,9.757849,bus,1,3,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,ZER322_600,Coloretta Distributore,44.343635,9.757828,bus,1,4,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,ZER331_600,Zeri Proloco,44.341758,9.75947,bus,1,3,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,ZER332_600,Zeri Proloco,44.34187,9.759426,bus,1,4,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,ZER341_600,Adelano Bivio,44.354498,9.733933,bus,1,0,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,ZER342_600,Adelano Bivio,44.354618,9.733886,bus,1,0,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,ZER351_600,La Chiosa,44.35787,9.742741,bus,1,0,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,ZER361_600,Grotta Di Antara,44.353549,9.754224,bus,1,0,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,ZER371_600,Badalana,44.356822,9.760942,bus,1,0,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,ZER381_600,La Dolce,44.338671,9.771998,bus,1,3,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,ZER382_600,La Dolce,44.338763,9.77199,bus,1,3,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,ZER391_600,La Dolce Bivio,44.337443,9.773933,bus,1,3,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,ZER392_600,La Dolce Bivio,44.337507,9.773861,bus,1,3,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,ZER401_600,Chioso,44.328086,9.780601,bus,1,3,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,ZER411_600,Chiesa Di Rossano,44.326531,9.792193,bus,1,5,0
+tld-6966,Autolinee Toscane - ExtraUrbano Massa Carrara,ZER421_600,Da Sisto,44.349737,9.738342,bus,1,0,0

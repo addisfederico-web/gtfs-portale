@@ -1,0 +1,740 @@
+id_feed,gestore,id_fermata,nome,lat,lon,mezzi,linee,partenze_feriale,partenze_domenica
+tld-6991,Autolinee Toscane - Urbano Lucca,CAM460_600,Fibbialla,43.88722,10.380539,bus,1,4,0
+tld-6991,Autolinee Toscane - Urbano Lucca,CAM956_600,Via Fibbialla Ristorante,43.886828,10.390596,bus,1,3,0
+tld-6991,Autolinee Toscane - Urbano Lucca,CAM957_600,Via Fibbialla Ristorante,43.886614,10.390428,bus,1,2,0
+tld-6991,Autolinee Toscane - Urbano Lucca,CRI080_600,Marlia 1,43.896379,10.551903,bus,1,10,0
+tld-6991,Autolinee Toscane - Urbano Lucca,CRI082_600,Marlia 2,43.896389,10.551484,bus,2,11,0
+tld-6991,Autolinee Toscane - Urbano Lucca,CRI084_600,P.Za Del Sarto,43.894981,10.554075,bus,1,10,0
+tld-6991,Autolinee Toscane - Urbano Lucca,CRI122_600,Via Romana 8,43.84143,10.56085,bus,1,28,6
+tld-6991,Autolinee Toscane - Urbano Lucca,CRI123_600,Via Romana Civ.46,43.842547,10.567704,bus,1,28,6
+tld-6991,Autolinee Toscane - Urbano Lucca,CRI124_600,P.Za Adua,43.842141,10.571557,bus,1,28,6
+tld-6991,Autolinee Toscane - Urbano Lucca,CRI125_600,Via Del Popolo Farmacia,43.843155,10.573545,bus,1,28,6
+tld-6991,Autolinee Toscane - Urbano Lucca,CRI126_600,Via Della Posta Supermarket,43.844638,10.573576,bus,1,28,6
+tld-6991,Autolinee Toscane - Urbano Lucca,CRI127_600,Via A.Mei Civ.90,43.847406,10.574601,bus,1,28,6
+tld-6991,Autolinee Toscane - Urbano Lucca,CRI128_600,P.Za A.Moro Comune,43.849795,10.574409,bus,1,56,12
+tld-6991,Autolinee Toscane - Urbano Lucca,CRI129_600,Via Martiri Lunatesi,43.851039,10.573177,bus,1,28,6
+tld-6991,Autolinee Toscane - Urbano Lucca,CRI130_600,Via Del Popolo Civ.176,43.850229,10.571375,bus,1,28,6
+tld-6991,Autolinee Toscane - Urbano Lucca,CRI131_600,Via Madonna Civ.1,43.846377,10.570741,bus,1,28,6
+tld-6991,Autolinee Toscane - Urbano Lucca,CRI132_600,Via Madonna Civ.23,43.847098,10.569051,bus,1,28,6
+tld-6991,Autolinee Toscane - Urbano Lucca,CRI133_600,Via Madonna Civ.35,43.848046,10.568506,bus,1,28,6
+tld-6991,Autolinee Toscane - Urbano Lucca,CRI134_600,Via Madonna Civ.43,43.849846,10.565445,bus,1,28,6
+tld-6991,Autolinee Toscane - Urbano Lucca,CRI135_600,Via Madonna Civ.62,43.850164,10.56206,bus,1,28,6
+tld-6991,Autolinee Toscane - Urbano Lucca,CRI136_600,Via Madonnina Frati,43.850095,10.559512,bus,1,28,6
+tld-6991,Autolinee Toscane - Urbano Lucca,CRI149_600,Via Ville Civ.18,43.872586,10.553303,bus,1,6,0
+tld-6991,Autolinee Toscane - Urbano Lucca,CRI151_600,Via Lombarda Cimitero,43.870658,10.559012,bus,1,6,0
+tld-6991,Autolinee Toscane - Urbano Lucca,CRI152_600,Via Lombarda Cimitero,43.870855,10.559096,bus,1,6,0
+tld-6991,Autolinee Toscane - Urbano Lucca,CRI154_600,Via Ville Civ.21,43.872881,10.553452,bus,1,6,0
+tld-6991,Autolinee Toscane - Urbano Lucca,CRI187_600,Via Del Monumento Civ. 22,43.893286,10.557531,bus,1,1,0
+tld-6991,Autolinee Toscane - Urbano Lucca,CRI317_600,Marlia Villa Reale,43.898617,10.554126,bus,1,10,0
+tld-6991,Autolinee Toscane - Urbano Lucca,CRI359_600,Via Bassi Civ.1,43.895853,10.539488,bus,1,1,0
+tld-6991,Autolinee Toscane - Urbano Lucca,CRI420_600,Marlia Monumento,43.89478,10.554264,bus,2,11,0
+tld-6991,Autolinee Toscane - Urbano Lucca,CRI434_600,Via Ville Osteria,43.873137,10.556824,bus,1,6,0
+tld-6991,Autolinee Toscane - Urbano Lucca,CRI435_600,Via Ville Osteria,43.87341,10.55691,bus,1,6,0
+tld-6991,Autolinee Toscane - Urbano Lucca,CRI473_600,Marlia Stadio 2,43.886757,10.562591,bus,1,1,0
+tld-6991,Autolinee Toscane - Urbano Lucca,CRI695_600,Via Lombarda Civ.4,43.884549,10.547184,bus,2,13,0
+tld-6991,Autolinee Toscane - Urbano Lucca,CRI766_600,Via San Donnino,43.887289,10.554625,bus,1,1,0
+tld-6991,Autolinee Toscane - Urbano Lucca,CRI850_600,Via San Donnino Fronte Civ.43,43.886592,10.559525,bus,1,1,0
+tld-6991,Autolinee Toscane - Urbano Lucca,CRI853_600,V.Le Europa Fronte Civ.241,43.890512,10.559555,bus,1,1,0
+tld-6991,Autolinee Toscane - Urbano Lucca,CRI860_600,Via Del Popolo Fronte Civ.64,43.848041,10.571163,bus,1,28,6
+tld-6991,Autolinee Toscane - Urbano Lucca,CRI882_600,Via Lombarda Scuole,43.867726,10.562045,bus,1,6,0
+tld-6991,Autolinee Toscane - Urbano Lucca,CRI887_600,Via Liso Capolinea,43.862333,10.56537,bus,1,12,0
+tld-6991,Autolinee Toscane - Urbano Lucca,CRI888_600,Via Lombarda C.Te Ceccarelli,43.883161,10.551497,bus,2,13,0
+tld-6991,Autolinee Toscane - Urbano Lucca,CRI889_600,Via Lombarda C.Te Ceccarelli,43.882918,10.551337,bus,1,13,0
+tld-6991,Autolinee Toscane - Urbano Lucca,CRI890_600,Loc.Spadoni,43.884412,10.547314,bus,1,13,0
+tld-6991,Autolinee Toscane - Urbano Lucca,CRI891_600,Loc.Spadoni,43.883109,10.543154,bus,1,13,0
+tld-6991,Autolinee Toscane - Urbano Lucca,CRI912_600,Guamo 3,43.815726,10.496462,bus,1,44,0
+tld-6991,Autolinee Toscane - Urbano Lucca,CRI913_600,Via Sottomonte Bar,43.81595,10.496554,bus,1,44,0
+tld-6991,Autolinee Toscane - Urbano Lucca,CRI918_600,Lammari Chiesa 1,43.869617,10.56208,bus,1,6,0
+tld-6991,Autolinee Toscane - Urbano Lucca,CRI919_600,Lammari Chiesa 2,43.86954,10.562061,bus,1,6,0
+tld-6991,Autolinee Toscane - Urbano Lucca,CRI920_600,Via Lombarda Scuole Elem.,43.867838,10.562445,bus,1,6,0
+tld-6991,Autolinee Toscane - Urbano Lucca,CRI922_600,Via Lombarda Cantinaccia,43.866841,10.562244,bus,1,6,0
+tld-6991,Autolinee Toscane - Urbano Lucca,CRI923_600,Via Lombarda Cartiera,43.865807,10.563851,bus,1,6,0
+tld-6991,Autolinee Toscane - Urbano Lucca,CRI924_600,Via Liso Ang.Lombarda,43.863494,10.564733,bus,1,6,0
+tld-6991,Autolinee Toscane - Urbano Lucca,CRI925_600,Via Liso Civ.11,43.861931,10.562497,bus,1,6,0
+tld-6991,Autolinee Toscane - Urbano Lucca,CRI926_600,Via A.Maria Bv.Coselli,43.864136,10.560285,bus,1,6,0
+tld-6991,Autolinee Toscane - Urbano Lucca,CRI965_600,Via Marlia Loc.Spadoni,43.882827,10.542455,bus,2,13,0
+tld-6991,Autolinee Toscane - Urbano Lucca,CRI966_600,Via Paolinelli Ang. Via S.Caterina,43.884117,10.553486,bus,1,13,0
+tld-6991,Autolinee Toscane - Urbano Lucca,CRI967_600,Via Paolinelli Ang. Via S.Caterina,43.883919,10.553137,bus,2,13,0
+tld-6991,Autolinee Toscane - Urbano Lucca,CRI968_600,Marlia Mercato 1,43.8876,10.553889,bus,1,13,0
+tld-6991,Autolinee Toscane - Urbano Lucca,CRI969_600,Marlia Mercato 2,43.887298,10.553609,bus,1,12,0
+tld-6991,Autolinee Toscane - Urbano Lucca,CRI970_600,Via Paolinelli Banca Toscana,43.8902,10.554103,bus,1,13,0
+tld-6991,Autolinee Toscane - Urbano Lucca,CRI971_600,Via Paolinelli Orificeria,43.890569,10.553987,bus,1,12,0
+tld-6991,Autolinee Toscane - Urbano Lucca,CRI974_600,Via Rimembranza Civ.4,43.894298,10.555974,bus,1,12,0
+tld-6991,Autolinee Toscane - Urbano Lucca,CRI975_600,Via Rimembranza Civ.4,43.894324,10.555665,bus,1,12,0
+tld-6991,Autolinee Toscane - Urbano Lucca,CRI976_600,Casa Di Riposo,43.895111,10.559821,bus,1,24,0
+tld-6991,Autolinee Toscane - Urbano Lucca,CRI986_600,S.P.29 Di Marlia,43.892931,10.553494,bus,1,1,0
+tld-6991,Autolinee Toscane - Urbano Lucca,CRI990_600,Centro Commer.Marlia 1,43.898296,10.537644,bus,2,5,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0012_600,Terminal Lucca 12,43.842294,10.496564,bus,2,1,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0018_600,Via Di Moriano Civ 1663,43.875396,10.52118,bus,1,4,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0019_600,Via Di Moriano Fr Civ 1625,43.873816,10.520733,bus,1,4,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0020_600,Matteotti,43.843801,10.477538,bus,1,40,18
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0061_600,Palatucci,43.847681,10.49558,bus,13,0,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0077_600,Arrivo Palatucci,43.84762,10.495143,bus,7,0,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0078_600,Arrivo Palatucci,43.84762,10.495143,bus,7,0,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0079_600,Pensilina Palatucci,43.84595,10.494254,bus,1,136,68
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0118_600,Terminal Lucca 18,43.842669,10.496214,bus,1,56,12
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0131_600,Via Cavalletti Ang.Tirassegno,43.847899,10.486204,bus,1,6,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0132_600,Via Cavalletti Bar,43.847758,10.486349,bus,1,6,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0150_600,Del Fosso 2,43.844977,10.509496,bus,1,80,35
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0191_600,P.Ta San Pietro,43.839313,10.503308,bus,4,226,93
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0222_600,Via Gavine,43.866102,10.433949,bus,1,4,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0265_600,Via Pisana Civ.5559,43.832207,10.428967,bus,1,10,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0278_600,Via Ville Grillo,43.869995,10.543842,bus,1,6,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0279_600,Via Ville Grillo,43.870271,10.543737,bus,1,6,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0292_600,Battisti,43.845048,10.503212,bus,1,136,68
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0314_600,S.Frediano 2,43.846351,10.505071,bus,1,67,34
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0319_600,Terminal Lucca 17,43.842935,10.496586,bus,11,234,13
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0319_A_600,Terminal Lucca 17 (Arrivo),43.842935,10.496586,bus,2,5,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0320_600,Nave,43.852504,10.456923,bus,1,69,24
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0321_600,Luporini 1,43.84097,10.490285,bus,2,44,17
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0322_600,Luporini 3,43.840162,10.487516,bus,2,41,17
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0324_600,Via Pisana Ang.Ferraris,43.841649,10.484295,bus,1,10,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0325_600,Rosselli,43.842482,10.482961,bus,2,41,17
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0326_600,Togliatti,43.842949,10.480896,bus,2,41,17
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0327_600,Cervi,43.843841,10.480666,bus,2,41,17
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0328_600,Sardi,43.842131,10.479084,bus,1,40,18
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0330_600,Via Pisana Ang.Tonelli,43.841363,10.481354,bus,1,10,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0333_600,Luporini 6,43.840141,10.487809,bus,1,40,18
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0334_600,Luporini 8,43.840815,10.49047,bus,2,44,18
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0338_600,C. Del Prete 2,43.848243,10.499562,bus,8,79,34
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0339_600,Carlo Del Prete 4,43.848338,10.505874,bus,8,153,34
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0340_600,Via Jacopo Quercia,43.852743,10.513345,bus,1,6,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0341_600,S.Frediano 1,43.846282,10.505231,bus,1,69,34
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0342_600,Via Ville Ang.Salicchi,43.855942,10.519246,bus,1,6,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0343_600,Via Mattei,43.834383,10.521908,bus,1,38,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0345_600,S.Maria 2,43.847594,10.506746,bus,1,67,34
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0346_600,V. Barsanti E Matteucci,43.849453,10.504732,bus,7,29,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0349_600,Acquarella,43.773379,10.459654,bus,1,24,4
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0350_600,Via Ville Ang.Salicchi,43.856019,10.51883,bus,2,7,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0352_600,Bellaria 1,43.857422,10.520323,bus,2,19,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0354_600,Bellaria 2,43.856964,10.519814,bus,3,19,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0356_600,Ville Di Nozzano 1,43.842503,10.422079,bus,1,20,3
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0357_600,Quercia 1,43.850284,10.51293,bus,1,80,35
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0358_600,Quercia 2,43.850175,10.512758,bus,1,80,35
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0359_600,Roosevelt 1,43.850445,10.513799,bus,1,80,35
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0360_600,Roosevelt 2,43.850542,10.51379,bus,1,80,35
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0368_600,Pelliccia 2,43.849706,10.517322,bus,1,80,35
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0369_600,Bianchini 1,43.850724,10.515454,bus,3,87,35
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0370_600,Del Fosso 6,43.840355,10.508423,bus,2,99,35
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0373_600,Via Vecchi Pardini 1,43.846963,10.480611,bus,1,6,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0378_600,Cadorna 1,43.842452,10.517712,bus,3,89,24
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0380_600,Francesconi,43.84219,10.529248,bus,1,69,24
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0381_600,Piaggia,43.8416,10.528418,bus,1,68,24
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0383_600,Ospedale San Luca,43.842056,10.533738,bus,1,137,48
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0385_600,Via Delle Rose,43.84443,10.490914,bus,1,6,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0387_600,Via Ss.Annunziata Pass.Livello,43.858368,10.524065,bus,1,6,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0388_600,Santa Maria Bianca,43.842518,10.507892,bus,1,80,35
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0391_600,Viale Castracani 1,43.844515,10.517735,bus,2,29,6
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0396_600,Pesciatina 1,43.851236,10.523294,bus,1,80,35
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0397_600,Pesciatina 3,43.851487,10.525008,bus,1,80,35
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0398_600,Pesciatina 8,43.851655,10.528298,bus,1,80,35
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0401_600,San Vito,43.855058,10.5336,bus,1,160,70
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0402_600,Petri,43.854964,10.536317,bus,1,80,35
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0403_600,Pierone,43.853119,10.536717,bus,1,80,35
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0404_600,Pesciatina 2,43.852625,10.53476,bus,1,80,35
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0405_600,Pesciatina 4,43.852784,10.532549,bus,1,80,35
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0406_600,Via Querce Civ.905,43.880348,10.491021,bus,1,10,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0407_600,Pesciatina 10,43.851575,10.524956,bus,1,80,35
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0408_600,Pesciatina 12,43.851267,10.523156,bus,1,80,35
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0409_600,Via Querce Civ.1895,43.88195,10.488652,bus,1,10,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0412_600,Viale Castracani 2,43.844224,10.516999,bus,1,28,6
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0415_600,P.Za A.Moro Parcheggio,43.833864,10.501676,bus,1,2,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0416_600,Via Della Formica Civ.338,43.833134,10.503292,bus,1,1,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0417_600,Tofanelli,43.832259,10.504528,bus,1,40,17
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0418_600,Urbiciani,43.83314,10.505581,bus,1,40,17
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0419_600,Trav. Passamonti,43.833754,10.506056,bus,1,40,17
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0420_600,Passamonti,43.834464,10.507932,bus,1,40,17
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0423_600,Via Vitali,43.832402,10.517197,bus,1,19,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0424_600,Via Nottolini Civ.1000,43.833941,10.514513,bus,1,19,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0426_600,Via Squaglia Ang.Bastia,43.834612,10.514889,bus,1,19,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0429_600,Via Querce Civ.1895,43.881697,10.488765,bus,1,9,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0430_600,Via Querce Ang.Camaiore,43.88215,10.484703,bus,1,10,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0431_600,Via Querce Ang.Camaiore,43.882101,10.485057,bus,1,9,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0432_600,Via Camaiore Carrozzeria,43.889561,10.477702,bus,1,6,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0433_600,Via Della Formica Ang.Tofanelli,43.833537,10.503573,bus,2,33,3
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0434_600,Via Camaiore Carrozzeria,43.889328,10.477589,bus,1,6,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0435_600,Guidiccioni,43.836311,10.502781,bus,3,73,20
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0436_600,San Concordio 2,43.831262,10.498967,bus,3,73,20
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0437_600,San Concordio 1,43.83559,10.499691,bus,3,71,22
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0438_600,San Concordio 3,43.834389,10.499108,bus,3,71,22
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0440_600,San Lazzaro 1,43.829165,10.496754,bus,2,33,3
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0441_600,San Lazzaro 2,43.829224,10.496569,bus,1,23,4
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0442_600,V.Le San Concordio Distr.Esso,43.82741,10.495995,bus,2,33,3
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0443_600,V.Le San Concordio Civ.270,43.827275,10.49566,bus,1,23,4
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0444_600,V.Le San Concordio Ang.Giardino,43.825193,10.494925,bus,2,33,3
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0445_600,V.Le San Concordio Ang.Giardino,43.825367,10.494859,bus,2,33,4
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0447_600,Carducci 2,43.838781,10.498014,bus,9,152,41
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0450_600,Via Carignani Civ.43,43.841901,10.491168,bus,1,0,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0451_600,Via Carignani Telecom,43.841818,10.490985,bus,2,14,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0452_600,S. Anna 2,43.842885,10.491823,bus,5,109,27
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0453_600,S. Anna 1,43.842981,10.492004,bus,7,123,27
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0454_600,Carducci 1,43.838248,10.499986,bus,10,154,41
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0455_600,Carducci 4,43.838052,10.500283,bus,9,152,41
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0456_600,Carducci 3,43.83924,10.496976,bus,10,154,41
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0457_600,Passerella,43.837693,10.503203,bus,10,395,134
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0458_600,Stazione Fs,43.837591,10.505391,bus,5,421,162
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0459_600,Regina Margherita Fs,43.838491,10.505047,bus,11,380,134
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0460_600,Ricasoli Fs,43.838239,10.506445,bus,6,63,6
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0461_600,Giusti 1,43.838659,10.508164,bus,8,151,30
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0462_600,Giusti 6,43.838991,10.508808,bus,9,134,30
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0463_600,Giusti 3,43.839406,10.510793,bus,8,151,30
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0464_600,Giusti 4,43.839991,10.512335,bus,9,134,30
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0465_600,Giusti 5,43.84013,10.513418,bus,8,151,30
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0467_600,Pacini 1,43.842058,10.515463,bus,8,151,30
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0468_600,Pacini 2,43.84177,10.515148,bus,9,134,30
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0469_600,Cadorna 2,43.842557,10.517729,bus,4,89,24
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0470_600,V.Le Marconi Ang.Castracani,43.844114,10.516162,bus,7,35,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0471_600,V.Le Marconi Ang.Don A.Mei,43.844479,10.516121,bus,7,38,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0472_600,V.Le Marconi Ang.Stadio,43.846493,10.516187,bus,7,35,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0473_600,V.Le Marconi Ang.Stadio,43.846556,10.515789,bus,7,38,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0474_600,V.Le Marti Itc,43.848852,10.515099,bus,7,38,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0475_600,Viale Marconi Itc,43.848793,10.51551,bus,7,35,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0478_600,Bianchini 2,43.850693,10.515711,bus,2,86,35
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0479_600,Via Ospedale Ang.Marti,43.849794,10.515052,bus,2,7,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0480_600,Via Ospedale Itc,43.849736,10.515355,bus,1,6,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0481_600,Viale Marti Fr. Ex Casina Rossa,43.849744,10.511987,bus,8,122,35
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0482_600,Marti 1,43.849731,10.5098,bus,8,124,35
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0483_600,Via Farnesi Ang.J.Quercia,43.851509,10.513358,bus,1,6,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0484_600,V.Le Farnesi Ang.J.Quercia,43.85165,10.513243,bus,1,6,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0487_600,Via Tagliate Cimitero,43.848918,10.496117,bus,8,79,34
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0488_600,Piazzale Boccherini,43.842367,10.49471,bus,4,12,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0489_600,Via Ss.Annunziata Civ.472,43.858914,10.527632,bus,1,6,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0490_600,Viale Papi,43.843848,10.494054,bus,13,10,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0492_600,Tiglio 1,43.841259,10.520803,bus,2,88,24
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0493_600,S. Angelo 5,43.847308,10.464407,bus,1,34,12
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0495_600,Tiglio 4,43.840924,10.52362,bus,1,68,24
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0500_600,Tiglio 6,43.841396,10.520964,bus,2,87,24
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0501_600,S.Maria 4,43.847365,10.507294,bus,1,80,35
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0502_600,Del Brennero,43.854217,10.508757,bus,1,69,34
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0503_600,Puccini 1,43.843978,10.487615,bus,4,103,27
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0504_600,Puccini 12,43.844098,10.486325,bus,4,103,27
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0505_600,Puccini 3,43.844691,10.484369,bus,4,103,27
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0506_600,Puccini 5,43.845382,10.481294,bus,4,103,27
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0507_600,Puccini 8,43.844917,10.48225,bus,4,103,27
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0508_600,Puccini 9,43.846325,10.477059,bus,4,103,27
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0509_600,Puccini 6,43.845539,10.480047,bus,4,103,27
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0510_600,Via Ss.Annunziata Civ.472,43.859013,10.527263,bus,1,6,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0511_600,Puccini 4,43.84609,10.477177,bus,4,103,27
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0512_600,Puccini 11,43.846743,10.475401,bus,4,103,27
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0513_600,Puccini 2,43.846804,10.47418,bus,4,103,27
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0517_600,Del Fosso 4,43.842621,10.509677,bus,2,99,35
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0518_600,Bandettini 1,43.836393,10.495778,bus,3,71,22
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0519_600,Bandettini 4,43.836381,10.495554,bus,3,73,20
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0520_600,Bandettini 2,43.8366,10.497292,bus,3,73,20
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0521_600,Bandettini 3,43.83649,10.497942,bus,3,71,22
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0524_600,Pisana,43.841246,10.481609,bus,2,50,18
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0525_600,Via Ronco Bar,43.829494,10.496098,bus,2,10,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0526_600,V.Le Castracani Civ.436,43.845612,10.519451,bus,2,29,6
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0527_600,V.Le Castracani Scuole Elem.,43.845662,10.519311,bus,1,28,6
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0528_600,V.Le Castracani Civ.812,43.848179,10.523582,bus,2,29,6
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0529_600,Castracani 2,43.848243,10.523487,bus,1,28,6
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0530_600,Nozzano Castello 1,43.835487,10.415385,bus,1,20,3
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0531_600,Nozzano Castello 2,43.835572,10.415783,bus,1,4,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0532_600,Via Pisana Ang.Ferri,43.84158,10.485808,bus,1,10,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0533_600,Via Pisana Civ.467,43.841769,10.485783,bus,1,10,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0534_600,Via Pisana Pastic.Stella,43.841862,10.488696,bus,1,10,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0535_600,Via Pisana Distrib.Fina,43.842063,10.489137,bus,1,10,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0536_600,Pontetetto Chiesa,43.823394,10.494559,bus,1,18,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0537_600,Sarzanese 8,43.847468,10.471218,bus,4,103,27
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0538_600,Sarzanese 1,43.847621,10.471522,bus,4,103,27
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0539_600,Sarzanese 3,43.848528,10.467535,bus,4,69,15
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0540_600,Sarzanese 6,43.847957,10.468888,bus,4,69,15
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0541_600,Nave 1,43.85164,10.45372,bus,3,35,3
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0542_600,Nave 2,43.851215,10.454513,bus,3,34,3
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0543_600,Sarzanese 4,43.849095,10.464034,bus,4,69,15
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0544_600,Sarzanese 5,43.849502,10.463209,bus,4,69,15
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0545_600,Sarzanese 7,43.850734,10.457667,bus,4,69,15
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0546_600,Sarzanese 2,43.850254,10.458948,bus,4,68,15
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0547_600,Ponte San Pietro 1,43.853074,10.446766,bus,2,11,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0548_600,Ponte San Pietro 2,43.854092,10.446363,bus,2,12,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0549_600,Via Sarzanese Civ.2205,43.856384,10.443463,bus,2,11,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0550_600,Via Sarzanese Ang.Carignano,43.856478,10.44389,bus,2,12,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0551_600,Via Sarzanese Morelli,43.856813,10.439061,bus,2,12,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0552_600,Via Sarzanese Ang.Gavine,43.856624,10.439447,bus,2,11,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0553_600,Via Gavine Ang.Sarzanese,43.857739,10.436534,bus,2,16,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0554_600,Via Gavine Civ.69,43.858031,10.436392,bus,2,16,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0555_600,Via Gavine Chiesa,43.859965,10.436124,bus,2,16,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0556_600,Via Gavine,43.859882,10.436043,bus,2,16,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0557_600,Solferino 1,43.863286,10.434143,bus,2,16,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0558_600,Solferino 2,43.863201,10.43404,bus,2,17,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0559_600,Via Gavine Rist.Solferino,43.866456,10.434076,bus,1,4,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0560_600,Via Pisana Rist.Giorgia,43.84113,10.462062,bus,1,10,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0561_600,Via Ss.Annunziata Civ.695,43.859111,10.530048,bus,1,6,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0562_600,Fagnano 1,43.8404,10.454007,bus,1,10,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0563_600,Via Ss.Annunziata Civ.700,43.859286,10.529772,bus,1,6,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0564_600,Ss. Annunziata 1,43.859035,10.532672,bus,1,6,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0565_600,Ss. Annunziata 2,43.859115,10.532395,bus,1,6,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0566_600,Via Ss.Anunziata Civ.1260,43.85865,10.537207,bus,1,6,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0567_600,Via Ss.Annunziata Civ.1260,43.858887,10.537009,bus,1,6,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0568_600,Via Ss.Annunziata Ang.Pierone,43.858424,10.539929,bus,1,6,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0569_600,Via Ss.Annunziata Ang.Capannoresi,43.858619,10.540195,bus,1,6,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0570_600,Via Capannoresi Civ.357,43.861745,10.542078,bus,1,6,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0571_600,Via Capannoresi Civ.640,43.861672,10.541765,bus,1,6,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0572_600,Via Capannoresi Ang.Marzi,43.864333,10.542445,bus,1,6,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0573_600,Via Capannoresi Ang.Marzi,43.86424,10.542003,bus,1,6,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0574_600,Via Capannoresi,43.865508,10.542429,bus,1,6,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0575_600,Via Capannoresi,43.865453,10.542174,bus,1,6,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0576_600,Via Capannoresi C.Te Bernardesco,43.866614,10.542184,bus,1,6,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0577_600,Via Capannoresi Bar Lazzari,43.866778,10.541707,bus,1,6,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0578_600,Via Capannoresi Civ.1196,43.868148,10.53996,bus,1,6,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0579_600,Via Capannoresi,43.867885,10.540113,bus,1,6,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0580_600,Via Capannoresi Ang.Ville,43.868837,10.538595,bus,1,6,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0581_600,Via Capannoresi Ang.Ville,43.868604,10.53853,bus,1,6,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0582_600,Vignola 1,43.857208,10.434902,bus,1,9,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0583_600,Via Del Brennero Rist.Carlos,43.775637,10.459254,bus,1,24,4
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0584_600,Farneta Sarzanese 1,43.857167,10.429196,bus,1,9,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0585_600,Farneta Sarzanese 2,43.85705,10.429526,bus,1,9,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0586_600,Via Sarzanese C.Te Casetta,43.85733,10.425455,bus,1,9,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0587_600,Via Sarzanese C.Te Casetta,43.857458,10.424938,bus,1,9,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0588_600,Via Casenuove Ang.Sarzanese,43.856638,10.419237,bus,1,9,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0589_600,Via Sarzanese Bar Micheli,43.856875,10.419002,bus,1,9,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0591_600,Maggiano Chiesa,43.856702,10.414422,bus,1,18,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0592_600,Delle Cornacchie,43.855297,10.528788,bus,1,80,35
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0593_600,Via Ronco,43.829594,10.493893,bus,2,10,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0594_600,Via Pacchini Civ.179,43.777952,10.45851,bus,1,24,4
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0595_600,Via Savonarola,43.831353,10.49931,bus,1,1,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0596_600,San Cassiano Chiesa 1,43.869824,10.540159,bus,1,6,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0597_600,Via Pisana Ang.Mouston,43.841517,10.48402,bus,1,10,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0598_600,Vignola 2,43.857337,10.434655,bus,1,9,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0600_600,S.Salvatore,43.844161,10.502508,bus,1,136,68
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0601_600,S.Maria G. Capolinea,43.779417,10.457178,bus,1,48,7
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0602_600,S.Nicolao,43.844012,10.509353,bus,1,80,35
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0603_600,V.Le San Concordio Ang.Europa,43.831006,10.497661,bus,2,33,3
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0607_600,Arrigoni 2,43.839989,10.506257,bus,2,99,35
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0611_600,San Concordio,43.832148,10.498065,bus,3,112,39
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0612_600,Via Del Giardino,43.825969,10.490857,bus,2,10,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0613_600,Via Gardenie,43.827102,10.490621,bus,2,10,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0614_600,Via Gardenie,43.828121,10.492252,bus,2,10,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0615_600,Via Gardenie,43.828743,10.492844,bus,2,10,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0616_600,Via Del Giardino,43.825836,10.493095,bus,2,10,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0617_600,Via Del Brennero Lo Spagnolo,43.783941,10.466428,bus,1,24,3
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0618_600,Via Del Brennero Loc.Berti,43.785494,10.468558,bus,1,24,3
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0619_600,Immaginetta 1,43.78829,10.472346,bus,1,24,3
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0620_600,Via Del Brennero Ang.Stefani,43.790875,10.475417,bus,1,24,3
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0621_600,Via Del Brennero Officina,43.794655,10.479384,bus,1,24,3
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0622_600,Chiasso,43.844194,10.479875,bus,2,81,35
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0623_600,San Lorenzo Vaccoli 1,43.796934,10.482102,bus,1,24,3
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0624_600,Pesciatina 6,43.852366,10.530171,bus,1,80,35
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0625_600,Via Del Brennero Ang.S.Lorenzo,43.803777,10.484466,bus,1,24,3
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0626_600,Villa Pastore 1,43.805963,10.48467,bus,1,24,3
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0627_600,Via Del Brennero Trav.Ii,43.809287,10.485579,bus,1,24,3
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0628_600,Massa Pisana 1,43.810653,10.48607,bus,1,24,3
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0629_600,Via Del Brennero Bar Jolly,43.813529,10.487178,bus,1,24,3
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0630_600,Via Arliano Civ.419,43.852364,10.414259,bus,1,9,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0631_600,Puccini 10,43.844591,10.484084,bus,4,103,27
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0632_600,Via Del Brennero Ang.Sottomonte,43.818532,10.490546,bus,1,24,3
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0633_600,Via Acquacalda Civ.1579,43.872291,10.534818,bus,2,13,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0634_600,Pontetetto 1,43.822619,10.493321,bus,1,24,4
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0635_600,Via Del Brennero Dist.Agip,43.818954,10.490603,bus,1,24,4
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0636_600,Via Camaiore Loc.Murelle,43.895478,10.473357,bus,1,6,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0637_600,Via Pisana Ang.Citta Gemelle,43.841502,10.477901,bus,1,10,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0638_600,Via Pisana Ang.Einaudi,43.841639,10.477781,bus,1,10,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0639_600,San Cassiano Chiesa 2,43.87,10.539833,bus,1,6,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0640_600,S. Angelo 7,43.846117,10.463484,bus,1,34,12
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0641_600,Via Del Brennero Rist.Quercia,43.779137,10.460541,bus,1,24,3
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0642_600,Via Arliano Traversa 213,43.854667,10.412297,bus,1,9,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0643_600,Sant'Angelo Chiesa,43.845695,10.464845,bus,1,68,24
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0645_600,Via Casenuove C.Te Bedini,43.849526,10.417394,bus,1,9,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0646_600,Via Casenuove Ang.Nozzano,43.847059,10.41552,bus,1,9,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0649_600,San Quirico Di Moriano 1,43.885821,10.519196,bus,1,4,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0650_600,Via Del Brennero Anas,43.801621,10.484808,bus,1,24,3
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0651_600,Via Ville Civ.3658,43.871316,10.547033,bus,1,6,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0652_600,Via Ville Civ.3657,43.871389,10.546655,bus,1,6,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0653_600,Mutigliano Croce,43.882035,10.477358,bus,2,16,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0654_600,Via Camaiore Officina Elletre,43.871127,10.499044,bus,2,12,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0655_600,Via Del Brennero Distr.Agip,43.782455,10.464718,bus,1,24,3
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0656_600,Via Delle Querce,43.880164,10.491042,bus,1,9,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0657_600,Via Camaiore Civ.4525,43.884248,10.482977,bus,1,6,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0658_600,Civitali,43.851529,10.509097,bus,2,82,34
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0660_600,Via Bordogna Civ.327,43.842724,10.419918,bus,1,3,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0661_600,Nozzano V. Civ.62,43.841051,10.431658,bus,1,20,3
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0663_600,Balbano Capolinea,43.831407,10.390896,bus,1,44,6
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0664_600,Via Balbano Civ.1849,43.831334,10.395819,bus,1,22,3
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0665_600,Via Balbano Ang.Castiglioncello,43.83174,10.397968,bus,1,22,3
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0666_600,Via Balbano Civ.1351,43.833068,10.401273,bus,1,22,3
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0667_600,Via Balbano Civ.1187,43.834157,10.403468,bus,1,22,3
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0668_600,Via Fregionaia Civ.1273,43.847081,10.425354,bus,1,3,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0669_600,Falaschi 1,43.849691,10.429008,bus,1,3,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0670_600,Via Della Chiesa,43.849842,10.437074,bus,1,23,3
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0671_600,Via Della Chiesa P.Te Autostrada,43.850195,10.440882,bus,1,23,3
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0672_600,Via Della Chiesa Ang.Poggio,43.849874,10.445308,bus,1,23,3
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0673_600,Via Poggio Casina Rossa,43.852474,10.447915,bus,1,23,3
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0674_600,Nozzano Vecchio 1,43.842245,10.43142,bus,1,20,3
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0677_600,Via Del Brennero Poste,43.803663,10.484368,bus,1,22,4
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0678_600,Nozzano Vecchio 2,43.842322,10.431376,bus,1,3,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0681_600,Via Del Brennero Civ.3252,43.794602,10.47895,bus,1,22,4
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0682_600,Via Del Brennero Immaginetta,43.790912,10.475031,bus,1,24,4
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0683_600,Immaginetta 2,43.788081,10.471441,bus,1,24,4
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0684_600,Via Del Brennero Loc.Berti,43.785459,10.468108,bus,1,24,4
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0685_600,Via Del Brennero Bar Lo Spagnolo,43.784132,10.466299,bus,1,24,4
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0686_600,Via Del Brennero Distr.Agip,43.782241,10.464207,bus,1,24,4
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0687_600,Via Del Brennero Loc.Bigongia,43.779497,10.460561,bus,1,24,4
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0688_600,Via Del Brennero Ang.S.Michele E.,43.81425,10.487124,bus,1,24,4
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0689_600,Via Del Brennero Civ.5962,43.775884,10.458959,bus,1,24,4
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0690_600,Massa Pisana 2,43.811161,10.485817,bus,1,24,4
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0691_600,Via Del Brennero Villa Principessa,43.809695,10.485339,bus,1,24,4
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0692_600,Pontetetto 2,43.822421,10.493686,bus,1,24,3
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0693_600,Villa Pastore 2,43.805719,10.484334,bus,1,24,4
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0694_600,San Lorenzo Vaccoli 2,43.801459,10.484446,bus,1,22,4
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0697_600,Arliano,43.846081,10.41232,bus,1,9,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0698_600,Via Arliano Chiesa,43.848031,10.410881,bus,1,9,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0699_600,Via Casenuove C.Te Casanuova,43.852738,10.416834,bus,1,9,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0701_600,Via Arliano Loc.Borghetto,43.850036,10.410669,bus,1,9,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0702_600,Via Arliano Loc.Cancellieri,43.851244,10.413515,bus,1,9,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0703_600,Via Arliano Ang.Sarzanese,43.856118,10.412528,bus,1,9,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0704_600,Via Poggio Ang.Sarzanese,43.852389,10.447496,bus,1,23,3
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0705_600,Via Della Chiesa Civ.52,43.849902,10.445582,bus,1,23,3
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0706_600,Via Della Chiesa Civ.421,43.85034,10.440429,bus,1,23,3
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0707_600,Via Della Chiesa Cimitero,43.849939,10.436908,bus,1,23,3
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0708_600,Via Bollori Case Popolari,43.84752,10.435589,bus,1,3,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0709_600,Via Bollori Civ.37,43.844583,10.436103,bus,1,3,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0710_600,Via Poggio,43.840941,10.431838,bus,1,3,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0711_600,Via Poggio Civ.2340,43.838802,10.429003,bus,1,3,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0712_600,Via Poggio Civ.3146,43.835666,10.41981,bus,1,3,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0713_600,Bivio Balbano 1,43.836283,10.413992,bus,1,3,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0714_600,Via Balbano Loc.Frascone,43.836244,10.410947,bus,1,22,3
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0715_600,Via Balbano Civ.700,43.836294,10.406903,bus,1,22,3
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0716_600,Via Balbano Civ.988,43.835046,10.405185,bus,1,22,3
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0717_600,Via Balbano Loc.Le Corti,43.834196,10.403265,bus,1,22,3
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0718_600,Via Balbano Civ.1356,43.833247,10.401302,bus,1,22,3
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0719_600,Via Balbano Civ.1680,43.831877,10.398114,bus,1,22,3
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0720_600,Via Balbano Civ.1866,43.831439,10.396044,bus,1,22,3
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0721_600,Via Balbano Civ.2118,43.831997,10.392753,bus,1,22,3
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0722_600,Via Balbano Civ.2121,43.831955,10.392508,bus,1,22,3
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0723_600,Via Balbano Civ.953,43.834876,10.405044,bus,1,22,3
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0724_600,Via Balbano Civ.787,43.836417,10.407181,bus,1,22,3
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0725_600,Via Balbano Civ.531,43.836135,10.410632,bus,1,22,3
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0726_600,Bivio Balbano 2,43.836299,10.41345,bus,1,22,3
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0727_600,Via Nozzano Pizz.Borghetto,43.835546,10.419676,bus,1,20,3
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0728_600,Via Poggio C.Te Pardi,43.838556,10.428867,bus,1,20,3
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0729_600,Via Bollori Civ.38,43.844535,10.436373,bus,1,20,3
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0730_600,Via Bollori Civ.101,43.847703,10.435747,bus,1,20,3
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0732_600,Via Chiesa Ang.Trav.Ii,43.848929,10.433075,bus,1,20,3
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0733_600,Via Chiesa Civ.1041,43.848774,10.432874,bus,1,3,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0734_600,Falaschi 2,43.849928,10.428816,bus,1,20,3
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0735_600,Via Fregionaia C.Te Ghigna,43.846894,10.424817,bus,1,20,3
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0736_600,Via Bordogna C.Te Cosci,43.842744,10.420077,bus,1,20,3
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0737_600,Nozzano Bivio Arliano 1,43.843589,10.416916,bus,1,20,3
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0738_600,Via Bordogna Circoscrizione,43.842167,10.416188,bus,1,20,3
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0739_600,Via Bordogna Carabinieri,43.840882,10.415245,bus,1,20,3
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0740_600,Via Bordogna Chiesa San Pierino,43.838981,10.4146,bus,1,20,3
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0741_600,Via Bordogna Chiesa San Pierino,43.838969,10.414836,bus,1,3,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0742_600,Bivio Balbano 3,43.836864,10.413976,bus,1,20,3
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0743_600,Via Bordogna Carabinieri,43.840896,10.415518,bus,1,3,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0744_600,Via Bordogna Carrozzeria,43.841926,10.416337,bus,1,3,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0745_600,Nozzano Bivio Arliano 2,43.843631,10.417139,bus,1,3,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0746_600,Ville Di Nozzano 2,43.842384,10.422569,bus,1,3,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0747_600,Via Bollori Chiesa,43.84905,10.435632,bus,1,20,3
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0748_600,Via Chiesa Ang.Bollori,43.849329,10.435275,bus,1,20,3
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0752_600,Monte San Quirico 1,43.855984,10.507883,bus,3,23,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0756_600,Ponte Freddana 1,43.864725,10.508703,bus,3,16,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0757_600,Via Camaiore,43.861364,10.508209,bus,3,16,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0758_600,Via Camaiore Parcheggio,43.859469,10.506455,bus,3,16,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0759_600,Monte San Quirico 2,43.856002,10.507589,bus,3,24,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0760_600,Via B.Go Giannotti Rist.Pergola,43.853974,10.507473,bus,3,22,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0761_600,Borgo Giannotti Croce 1,43.851665,10.507165,bus,3,22,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0763_600,Via B.Go Giannotti Posta,43.849368,10.506716,bus,3,22,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0764_600,Via Pisana Civ.1588,43.841804,10.472637,bus,1,10,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0765_600,Via Pisana Civ.218,43.841591,10.468707,bus,1,10,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0770_600,Via Pisana Ang.S.Angelo,43.841127,10.464014,bus,1,10,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0772_600,Via Pisana Ponte Autostrada,43.840607,10.459313,bus,1,10,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0773_600,Via Pisana,43.840663,10.450995,bus,1,10,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0774_600,Montuolo 1,43.839646,10.44595,bus,1,10,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0775_600,Via Pisana Civ.4062,43.839146,10.444242,bus,1,10,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0777_600,Via Pisana Stazione,43.837823,10.442034,bus,1,10,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0778_600,Via Pisana Civ.4877,43.835314,10.435774,bus,1,10,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0779_600,Via Cerasomma Civ.330,43.83149,10.433044,bus,1,10,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0780_600,Cerasomma,43.829163,10.432605,bus,1,10,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0781_600,Via Cerasomma Cava,43.829922,10.428791,bus,1,10,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0783_600,Via Pisana Civ.4877,43.835108,10.435635,bus,1,10,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0784_600,Via Pisana Stazione,43.83756,10.441468,bus,1,10,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0785_600,Montuolo 2,43.839406,10.446426,bus,1,10,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0786_600,Via Pisana Chiesa,43.838922,10.444163,bus,1,10,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0787_600,Via Pisana Civ.3441,43.840466,10.450882,bus,1,10,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0788_600,Fagnano 2,43.840232,10.454442,bus,1,10,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0789_600,Via Pisana Ponte Autostrada,43.840522,10.459609,bus,1,10,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0790_600,Via Pisana Rist.Giorgia,43.840957,10.462521,bus,1,10,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0791_600,Pisana Bivio S.Angelo,43.841047,10.465018,bus,1,10,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0794_600,S. Angelo 2,43.845065,10.468302,bus,1,34,12
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0796_600,Via Pisana Farmacia,43.841439,10.468142,bus,1,10,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0797_600,Via Pisana Ang.Bozzo,43.841739,10.47248,bus,1,10,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0798_600,Via S.Alessio Civ.42,43.857735,10.504835,bus,1,9,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0799_600,Via S.Alessio Immaginetta,43.859264,10.499499,bus,1,9,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0800_600,Via S.Donato Bar Palmiro,43.840147,10.489377,bus,1,4,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0801_600,Via S.Donato Ang.C.Te Pucetto,43.839007,10.488757,bus,1,4,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0802_600,Via S.Donato Pass.Livello,43.837886,10.487375,bus,1,4,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0803_600,San Donato Chiesa,43.837615,10.483988,bus,1,4,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0804_600,Via S.Donato Civ.1036,43.83727,10.481773,bus,1,4,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0805_600,Via S.Donato Trav.V,43.837088,10.479468,bus,1,4,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0806_600,Via S.Donato Civ.1378,43.836818,10.477611,bus,1,4,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0807_600,Via S.Donato Ang.C.Te Belli,43.836509,10.474812,bus,1,4,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0808_600,Via Meati Ang.Gattaiola,43.834838,10.471696,bus,1,4,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0809_600,Via Meati Civ.2224,43.834528,10.470314,bus,1,4,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0810_600,Via Meati Civ.2480,43.835034,10.467008,bus,1,4,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0811_600,Via Meati P.Te Autostrada,43.833936,10.46344,bus,1,4,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0812_600,Meati Capolinea,43.832416,10.456621,bus,1,9,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0813_600,Via Meati Traversa 11,43.833764,10.46391,bus,1,5,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0814_600,Via Meati Civ.2491,43.834941,10.467027,bus,1,5,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0815_600,Via Meati Civ.2181,43.83446,10.470639,bus,1,5,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0816_600,Via Meati Civ.2089,43.834644,10.471792,bus,1,5,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0817_600,Via Gattaiola P.Te Autostrada,43.834583,10.47301,bus,1,6,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0818_600,Via Gattaiola Civ.23,43.832229,10.471902,bus,1,6,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0819_600,Via Gattaiola C.Te Bocci,43.830389,10.470466,bus,1,6,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0820_600,Via Gattaiola Capolinea,43.828318,10.469341,bus,1,6,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0821_600,Via Gattaiola Civ.583,43.830229,10.47065,bus,1,6,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0822_600,Via Gattaiola Civ.303,43.832151,10.472039,bus,1,6,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0823_600,Via Gattaiola Civ.9,43.834514,10.473114,bus,1,6,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0824_600,Via S.Donato Civ.1575,43.836381,10.475273,bus,1,5,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0825_600,Via S.Donato Civ.1383,43.836672,10.477511,bus,1,5,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0826_600,Via S.Donato Civ.1319,43.836953,10.479129,bus,1,5,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0827_600,Via S.Donato Ang.V.Altieri,43.837,10.481767,bus,1,5,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0828_600,Via S.Donato Chiesa,43.837381,10.484298,bus,1,5,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0829_600,Via S.Donato Civ.551,43.837658,10.487572,bus,1,5,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0830_600,Via S.Donato Civ.325,43.839161,10.488998,bus,1,5,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0831_600,Via S.Donato Ang.Luporini,43.840079,10.489719,bus,1,5,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0832_600,Via S.Alessio Bv.C.Anziani,43.859959,10.496949,bus,1,9,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0833_600,Via S.Alessio Civ.1183,43.860356,10.492076,bus,1,9,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0834_600,Via S.Alessio Loc.Borelli,43.860949,10.489761,bus,1,9,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0835_600,Via S.Alessio Civ.1630,43.861643,10.487999,bus,1,9,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0836_600,Via S.Alessio Civ.1844,43.861608,10.484759,bus,1,9,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0837_600,Via S.Alessio Circoscrizione,43.861676,10.482625,bus,1,9,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0838_600,Via S.Alessio Chiesa,43.862998,10.478911,bus,1,9,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0839_600,Via S.Alessio Ang.Piana,43.862699,10.47732,bus,1,9,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0840_600,Via S.Alessio Civ.2769,43.862671,10.474967,bus,1,9,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0841_600,Via S.Alessio Civ.140,43.862662,10.472192,bus,1,9,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0842_600,Via S.Alessio Civ.3428,43.862261,10.466662,bus,1,9,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0843_600,Via Carignano Cantina,43.86185,10.463944,bus,1,9,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0844_600,Via Carignano Ex Ospedale,43.865855,10.455222,bus,1,9,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0846_600,Via Carignano Capolinea,43.86792,10.452133,bus,1,18,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0848_600,Via Carignano Ex Ospedale,43.865668,10.455062,bus,1,9,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0849_600,Via Carignano Cantina,43.8618,10.463852,bus,1,9,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0860_600,Ospedale Vecchio 1,43.849576,10.5198,bus,1,80,35
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0861_600,Ospedale Vecchio 2,43.849496,10.519379,bus,1,80,35
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0870_600,Arrigoni 1,43.839852,10.506731,bus,1,80,35
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0871_600,Del Peso,43.839494,10.503121,bus,5,244,93
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0875_600,V.Emanuele Ii 2,43.842276,10.497361,bus,2,76,24
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0876_600,Del Biscione,43.845926,10.508507,bus,1,80,35
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0877_600,Nave C. Bimbo,43.851612,10.458326,bus,1,35,12
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0878_600,Via Ss.Annunziata Pass.Livello,43.85826,10.523996,bus,1,6,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0881_600,Via Vecchi Pardini Traversa Ii,43.847391,10.483728,bus,1,6,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0883_600,Via Vecchi Pardini Civ. 254,43.847298,10.483967,bus,1,6,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0884_600,Della Zecca,43.84615,10.508937,bus,1,80,35
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0886_600,Via Vecchi Pardini 2,43.846882,10.480988,bus,1,6,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0892_600,Via Cavalletti Ang.Via Meassino,43.847408,10.489063,bus,1,6,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0893_600,Via Cavalletti Fr. Via Meassino,43.847257,10.489193,bus,1,6,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0894_600,Via Delle Rose,43.844559,10.490687,bus,1,6,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0895_600,Via Delle Rose Ang.Cavalletti,43.846462,10.491159,bus,1,6,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0896_600,Via Cavalletti Ang.Rose,43.846707,10.491019,bus,1,6,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0901_600,S.Francesco,43.845092,10.509625,bus,1,80,35
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0905_600,Via S. Alessio Campo Sportivo,43.862042,10.466845,bus,1,9,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0906_600,Via S.Alessio Bar Tambellini,43.862526,10.47189,bus,1,9,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0907_600,Via S.Alessio Civ.2759,43.86241,10.475306,bus,1,9,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0908_600,Via S.Alessio Civ.2557,43.862435,10.476906,bus,1,9,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0909_600,Via S.Alessio Chiesa,43.86265,10.47873,bus,1,9,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0910_600,Via S.Alessio Circoscrizione,43.861653,10.482032,bus,1,9,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0911_600,Via S.Alessio Circolo Arci,43.861331,10.48497,bus,1,9,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0912_600,Via S.Alessio Trav.Iii,43.861331,10.488434,bus,1,9,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0913_600,Via S.Alessio Civ.1381,43.860713,10.489517,bus,1,9,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0914_600,Via S.Alessio Civ.915,43.860078,10.492361,bus,1,9,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0915_600,Via S.Alessio Trav. 1,43.859731,10.496789,bus,1,9,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0916_600,Via S.Alessio Civ.499,43.858907,10.499601,bus,1,9,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0917_600,Via S.Alessio Civ.99,43.857428,10.504562,bus,1,9,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0927_600,Via Matteo Civitali,43.851175,10.508642,bus,1,12,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0928_600,Via Brennero Ang.Salicchi,43.855204,10.51037,bus,1,13,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0929_600,Via Brennero Catasto,43.855094,10.509818,bus,1,12,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0930_600,Ss.12 Ang.Salicchi 1,43.857618,10.513357,bus,1,13,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0931_600,Ss.12 Ang.Salicchi 2,43.857556,10.51292,bus,1,12,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0932_600,Via Salicchi Safil,43.857312,10.516649,bus,1,13,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0933_600,Via Salicchi Safil,43.857879,10.515561,bus,1,12,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0934_600,Via Salicchi Ang.Ville,43.856523,10.518521,bus,1,13,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0935_600,Via Salicchi Ang.Ville,43.856637,10.518453,bus,1,12,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0937_600,Via Acquacalda Cantoni,43.859749,10.521393,bus,1,13,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0939_600,Via Acquacalda Cantoni,43.860071,10.521191,bus,2,13,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0940_600,Via Acquacalda Canovetta,43.861337,10.521819,bus,1,13,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0941_600,Via Acquacalda Canovetta,43.861174,10.521485,bus,2,13,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0942_600,Via Acquacalda Ang.Pasquinelli,43.864635,10.525285,bus,1,13,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0943_600,Via Acquacalda Ang.Pasquinelli,43.864542,10.524816,bus,2,13,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0944_600,Via Acquacalda Pass.Livello,43.865755,10.527701,bus,1,13,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0945_600,Via Acquacalda Pass.Livello,43.865666,10.526941,bus,2,13,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0946_600,Via Acquacalda Civ.1310,43.866695,10.529836,bus,1,13,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0947_600,Via Acquacalda Civ.1310,43.866913,10.529996,bus,2,13,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0948_600,Via Acquacalda Civ.1608,43.867943,10.532413,bus,1,13,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0949_600,Via Acquacalda Civ.1608,43.867843,10.532168,bus,2,13,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0950_600,Via Acquacalda Ang.Borghetto,43.870565,10.534608,bus,1,13,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0951_600,San Pietro A Vico,43.870439,10.534311,bus,2,13,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0952_600,Via Acquacalda Civ.2226,43.872562,10.535119,bus,1,13,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0953_600,Via Piagge C.Te Quilici,43.881148,10.536316,bus,1,13,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0954_600,Via Acquacalda Scuole Elem.,43.874969,10.534843,bus,2,13,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0955_600,Via Acquacalda Scuole Elem.,43.87503,10.535015,bus,1,13,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0956_600,Via Chiesa Bar,43.876709,10.531627,bus,1,12,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0957_600,Via Della Chiesa Bar,43.876659,10.531704,bus,1,13,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0958_600,Corte Ramacciotti,43.879818,10.532818,bus,1,12,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0959_600,Corte Ramacciotti,43.879696,10.532845,bus,1,13,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0960_600,Via Piagge Pass.Livello,43.881635,10.533482,bus,1,12,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0961_600,Via Piagge Pass.Livello,43.881672,10.53422,bus,1,13,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0962_600,Via Piagge C.Te Quilici,43.881191,10.536532,bus,1,12,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0963_600,Via Piagge Ang.Via Marlia,43.880873,10.539054,bus,1,13,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0964_600,Via Marlia Ang.Piagge,43.880946,10.539308,bus,1,12,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0972_600,Puccini 7,43.845671,10.479954,bus,4,103,27
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0977_600,Via Ludovica Capolinea,43.922862,10.527222,bus,2,10,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0978_600,Via Ludovica Civ.1166,43.918506,10.527335,bus,1,5,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0979_600,Sesto Di Moriano 1,43.920344,10.527656,bus,2,5,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0980_600,Via Ludovica Scuole Elem.,43.915923,10.526692,bus,1,5,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0981_600,Via Ludovica Dist.Agip,43.916534,10.527093,bus,2,5,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0982_600,P.Za S.Ansano,43.912037,10.525743,bus,1,5,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0983_600,P.Za S.Ansano,43.911551,10.52603,bus,2,5,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0984_600,Via Ludovica Civ.56,43.910387,10.526573,bus,2,5,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0985_600,Via Ludovica Civ.7,43.910239,10.526525,bus,1,5,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0986_600,Ponte A Moriano 1,43.910053,10.528986,bus,2,5,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0987_600,Ss.12 Loc.Rebecca,43.906561,10.53225,bus,2,5,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0988_600,Ss.12 Torrette,43.904952,10.534075,bus,2,5,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0989_600,Ss.12 Bv.Saltocchio,43.902669,10.535176,bus,2,5,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0991_600,Via Morianese,43.896444,10.529387,bus,1,4,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0992_600,Via Morianese,43.896851,10.529581,bus,1,4,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0993_600,Via Marianese Bv.Mammoli,43.895972,10.52391,bus,1,4,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0994_600,Via Morianese Bv.Mammoli,43.896622,10.524134,bus,1,4,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0995_600,Via Morianese,43.891947,10.520887,bus,1,4,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0996_600,Via Morianese Sc.Elem.,43.892158,10.520658,bus,1,4,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0997_600,San Quirico Di Moriano 2,43.886939,10.520059,bus,1,4,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0998_600,Via Morianese Villa Gemignani,43.880118,10.521141,bus,1,4,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU0999_600,Via Morianese Villa Gemignani,43.879727,10.520759,bus,1,4,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU1002_600,Via Ludovica Loc.Montebelletti,43.870684,10.519303,bus,1,4,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU1003_600,Via Ludovica Loc.Montebelletti,43.87085,10.518995,bus,1,4,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU1004_600,Via Ludovica Poggio Del Sole,43.868303,10.512505,bus,1,4,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU1005_600,Via Ludovica Poggio Del Sole,43.868282,10.512021,bus,1,4,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU1006_600,Via Ludovica Civ.399,43.867353,10.511525,bus,1,4,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU1007_600,Via Ludovica Civ.399,43.867309,10.511038,bus,1,4,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU1008_600,Via Ludovica Civ.153,43.86563,10.510075,bus,1,4,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU1009_600,Via Ludovica Carrozzeria,43.866069,10.510185,bus,1,4,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU1010_600,Ponte Freddana 2,43.863958,10.509177,bus,2,16,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU1011_600,Via Camaiore,43.861243,10.508514,bus,2,15,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU1013_600,Via Camaiore,43.859206,10.506606,bus,2,15,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU1018_600,Via Camaiore,43.867781,10.508045,bus,1,12,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU1019_600,Via Camaiore,43.867984,10.507692,bus,2,12,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU1020_600,Tre Cancelli 1,43.870119,10.506922,bus,1,12,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU1021_600,Tre Cancelli 2,43.869363,10.507037,bus,2,12,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU1040_600,Via Camaiore Villa,43.872373,10.496752,bus,1,12,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU1041_600,Via Querce Ang.Camaiore,43.873662,10.495274,bus,1,10,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU1042_600,Via Querce Ang.Camaiore,43.873642,10.495083,bus,1,9,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU1043_600,Via Querce Civ.246,43.87556,10.495418,bus,1,10,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU1044_600,Via Querce Civ.246,43.875557,10.495251,bus,1,9,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU1045_600,Via Querce Civ.570,43.877693,10.49338,bus,1,10,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU1046_600,Via Querce Civ.570,43.877677,10.493198,bus,1,9,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU1054_600,Via Camaiore Civ.4525,43.884149,10.48336,bus,1,6,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU1055_600,Via Camaiore Bv.Cappella,43.887101,10.480979,bus,1,6,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU1056_600,Via Camaiore Loc.Bao,43.886537,10.481126,bus,1,6,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU1060_600,Via Camaiore Civ.5844,43.893964,10.475225,bus,1,6,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU1061_600,Via Camaiore Trav. Iv,43.89543,10.473651,bus,1,6,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU1062_600,P.Te Maddalena,43.901489,10.461603,bus,1,12,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU1120_600,Via Romana Civ.120,43.842266,10.552875,bus,1,28,6
+tld-6991,Autolinee Toscane - Urbano Lucca,LU1121_600,Via Romana Chiesa,43.84164,10.555516,bus,1,28,6
+tld-6991,Autolinee Toscane - Urbano Lucca,LU1138_600,Via Camaiore Officina Elletre,43.871257,10.499483,bus,1,12,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU1139_600,Via Della Madonnina,43.843367,10.55849,bus,1,28,6
+tld-6991,Autolinee Toscane - Urbano Lucca,LU1141_600,Della Rosa,43.841365,10.507531,bus,1,80,35
+tld-6991,Autolinee Toscane - Urbano Lucca,LU1142_600,Via Balbano Civ.1514,43.832395,10.399637,bus,1,22,3
+tld-6991,Autolinee Toscane - Urbano Lucca,LU1143_600,Martiri Delle Foibe,43.854329,10.526104,bus,1,80,35
+tld-6991,Autolinee Toscane - Urbano Lucca,LU1145_600,Via Ludovica Cond.Clarissa,43.91399,10.526469,bus,2,5,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU1146_600,Via Ludovica Cond.Clarissa,43.914352,10.526299,bus,1,5,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU1148_600,Via Camaiore Villa Lato Freddana,43.872252,10.496715,bus,2,12,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU1150_600,Pelliccia 1,43.849631,10.517318,bus,1,80,35
+tld-6991,Autolinee Toscane - Urbano Lucca,LU1155_600,Via J.Quercia,43.852627,10.512876,bus,2,7,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU1156_600,Via Pisana Poste,43.840626,10.456752,bus,1,10,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU1157_600,Via Pisana Poste,43.840666,10.456425,bus,1,10,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU1160_600,Via Balbano Civ.1500,43.832249,10.399746,bus,1,22,3
+tld-6991,Autolinee Toscane - Urbano Lucca,LU1162_600,S.Maria 1,43.847432,10.506759,bus,1,69,34
+tld-6991,Autolinee Toscane - Urbano Lucca,LU1163_600,Via Delle Ville Chiesa,43.853327,10.514453,bus,1,6,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU1169_600,Via Mutigliano,43.88184,10.484095,bus,1,8,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU1170_600,Via Mutigliano,43.881783,10.484094,bus,2,9,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU1171_600,S.Maria 3,43.847616,10.507451,bus,1,80,35
+tld-6991,Autolinee Toscane - Urbano Lucca,LU1177_600,S. Angelo 1,43.847828,10.468013,bus,1,34,12
+tld-6991,Autolinee Toscane - Urbano Lucca,LU1178_600,S. Angelo 3,43.847092,10.466153,bus,1,34,12
+tld-6991,Autolinee Toscane - Urbano Lucca,LU1179_600,S. Angelo 4,43.845651,10.468939,bus,1,34,12
+tld-6991,Autolinee Toscane - Urbano Lucca,LU1180_600,S. Angelo 6,43.847085,10.469106,bus,1,34,12
+tld-6991,Autolinee Toscane - Urbano Lucca,LU1181_600,V. Emanuele Ii 1,43.842347,10.497375,bus,3,76,24
+tld-6991,Autolinee Toscane - Urbano Lucca,LU1186_600,Tiglio 3,43.840748,10.523332,bus,1,69,24
+tld-6991,Autolinee Toscane - Urbano Lucca,LU1187_600,Tiglio 5,43.840265,10.527679,bus,1,69,24
+tld-6991,Autolinee Toscane - Urbano Lucca,LU1189_600,Via Romana Ang. Piaggia,43.844885,10.529778,bus,1,28,6
+tld-6991,Autolinee Toscane - Urbano Lucca,LU1190_600,Via Romana Ang. Piaggia,43.844988,10.52964,bus,1,28,6
+tld-6991,Autolinee Toscane - Urbano Lucca,LU1191_600,Via Piaggia Itis,43.843661,10.528659,bus,2,2,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU1192_600,Tiglio 2,43.840378,10.527251,bus,1,68,24
+tld-6991,Autolinee Toscane - Urbano Lucca,LU1193_600,Via Delle Ville Chiesa,43.853287,10.514034,bus,2,7,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU1194_600,Via Del Brennero Circoscrizione,43.798732,10.483787,bus,1,24,3
+tld-6991,Autolinee Toscane - Urbano Lucca,LU1195_600,Via Del Brennero Circoscrizione,43.799041,10.483878,bus,1,22,4
+tld-6991,Autolinee Toscane - Urbano Lucca,LU1219_600,Napoleone,43.841844,10.502223,bus,3,288,116
+tld-6991,Autolinee Toscane - Urbano Lucca,LU1220_600,Via Don Sturzo,43.847067,10.477768,bus,1,12,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU1224_600,Via Dante Alighieri,43.847246,10.525209,bus,1,28,6
+tld-6991,Autolinee Toscane - Urbano Lucca,LU1225_600,Via Dante Alighieri,43.847622,10.525092,bus,2,29,6
+tld-6991,Autolinee Toscane - Urbano Lucca,LU1226_600,Borgo Giannotti Croce 2,43.851562,10.506793,bus,1,69,34
+tld-6991,Autolinee Toscane - Urbano Lucca,LU1227_600,Via Delle Tagliate Di S.Marco,43.850739,10.50404,bus,1,69,34
+tld-6991,Autolinee Toscane - Urbano Lucca,LU1229_600,Tagliate Parcheggio,43.850204,10.500232,bus,1,69,34
+tld-6991,Autolinee Toscane - Urbano Lucca,LU1231_600,Parri,43.840616,10.48311,bus,2,41,17
+tld-6991,Autolinee Toscane - Urbano Lucca,LU1232_600,Luporini 2,43.839963,10.484163,bus,1,40,18
+tld-6991,Autolinee Toscane - Urbano Lucca,LU1233_600,S.Girolamo,43.840664,10.502754,bus,3,288,116
+tld-6991,Autolinee Toscane - Urbano Lucca,LU1239_600,Via Della Billona,43.873234,10.502099,bus,1,7,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU1240_600,Ingrillini 2,43.837793,10.518082,bus,1,19,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU1241_600,Barsocchini,43.842184,10.522827,bus,1,19,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU1242_600,Sandei 2,43.843735,10.522704,bus,1,19,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU1243_600,Bongi,43.844275,10.523811,bus,1,19,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU1244_600,Lazzareschi,43.843338,10.523281,bus,1,19,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU1245_600,Sandei 1,43.841729,10.521951,bus,1,19,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU1246_600,Ingrillini 1,43.837968,10.517977,bus,1,19,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU1987_600,S.Lorenzo Vaccoli Paese,43.797958,10.481209,bus,1,2,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU1988_600,Via Borgo Civ.19,43.791377,10.474925,bus,1,2,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU2003_600,Via Marlia Ang.Piagge,43.880339,10.539605,bus,1,1,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU2609_600,Via Tiglio Ang.Romana,43.843653,10.518475,bus,3,21,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU2631_600,Via Romana Ang. Alighieri,43.844815,10.525659,bus,3,30,6
+tld-6991,Autolinee Toscane - Urbano Lucca,LU2632_600,Via Romana Ang. Alighieri,43.844901,10.525618,bus,1,28,6
+tld-6991,Autolinee Toscane - Urbano Lucca,LU2635_600,Romana Ospedale S. Luca 1,43.844558,10.534353,bus,1,28,6
+tld-6991,Autolinee Toscane - Urbano Lucca,LU2637_600,Via Romana Ang.Paladini,43.844493,10.535888,bus,1,28,6
+tld-6991,Autolinee Toscane - Urbano Lucca,LU2638_600,Romana Ospedale S. Luca 2,43.844747,10.533459,bus,1,28,6
+tld-6991,Autolinee Toscane - Urbano Lucca,LU2639_600,Via Romana Civ.1977,43.844102,10.542847,bus,1,28,6
+tld-6991,Autolinee Toscane - Urbano Lucca,LU2641_600,Antraccoli 1,43.843197,10.547804,bus,1,28,6
+tld-6991,Autolinee Toscane - Urbano Lucca,LU2642_600,Antraccoli 2,43.843101,10.547617,bus,1,28,6
+tld-6991,Autolinee Toscane - Urbano Lucca,LU2698_600,Via Romana Pass.Livello,43.844238,10.521187,bus,2,20,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU2699_600,Via Romana Civ.2699,43.844362,10.521331,bus,3,21,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU2700_600,Via Tiglio Ang.Romana,43.843439,10.518668,bus,2,20,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU2832_600,Via S.Pancrazio Civ.402,43.909594,10.536685,bus,1,1,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU2847_600,Via S.Pancrazio Civ.580,43.907849,10.539917,bus,1,1,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU2976_600,Via S.Gemignano Pass.Livello,43.910235,10.534237,bus,1,1,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU3133_600,Via Mugnano Poste,43.832028,10.519936,bus,1,19,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU3148_600,Via Gavine Civ.1582,43.874183,10.423808,bus,1,4,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU3312_600,Sesto Di Moriano 2,43.920417,10.527416,bus,1,5,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU3450_600,Via Gavine Civ.1582,43.874101,10.42353,bus,1,4,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU3451_600,Via Gavine Civ.2235,43.875439,10.419445,bus,1,4,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU3452_600,Via Gavine Civ.2235,43.875422,10.419355,bus,1,4,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU3453_600,Via Gavine Civ.3580,43.882056,10.405711,bus,1,4,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU3454_600,Via Gavine Civ.3580,43.881991,10.405497,bus,1,4,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU3455_600,Via Gavine Civ.4314,43.884706,10.398098,bus,1,4,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU3456_600,Via Gavine Civ.4314,43.884587,10.398229,bus,1,4,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU3458_600,Via Gavine Ang.Fibbialla,43.885515,10.395221,bus,1,4,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU3459_600,Via Gavine Ang.Fibbialla,43.885514,10.394937,bus,1,4,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU3461_600,Passo Gavine,43.891409,10.392939,bus,1,3,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU3463_600,Passo Gavine,43.891478,10.392832,bus,1,3,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU3464_600,Piazzano,43.89266,10.39781,bus,1,6,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU3807_600,Via Romana Civ.1986,43.843987,10.542814,bus,1,28,6
+tld-6991,Autolinee Toscane - Urbano Lucca,LU3817_600,Via Romana Civ.1567,43.844579,10.53591,bus,1,28,6
+tld-6991,Autolinee Toscane - Urbano Lucca,LU3955_600,Ponte A Moriano 2,43.90998,10.528737,bus,1,1,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU4357_600,Saltocchio Immagine Civ.243,43.904082,10.53951,bus,1,1,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU4358_600,Saltocchio,43.901597,10.537886,bus,1,1,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU4381_600,Via Mugnano Civ.914,43.831617,10.522775,bus,1,19,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU4479_600,Via Gavine Ang.Via Per Corte Po',43.86497,10.433754,bus,2,16,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU4526_600,Via Gavine Civ.3104,43.878037,10.413606,bus,1,4,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU4527_600,Via Gavine Civ.3104,43.878071,10.413404,bus,1,4,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU4642_600,Via Gavine Civ.2924,43.876899,10.416102,bus,1,4,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU4643_600,Via Gavine Civ.2924,43.876861,10.415907,bus,1,4,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU4681_600,Via Romana Ang.Bongi,43.844639,10.523214,bus,2,2,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU4683_600,Via Romana Ang.Bongi,43.844491,10.523156,bus,2,20,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU4823_600,Via S.Lorenzo Civ.299,43.796046,10.479406,bus,1,2,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU4885_600,Via Giovanni Volpi,43.909666,10.531615,bus,1,1,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU4975_600,Via S.Lorenzo Civ.299,43.801956,10.483256,bus,1,2,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU6209_600,Madonnina Loc.,43.873253,10.494825,bus,1,2,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU6210_600,Guercio Loc.,43.875677,10.490604,bus,1,2,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU6212_600,Via Provinciale 6602,43.898151,10.46894,bus,1,6,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU6216_600,Torre 2,43.90182,10.460078,bus,1,6,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU6217_600,Via Provinciale,43.897717,10.469572,bus,1,6,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU6218_600,Via Provinciale Fr.4266 (Bv. Mutigliano),43.881961,10.484358,bus,1,1,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU6219_600,Guercio,43.875601,10.490519,bus,2,3,0
+tld-6991,Autolinee Toscane - Urbano Lucca,LU6220_600,Madonnina,43.873287,10.494648,bus,2,3,0
+tld-6991,Autolinee Toscane - Urbano Lucca,SGT065_600,Via Pisana Inc.Via Fattori,43.826727,10.418973,bus,1,10,0
+tld-6991,Autolinee Toscane - Urbano Lucca,SGT066_600,Ripafratta Stazione,43.821781,10.416177,bus,1,20,0
+tld-6991,Autolinee Toscane - Urbano Lucca,SGT664_600,Via Pisana Inc.Fattori,43.826551,10.418969,bus,1,10,0

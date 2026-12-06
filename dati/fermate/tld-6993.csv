@@ -1,0 +1,1050 @@
+id_feed,gestore,id_fermata,nome,lat,lon,mezzi,linee,partenze_feriale,partenze_domenica
+tld-6993,Autolinee Toscane - Urbano Pistoia,MRL221_600,Bivio La Rondine,43.973137,10.834128,bus,1,5,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,MRL318_600,La Crocetta,43.978326,10.826889,bus,1,5,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,MRL320_600,Bivio Grati,43.979468,10.822207,bus,1,2,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,MRL321_600,Grati,43.979984,10.818091,bus,1,7,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,MRL322_600,Bivio Verzo,43.97722,10.823442,bus,1,3,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,MRL323_600,Bivio Verzo,43.977172,10.823349,bus,1,3,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,MRL324_600,Bivio Momigno,43.975372,10.824445,bus,1,3,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,MRL325_600,Bivio Momigno,43.975365,10.824545,bus,1,3,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,MRL326_600,Fagno,43.969717,10.828392,bus,1,3,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,MRL327_600,Fagno,43.969649,10.82842,bus,1,3,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,MRL328_600,Fagno (Capolinea),43.968501,10.827336,bus,1,6,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,MRL391_600,Brocchi Di Paolone,43.977024,10.829765,bus,1,5,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,MRL776_600,Bivio Grati,43.979598,10.821922,bus,1,5,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0001_600,Bivio Mattia,43.960447,10.955943,bus,1,12,4
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0002_600,Bivio Caloria,43.964149,10.956639,bus,1,12,4
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0003_600,Bivio Ciliegiano,43.965594,10.958463,bus,1,12,4
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0004_600,Bivio Ponzano (Riola),43.966797,10.959992,bus,1,12,4
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0005_600,Bivio Il Colle,43.969179,10.963598,bus,1,12,4
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0006_600,Bivio Gagliorana,43.969899,10.961789,bus,1,12,4
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0007_600,Le Pozze,43.969169,10.95921,bus,1,12,4
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0008_600,Via Salvador Allende,43.937948,10.896174,bus,1,7,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0009_600,Valdibure,43.969448,10.955286,bus,1,12,4
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0010_600,Querceto,43.972056,10.955185,bus,1,12,4
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0011_600,Pelago,43.974625,10.9566,bus,1,12,4
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0012_600,Bivio Via Lupicciano,43.976675,10.95384,bus,1,12,4
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0013_600,Lupicciano (Capolinea),43.97796,10.952657,bus,1,24,8
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0014_600,Bivio Via Lupicciano,43.97659,10.953853,bus,1,12,4
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0015_600,Pelago,43.974449,10.956363,bus,1,12,4
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0016_600,Querceto,43.972036,10.955056,bus,1,12,4
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0017_600,Valdibure,43.969329,10.955402,bus,1,12,4
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0018_600,Le Pozze,43.969058,10.959414,bus,1,12,4
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0019_600,Bivio Gagliorana,43.969759,10.961548,bus,1,12,4
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0020_600,Bivio Il Colle,43.969164,10.962893,bus,1,12,4
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0021_600,Bivio Ponzano (Riola),43.966951,10.959904,bus,1,12,4
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0022_600,Bivio Ciliegiano,43.965558,10.957932,bus,1,12,4
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0023_600,Bivio Caloria,43.964101,10.956513,bus,1,12,4
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0024_600,Villaggio San Biagio,43.937255,10.895089,bus,1,7,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0025_600,Ponte Dei Carabinieri,43.95537,10.945349,bus,1,12,4
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0026_600,Villa Rospigliosi,43.956304,10.947582,bus,1,12,4
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0027_600,Caciaia,43.956765,10.948802,bus,1,12,4
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0028_600,Bivio San Simone,43.95812,10.953827,bus,1,12,4
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0029_600,Bivio Mattia,43.959385,10.956182,bus,1,12,4
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0030_600,Mattia,43.960679,10.957083,bus,1,23,8
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0031_600,Bivio Sandrucci,43.962298,10.958785,bus,1,23,8
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0032_600,Bivio Ponzano,43.964176,10.961847,bus,1,23,8
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0033_600,Carbonizzo,43.966174,10.965304,bus,1,23,8
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0034_600,Frantoio,43.967373,10.967302,bus,1,23,8
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0035_600,La Peppina,43.969393,10.971337,bus,1,23,8
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0036_600,Santomoro (Chiesa),43.969664,10.972838,bus,1,23,8
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0037_600,Santomoro (Capolinea),43.9701,10.975183,bus,1,23,8
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0038_600,Santomoro (Chiesa),43.969704,10.972594,bus,1,23,8
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0039_600,La Peppina,43.969409,10.971176,bus,1,23,8
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0040_600,Frantoio,43.967462,10.967127,bus,1,23,8
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0041_600,Carbonizzo,43.966231,10.965122,bus,1,23,8
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0042_600,Bivio Ponzano,43.964285,10.961824,bus,1,23,8
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0043_600,Bivio Sandrucci,43.962248,10.958538,bus,1,23,8
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0044_600,Mattia,43.960691,10.956945,bus,1,23,8
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0045_600,Bivio Mattia,43.959389,10.955919,bus,1,12,4
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0046_600,Bivio San Simone,43.958269,10.954022,bus,1,12,4
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0047_600,Caciaia,43.957024,10.948936,bus,1,12,4
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0048_600,Villa Rospigliosi,43.956387,10.947464,bus,1,12,4
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0049_600,Ponte Dei Carabinieri,43.955522,10.945391,bus,1,12,4
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0050_600,Candeglia (Scuole),43.954408,10.943375,bus,1,24,8
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0052_600,"Via Crespole E Fabbriche, 38",43.95673,10.943739,bus,1,15,3
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0053_600,Flori 1,43.960707,10.944674,bus,1,15,3
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0054_600,Flori 2,43.963423,10.946148,bus,1,15,3
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0055_600,Bivio Flori,43.965595,10.946315,bus,1,15,3
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0056_600,Ponte Del Dottore,43.967502,10.945605,bus,1,15,3
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0057_600,Bivio Cignano,43.969384,10.943757,bus,1,15,3
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0058_600,"Via Crespole E Fabbriche, 105",43.971226,10.943171,bus,1,15,3
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0059_600,Bivio Bussotto,43.973151,10.944021,bus,1,15,3
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0060_600,Variante Bussotto,43.976273,10.945257,bus,1,15,3
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0061_600,Variante Bussotto (Fontana),43.977804,10.945743,bus,1,15,3
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0062_600,Bivio Siri,43.980155,10.948315,bus,1,15,3
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0063_600,Bivio Capannacce,43.981182,10.950899,bus,1,15,3
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0064_600,Bivio Mengarone,43.983347,10.955904,bus,1,15,3
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0065_600,Bivio Il Breschi,43.983793,10.954569,bus,1,15,3
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0066_600,Bivio Iano,43.983939,10.951871,bus,1,14,3
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0067_600,Bivio Via Campetto,43.98742,10.955181,bus,1,14,3
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0068_600,Villa Di Baggio (Poste),43.987214,10.956189,bus,1,14,3
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0069_600,Villa Di Baggio (Circolo),43.989157,10.955785,bus,1,14,3
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0070_600,Bivio Via Casetta Sud,43.989263,10.956933,bus,1,14,3
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0071_600,Bivio Via Casetta Nord,43.99023,10.95672,bus,1,14,3
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0072_600,Baggio (Cimitero),43.991319,10.962798,bus,1,14,3
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0073_600,Baggio,43.990109,10.963757,bus,1,27,6
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0074_600,Baggio (Cimitero),43.991402,10.96293,bus,1,13,3
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0075_600,Bivio Via Casetta Nord,43.990397,10.956694,bus,1,13,3
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0076_600,Bivio Via Casetta Sud,43.989292,10.956812,bus,1,13,3
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0077_600,Villa Di Baggio (Circolo),43.989289,10.955666,bus,1,13,3
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0078_600,Villa Di Baggio (Poste),43.987154,10.956003,bus,1,13,3
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0079_600,Bivio Via Campetto,43.987529,10.955128,bus,1,13,3
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0080_600,Bivio Iano,43.98392,10.951628,bus,1,14,6
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0081_600,Fiorano,43.985303,10.950819,bus,1,14,6
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0082_600,Bivio Assarino,43.988058,10.948707,bus,1,14,6
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0083_600,Iano,43.98827,10.946562,bus,1,17,6
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0084_600,Bivio Assarino,43.988064,10.948593,bus,1,14,6
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0085_600,Fiorano,43.985287,10.950701,bus,1,14,6
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0086_600,Bivio Iano,43.983815,10.951746,bus,1,16,3
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0087_600,Bivio Il Breschi,43.983831,10.954488,bus,1,15,3
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0088_600,Bivio Mengarone,43.983345,10.955755,bus,1,15,3
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0089_600,Bivio Capannacce,43.981257,10.950738,bus,1,15,3
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0090_600,Bivio Siri,43.98027,10.948399,bus,1,15,3
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0091_600,Variante Bussotto (Fontana),43.977873,10.945644,bus,1,15,3
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0092_600,Variante Bussotto,43.976226,10.945106,bus,1,15,3
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0093_600,Bivio Bussotto,43.973194,10.943908,bus,1,15,3
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0094_600,"Via Crespole E Fabbriche, 105",43.971165,10.943046,bus,1,15,3
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0095_600,Bivio Cignano,43.969276,10.943715,bus,1,15,3
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0096_600,Ponte Del Dottore,43.967513,10.945477,bus,1,15,3
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0097_600,Bivio Flori,43.965674,10.946134,bus,1,15,3
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0100_600,"Via Crespole E Fabbriche, 38",43.956728,10.943571,bus,1,15,3
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0101_600,Candeglia (Bivio Chiesa),43.955003,10.942016,bus,3,59,28
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0102_600,Bivio Via Cialdina,43.955268,10.937023,bus,1,2,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0103_600,Casa Galicani,43.956176,10.93208,bus,2,5,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0104_600,Via Vecchia Di Mezzomonte,43.957252,10.929136,bus,1,3,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0105_600,Bivio Postino,43.957908,10.926777,bus,1,3,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0106_600,Il Postino,43.959038,10.926237,bus,1,3,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0107_600,Bivio Postino,43.957804,10.926842,bus,1,3,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0108_600,Via Vecchia Di Mezzomonte,43.957214,10.928998,bus,1,3,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0109_600,Casa Galicani,43.956115,10.93196,bus,2,4,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0110_600,Bivio Via Cialdina,43.955185,10.937139,bus,1,2,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0111_600,Sant'Alessio (Chiesa),43.955543,10.932762,bus,2,3,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0112_600,Bivio Via Alta,43.95322,10.929855,bus,2,3,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0113_600,Sant'Alessio,43.950427,10.930241,bus,2,3,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0114_600,Fornaci (Campo Sportivo),43.945966,10.931011,bus,2,3,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0115_600,Fornaci (Campo Sportivo),43.945969,10.931128,bus,2,4,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0116_600,Sant'Alessio,43.950498,10.930301,bus,2,4,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0117_600,Bivio Via Alta,43.953155,10.929969,bus,2,4,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0118_600,Sant'Alessio (Chiesa),43.955541,10.932901,bus,2,4,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0119_600,V.Le Italia (Brana),43.939338,10.920448,bus,1,1,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0120_600,V.Le Italia (Brana),43.939422,10.920274,bus,1,2,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0121_600,V.Le Italia (Caserma),43.941169,10.920232,bus,1,1,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0122_600,V.Le Italia (Caserma),43.941121,10.920107,bus,1,2,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0123_600,Bivio Via Levante,43.946012,10.91973,bus,1,2,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0124_600,Bivio Via Levante,43.946369,10.919915,bus,1,1,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0125_600,Bivio Via Aquilone,43.948336,10.919916,bus,1,2,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0126_600,Bivio Via Aquilone,43.94822,10.920116,bus,1,1,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0127_600,Bivio Via Delle Gaine,43.950699,10.920019,bus,1,2,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0128_600,Bivio Via Delle Gaine,43.950744,10.920158,bus,1,1,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0129_600,Ville Sbertoli,43.953041,10.920655,bus,1,2,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0130_600,Ville Sbertoli,43.953085,10.920739,bus,1,1,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0131_600,Baggio,43.990384,10.963967,bus,1,4,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0132_600,Bivio Via Giuseppa,43.955689,10.920911,bus,1,1,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0133_600,Bivio Via Giuseppa,43.955588,10.920743,bus,1,2,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0134_600,Collegigliato 1,43.958218,10.922015,bus,1,1,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0135_600,Collegigliato 1,43.958105,10.921813,bus,1,2,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0136_600,Collegigliato 2,43.959023,10.920447,bus,1,1,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0137_600,Collegigliato 2,43.958901,10.920499,bus,1,2,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0138_600,Bivio Via Germinaia,43.958955,10.918873,bus,1,1,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0139_600,Bivio Via Germinaia,43.958984,10.918765,bus,1,2,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0140_600,Villa Sterpeti,43.961374,10.920678,bus,1,1,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0141_600,Villa Sterpeti,43.961368,10.92049,bus,1,2,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0142_600,Bivio Leccio,43.96504,10.924609,bus,1,1,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0143_600,Bivio Leccio,43.965025,10.924411,bus,1,2,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0144_600,Germinaia (Cimitero),43.968978,10.925914,bus,1,2,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0145_600,Villone Puccini (Via Valdibrana),43.950442,10.909529,bus,1,10,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0146_600,Villone Puccini (Via Valdibrana),43.950453,10.909411,bus,1,10,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0147_600,Via Valdibrana (Ex Masolini),43.95572,10.909915,bus,1,10,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0148_600,Via Valdibrana (Ex Masolini),43.956082,10.909842,bus,1,10,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0149_600,Ponticino,43.957951,10.911102,bus,1,10,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0150_600,Ponticino,43.957853,10.910789,bus,1,10,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0151_600,Mulino,43.960675,10.911083,bus,1,10,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0152_600,Mulino,43.960578,10.910949,bus,1,10,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0153_600,Bivio Via San Romano,43.964534,10.911559,bus,1,10,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0154_600,Bivio Via San Romano,43.964287,10.911547,bus,1,10,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0155_600,Frantoio,43.966042,10.911002,bus,1,10,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0156_600,Frantoio,43.966044,10.910905,bus,1,10,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0157_600,Valdibrana (Stazione),43.967422,10.911683,bus,1,10,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0158_600,Valdibrana (Stazione),43.967415,10.911564,bus,1,10,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0159_600,Bivio Via Molinuccio,43.969487,10.912572,bus,1,10,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0160_600,Bivio Via Molinuccio,43.969457,10.912461,bus,1,10,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0161_600,Valdibrana,43.971797,10.914423,bus,1,10,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0162_600,Valdibrana,43.971853,10.914258,bus,1,10,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0163_600,Bivio Via Dei Ciatti,43.974947,10.917181,bus,1,10,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0164_600,Bivio Via Dei Ciatti,43.974895,10.917064,bus,1,10,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0165_600,Bivio Via Capanne,43.977787,10.919079,bus,1,10,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0166_600,Bivio Via Capanne,43.977753,10.918969,bus,1,10,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0167_600,Rotone,43.979577,10.920514,bus,1,10,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0168_600,Rotone,43.979629,10.920379,bus,1,10,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0169_600,Bivio Fiano,43.982139,10.921518,bus,1,10,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0170_600,Bivio Fiano,43.982181,10.921423,bus,1,10,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0171_600,Fiano,43.979557,10.915271,bus,1,20,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0172_600,Bivio Lizzanello,43.987476,10.889007,bus,1,9,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0173_600,Bivio Lizzanello,43.987545,10.888904,bus,1,9,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0174_600,"Via Saturnana, 24",43.988908,10.889489,bus,1,9,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0175_600,"Via Saturnana, 24",43.988792,10.889447,bus,1,9,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0176_600,Casa Cimoroni,43.990286,10.888413,bus,1,9,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0177_600,Casa Cimoroni,43.990315,10.888295,bus,1,9,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0178_600,Piella,43.991469,10.888195,bus,1,9,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0179_600,Piella,43.991375,10.888136,bus,1,9,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0180_600,"Via Saturnana, 32",43.990667,10.886876,bus,1,9,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0181_600,"Via Saturnana, 32",43.990581,10.886873,bus,1,9,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0182_600,"Via Saturnana, 38",43.991583,10.885363,bus,1,9,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0183_600,"Via Saturnana, 38",43.991572,10.885188,bus,1,9,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0184_600,Poderino,43.992576,10.884679,bus,1,9,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0185_600,Poderino,43.992492,10.884572,bus,1,9,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0186_600,Vivaio,43.993662,10.885387,bus,1,9,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0187_600,Vivaio,43.993709,10.885274,bus,1,9,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0188_600,Bivio Via Del Catro Sud,43.99436,10.8851,bus,1,9,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0189_600,Bivio Via Del Catro Sud,43.994354,10.8852,bus,1,9,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0190_600,Bivio Via Del Catro Nord,43.994192,10.882777,bus,1,9,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0191_600,Bivio Via Del Catro Nord,43.994111,10.882749,bus,1,9,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0192_600,Saturnana (Circolo),43.995036,10.880186,bus,1,9,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0193_600,Saturnana (Circolo),43.994979,10.880089,bus,1,9,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0194_600,Saturnana,43.99628,10.878969,bus,1,9,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0195_600,Saturnana,43.996237,10.878854,bus,1,9,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0196_600,Cerchiaio,43.998124,10.877448,bus,1,9,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0197_600,Cerchiaio,43.998055,10.87752,bus,1,9,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0198_600,Bivio Poggiolo,43.997218,10.879999,bus,1,9,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0199_600,Bivio Poggiolo,43.997322,10.879954,bus,1,9,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0200_600,Bivio Via Carraia,44.000166,10.879982,bus,1,9,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0201_600,Bivio Via Carraia,44.000187,10.879795,bus,1,9,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0202_600,Bivio Via Rupe,44.000247,10.881654,bus,1,9,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0203_600,Bivio Via Rupe,44.000321,10.881538,bus,1,9,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0204_600,Le Grazie,44.001308,10.881168,bus,1,9,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0205_600,Pallareccio,44.00379,10.881925,bus,1,9,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0206_600,Pallareccio,44.003802,10.88171,bus,1,9,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0207_600,Pitornecca,44.004373,10.884488,bus,1,18,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0208_600,Ponte Ferrovia,44.005941,10.901238,bus,1,10,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0209_600,Ponte Ferrovia,44.006012,10.901029,bus,1,10,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0210_600,Bivio Castagno,44.006859,10.904265,bus,1,10,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0211_600,Bivio Castagno,44.006966,10.90405,bus,1,10,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0212_600,Bivio Greppo,44.003305,10.900348,bus,1,8,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0213_600,Bivio Greppo,44.003434,10.900399,bus,1,8,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0214_600,Bivio Paccosi,44.002526,10.900601,bus,1,8,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0215_600,Bivio Paccosi,44.002645,10.900519,bus,1,8,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0216_600,Fabbiana,44.002262,10.902666,bus,1,16,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0217_600,Taglio Di Castagno,44.008477,10.906548,bus,1,2,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0218_600,Taglio Di Castagno,44.008569,10.906412,bus,1,2,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0219_600,Bivio La Valle,44.010616,10.908952,bus,1,2,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0220_600,Bivio La Valle,44.010559,10.909142,bus,1,2,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0221_600,Castagno Di Piteccio,44.010465,10.912051,bus,1,4,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0222_600,Piteccio (Bivio Stazione),44.008411,10.898623,bus,1,4,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0223_600,Piteccio (Bivio Stazione),44.008582,10.898664,bus,1,4,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0224_600,Acquedotto,44.014938,10.9046,bus,1,4,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0225_600,Acquedotto,44.01499,10.904467,bus,1,4,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0226_600,Bertocci,44.019029,10.907097,bus,1,8,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0227_600,Bivio Villa Di Piteccio,44.008935,10.897732,bus,1,2,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0228_600,Bivio Villa Di Piteccio,44.008995,10.897606,bus,1,2,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0229_600,"Via Villa Di Piteccio, 5",44.009513,10.89897,bus,1,2,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0230_600,"Via Villa Di Piteccio, 5",44.009559,10.898875,bus,1,2,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0231_600,Bivio Gelso,44.011479,10.900082,bus,1,2,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0232_600,Bivio Gelso,44.011344,10.900104,bus,1,2,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0233_600,"Via Villa Di Piteccio, 44",44.013228,10.901888,bus,1,2,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0234_600,"Via Villa Di Piteccio, 44",44.013315,10.901797,bus,1,2,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0235_600,Villa Di Piteccio (Chiesa),44.01321,10.899186,bus,1,2,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0236_600,Villa Di Piteccio (Chiesa),44.01328,10.899301,bus,1,2,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0237_600,Villa Di Piteccio,44.015427,10.898485,bus,1,2,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0238_600,Villa Di Piteccio,44.01532,10.898416,bus,1,2,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0239_600,Casa Vecchia (Capolinea),44.016357,10.896673,bus,1,4,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0240_600,Via Vecchia Montanina (Rotatoria),43.96168,10.89511,bus,3,50,20
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0241_600,Via Vecchia Montanina (Rotatoria),43.961497,10.894975,bus,3,53,21
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0242_600,Via F.Lli Rosselli,43.935874,10.896583,bus,1,7,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0243_600,Gello,43.962444,10.893799,bus,3,53,21
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0244_600,Giardino Dino Niccolai,43.933195,10.904345,bus,1,45,23
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0245_600,Molino Del Lenzi,43.963242,10.892121,bus,3,53,21
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0246_600,Villaggio Il Rovo,43.964352,10.888668,bus,3,50,20
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0247_600,Villaggio Il Rovo,43.964129,10.888826,bus,3,53,21
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0248_600,Bivio Sarripoli,43.965226,10.886439,bus,3,50,20
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0249_600,Bivio Sarripoli,43.965134,10.886542,bus,3,53,21
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0250_600,Via Dei Ciuti,43.966682,10.882799,bus,1,7,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0251_600,Via Dei Ciuti,43.966578,10.882808,bus,1,7,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0252_600,Ponte Dell'Agnolo,43.968468,10.879857,bus,1,7,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0253_600,Ponte Dell'Agnolo,43.968457,10.879681,bus,1,7,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0254_600,Baroglio,43.972602,10.875365,bus,1,7,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0255_600,Baroglio,43.97252,10.875416,bus,1,7,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0256_600,Fosso Delle Coste,43.978916,10.860344,bus,1,7,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0257_600,Fosso Delle Coste,43.978854,10.86027,bus,1,7,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0258_600,Bivio Pupigliana,43.979023,10.857381,bus,1,7,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0259_600,Bivio Pupigliana,43.97892,10.857341,bus,1,7,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0260_600,Bivio Stazzana,43.980696,10.85386,bus,1,10,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0261_600,Bivio Stazzana,43.980634,10.85377,bus,1,7,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0262_600,Campiglio (Tornanti),43.980212,10.85484,bus,1,7,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0263_600,Campiglio (Tornanti),43.980288,10.854857,bus,1,7,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0264_600,Bivio Cucciano,43.980685,10.855349,bus,1,7,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0265_600,Bivio Cucciano,43.980754,10.855292,bus,1,7,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0266_600,Campiglio (Chiesa),43.980741,10.856925,bus,1,7,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0267_600,Campiglio (Chiesa),43.980796,10.856836,bus,1,7,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0268_600,Campiglio (Cimitero),43.980799,10.859997,bus,1,7,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0269_600,Campiglio (Cimitero),43.980811,10.86009,bus,1,7,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0270_600,Osteria,43.979207,10.862379,bus,1,7,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0271_600,Osteria,43.979269,10.862451,bus,1,7,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0272_600,Statigliana,43.978771,10.865658,bus,1,7,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0273_600,Via Della Sega 1,43.981822,10.850215,bus,1,6,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0274_600,Via Della Sega 1,43.981753,10.850281,bus,1,6,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0275_600,Via Della Sega 2,43.983134,10.8481,bus,1,6,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0276_600,Via Della Sega 2,43.983115,10.848235,bus,1,6,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0277_600,Stazzana,43.985562,10.846963,bus,1,7,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0285_600,Bivio Via Di Pupigliana,43.963494,10.884474,bus,1,5,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0286_600,Bivio Via Di Pupigliana,43.963547,10.884535,bus,1,5,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0287_600,Bacino Di Gello,43.963085,10.881683,bus,1,5,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0288_600,Bacino Di Gello,43.962954,10.881716,bus,1,5,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0289_600,Bivio Via Corsetto E Vergiole,43.963248,10.879477,bus,1,5,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0290_600,Bivio Via Corsetto E Vergiole,43.963378,10.879519,bus,1,5,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0291_600,Bivio Terra Rossa,43.965287,10.873702,bus,1,5,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0292_600,Bivio Terra Rossa,43.965382,10.873692,bus,1,5,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0293_600,"Via Di Sarripoli, 63",43.96601,10.871599,bus,1,5,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0294_600,"Via Di Sarripoli, 63",43.965977,10.871448,bus,1,5,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0295_600,Bivio Pian Di Stazzana,43.969155,10.870361,bus,1,5,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0296_600,Bivio Pian Di Stazzana,43.969086,10.870433,bus,1,5,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0297_600,Sarripoli (Circolo),43.96818,10.866967,bus,1,5,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0298_600,Sarripoli (Circolo),43.968129,10.867013,bus,1,5,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0299_600,Sarripoli,43.969019,10.86714,bus,1,5,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0300_600,Sarripoli,43.968957,10.867035,bus,1,5,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0301_600,Sarripoli (Chiesa),43.969354,10.866163,bus,1,5,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0302_600,Sarripoli (Chiesa),43.969288,10.866049,bus,1,5,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0303_600,Sarripoli (Bivio Arcigliano),43.969045,10.862769,bus,1,5,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0304_600,Sarripoli (Bivio Arcigliano),43.968965,10.862698,bus,1,5,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0305_600,Bivio Vizzalla,43.969144,10.860838,bus,1,5,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0306_600,Bivio Vizzalla,43.969072,10.86082,bus,1,5,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0307_600,Maestripieri,43.969383,10.857768,bus,1,5,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0308_600,Maestripieri,43.969446,10.857781,bus,1,5,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0309_600,Bivio Colondole,43.966797,10.854583,bus,1,5,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0310_600,Bivio Colondole,43.966702,10.85458,bus,1,5,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0311_600,Bivio Ontanetti,43.96774,10.849737,bus,1,5,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0312_600,Bivio Ontanetti,43.967667,10.849772,bus,1,5,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0313_600,Campo Orso,43.966636,10.845614,bus,1,5,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0314_600,Campo Orso,43.966551,10.84558,bus,1,5,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0315_600,Paladina,43.968284,10.844175,bus,1,5,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0316_600,Paladina,43.968242,10.844029,bus,1,5,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0317_600,La Crocetta,43.978364,10.827039,bus,1,5,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0319_600,Bivio Grati,43.979637,10.822037,bus,1,6,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0329_600,Porta Lucchese,43.929718,10.907766,bus,2,4,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0331_600,Istituto Einaudi,43.929602,10.910957,bus,2,4,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0333_600,Hotel Milano,43.929271,10.913811,bus,2,4,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0335_600,P.Za Dante Alighieri (Inail),43.927335,10.915003,bus,4,186,103
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0336_600,P.Za Alighieri (Stazione 1),43.927145,10.914727,bus,3,96,48
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0341_600,V.Le Petrocchi (Monteoliveto),43.933295,10.908739,bus,1,45,23
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0343_600,P.Za San Francesco (Chiesa),43.93545,10.912022,bus,14,154,51
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0344_600,P.Za San Francesco (Sant'Andrea),43.935904,10.912889,bus,3,134,77
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0345_600,P.Za San Francesco (Aiuola),43.935677,10.912438,bus,3,101,50
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0346_600,Sant'Andrea,43.935985,10.91341,bus,1,86,54
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0347_600,Sant'Andrea (Via Del Carmine),43.935333,10.915214,bus,1,86,54
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0348_600,Via Filippo Pacini (Ceppo),43.934486,10.918381,bus,1,86,54
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0349_600,Via Filippo Pacini (San Pietro),43.933299,10.919203,bus,1,43,27
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0352_600,Via Curtatone E Montanara,43.933113,10.914994,bus,1,43,27
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0356_600,Via Dei Pappagalli,43.936669,10.913239,bus,7,123,57
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0358_600,V.Le Giacomo Matteotti (Usl),43.93797,10.914218,bus,5,69,28
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0359_600,V.Le Giacomo Matteotti (Esselunga),43.938168,10.915566,bus,6,114,55
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0362_600,Via Della Costituzione,43.930406,10.913754,bus,12,248,122
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0365_600,P.Za Giuseppe Garibaldi,43.930935,10.916585,bus,3,89,49
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0366_600,Largo Barriera,43.92966,10.915042,bus,10,203,100
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0368_600,Istituto Pacini,43.931134,10.913055,bus,11,205,100
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0369_600,Istituto Pacini,43.931068,10.912147,bus,11,161,73
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0370_600,Istituto Pacinotti,43.932495,10.911873,bus,10,162,73
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0371_600,Teatro Manzoni,43.932772,10.911723,bus,11,161,73
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0373_600,V.Le Giacomo Matteotti (Ex Ospedale),43.938175,10.91733,bus,5,69,28
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0374_600,V.Le Giacomo Matteotti (Ex Ospedale),43.938304,10.917414,bus,6,114,55
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0375_600,V.Le Giacomo Matteotti (V.Le Italia),43.93837,10.919882,bus,6,114,55
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0376_600,V.Le Giacomo Matteotti (Melograno),43.938423,10.921381,bus,5,68,28
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0377_600,V.Le Giacomo Matteotti (Melograno),43.938588,10.922419,bus,6,112,55
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0378_600,Porta San Marco,43.939422,10.925349,bus,5,102,55
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0379_600,Porta San Marco,43.939402,10.925159,bus,5,103,55
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0381_600,Chiesa Immacolata,43.941935,10.928205,bus,4,59,28
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0382_600,Fornaci (Via Antonelli),43.943771,10.930399,bus,4,59,28
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0383_600,Fornaci (Via Antonelli),43.9443,10.930781,bus,4,60,28
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0384_600,Giuseppe Camposampiero,43.946565,10.933385,bus,3,57,28
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0385_600,Giuseppe Camposampiero,43.946553,10.933599,bus,3,55,28
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0386_600,Pisseri,43.948518,10.935798,bus,3,55,28
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0387_600,Pisseri,43.94868,10.935822,bus,3,57,28
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0388_600,Bastianaccio,43.950799,10.938276,bus,3,57,28
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0389_600,Bastianaccio,43.951268,10.939032,bus,3,55,28
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0390_600,Candeglia (Circolo),43.953087,10.941121,bus,3,55,28
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0391_600,Candeglia (Circolo),43.952831,10.940602,bus,3,57,28
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0392_600,Istituto Roncalli,43.93709,10.911141,bus,5,82,38
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0393_600,Porta Al Borgo,43.937318,10.910446,bus,6,43,15
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0394_600,Porta Al Borgo,43.937538,10.91021,bus,4,42,14
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0395_600,Porta Al Borgo (Poste),43.939385,10.909848,bus,6,43,15
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0396_600,Porta Al Borgo (Poste),43.939323,10.909748,bus,4,42,14
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0397_600,Via Dalmazia,43.940387,10.909382,bus,6,43,15
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0398_600,Via Dalmazia,43.940637,10.909024,bus,4,42,14
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0399_600,Istituto Agrario,43.942927,10.907722,bus,4,42,14
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0400_600,Istituto Agrario,43.943187,10.907782,bus,6,43,15
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0401_600,Chiesanuova,43.944623,10.906969,bus,6,43,15
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0402_600,Chiesanuova,43.944686,10.906741,bus,4,42,14
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0403_600,Via Dalmazia (Via Arboreto),43.946062,10.905973,bus,4,42,14
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0404_600,Via Dalmazia (Via Arboreto),43.946487,10.905882,bus,4,40,15
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0405_600,P.Za Dei Cedri,43.947944,10.904906,bus,4,42,14
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0406_600,P.Za Dei Cedri,43.948348,10.904788,bus,4,40,15
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0407_600,Villone Puccini,43.949489,10.90402,bus,4,42,14
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0408_600,Villone Puccini,43.949876,10.904019,bus,5,84,44
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0409_600,Via Dalmazia (Edicola),43.951566,10.902875,bus,5,86,43
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0410_600,Via Dalmazia (Edicola),43.951563,10.903041,bus,4,40,15
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0411_600,Via Dalmazia (Via Pio X),43.953701,10.901721,bus,4,42,14
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0412_600,Via Dalmazia (Via Pio X),43.953735,10.901799,bus,4,40,15
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0419_600,Largo San Biagio,43.935701,10.906991,bus,5,14,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0421_600,Via Metello Gianni,43.938015,10.907516,bus,1,45,23
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0424_600,Via Giovanni Fattori,43.939428,10.906962,bus,1,45,23
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0426_600,Via Gora E Barbatole,43.940688,10.90591,bus,1,45,23
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0434_600,Via Mario Pagano,43.9372,10.906723,bus,1,45,23
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0437_600,V.Le Macallè (Porta Lucchese),43.929948,10.906184,bus,4,63,21
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0438_600,V.Le Macallè (Porta Lucchese),43.930014,10.906155,bus,4,60,20
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0439_600,V.Le Macallè (Coop),43.929046,10.901657,bus,4,63,21
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0440_600,V.Le Macallè (Coop),43.929265,10.902053,bus,4,60,20
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0441_600,V.Le Adua (Coop),43.930001,10.900276,bus,3,60,21
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0442_600,V.Le Adua (Coop),43.930347,10.90048,bus,3,57,20
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0443_600,V.Le Adua (Via Spartitoio),43.932322,10.900383,bus,2,53,21
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0444_600,V.Le Adua (Via Spartitoio),43.932013,10.900564,bus,2,52,20
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0445_600,V.Le Adua (Via Panconi),43.934534,10.900362,bus,3,59,21
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0446_600,V.Le Adua (Via Panconi),43.934128,10.900613,bus,2,59,20
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0447_600,Istituto Fedi-Fermi,43.937069,10.900545,bus,3,59,21
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0448_600,Istituto Fedi-Fermi,43.93627,10.900649,bus,2,59,20
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0449_600,Centro Apollo,43.938739,10.90054,bus,5,68,21
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0450_600,Centro Apollo,43.938764,10.900662,bus,4,62,20
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0451_600,V.Le Adua (Liceo Scientifico),43.939774,10.900547,bus,5,74,21
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0452_600,V.Le Adua (Liceo Scientifico),43.939703,10.900746,bus,4,62,20
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0453_600,Centro Adua,43.941961,10.900624,bus,5,68,21
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0454_600,Centro Adua,43.942223,10.900826,bus,4,62,20
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0455_600,Croce Di Gora,43.943973,10.900628,bus,4,60,21
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0456_600,Croce Di Gora,43.94419,10.900837,bus,3,54,20
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0457_600,V.Le Adua (Via Giosuè Agati),43.94647,10.900715,bus,2,50,21
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0458_600,V.Le Adua (Via Giosuè Agati),43.946319,10.900843,bus,2,47,20
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0459_600,V.Le Adua (Via Dell'Olmo),43.947929,10.900684,bus,2,50,21
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0460_600,V.Le Adua (Via Dell'Olmo),43.947696,10.900887,bus,2,47,20
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0461_600,Capostrada (Poste),43.951672,10.900834,bus,2,50,21
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0462_600,Capostrada (Poste),43.952267,10.901049,bus,2,47,20
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0463_600,Capostrada (Piscina),43.953565,10.900968,bus,2,50,21
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0464_600,Capostrada (Piscina),43.953467,10.901133,bus,2,47,20
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0465_600,Capostrada,43.955043,10.901411,bus,4,55,21
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0466_600,Capostrada,43.955067,10.901561,bus,4,51,20
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0467_600,Legno Rosso,43.957132,10.901636,bus,4,55,21
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0468_600,Legno Rosso,43.957193,10.901788,bus,4,51,20
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0472_600,Villaggio Scornio Est,43.951272,10.903426,bus,1,88,58
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0473_600,Parco Drago,43.952553,10.904699,bus,1,44,29
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0475_600,Via Del Lago,43.953007,10.903078,bus,1,44,29
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0476_600,Via Monte Rosa,43.950633,10.902387,bus,1,44,29
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0477_600,Via Pordoi,43.948614,10.903347,bus,1,44,29
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0478_600,Villaggio Belvedere,43.948926,10.905691,bus,1,44,29
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0479_600,Villaggio Belvedere,43.948901,10.906349,bus,1,44,29
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0480_600,Villaggio Belvedere (Usl),43.948702,10.908058,bus,1,44,29
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0481_600,Villaggio Belvedere (Usl),43.948699,10.907935,bus,1,44,29
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0482_600,Via Vecchio Oliveto,43.948227,10.908905,bus,1,44,29
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0483_600,V.Le Belvedere (Via Valdibrana),43.947937,10.909616,bus,1,44,29
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0484_600,Via Valdibrana (Via Vecchio Oliveto),43.948997,10.90951,bus,1,10,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0485_600,Via Valdibrana (Via Vecchio Oliveto),43.949018,10.909615,bus,1,10,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0486_600,Via Valdibrana (Via Pisacane),43.94715,10.910408,bus,2,54,29
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0487_600,Via Valdibrana (Via Pisacane),43.946866,10.91044,bus,2,54,29
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0488_600,Via Valdibrana (Via Boldini),43.945046,10.911014,bus,2,54,29
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0489_600,Via Valdibrana (Via Boldini),43.944854,10.91083,bus,2,54,29
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0490_600,Parco Della Rana,43.942459,10.911462,bus,1,10,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0491_600,Parco Della Rana,43.94214,10.911435,bus,1,10,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0492_600,Via Donatori Del Sangue,43.94031,10.913046,bus,2,54,29
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0493_600,Giudice Di Pace,43.939936,10.912398,bus,2,54,29
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0494_600,Tiro A Segno Nazionale,43.938434,10.91312,bus,2,54,29
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0495_600,Via Del Villone (Via Dei Macelli),43.938759,10.912278,bus,2,54,29
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0499_600,V.Le Macallè (Distributore),43.927833,10.899868,bus,1,4,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0501_600,Via Nazario Sauro (V.Le Macallè),43.926949,10.899159,bus,1,3,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0502_600,Via Nazario Sauro (V.Le Macallè),43.926963,10.898885,bus,1,4,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0505_600,Pontelungo (Ombrone),43.924762,10.893722,bus,1,3,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0506_600,Pontelungo (Ombrone),43.924984,10.893903,bus,1,4,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0507_600,Pontelungo,43.92353,10.890109,bus,1,3,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0508_600,Pontelungo,43.923369,10.889471,bus,1,4,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0510_600,Pontelungo (Poste),43.922522,10.887354,bus,1,1,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0512_600,Barile,43.919565,10.882375,bus,1,1,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0514_600,Barile (Tvl),43.918275,10.879515,bus,1,1,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0516_600,Spazzavento (Lavatoi),43.917575,10.877466,bus,1,1,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0518_600,Spazzavento (Casa Del Popolo),43.916653,10.874695,bus,1,1,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0522_600,Spazzavento (Chiesa),43.915838,10.870583,bus,1,1,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0524_600,Spazzavento (La Torretta),43.91316,10.863918,bus,1,1,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0551_600,Via Fiorentina (Via Vasco Peloni),43.924735,10.922,bus,3,5,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0553_600,Fagiolo (Autolavaggio),43.922024,10.925994,bus,2,2,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0554_600,Fagiolo (Autolavaggio),43.922014,10.925889,bus,2,2,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0555_600,Siderurgica Bolognini,43.919921,10.928499,bus,2,2,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0556_600,Siderurgica Bolognini,43.919566,10.928737,bus,2,2,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0557_600,Sperone (Circolo),43.918731,10.92994,bus,2,2,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0558_600,Sperone (Circolo),43.918523,10.929995,bus,2,2,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0559_600,Sperone,43.917436,10.931431,bus,2,2,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0560_600,Sperone,43.917022,10.931732,bus,2,2,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0561_600,Sperone (Via Dei Fossi),43.915719,10.933398,bus,2,3,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0562_600,Sperone (Via Dei Fossi),43.915548,10.93341,bus,2,3,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0563_600,Ponte A Iovi (Rotatoria),43.91422,10.935015,bus,2,3,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0564_600,Ponte A Iovi (Rotatoria),43.914131,10.93493,bus,2,3,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0565_600,Ponte A Iovi,43.91113,10.938266,bus,2,3,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0566_600,Ponte A Iovi,43.91074,10.938491,bus,2,3,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0567_600,Via Fiorentina (Bivio Canapale),43.90752,10.942015,bus,2,3,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0568_600,Via Fiorentina (Bivio Canapale),43.907394,10.941969,bus,2,3,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0569_600,Ponte Alla Pergola (Zona Produttiva),43.905737,10.943848,bus,2,3,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0570_600,Ponte Alla Pergola (Zona Produttiva),43.905731,10.943694,bus,2,3,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0571_600,Ponte Alla Pergola (Circolo),43.904138,10.945532,bus,2,3,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0572_600,Ponte Alla Pergola (Circolo),43.903824,10.945683,bus,2,3,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0573_600,Ponte Alla Pergola (Montesecco),43.901594,10.94845,bus,2,3,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0574_600,Ponte Alla Pergola (Montesecco),43.900471,10.949599,bus,2,2,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0575_600,Via Fiorentina (Via Campalti),43.899002,10.951534,bus,2,2,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0576_600,Via Fiorentina (Via Campalti),43.898179,10.952312,bus,2,2,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0577_600,Bottegone (Via Malallevo),43.896965,10.954037,bus,2,2,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0578_600,Bottegone (Via Malallevo),43.896753,10.954055,bus,2,2,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0579_600,Bottegone (Usl),43.894994,10.9564,bus,2,2,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0580_600,Bottegone (Usl),43.895043,10.956122,bus,2,2,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0581_600,Bottegone,43.892853,10.958924,bus,1,1,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0582_600,Bottegone,43.893785,10.957595,bus,2,2,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0583_600,Bottegone (San Sebastiano),43.890898,10.961319,bus,1,2,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0584_600,Bottegone (San Sebastiano),43.890393,10.961668,bus,1,2,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0585_600,Via Fiorentina (Via Del Leone),43.886902,10.966214,bus,1,1,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0586_600,Via Fiorentina (Via Del Leone),43.886975,10.965932,bus,2,2,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0587_600,Via Fiorentina (Via F.Lli Caboto),43.884169,10.969632,bus,1,1,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0588_600,Via Fiorentina (Via F.Lli Caboto),43.883632,10.970008,bus,2,2,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0589_600,Barba (Via Del Cagnolino),43.88297,10.971031,bus,1,1,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0705_600,Via Bonellina (Misericordia),43.925522,10.918848,bus,1,1,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0706_600,Via Bonellina (Misericordia),43.925951,10.919015,bus,2,3,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0707_600,La Vergine,43.922807,10.918399,bus,1,1,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0708_600,La Vergine,43.923358,10.918244,bus,2,3,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0709_600,La Vergine (Mati),43.920017,10.918459,bus,1,2,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0710_600,La Vergine (Mati),43.919733,10.918229,bus,1,1,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0711_600,Via Bonellina (Autostrada),43.915452,10.918532,bus,1,2,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0712_600,Via Bonellina (Autostrada),43.915059,10.918344,bus,1,1,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0713_600,Bonelle (Edicola),43.911503,10.918616,bus,2,2,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0714_600,Bonelle (Edicola),43.912326,10.918396,bus,1,1,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0715_600,Bonelle,43.910119,10.918716,bus,2,2,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0716_600,Bonelle,43.909869,10.918607,bus,1,1,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0717_600,Via Montalbano (Ombrone),43.906453,10.918282,bus,1,1,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0718_600,Via Montalbano (Ombrone),43.906748,10.918141,bus,1,1,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0719_600,Via Montalbano (Magnolia),43.904353,10.918132,bus,1,1,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0720_600,Via Montalbano (Magnolia),43.904831,10.918019,bus,1,1,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0721_600,Via Montalbano (Variante),43.90177,10.918082,bus,1,1,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0722_600,Via Montalbano (Variante),43.90201,10.917881,bus,1,1,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT0728_600,Villa Di Celle,43.942771,10.976294,bus,1,14,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1111_600,Argine Ombrone,43.907869,10.919215,bus,1,1,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1112_600,Fornacette,43.904516,10.922625,bus,1,1,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1113_600,Fornacette,43.904582,10.92277,bus,1,2,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1114_600,Fornacette (Vivaio),43.901552,10.922206,bus,1,1,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1115_600,Fornacette (Vivaio),43.901609,10.922332,bus,1,2,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1116_600,Bivio Vergine Dei Mei,43.89863,10.922499,bus,1,1,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1117_600,Bivio Vergine Dei Mei,43.898795,10.922607,bus,1,2,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1118_600,Masiano (Via Dei Bianchi),43.896857,10.925971,bus,1,1,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1119_600,Masiano (Via Dei Bianchi),43.896877,10.926077,bus,1,2,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1120_600,Masiano,43.896171,10.928445,bus,1,1,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1121_600,Masiano,43.896205,10.928552,bus,1,2,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1122_600,Ponte Dei Gatti,43.894136,10.932189,bus,1,1,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1123_600,Ponte Dei Gatti,43.89438,10.931886,bus,1,2,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1124_600,Castel De' Fedi 2,43.893315,10.934459,bus,1,1,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1125_600,Castel De' Fedi 2,43.893361,10.934635,bus,1,3,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1220_600,Ombrone Vecchio (Fonderia),43.911028,10.923834,bus,2,2,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1221_600,Ombrone Vecchio (Fonderia),43.911152,10.923975,bus,2,2,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1222_600,Ombrone Vecchio,43.909129,10.92513,bus,2,2,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1223_600,Ombrone Vecchio,43.909251,10.925081,bus,2,2,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1224_600,Ombrone Vecchio (Cabina),43.907704,10.927958,bus,2,2,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1225_600,Ombrone Vecchio (Cabina),43.907708,10.928229,bus,2,2,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1226_600,"Via Ombrone Vecchio, 116/B",43.907393,10.931144,bus,2,2,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1227_600,"Via Ombrone Vecchio, 116/B",43.907449,10.931323,bus,2,2,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1228_600,Ombrone Vecchio (Madonna),43.907236,10.933808,bus,2,2,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1229_600,Ombrone Vecchio (Madonna),43.907274,10.933928,bus,2,2,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1230_600,Via Capanne Vecchie (Bivio San Pierino),43.905985,10.934571,bus,2,2,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1231_600,Via Capanne Vecchie (Bivio San Pierino),43.906077,10.9347,bus,2,2,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1232_600,Via Capanne Vecchie (Scuole),43.905231,10.938402,bus,2,2,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1233_600,Via Capanne Vecchie (Scuole),43.905297,10.938509,bus,2,2,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1234_600,Via Capanne Vecchie (Ponte Alla Pergola),43.904362,10.942637,bus,2,2,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1235_600,Via Capanne Vecchie (Ponte Alla Pergola),43.904455,10.942516,bus,2,2,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1236_600,Bottegone (Scuole),43.894053,10.961091,bus,1,1,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1237_600,Via Pozzo San Sebastiano (Bottegone),43.890347,10.960935,bus,1,1,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1238_600,Via Pozzo San Sebastiano (Bottegone),43.890447,10.960839,bus,1,1,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1239_600,Via Pozzo San Sebastiano,43.888976,10.959764,bus,1,1,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1240_600,Via Pozzo San Sebastiano,43.889103,10.959668,bus,1,1,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1241_600,Via Pozzo San Sebastiano (Scuole),43.887952,10.958565,bus,1,1,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1242_600,Via Pozzo San Sebastiano (Scuole),43.888203,10.958612,bus,1,1,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1243_600,San Sebastiano (Chiesa),43.886665,10.959571,bus,1,2,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1244_600,San Sebastiano (Chiesa),43.886822,10.9591,bus,1,2,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1245_600,San Sebastiano (Case Vecchie),43.883158,10.961411,bus,1,1,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1247_600,Lago Giardino,43.878354,10.964105,bus,1,1,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1249_600,Via Bottaia,43.879948,10.968234,bus,1,1,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1331_600,Via 4 Novembre,43.928203,10.919251,bus,3,49,30
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1332_600,Istituto Raffaello,43.927321,10.923751,bus,3,47,30
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1333_600,Via Dei Salici,43.927099,10.925154,bus,2,2,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1334_600,Acquarama,43.926194,10.92465,bus,3,48,30
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1335_600,Via Udine,43.926143,10.922054,bus,1,45,30
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1341_600,P.Za Leonardo Da Vinci (Arca),43.928513,10.918203,bus,2,3,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1342_600,Via Pratese (Sottopasso Via Erbosa),43.928002,10.923975,bus,1,2,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1343_600,Via Erbosa (Via Dei Frosini),43.921982,10.928312,bus,2,3,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1344_600,Via Erbosa (Via Dei Frosini),43.921994,10.9281,bus,2,2,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1345_600,Via Erbosa (Vivaio),43.919855,10.930038,bus,2,3,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1346_600,Via Erbosa (Vivaio),43.919707,10.929987,bus,2,2,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1347_600,Via Erbosa (Via Guido Rossa),43.918162,10.931397,bus,2,3,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1348_600,Via Erbosa (Via Guido Rossa),43.91822,10.931166,bus,2,2,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1349_600,Via Di Canapale (Sperone),43.917162,10.932724,bus,1,2,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1350_600,Via Di Canapale (Sperone),43.917106,10.932584,bus,1,1,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1351_600,Via Di Canapale (Rotatoria),43.915407,10.937754,bus,1,2,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1352_600,Via Di Canapale (Rotatoria),43.915353,10.937878,bus,1,1,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1353_600,Via Di Canapale,43.915332,10.940996,bus,1,2,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1354_600,Via Di Canapale,43.915259,10.940909,bus,1,1,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1355_600,Via Di Canapale (Ponte Brana),43.912011,10.945545,bus,1,2,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1356_600,Via Di Canapale (Ponte Brana),43.911968,10.945426,bus,1,1,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1357_600,Canapale (Chiesa),43.911982,10.950132,bus,1,3,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1358_600,Canapale (Chiesa),43.911902,10.950098,bus,1,3,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1359_600,Canapale (Cimitero),43.910391,10.953435,bus,1,3,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1360_600,Canapale (Cimitero),43.910336,10.953215,bus,1,3,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1361_600,Ponte Dei Tesi,43.910545,10.956787,bus,1,3,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1362_600,Ponte Dei Tesi,43.910503,10.956631,bus,1,3,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1363_600,Via Romito E Serpe (Autostrada),43.906575,10.959905,bus,1,3,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1364_600,Via Romito E Serpe (Giacomelli),43.904026,10.960494,bus,1,3,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1365_600,Il Castellare,43.897826,10.967637,bus,1,3,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1366_600,Badia A Pacciana (Via Vitali),43.904233,10.968099,bus,1,3,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1367_600,Badia A Pacciana,43.906377,10.965931,bus,1,6,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1368_600,Badia A Pacciana (Scuole),43.909306,10.966289,bus,1,3,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1369_600,Via Bollacchione (Bivio Ponte Dei Tesi),43.913911,10.95079,bus,1,2,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1370_600,Via Bollacchione (Bivio Ponte Dei Tesi),43.913918,10.950935,bus,1,1,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1371_600,Via Bollacchione (Via Toscana),43.917111,10.952965,bus,1,2,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1372_600,Via Bollacchione (Via Toscana),43.917135,10.953117,bus,1,1,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1405_600,P.Za San Bartolomeo,43.934446,10.91988,bus,1,43,27
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1406_600,San Marco (Via Argonauti),43.936426,10.921747,bus,1,43,27
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1407_600,San Marco (Via Di Mezzo),43.937329,10.922887,bus,1,43,27
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1408_600,San Marco (Rotatoria),43.937942,10.923665,bus,1,43,27
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1412_600,Via Delle Olimpiadi (Stadio),43.940488,10.916266,bus,1,44,29
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1415_600,V.Le Arcadia (Cimiteri),43.937294,10.924745,bus,1,2,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1420_600,Via Pratese (Poste),43.928151,10.927384,bus,1,2,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1421_600,Via Pratese (Poste),43.92829,10.927144,bus,1,1,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1422_600,Armacani,43.927608,10.931036,bus,1,2,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1423_600,Armacani,43.927738,10.930815,bus,1,1,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1424_600,Via Pratese (Torrefazione),43.926207,10.935364,bus,1,2,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1425_600,Via Pratese (Torrefazione),43.926103,10.935914,bus,1,1,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1426_600,Via Pratese (Via Maggio),43.924834,10.939299,bus,1,2,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1427_600,Via Pratese (Via Maggio),43.924955,10.939082,bus,1,1,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1428_600,Via Pratese (Edilizia),43.923224,10.94188,bus,1,2,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1429_600,Via Pratese (Edilizia),43.923155,10.942226,bus,1,1,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1430_600,Nespolo,43.921655,10.943895,bus,1,2,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1431_600,Nespolo,43.921835,10.943876,bus,1,1,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1432_600,Nespolo (Scuole),43.920836,10.945416,bus,1,2,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1433_600,Nespolo (Scuole),43.920852,10.945815,bus,1,1,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1483_600,Via Gherardo Nerucci,43.939092,10.925699,bus,2,52,27
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1484_600,Cimitero Comunale,43.937325,10.925307,bus,1,9,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1485_600,Cimitero Comunale,43.937564,10.925477,bus,1,7,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1486_600,Cimitero Misericordia,43.936482,10.925069,bus,1,9,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1487_600,Cimitero Misericordia,43.936404,10.925199,bus,1,7,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1488_600,Via Sant'Agostino,43.935152,10.926816,bus,1,9,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1489_600,Via Sant'Agostino,43.935102,10.927348,bus,1,7,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1490_600,Via Lando Landucci,43.933004,10.927676,bus,1,9,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1491_600,Via Lando Landucci,43.933072,10.927882,bus,1,7,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1492_600,Via Enrico Fermi (Edicola),43.931937,10.931631,bus,2,54,22
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1493_600,Via Enrico Fermi (Edicola),43.932079,10.931223,bus,2,53,22
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1494_600,Via Enrico Fermi (Via Ungaretti),43.9317,10.935833,bus,2,54,22
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1495_600,Via Enrico Fermi (Via Neruda),43.931903,10.935525,bus,2,53,22
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1496_600,Palacarrara,43.931484,10.940573,bus,2,98,44
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1497_600,Palacarrara,43.931668,10.939032,bus,2,53,22
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1506_600,Via Fonda Di Sant'Agostino,43.933033,10.95405,bus,1,7,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1507_600,Via Fonda Di Sant'Agostino,43.933212,10.953846,bus,1,5,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1513_600,Bivio Via Dei Gatti,43.933278,10.956307,bus,1,5,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1514_600,Bivio Via Dei Gatti,43.93291,10.955979,bus,1,7,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1515_600,Via Dei Gatti,43.933356,10.960654,bus,1,5,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1516_600,Via Dei Gatti,43.933324,10.960441,bus,1,7,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1517_600,Via Dei Gatti (Ponte Bure),43.932559,10.965624,bus,1,5,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1518_600,Via Dei Gatti (Ponte Bure),43.93246,10.965644,bus,1,7,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1519_600,Chiesina Montalese (Campo Sportivo),43.932376,10.967899,bus,1,5,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1520_600,Chiesina Montalese (Campo Sportivo),43.932387,10.968331,bus,1,7,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1521_600,Chiesina Montalese (Bivio Cafaggio),43.93229,10.970547,bus,1,5,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1522_600,Chiesina Montalese (Bivio Cafaggio),43.932204,10.970603,bus,1,7,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1523_600,Chiesina Montalese (Chiesa),43.932476,10.972274,bus,1,5,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1524_600,Chiesina Montalese (Chiesa),43.932594,10.972471,bus,1,7,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1526_600,Chiesina Montalese (Ex Capolinea),43.934935,10.973008,bus,1,7,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1528_600,Via Di Cafaggio (Via Forramoro),43.937468,10.973866,bus,1,7,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1530_600,Cafaggio 1,43.93942,10.975016,bus,1,7,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1532_600,Cafaggio 2,43.940821,10.975232,bus,1,7,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1533_600,Via Bartolomeo Sestini (Via Tripoli),43.940471,10.927699,bus,5,103,55
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1534_600,Via Bartolomeo Sestini (Via Tripoli),43.940336,10.927183,bus,1,43,27
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1535_600,Via Bartolomeo Sestini (Via De Rossi),43.940783,10.932144,bus,1,43,27
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1536_600,Via Bartolomeo Sestini (Via De Rossi),43.940643,10.932206,bus,1,43,27
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1538_600,Via Bartolomeo Sestini (Pallavicini),43.940875,10.935575,bus,1,43,27
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1540_600,Studi Pallavicini,43.940869,10.940398,bus,1,43,27
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1541_600,Via Bartolomeo Sestini (Via Edison),43.941296,10.945809,bus,1,2,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1543_600,Via Bartolomeo Sestini (Distributore),43.941294,10.948999,bus,1,2,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1545_600,Pontenuovo,43.941626,10.952746,bus,1,2,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1547_600,Villaggio Lazzi,43.941749,10.956591,bus,1,2,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1549_600,Via Montalese (Forramoro),43.942686,10.964179,bus,1,2,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1551_600,La Mora,43.94277,10.966099,bus,1,2,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1770_600,Capostrada,43.955043,10.901129,bus,2,36,15
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1771_600,Capostrada,43.954964,10.900981,bus,2,37,14
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1772_600,Via Modenese (Via Legno Rosso),43.957283,10.899887,bus,2,36,15
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1773_600,Via Modenese (Via Legno Rosso),43.956951,10.899798,bus,2,37,14
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1774_600,Via Modenese (Gommista),43.959219,10.898529,bus,2,36,15
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1775_600,Via Modenese (Gommista),43.959036,10.898391,bus,2,37,14
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1776_600,Ponte Di Gello,43.961402,10.898255,bus,2,36,15
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1777_600,Ponte Di Gello,43.960705,10.898242,bus,2,37,14
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1778_600,La Foretta,43.963884,10.897615,bus,2,36,15
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1779_600,La Foretta,43.963678,10.897559,bus,2,37,14
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1780_600,Via Modenese (Innocenti),43.965869,10.896532,bus,2,36,15
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1781_600,Via Modenese (Innocenti),43.966101,10.896132,bus,2,37,14
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1782_600,Acquedotto Selvascura,43.968355,10.894599,bus,2,36,15
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1783_600,Acquedotto Selvascura,43.968001,10.894733,bus,2,37,14
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1784_600,Via Modenese,43.970101,10.893533,bus,2,36,15
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1785_600,Via Modenese,43.969688,10.893733,bus,2,37,14
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1786_600,Ponte Calcaiola,43.97207,10.892412,bus,2,36,15
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1787_600,Ponte Calcaiola,43.972013,10.892378,bus,2,37,14
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1788_600,Bivio Della Gacceta,43.974423,10.891318,bus,2,36,15
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1789_600,Bivio Della Gacceta,43.974455,10.89105,bus,2,37,14
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1790_600,Villaggio San Felice,43.976605,10.888983,bus,2,36,15
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1791_600,Villaggio San Felice,43.976485,10.888882,bus,2,37,14
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1792_600,San Felice (Scuole),43.978662,10.887348,bus,2,36,15
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1793_600,San Felice (Scuole),43.977953,10.887466,bus,2,37,14
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1794_600,San Felice,43.980005,10.887266,bus,2,36,15
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1796_600,San Felice (Sorgente),43.981402,10.887449,bus,2,36,15
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1797_600,San Felice (Sorgente),43.981486,10.887264,bus,2,37,14
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1798_600,Via San Felice E Secciarelle,43.984182,10.889205,bus,2,36,15
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1799_600,Via San Felice E Secciarelle,43.98418,10.889028,bus,2,37,14
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1800_600,Piestro,43.985889,10.89051,bus,1,31,15
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1801_600,Piestro,43.985946,10.890336,bus,2,45,14
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1802_600,Via Del Frantoio Di Saturnana,43.988085,10.8922,bus,1,31,15
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1803_600,Via Del Frantoio Di Saturnana,43.988136,10.892115,bus,1,32,14
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1804_600,Bivio Via Di Fabbrica,43.989217,10.892895,bus,1,31,15
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1805_600,Bivio Via Di Fabbrica,43.989643,10.892977,bus,1,32,14
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1806_600,Via Di Fabbrica,43.991053,10.893432,bus,1,31,15
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1807_600,Via Di Fabbrica,43.990945,10.89316,bus,1,32,14
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1808_600,Cartiera,43.993221,10.894932,bus,1,31,15
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1809_600,Cartiera,43.993194,10.894683,bus,1,32,14
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1810_600,Bivio Calabbiana,43.994886,10.895532,bus,1,31,15
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1811_600,Bivio Calabbiana,43.994799,10.895336,bus,1,32,14
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1812_600,Campofossato,43.996099,10.896464,bus,1,31,15
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1813_600,Campofossato,43.996059,10.896162,bus,1,32,14
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1814_600,Bivio Via Di Valente,43.998388,10.897934,bus,1,31,15
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1815_600,Bivio Via Di Valente,43.998355,10.897799,bus,1,32,14
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1816_600,Piteccio (Campo Sportivo),44.001101,10.897493,bus,1,31,15
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1817_600,Piteccio (Campo Sportivo),44.001067,10.897369,bus,1,32,14
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1818_600,Piteccio (Circolo),44.003971,10.897349,bus,1,31,15
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1819_600,Piteccio (Circolo),44.003904,10.897299,bus,1,32,14
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1820_600,Piteccio (Capolinea),44.005186,10.897683,bus,2,95,29
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1821_600,Via Ippolito Desideri (Via Guerrazzi),43.936616,10.907976,bus,6,55,23
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1822_600,Via San Biagio In Cascheri (Maic),43.937812,10.902912,bus,3,7,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1823_600,Via San Biagio In Cascheri (Maic),43.937758,10.902652,bus,3,11,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1824_600,Ex Permaflex,43.964202,10.894719,bus,1,1,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1825_600,Ex Permaflex,43.964264,10.894542,bus,1,2,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1826_600,Ponte Calcaiola (Strada Statale 66),43.970887,10.889316,bus,1,1,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1827_600,Ponte Calcaiola (Strada Statale 66),43.971802,10.888679,bus,1,2,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1829_600,La Bianca,43.972114,10.884212,bus,1,2,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1830_600,La Bianca,43.972171,10.884069,bus,1,1,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1831_600,Bivio Castel Di Piazza,43.974296,10.881609,bus,1,2,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1832_600,Bivio Castel Di Piazza,43.974565,10.881651,bus,1,1,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1833_600,Piazza,43.975251,10.879635,bus,1,2,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1834_600,Piazza,43.975482,10.879014,bus,1,1,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1835_600,Bivio Statigliana,43.976173,10.875553,bus,2,4,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1836_600,Bivio Statigliana,43.976247,10.875734,bus,2,3,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1837_600,Bivio Via Di Rastellino,43.9787,10.874959,bus,2,4,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1838_600,Bivio Via Di Rastellino,43.978692,10.875144,bus,2,3,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1839_600,Campopiano,43.978585,10.872641,bus,2,4,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1849_600,Cireglio (Chiesa),43.994059,10.853456,bus,1,1,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT1850_600,Cireglio (Chiesa),43.994403,10.85297,bus,1,1,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT2016_600,Campopiano (Marmista),43.979072,10.87255,bus,2,3,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT2017_600,Campopiano (Marmista),43.97925,10.872414,bus,2,4,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT2018_600,Via Di Lastricci,43.985536,10.869275,bus,2,3,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT2019_600,Via Di Lastricci,43.985489,10.869144,bus,2,4,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT2020_600,Villa Di Cireglio,43.989085,10.868935,bus,2,3,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT2021_600,Villa Di Cireglio,43.989094,10.868872,bus,2,4,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT2022_600,Bivio Selvapiana,43.995737,10.864065,bus,1,1,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT2023_600,Bivio Selvapiana,43.995703,10.863907,bus,1,2,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT2024_600,Bivio Case Geri,43.999729,10.862983,bus,1,1,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT2025_600,Bivio Case Geri,43.999632,10.862887,bus,1,2,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT2026_600,Camporipano,43.998227,10.86291,bus,1,1,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT2027_600,Camporipano,43.998149,10.863006,bus,1,2,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT2028_600,Selvapiana,43.997087,10.861283,bus,1,3,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT2029_600,Via Castel Di Cireglio,43.994194,10.84569,bus,1,1,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT2030_600,Via Castel Di Cireglio,43.994295,10.845581,bus,1,1,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT2031_600,Bivio Via Di Stazzana,43.993597,10.844217,bus,1,1,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT2032_600,Bivio Via Di Stazzana,43.993611,10.844129,bus,1,1,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT2033_600,Bivio Castello Di Cireglio,43.991791,10.842628,bus,1,1,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT2096_600,Pracchia (Stazione),44.055177,10.906796,bus,1,6,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT2098_600,Pracchia (Villa Chiara),44.058134,10.909784,bus,1,3,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT2099_600,Pracchia (Villa Chiara),44.058126,10.909494,bus,1,3,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT2100_600,Pracchia (Chiesa),44.059589,10.91324,bus,1,3,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT2101_600,Pracchia (Chiesa),44.059449,10.91272,bus,1,3,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT2102_600,Bivio Orsigna,44.06084,10.915936,bus,1,3,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT2103_600,Bivio Orsigna,44.060955,10.915795,bus,1,3,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT2104_600,Via Dell'Orsigna,44.062764,10.907224,bus,1,3,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT2105_600,Via Dell'Orsigna,44.062641,10.907326,bus,1,3,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT2106_600,Bivio Vizzero,44.066129,10.897903,bus,1,3,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT2107_600,Bivio Vizzero,44.065985,10.897913,bus,1,3,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT2108_600,Villanova,44.06813,10.895357,bus,1,3,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT2109_600,Villanova,44.068101,10.895191,bus,1,3,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT2110_600,Poggio Di Baldino,44.069633,10.893456,bus,1,3,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT2111_600,Poggio Di Baldino,44.069582,10.893282,bus,1,3,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT2112_600,Orsigna (Madonna),44.073275,10.89155,bus,1,3,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT2113_600,Orsigna (Madonna),44.073327,10.891433,bus,1,3,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT2114_600,Orsigna,44.076993,10.887248,bus,1,6,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT2273_600,Ponte Alle Tavole (Circolo),43.942951,10.897627,bus,1,8,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT2274_600,Ponte Alla Tavole (Circolo),43.943027,10.897673,bus,1,8,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT2275_600,Ponte Alle Tavole (Sottopasso),43.943314,10.893694,bus,1,8,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT2276_600,Ponte Alle Tavole (Sottopasso),43.943403,10.894026,bus,1,8,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT2277_600,Ponte Alle Tavole,43.943511,10.890468,bus,1,8,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT2278_600,Ponte Alle Tavole,43.943553,10.890926,bus,1,8,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT2279_600,Bivio San Giorgio,43.943837,10.889248,bus,1,8,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT2280_600,Bivio San Giorgio,43.943947,10.889171,bus,1,8,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT2281_600,Metano,43.944312,10.886393,bus,1,8,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT2282_600,Metano,43.944419,10.88618,bus,1,9,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT2283_600,Bivio Arcigliano,43.944787,10.883283,bus,1,8,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT2284_600,Bivio Arcigliano,43.944826,10.883653,bus,1,6,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT2285_600,Via Di Felceti,43.945687,10.883011,bus,1,3,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT2286_600,Via Di Felceti,43.945588,10.883017,bus,1,3,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT2287_600,Fondazione Jorio Vivarelli,43.948434,10.879107,bus,1,3,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT2288_600,Fondazione Jorio Vivarelli,43.948489,10.879336,bus,1,3,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT2289_600,Bivio Felceti,43.949754,10.87767,bus,1,3,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT2290_600,Bivio Felceti,43.949756,10.877846,bus,1,3,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT2291_600,Via Di Arcigliano,43.951484,10.876231,bus,1,3,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT2292_600,Via Di Arcigliano,43.951653,10.87635,bus,1,3,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT2293_600,Bivio Vergiole,43.953209,10.872372,bus,1,3,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT2294_600,Bivio Vergiole,43.953107,10.872501,bus,1,3,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT2297_600,Arcigliano 1,43.954018,10.869697,bus,1,3,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT2298_600,Arcigliano 1,43.954139,10.869693,bus,1,3,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT2299_600,Arcigliano 2,43.954443,10.864074,bus,1,3,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT2300_600,Arcigliano 2,43.954476,10.864225,bus,1,3,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT2301_600,Arcigliano 3,43.954705,10.863177,bus,1,3,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT2302_600,Arcigliano 3,43.954885,10.863198,bus,1,3,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT2303_600,Arcigliano (Capolinea),43.955535,10.862535,bus,1,3,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT2304_600,Quattro Strade (Fabbriche),43.944939,10.881166,bus,1,9,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT2305_600,Quattro Strade (Fabbriche),43.944835,10.881451,bus,1,8,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT2306_600,Quattro Strade,43.94447,10.879258,bus,1,9,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT2307_600,Quattro Strade,43.944217,10.879342,bus,1,8,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT2308_600,"Via Di Sciabolino, 8/E",43.946369,10.877115,bus,1,9,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT2309_600,"Via Di Sciabolino, 8/E",43.946371,10.876705,bus,1,8,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT2310_600,Via Di Sciabolino (Argine),43.947336,10.873617,bus,1,9,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT2311_600,Via Di Sciabolino (Argine),43.947304,10.873386,bus,1,8,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT2312_600,Via Del Fioravante,43.94912,10.868312,bus,1,9,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT2313_600,Via Del Fioravante,43.949036,10.868229,bus,1,8,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT2314_600,Torbecchia (Ristorante),43.949198,10.866019,bus,1,9,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT2315_600,Torbecchia (Ristorante),43.949094,10.866075,bus,1,8,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT2316_600,Torbecchia (Capolinea),43.949885,10.863661,bus,1,11,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT2317_600,Torbecchia (Capolinea),43.949811,10.863679,bus,1,11,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT2318_600,Bivio San Vito,43.950151,10.857816,bus,1,3,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT2319_600,Bivio San Vito,43.950052,10.857826,bus,1,3,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT2320_600,San Vito 1,43.949644,10.851325,bus,1,3,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT2321_600,San Vito 1,43.949539,10.851453,bus,1,3,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT2322_600,San Vito 2,43.947056,10.854067,bus,1,3,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT2323_600,San Vito 2,43.946977,10.853942,bus,1,3,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT2324_600,San Vito 3,43.947393,10.851325,bus,1,3,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT2325_600,San Vito 3,43.947298,10.851366,bus,1,3,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT2326_600,San Vito (Capolinea),43.946639,10.848409,bus,1,6,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT2331_600,Via Spartitoio (Vicofaro),43.931752,10.899183,bus,1,7,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT2332_600,Via Spartitoio (Vicofaro),43.931845,10.89926,bus,1,5,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT2340_600,Via Spartitoio (Via Anna Frank),43.932178,10.896588,bus,1,5,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT2341_600,Via Spartitoio (Via Anna Frank),43.932062,10.896519,bus,1,7,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT2468_600,Via Don Lorenzo Milani (Banca),43.922288,10.888172,bus,1,3,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT2469_600,Via Don Lorenzo Milani (Banca),43.922367,10.888249,bus,1,3,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT2470_600,Via Don Lorenzo Milani (Sottopasso),43.922005,10.890265,bus,1,3,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT2471_600,Via Don Lorenzo Milani (Sottopasso),43.922088,10.890149,bus,1,3,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT2472_600,Via Di Bargi (Sottopasso),43.920957,10.891065,bus,1,3,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT2473_600,Via Di Bargi (Sottopasso),43.921,10.891171,bus,1,3,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT2474_600,San Pantaleo (Cimitero),43.918059,10.893983,bus,1,3,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT2475_600,San Pantaleo (Vivai),43.916227,10.896434,bus,1,3,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT2476_600,San Pantaleo (Sottopasso),43.915619,10.898347,bus,1,3,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT2477_600,Via Del Pillone (Via Dei Pardi),43.913044,10.90349,bus,1,3,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT2478_600,Via Dei Pardi,43.912236,10.908181,bus,1,3,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT2479_600,Via Di Ramini,43.90829,10.909649,bus,1,3,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT2480_600,Ramini (Chiesa),43.906107,10.908306,bus,2,8,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT2482_600,Ramini (Scuola),43.903963,10.907555,bus,2,4,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT2484_600,Ramini (Bivio Via Del Pillone),43.901211,10.906601,bus,2,4,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT2486_600,Via Di Ramini (Via Del Frascone),43.899622,10.909818,bus,2,4,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT2488_600,Via Di Ramini (Via Vecchia Casalina),43.899691,10.914821,bus,1,1,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT2490_600,Via Di Ramini (Via Montalbano),43.89917,10.917181,bus,1,1,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT2492_600,Via Del Frascone,43.895628,10.909337,bus,1,3,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT2493_600,Via Del Frascone (Via Dei Pontacci),43.892267,10.908407,bus,1,3,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT2498_600,Case Soldi,43.897305,10.891849,bus,1,3,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT2499_600,Via Grammatica E Casina,43.899503,10.890432,bus,1,3,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT2500_600,Via Della Cava,43.902153,10.889965,bus,1,3,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT2501_600,Bivio Vinacciano,43.907405,10.886515,bus,1,3,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT2502_600,Bargi (Circolo),43.912044,10.888574,bus,1,3,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT2503_600,Bargi (Via Montebuono),43.914736,10.889681,bus,1,3,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT2504_600,Via Di Bargi,43.916288,10.890307,bus,1,3,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT2505_600,San Pantaleo,43.91842,10.891199,bus,1,3,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT2565_600,Brocchi Di Paolone,43.977036,10.829873,bus,1,5,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT2768_600,Le Grazie,44.001409,10.881081,bus,1,9,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT2769_600,Piestro,43.985813,10.890199,bus,1,9,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT2770_600,Piteccio (Stazione),44.010353,10.901202,bus,1,4,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT2771_600,Piteccio (Stazione),44.010423,10.901071,bus,1,4,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT2775_600,Statigliana,43.978854,10.865533,bus,1,7,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT2777_600,Bivio Torbecchia,43.944983,10.883121,bus,1,3,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT2893_600,Bivio Castello Di Cireglio,43.991748,10.842704,bus,1,1,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT2894_600,Castello Di Cireglio,43.989203,10.844458,bus,1,2,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT2909_600,Bivio Piuvica,43.890502,10.939165,bus,1,2,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT2910_600,Bivio Piuvica,43.890486,10.939049,bus,1,1,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT2911_600,Via Vecchia Fiorentina (Via Santini),43.887537,10.942265,bus,1,2,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT2912_600,Via Vecchia Fiorentina (Via Santini),43.887705,10.941903,bus,1,1,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT2913_600,Case Vecchie,43.886116,10.945069,bus,1,2,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT2915_600,"Via Vecchia Fiorentina, 187",43.884686,10.947098,bus,1,2,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT2917_600,Via Vecchia Fiorentina (Via Nella),43.881823,10.950024,bus,1,2,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT2919_600,Via Vecchia Fiorentina (Via San Martino),43.880106,10.951687,bus,1,2,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT2923_600,V.Le Macallè (Distributore),43.927873,10.900185,bus,1,3,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT2924_600,Cinema Lux,43.931095,10.914541,bus,11,205,100
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT2926_600,Via Del Crociale (Montesecco),43.901233,10.946663,bus,1,1,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT2927_600,Via Del Crociale (Montesecco),43.901289,10.946541,bus,1,1,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT2928_600,Via Del Crociale,43.899056,10.942823,bus,1,1,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT2929_600,Via Del Crociale,43.899271,10.942916,bus,1,1,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT2930_600,Via Lungagna (Via Del Crociale),43.897898,10.940521,bus,1,1,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT2931_600,Via Lungagna (Via Del Crociale),43.897858,10.940731,bus,1,1,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT2932_600,"Via Lungagna, 23",43.89989,10.937488,bus,1,1,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT2933_600,"Via Lungagna, 23",43.899946,10.937621,bus,1,1,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT2934_600,"Via Lungagna, 13",43.901837,10.936269,bus,1,1,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT2935_600,"Via Lungagna, 13",43.90196,10.93619,bus,1,1,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT2936_600,Via Maggiatica (Bivio Via Lungagna),43.903516,10.927473,bus,1,1,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT2937_600,Via Maggiatica (Bivio Via Lungagna),43.903643,10.927463,bus,1,1,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT2938_600,Fornacette (Via Maggiatica),43.904749,10.924306,bus,1,1,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT2939_600,Fornacette (Via Maggiatica),43.904801,10.92444,bus,1,1,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT2950_600,Via Bassa San Sebastiano,43.888802,10.967016,bus,1,1,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT2951_600,Via Bassa San Sebastiano,43.889019,10.96667,bus,1,1,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT2952_600,Castel Dei Fioravanti,43.886229,10.97211,bus,1,1,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT2953_600,Castel Dei Fioravanti,43.886633,10.971895,bus,1,1,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT3083_600,Porta Carratica,43.92948,10.91849,bus,2,47,22
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT3084_600,P.Za Della Resistenza,43.930146,10.921232,bus,1,45,22
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT3085_600,C.So Giovanni Amendola,43.930686,10.919852,bus,1,44,22
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT3087_600,Via Francesco Ferrucci,43.930861,10.921804,bus,1,44,22
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT3088_600,Fornaci (Conad),43.941135,10.930809,bus,1,43,27
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT3089_600,Fornaci (Conad),43.941107,10.930598,bus,5,103,55
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT3091_600,Fornaci (Stecca),43.942675,10.933058,bus,1,43,27
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT3094_600,Giardino Ilaria Alpi,43.934921,10.924198,bus,1,2,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT3099_600,P.Za Treviso (Banca),43.929264,10.915034,bus,5,97,52
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT3117_600,V.Le Attilio Frosini,43.927979,10.918086,bus,3,5,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT3119_600,Via Della Madonna,43.93228,10.913134,bus,1,43,27
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT3136_600,Scuola Anna Frank,43.930553,10.896866,bus,1,1,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT3137_600,Gello (Capolinea),43.964124,10.885856,bus,3,118,41
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT3139_600,Via Goffredo Mameli (Via Trento),43.936543,10.905583,bus,1,45,23
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT3165_600,P.Za Dante Alighieri (Biglietteria At),43.927559,10.914505,bus,4,98,53
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT3168_600,Parcheggio Cellini,43.930163,10.925508,bus,1,44,22
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT3170_600,Ombrone Vecchio (Variante),43.911237,10.922136,bus,2,2,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT3171_600,Ombrone Vecchio (Variante),43.911096,10.921923,bus,2,2,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT3176_600,Pracchia (Bivio Sorgente),44.057017,10.908235,bus,1,3,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT3222_600,Bivio La Rondine,43.97319,10.834167,bus,1,5,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT3240_600,Via Palestro,43.93238,10.918726,bus,1,43,27
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT3241_600,Via Can Bianco,43.931351,10.918877,bus,1,43,27
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT3246_600,San Sebastiano,43.886766,10.952648,bus,1,2,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT3247_600,San Sebastiano,43.886767,10.952834,bus,1,1,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT3248_600,Via San Martino,43.881826,10.954555,bus,1,2,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT3249_600,Via San Martino,43.881752,10.954691,bus,1,1,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT3250_600,Via San Martino (Case Vecchie),43.87949,10.954545,bus,1,2,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT3251_600,Via San Martino (Case Vecchie),43.879439,10.954656,bus,1,1,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT3256_600,Bottegone (Scuole),43.894037,10.961282,bus,1,2,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT3267_600,Giardino Falcone E Borsellino,43.94368,10.933532,bus,1,43,27
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT3277_600,La Vinicola,43.952652,10.909521,bus,1,10,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT3278_600,La Vinicola,43.952642,10.909343,bus,1,10,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT3281_600,Candeglia (Capolinea),43.955307,10.943331,bus,2,117,45
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT3285_600,Vicofaro,43.930574,10.899134,bus,1,1,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT3286_600,Villaggio Il Rovo,43.964088,10.885594,bus,1,5,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT3294_600,Rotatoria Bure Vecchia Nord,43.931194,10.942821,bus,1,9,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT3295_600,Rotatoria Bure Vecchia Nord,43.931247,10.943006,bus,1,7,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT3296_600,Via Enrico Fermi (Via Lambruschini),43.93071,10.947192,bus,1,9,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT3297_600,Via Enrico Fermi (Via Lambruschini),43.930923,10.946548,bus,1,7,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT3298_600,Zona Industriale (Capolinea),43.930499,10.949942,bus,1,9,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT3299_600,Zona Industriale (Capolinea),43.930601,10.949808,bus,1,9,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT3300_600,Via Enrico Fermi (Via Zanzotto),43.931403,10.952205,bus,1,7,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT3301_600,Via Enrico Fermi (Via Zanzotto),43.93168,10.952184,bus,1,5,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT3307_600,V.Le Petrocchi (Porta Lucchese),43.930541,10.907128,bus,2,3,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT3311_600,Via Del Pillone 1,43.910811,10.902091,bus,1,3,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT3312_600,Via Del Pillone 1,43.910795,10.902257,bus,1,3,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT3313_600,Via Del Pillone 3,43.906682,10.900561,bus,1,3,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT3314_600,Via Del Pillone 3,43.906743,10.900678,bus,1,3,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT3315_600,Via Del Pillone (Inversione),43.904499,10.900017,bus,1,3,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT3334_600,Palazzo Di Vetro,43.938141,10.905636,bus,1,45,23
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT3335_600,Via Andrea Mantegna,43.939657,10.905426,bus,1,90,46
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT3336_600,Via Giuseppe Mazzini,43.932465,10.907481,bus,3,48,23
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT3343_600,Fornaci (Capolinea),43.944084,10.932779,bus,1,86,54
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT3346_600,Via Del Pillone 2,43.909188,10.901152,bus,1,3,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT3347_600,Via Del Pillone 2,43.909159,10.901035,bus,1,3,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT3348_600,P.Za Alighieri (Stazione 3),43.927117,10.914101,bus,8,43,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT3349_600,P.Za Dante Alighieri (Questura),43.927308,10.914107,bus,9,66,27
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT3354_600,P.Za San Francesco (Aiuola),43.935856,10.912487,bus,10,98,38
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT3358_600,"Via Lungagna, 5",43.902579,10.933935,bus,1,1,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT3359_600,"Via Lungagna, 5",43.902739,10.933812,bus,1,1,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT3362_600,Panorama,43.939956,10.941119,bus,1,2,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT3363_600,Parcheggio Stadio,43.943145,10.91572,bus,1,88,58
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT3381_600,V.Le Italia (Rotatoria),43.943372,10.920134,bus,1,1,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT3382_600,Via Delle Olimpiadi (Stadio),43.94046,10.9161,bus,1,44,29
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT3390_600,Via Romito E Serpe,43.902458,10.960804,bus,1,3,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT3392_600,Via Pratese (Via Della Fortezza),43.9281,10.924037,bus,2,4,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT3399_600,Pontenuovo (Scuole),43.941679,10.958305,bus,1,2,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT3405_600,Parcheggio Cellini,43.930021,10.925341,bus,1,45,22
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT3406_600,Via Enrico Fermi (Via Landucci),43.932114,10.928132,bus,2,53,22
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT3407_600,Via Enrico Fermi (Via Landucci),43.932237,10.928036,bus,2,51,22
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT3410_600,Biblioteca San Giorgio,43.927232,10.908565,bus,6,66,21
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT3411_600,Biblioteca San Giorgio,43.927313,10.908752,bus,3,56,20
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT3414_600,Via Sebastiano Ciampi,43.933592,10.907344,bus,2,3,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT3441_600,I Boschi,43.988172,10.888316,bus,1,9,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT3442_600,I Boschi,43.988389,10.888509,bus,1,9,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT3450_600,Polizia Municipale,43.928901,10.906596,bus,6,66,21
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT3451_600,Polizia Municipale,43.929015,10.906744,bus,3,56,20
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT3488_600,La Rena (Capolinea),43.993653,10.965463,bus,1,9,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT3489_600,La Rena,43.991027,10.964328,bus,1,5,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT3491_600,Germinaia (Cimitero),43.968951,10.92602,bus,1,1,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT3492_600,Germinaia,43.970482,10.927956,bus,1,1,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT3493_600,Germinaia,43.970539,10.928054,bus,1,2,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT3498_600,Gello (Bivio Chiesa),43.961737,10.893612,bus,3,50,20
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT3499_600,Gello (Via Brandeglio),43.962966,10.891443,bus,3,50,20
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT3515_600,Via F.Lli Rosselli,43.936056,10.896349,bus,1,5,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT3516_600,Villaggio San Biagio,43.937241,10.895179,bus,1,5,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT3517_600,Via Salvador Allende,43.937845,10.896502,bus,1,5,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT3518_600,Via Roccon Rosso,43.924754,10.916077,bus,1,45,30
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT3519_600,Via Benedetto Croce,43.922646,10.916655,bus,1,45,30
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT3520_600,Via Niccolò Machiavelli,43.923938,10.917998,bus,1,45,30
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT3521_600,Cimitero Comunale,43.937881,10.925482,bus,2,52,27
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT3548_600,Via Monfalcone,43.925672,10.918254,bus,1,45,30
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT3549_600,Via Coluccio Salutati,43.924925,10.913843,bus,1,45,30
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT3550_600,Via San Biagio In Cascheri,43.93829,10.899313,bus,1,5,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT3578_600,Ospedale San Jacopo,43.919339,10.903151,bus,1,87,54
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT3579_600,Via Dell'Annona (Deposito At),43.924396,10.908223,bus,1,43,27
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT3580_600,Via Dell'Annona (Deposito At),43.924273,10.908605,bus,2,45,27
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT3588_600,Via Gorizia,43.926791,10.92049,bus,1,45,30
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT3591_600,Corsini Neri,43.965262,10.934177,bus,1,1,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT3592_600,Corsini Neri,43.965261,10.934279,bus,1,2,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT3593_600,Castel Berti,43.967771,10.933339,bus,1,1,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT3594_600,Castel Berti,43.967738,10.933507,bus,1,2,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT3597_600,Pronto Soccorso San Jacopo,43.918575,10.905989,bus,1,44,27
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT3605_600,Casa Pulica,43.963184,10.934296,bus,1,1,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT3606_600,Casa Pulica,43.963199,10.934391,bus,1,2,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT3607_600,Bivio Germinaia,43.966521,10.934794,bus,1,2,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT3608_600,Bivio Germinaia,43.96646,10.934792,bus,1,1,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT3609_600,Via Fontana Di Germinaia,43.969694,10.930395,bus,1,2,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT3610_600,Via Fontana Di Germinaia,43.969676,10.93019,bus,1,1,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT3611_600,Poderino,43.961023,10.934904,bus,1,1,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT3612_600,Poderino,43.9609,10.93496,bus,1,2,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT3614_600,Via Ciliegiole,43.922454,10.906573,bus,2,45,27
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT3615_600,Via Ciliegiole,43.923291,10.906613,bus,1,43,27
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT3616_600,Fornaci (Via Aldo Capitini),43.942388,10.934002,bus,1,43,27
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT3617_600,Fornaci (Triangolo),43.944239,10.934899,bus,1,43,27
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT3627_600,Studi Pallavicini,43.940997,10.938583,bus,1,43,27
+tld-6993,Autolinee Toscane - Urbano Pistoia,PT3628_600,Porta Nuova (Esselunga),43.923391,10.91254,bus,1,44,27
+tld-6993,Autolinee Toscane - Urbano Pistoia,QUA373_600,Olmi (Fosso Dogaia),43.867585,10.990946,bus,1,1,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,QUA374_600,Olmi (Fosso Dogaia),43.867355,10.990965,bus,1,1,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,QUA375_600,Vignole (Chiesa),43.869496,10.992323,bus,1,1,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,QUA376_600,Vignole (Chiesa),43.869786,10.992748,bus,1,1,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,QUA377_600,Vignole (Scuole),43.871738,10.993892,bus,1,1,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,QUA378_600,Vignole (Scuole),43.871134,10.993681,bus,1,1,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,QUA379_600,Vignole (Via Silvio Pellico),43.875387,10.9963,bus,1,1,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,QUA380_600,Vignole (Via Silvio Pellico),43.875225,10.996314,bus,1,1,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,QUA403_600,Barba (Pam),43.877346,10.977891,bus,1,1,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,QUA590_600,Barba (Statale 66),43.882036,10.971937,bus,1,1,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,QUA591_600,Barba (Bivio Valenzatico),43.880905,10.973582,bus,1,1,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,QUA592_600,Barba (Bivio Valenzatico),43.880707,10.973582,bus,1,1,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,QUA593_600,Barba (Distributore),43.878652,10.976299,bus,1,1,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,QUA594_600,Barba (Distributore),43.878689,10.976113,bus,1,1,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,QUA595_600,Olmi (Mercatone),43.876366,10.979078,bus,1,1,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,QUA596_600,Olmi (Mercatone),43.876763,10.978489,bus,1,1,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,QUA597_600,Olmi (Via Di Mezzo),43.874613,10.98129,bus,1,1,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,QUA598_600,Olmi (Via Di Mezzo),43.874331,10.981446,bus,1,1,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,QUA599_600,Olmi (Le Porticine),43.872088,10.984399,bus,1,1,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,QUA600_600,Olmi (Le Porticine),43.871437,10.985031,bus,1,1,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,QUA601_600,Olmi (Torrefazione),43.869502,10.987626,bus,1,1,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,QUA602_600,Olmi (Torrefazione),43.869082,10.987922,bus,1,1,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,QUA603_600,Olmi (Statale 66),43.867446,10.99012,bus,1,2,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,QUA604_600,Olmi (Statale 66),43.867449,10.989929,bus,1,2,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,QUA914_600,Case Vecchie,43.886007,10.945109,bus,1,1,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,QUA916_600,"Via Vecchia Fiorentina, 187",43.884596,10.947086,bus,1,1,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,QUA918_600,Via Vecchia Fiorentina (Via Nella),43.88171,10.95,bus,1,1,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,QUA920_600,Via Vecchia Fiorentina (Via San Martino),43.880009,10.951598,bus,1,1,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,QUA954_600,Case Bartolini,43.883697,10.977451,bus,1,1,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,QUA955_600,Case Bartolini,43.883978,10.977295,bus,1,1,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,QUA956_600,Golf Club Quarrata,43.88259,10.979736,bus,1,1,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,QUA957_600,Golf Club Quarrata,43.882757,10.979719,bus,1,1,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,QUA958_600,Mollungo,43.881167,10.984408,bus,1,1,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,QUA959_600,Mollungo,43.881431,10.984029,bus,1,1,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,QUA960_600,Via Ceccarelli (Cimitero),43.879174,10.990562,bus,1,1,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,QUA961_600,Via Ceccarelli (Cimitero),43.879451,10.990154,bus,1,1,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,QUA962_600,Via Ceccarelli (Vignole),43.877602,10.995292,bus,1,1,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,QUA963_600,Via Ceccarelli (Vignole),43.877822,10.99502,bus,1,1,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,SRP494_600,Ponte Di Cencino,43.889654,10.906916,bus,1,3,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,SRP495_600,Via Pantano (Via Forniccioni),43.887778,10.901189,bus,1,3,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,SRP496_600,Via Forniccioni (Campo Di Volo),43.890471,10.899499,bus,1,3,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,SRP497_600,Via Forniccioni (Via Fontanacci),43.89097,10.895986,bus,1,3,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,SRP526_600,Bivio Groppoli,43.912566,10.860621,bus,1,1,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,SRP530_600,Masotti (P.Le Amedeo Sorghi),43.911066,10.856225,bus,1,1,0
+tld-6993,Autolinee Toscane - Urbano Pistoia,SRP531_600,Masotti (Ex Capolinea),43.910813,10.854051,bus,1,1,0

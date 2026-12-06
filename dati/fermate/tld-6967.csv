@@ -1,0 +1,1740 @@
+id_feed,gestore,id_fermata,nome,lat,lon,mezzi,linee,partenze_feriale,partenze_domenica
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,BIE020_600,Bientina,43.709854,10.619225,bus,3,11,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,BIE153_600,Bientina V.Del Monte Fr 90,43.708897,10.629504,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,BIE157_600,Bientina,43.710365,10.619624,bus,3,12,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,BIE158_600,Bientina V.Del Monte 30,43.709509,10.625812,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,BIE159_600,V.Sarzanese Valdera Torretta White,43.699748,10.620815,bus,3,10,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,BIE196_600,Santa Colomba,43.694718,10.645858,bus,1,4,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,BIE197_600,Santa Colomba V.Valdinievole Fr Bar,43.697594,10.651691,bus,1,4,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,BIE198_600,Santa Colomba V.Valdinievole 89,43.700402,10.654256,bus,1,4,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,BIE199_600,Quattro Strade V.Valdin. Inc.V.Melone,43.705234,10.656952,bus,1,4,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,BIE435_600,Bientina V.Polidori Fr 66,43.715777,10.618629,bus,2,10,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,BIE511_600,Quattro Strade,43.707249,10.658309,bus,1,4,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,BIE645_600,Quattro Strade,43.708366,10.658716,bus,1,3,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,BIE646_600,Quattro Strade V.Valdinievole 66,43.705281,10.656851,bus,1,3,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,BIE647_600,Quattro Strade V.Valdinievole 128,43.700112,10.654,bus,1,3,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,BIE648_600,Quattro Strade V.Valdinievole Bar,43.69758,10.651411,bus,1,3,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,BIE649_600,Santa Colomba,43.694629,10.645461,bus,1,3,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,BIE650_600,Bientina V.Del Monte 90,43.708718,10.630038,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,BIE651_600,Quattro Strade 42,43.708075,10.654141,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,BIE652_600,Quattro Strade Fr 42,43.708091,10.65367,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,BIE654_600,Bientina V.Del Monte Fr 39,43.709723,10.625192,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,BIE715_600,V.Prov.Francesca 2,43.707797,10.613496,bus,1,2,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,BIE716_600,Bientina V.Francesca (Ant.Neri),43.707789,10.613126,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,BIE940_600,Bientina V.Polidori 98,43.715279,10.618854,bus,2,11,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,BIE956_600,Srt439 Carrozzeria,43.706262,10.618254,bus,3,10,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,BIE957_600,Srt439 Fr Carrozzeria,43.704613,10.618573,bus,3,10,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,BIE959_600,Srt439 Fr Madonnina,43.695601,10.62206,bus,3,10,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,BUT030_600,Buti,43.727202,10.586406,bus,2,21,4
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,BUT057_600,Cascine Di Buti,43.726657,10.617159,bus,2,11,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,BUT427_600,La Croce V.Gramsci,43.728696,10.607247,bus,2,10,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,BUT428_600,Buti V.Rio Magno Carabinieri,43.727632,10.592546,bus,2,10,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,BUT430_600,Buti Cimitero,43.728128,10.598699,bus,2,10,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,BUT431_600,La Croce V.Gramsci 56,43.728784,10.603638,bus,2,10,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,BUT432_600,La Croce V.Martiri Renaio,43.727625,10.611711,bus,2,10,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,BUT433_600,Cascine Di Buti,43.726255,10.617041,bus,2,10,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,BUT452_600,La Croce V.Gramsci 111,43.728701,10.607874,bus,2,11,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,BUT658_600,Buti V.Rio Magno 63,43.726837,10.589646,bus,2,11,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,BUT743_600,Buti V.Rio Magno Fr 61,43.726824,10.589464,bus,2,10,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,BUT841_600,Cascine Di Buti Le Risaie,43.721458,10.617084,bus,2,11,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,BUT842_600,La Croce V.Martiri Renaio,43.727575,10.612157,bus,2,11,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,BUT843_600,La Croce V.Gramsci 47,43.728847,10.603543,bus,2,11,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,BUT844_600,Buti Cimitero,43.728174,10.598606,bus,2,11,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,BUT845_600,Buti V.Rio Magno Carabinieri,43.727564,10.59228,bus,2,11,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,BUT854_600,Cascine V.Martiri Della Liberta',43.727173,10.615697,bus,2,10,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,BUT855_600,Cascine V.Martiri Della Liberta',43.727265,10.615128,bus,2,11,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,BUT861_600,Buti V.S.Giuseppe Fr 20,43.728644,10.585494,bus,2,10,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CAS001_600,Cascina Centro,43.675264,10.550567,bus,2,31,28
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CAS002_600,Cascina Russoli 2,43.676651,10.546547,bus,3,36,28
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CAS008_600,Arnaccio,43.644779,10.448705,bus,1,15,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CAS155_600,Cascina V.N.Sauro 184,43.663056,10.542055,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CAS201_600,Cascina Ex Mostra 2,43.676272,10.552206,bus,1,32,28
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CAS202_600,Cascina Est 2,43.675542,10.559537,bus,1,32,28
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CAS234_600,V.Emilia 34,43.648027,10.446664,bus,1,15,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CAS235_600,"V.Emilia Km 39,100",43.64861,10.446411,bus,1,13,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CAS334_600,"V.Emilia Km 40,500",43.659623,10.439428,bus,1,13,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CAS339_600,"V.Emilia Km 39,800",43.654488,10.442702,bus,1,13,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CAS343_600,Arnaccio,43.645065,10.448669,bus,1,13,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CAS353_600,V.Emilia Anas,43.638384,10.452955,bus,1,13,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CAS364_600,V.Emilia 45,43.634709,10.455235,bus,1,13,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CAS437_600,Cascina Russoli 1,43.676538,10.546505,bus,3,5,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CAS451_600,Cascina V.N.Sauro 57,43.677911,10.5442,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CAS482_600,Cascina Ex Mostra 1,43.676126,10.552452,bus,2,31,28
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CAS483_600,Cascina Est 1,43.675433,10.559728,bus,2,31,28
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CAS487_600,Cascina Santuario 1,43.672618,10.56831,bus,2,31,28
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CAS555_600,V.Emilia/V.Titignano Acqua Donata,43.660895,10.438503,bus,1,15,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CAS871_600,Cascina V.N.Sauro 188 (V.Di Corte),43.662661,10.542237,bus,1,2,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CAS872_600,Cascina V.N.Sauro Fr 262,43.659464,10.542067,bus,1,2,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CAS873_600,Cascina V.N.Sauro 260,43.65964,10.542042,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CAS875_600,Cascina V.N.Sauro 298,43.646401,10.534907,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CAS876_600,Cascina V.N.Sauro Fr 296,43.64665,10.535184,bus,1,2,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CAS916_600,Cascina Fosso Vecchio,43.670994,10.542695,bus,3,7,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CAS932_600,V.Emilia Fr Anas,43.638467,10.452708,bus,1,15,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CAS960_600,Cascina Semaforo V.Sauro 61,43.677918,10.544356,bus,1,2,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CEC364_600,Cecina V.Vico (Dir.Centro),43.307702,10.528141,bus,1,2,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CEC379_600,Comune Vecchio,43.310997,10.516046,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CEC380_600,V. Vico Scuole Galilei,43.30703,10.523886,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CEC382_600,V. Napoli Corsia Preferenziale,43.309531,10.521508,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CEC387_600,"P.Zza Della Libertà , Bar Roma",43.3107,10.517172,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CEC395_600,V. Diaz 58,43.311875,10.51506,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CEC396_600,Cecina V.Ambrogi Istituti Scolastici,43.308375,10.530484,bus,1,2,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CEC397_600,Cecina V.Ambrogi Inc.V.Togliatti,43.309826,10.535869,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CEC398_600,Cecina V.Ambrogi Inc.V.Togliatti,43.309454,10.534938,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CEC399_600,Cecina V.Vico Scuole Galilei,43.30681,10.523533,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CEC413_600,Cecina P.Za Liberta',43.310519,10.517604,bus,1,2,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CEC600_600,Cecina V.Fucini (Vill.Scolastico),43.308061,10.522286,bus,1,2,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CEC603_600,Cecina V.Vico,43.307607,10.528112,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CEC604_600,Cecina V.Ambrogi Istituti Scolastici,43.308261,10.530557,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CEC613_600,Cecina Stazione Fs,43.310656,10.514798,bus,2,3,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CEC711_600,Cecina Ospedale,43.31402,10.531522,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CEC827_600,Palazzi,43.326605,10.507808,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CEC912_600,"V.Le Marconi, P.Zza Carducci",43.311401,10.519718,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CFS063_600,Castelfranco,43.698413,10.745453,bus,4,27,7
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CFS158_600,Castelfranco V.Francesca Conc. S.Lorenz,43.703016,10.763369,bus,4,21,7
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CFS161_600,La Stalla,43.702137,10.758754,bus,4,21,7
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CFS162_600,Castelfranco V.Francesca Cab.Enel,43.700596,10.74906,bus,4,21,7
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CFS165_600,Castelfranco V.Francesca 104,43.698876,10.737635,bus,3,16,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CFS166_600,Castelfranco V.Francesca 114,43.698676,10.734453,bus,3,16,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CFS167_600,Castelfranco V.Francesca Quarterona,43.698232,10.729649,bus,1,11,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CFS238_600,Galleno La Colonna,43.771227,10.721141,bus,2,5,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CFS240_600,Castelfranco V.Franc.Stalla Flamma,43.702326,10.760477,bus,4,21,8
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CFS241_600,Castelfranco V.Francesca Conc. S.Lorenz,43.703028,10.764086,bus,4,21,8
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CFS258_600,S.Croce Poggio Adorno,43.739272,10.748414,bus,2,4,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CFS345_600,Staffoli Scuole Medie V.Pinete,43.751807,10.701918,bus,2,4,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CFS507_600,Castelfranco V.Francesca Fr Quarterona,43.69813,10.729556,bus,1,11,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CFS512_600,Castelfranco V.Le Italia 68,43.69675,10.744279,bus,3,8,6
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CFS513_600,Castelfranco V.Vigesimo 2,43.694906,10.74788,bus,3,8,6
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CFS518_600,Castelfranco V.Francesca 159,43.69864,10.73538,bus,1,11,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CFS519_600,Castelfranco V.Francesca Bar Barbados,43.698859,10.738776,bus,1,11,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CFS520_600,Castelfranco,43.698359,10.74559,bus,4,23,8
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CFS522_600,Castelfranco V.Francesca 64 Cab.Enel,43.70051,10.749244,bus,4,21,8
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CFS561_600,Castelfranco V.Vigesimo 2,43.695044,10.747665,bus,3,11,6
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CFS562_600,Castelfranco V.Le Italia 39,43.69737,10.743905,bus,2,6,6
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CFS585_600,Castelfranco V.S.Martino 14,43.696893,10.74368,bus,2,5,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CFS586_600,Castelfranco V.Puccini 23,43.697192,10.740025,bus,2,5,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CFS587_600,Castelfranco V.Guerrazzi,43.69846,10.738346,bus,2,5,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CFS589_600,Castelfranco V.F.Lli Cervi Fr 114,43.700812,10.732802,bus,2,5,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CFS590_600,Castelfranco V.F.Lli Cervi 77,43.702365,10.738558,bus,2,5,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CFS591_600,Castelfranco V.F.Lli Cervi 61,43.701737,10.739749,bus,2,5,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CFS592_600,Castelfranco V.Einaudi Poste,43.702247,10.742723,bus,2,5,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CFS593_600,Castelfranco V.Usciana Lato Cimitero,43.703294,10.743138,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CFS594_600,Castelfranco V.Usciana Fr Bv Santo,43.706877,10.741481,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CFS595_600,Castelfranco V.Usciana,43.713324,10.738482,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CFS598_600,Castelfranco V.Usciana Bv V.Banchini,43.703044,10.743115,bus,1,2,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CFS618_600,Staffoli Bv Castelfranco V.Montefalcone,43.748637,10.697891,bus,1,2,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CFS620_600,Galleno La Colonna 12,43.770964,10.720909,bus,3,6,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CFS622_600,Staffoli V.Livornese Fr Bv Montefalcone,43.748516,10.697535,bus,1,3,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CFS632_600,Castelfranco V.Usciana Bv V.D.Santo,43.707171,10.74122,bus,1,2,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CFS633_600,Castelfranco V.Usciana,43.713113,10.738473,bus,1,2,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CFS816_600,S.Croce Bv Le Vedute,43.743272,10.752577,bus,1,5,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CFS817_600,S.Croce Poggio Adorno V.Pinete,43.739864,10.748083,bus,1,5,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CFS818_600,Staffoli Parco Giochi V.Pinete,43.743874,10.744371,bus,1,5,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CFS821_600,Staffoli V.Pinete Ristorante,43.751622,10.707191,bus,2,4,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CFS822_600,Staffoli Forrone V.Pinete,43.751197,10.717358,bus,2,4,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CFS823_600,Staffoli Parco Giochi V.Pinete,43.743663,10.744539,bus,2,4,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CHN004_600,Rivalto V.Del Giardino,43.497112,10.636083,bus,1,7,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CHN005_600,Rivalto V.Del Giardino 20,43.49507,10.637584,bus,1,7,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CHN006_600,Chianni V.Falugi 12 (Cimitero),43.486467,10.640221,bus,1,7,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CHN076_600,Chianni,43.485771,10.642696,bus,1,7,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CHN083_600,Chianni,43.485866,10.642685,bus,1,7,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CHN161_600,Chianni Le Case,43.476774,10.640086,bus,1,14,4
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CHN235_600,Rivalto V.Falugi (Dir Chianni),43.490158,10.638049,bus,1,7,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CHN290_600,Rivalto,43.493371,10.637061,bus,1,7,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CHN291_600,Pieve Di Rivalto V.Montevasi 43,43.500003,10.639801,bus,1,7,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CHN356_600,Le Case V.Castellinese Fr.V.Boldri,43.477844,10.640565,bus,1,7,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CHN357_600,Le Case V.Castellinese Fr 116,43.480299,10.640819,bus,1,7,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CHN358_600,La Cella V. Castellinese Fr 20,43.481671,10.642336,bus,1,7,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CHN359_600,Chianni V.Roma Fr 52,43.483328,10.643047,bus,1,7,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CHN360_600,Chianni V.Rimembranza Fr 7,43.486403,10.640616,bus,1,7,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CHN361_600,Chianni V.Montevaso (Cimitero),43.489226,10.64073,bus,1,7,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CHN362_600,Chianni V.Montevaso (Pod.Ricandoli),43.491147,10.645178,bus,1,7,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CHN367_600,Chianni V.Campagna Fr 57,43.491424,10.639453,bus,1,7,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CHN369_600,La Casaccia V.Lama,43.500689,10.637583,bus,1,7,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CHN370_600,Mulinetti V.Montevaso Frantoio,43.505237,10.633966,bus,1,7,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CHN541_600,Le Case V.Castellinese Ang.V.Boldri,43.477898,10.640486,bus,1,7,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CHN542_600,Le Case V.Castellinese 118,43.4801,10.640567,bus,1,7,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CHN543_600,La Cella V.Castellinese 50,43.481572,10.642588,bus,1,7,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CHN544_600,Chianni V.Roma 46,43.483427,10.642753,bus,1,7,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CHN546_600,Casaccia V.Montevaso Fr 3,43.503361,10.636394,bus,1,7,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CHN560_600,Mulinetti V.Montevaso Frantoio,43.505178,10.633538,bus,1,7,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CHN994_600,Casaccia V.Montevaso 3,43.50345,10.636433,bus,1,7,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CLN113_600,Fornacette 1,43.670615,10.580097,bus,2,31,28
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CLN184_600,Montecalvoli Le Cateratte,43.683459,10.650665,bus,1,14,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CLN195_600,Calcinaia V.Del Tiglio 6 Conc.Nissan,43.679225,10.637985,bus,1,14,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CLN203_600,Cascina Santuario 2,43.672999,10.567927,bus,1,32,28
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CLN204_600,Fornacette V.T.Romagnola 134,43.670134,10.585416,bus,2,33,28
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CLN205_600,Fornacette V.T.Romagnola 92,43.669274,10.592394,bus,2,33,28
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CLN247_600,Fornacette Ovest 2,43.671498,10.571894,bus,2,33,28
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CLN270_600,Pontenuovo,43.678778,10.639168,bus,1,13,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CLN418_600,S.Colomba V.Valdinievole 6 Mezza Costa,43.690781,10.640832,bus,1,4,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CLN419_600,S.Colomba V.Valdinievole Fr 6,43.69103,10.640526,bus,1,3,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CLN491_600,Fornacette Ovest 1,43.67129,10.572498,bus,2,31,28
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CLN494_600,Fornacette V.T.Romagnola 105,43.66994,10.585975,bus,2,31,28
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CLN495_600,"Fornacette V.T.Romagnola Km 17,000",43.669035,10.593537,bus,2,31,28
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CLN546_600,Montecalvoli Le Cateratte,43.683522,10.651011,bus,1,13,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CLN689_600,Fornacette Impianti Sportivi,43.67261,10.575887,bus,2,33,28
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CLN703_600,Fornacette 2,43.671107,10.581472,bus,2,33,28
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CLN720_600,Calcinaia V.Garibaldi,43.685665,10.619525,bus,4,12,3
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CLN734_600,Calcinaia V.Vicarese 9,43.684232,10.608958,bus,2,5,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CLN736_600,Calcinaia,43.683361,10.615302,bus,4,20,4
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CLN914_600,Calcinaia V.F.Rosselli,43.684849,10.608724,bus,4,19,4
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CLN958_600,Srt439 Madonnina,43.696068,10.621795,bus,3,10,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CLN965_600,Calcinaia V.Matteotti Rotatoria,43.683263,10.623824,bus,4,20,4
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CLN966_600,V.Sarzanese Valdera Torretta White,43.699407,10.620829,bus,3,10,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CLN983_600,Calcinaia V.Matteotti,43.683177,10.618743,bus,4,20,4
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CPN016_600,Santopietro Sp26,43.569913,10.664727,bus,2,7,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CPN017_600,Sp26 Loc.Moca Fr 51,43.56941,10.660255,bus,2,6,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CPN018_600,Sp26 Loc.Il Pino,43.576608,10.647143,bus,2,6,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CPN043_600,Capannoli V.Volterrana Stortini,43.597971,10.662714,bus,4,20,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CPN061_600,Capannoli V.Volterrana 20,43.594653,10.666031,bus,4,20,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CPN062_600,Capannoli V.Volterrana Fr 73,43.590456,10.670988,bus,5,24,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CPN063_600,Capannoli,43.587634,10.673473,bus,6,25,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CPN078_600,Capannoli V.Volterrana Boschetto,43.575521,10.684279,bus,4,19,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CPN114_600,Capannoli V.S.Rocco Fr 45,43.580211,10.672381,bus,1,5,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CPN115_600,Santopietro Fr Cimitero Sp26,43.576483,10.669995,bus,2,8,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CPN117_600,Santopietro Sp26,43.570345,10.664919,bus,2,7,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CPN118_600,Loc.Moca Sp26 49,43.569579,10.660026,bus,2,7,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CPN119_600,Loc.Sughera Sp26,43.577085,10.647,bus,2,7,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CPN120_600,"S.Marco Sp26 Fronte Km 4,00",43.572865,10.634892,bus,2,7,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CPN143_600,Capannoli,43.587667,10.673568,bus,5,26,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CPN192_600,Capannoli V.Volterrana 350 (Farmacia),43.58473,10.677107,bus,5,24,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CPN193_600,"Capannoli Srt 439 Km 70,240",43.581349,10.682289,bus,4,19,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CPN230_600,"Santopietro Sp26 Km 4,200",43.571417,10.666477,bus,2,8,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CPN265_600,Capannoli V.Volterrana Boschetto,43.575644,10.684315,bus,4,22,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CPN266_600,Capannoli V.Volterrana Comune 219,43.584064,10.678886,bus,4,25,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CPN267_600,Capannoli V.Volterrana 77,43.590359,10.671198,bus,4,25,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CPN268_600,Capannoli V.Volterrana Conad,43.594999,10.665702,bus,4,22,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CPN288_600,"Capannoli Srt 439 Km 70,190",43.581882,10.682203,bus,4,25,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CPN332_600,Santopietro,43.569618,10.667631,bus,2,15,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CPN978_600,Capannoli V.Volterrana Pineta,43.598017,10.662776,bus,4,22,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CPN985_600,Capannoli V.S.Rocco 43,43.579953,10.672221,bus,2,2,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CPN986_600,Santopietro Cimitero Sp26,43.57668,10.670028,bus,2,7,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CPN992_600,Capannoli V.Del Castello,43.581089,10.676712,bus,2,0,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CPN993_600,Capannoli V.Roma,43.583836,10.678559,bus,2,0,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CPN996_600,Capannoli V.Del Castello C/O Park,43.581104,10.676359,bus,1,5,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CRL002_600,Podere Il Termine,43.548155,10.517048,bus,1,5,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CRL007_600,Stabilimento Biasci,43.539398,10.526297,bus,1,6,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CRL025_600,Tripalle V.La Marca 3,43.572609,10.544984,bus,2,6,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CRL026_600,V.Bugallo C/O Bv Villa Belvedere,43.568679,10.555381,bus,1,5,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CRL027_600,V.Lega Bv.V.Montegrappa (La Guardia),43.567817,10.559044,bus,1,5,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CRL047_600,Siberia,43.58246,10.552221,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CRL050_600,Siberia Fr 2,43.58788,10.556895,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CRL051_600,Siberia Bv V.Le Lame/V.Volpaia,43.589381,10.559982,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CRL058_600,Siberia V.Le Lame Fr 29,43.593694,10.556026,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CRL059_600,Cenaia V.Moro Fr 94,43.603564,10.539303,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CRL073_600,Cenaia,43.606631,10.537257,bus,3,10,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CRL096_600,Crespina Campo Sportivo,43.572628,10.566205,bus,1,9,4
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CRL102_600,V.Le Lame 68,43.595694,10.553425,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CRL115_600,V.Le Lame Fr 68,43.595443,10.553614,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CRL132_600,Greppioli,43.52942,10.538498,bus,1,7,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CRL155_600,Cenaia Cimitero,43.607543,10.528008,bus,2,10,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CRL157_600,Laura,43.543934,10.526055,bus,1,6,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CRL158_600,Cenaia V.Livornese 18,43.606697,10.539679,bus,3,12,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CRL171_600,La Leccia 12,43.608703,10.523094,bus,1,8,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CRL172_600,Lorenzana,43.535852,10.534565,bus,1,11,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CRL207_600,Cenaia V.Lustignano Bv V.Brodolini,43.602981,10.54067,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CRL208_600,V.Le Lame 21,43.593574,10.556,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CRL209_600,V.Le Lame Bv V.Siberia,43.588907,10.560182,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CRL210_600,V.Siberia 2,43.587983,10.556888,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CRL215_600,V.Siberia 9,43.577865,10.552456,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CRL231_600,Lavoria V.Lavoria Fr 42,43.617176,10.527722,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CRL257_600,Cenaia V.Livornese 168,43.606333,10.533268,bus,3,11,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CRL303_600,Crespina V.Pinucci,43.577925,10.55998,bus,1,2,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CRL306_600,Crespina V.Pinucci,43.577791,10.560268,bus,1,2,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CRL359_600,Tripalle,43.572713,10.547285,bus,2,6,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CRL391_600,Lavoria V.Lavoria Fr 2,43.609188,10.527023,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CRL404_600,Siberia,43.582243,10.551921,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CRL407_600,"Sp Cucigliana-Lorenzana Km 20,350",43.544626,10.525131,bus,1,4,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CRL408_600,Sp Cucigliana-Lorenzana 6,43.547788,10.532066,bus,1,4,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CRL417_600,V.La Marca Fr 3,43.57272,10.544897,bus,2,5,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CRL418_600,Tripalle,43.572691,10.546958,bus,2,5,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CRL419_600,Bivio Siberia 10,43.571728,10.551876,bus,1,4,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CRL431_600,Villa Del Bugallo Fronte,43.56893,10.555523,bus,1,4,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CRL432_600,V.Lega Crespina Fr 97,43.567708,10.558872,bus,1,4,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CRL433_600,V.Lega Crespina Chiesa,43.569247,10.562452,bus,1,4,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CRL434_600,Crespina V.Roma Fr 59,43.571738,10.563778,bus,1,4,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CRL436_600,Botteghino 28,43.571808,10.539888,bus,2,5,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CRL438_600,V.Gramsci 12 Crespina,43.571097,10.564314,bus,1,4,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CRL442_600,Botteghino Bv Valderio,43.571651,10.539484,bus,2,7,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CRL443_600,V.Roma Fr V. Xxv Aprile,43.571863,10.56408,bus,1,5,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CRL516_600,Lavoria V.Lavoria 4,43.60933,10.52733,bus,1,2,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CRL535_600,Cantine Virgili,43.606598,10.540336,bus,3,10,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CRL541_600,Cantina Sociale 4 Strade,43.602276,10.564037,bus,3,10,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CRL561_600,V.Vignapolino Fr 10 Bv Siberia,43.571504,10.552313,bus,1,5,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CRL564_600,V.Tommasi C/O Chiesa Di Crespina,43.56924,10.562713,bus,1,5,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CRL565_600,V.Gramsci 13,43.571145,10.564405,bus,1,5,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CRL604_600,La Casina,43.577545,10.552555,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CRL629_600,Cenaia Distributore,43.606349,10.533784,bus,3,10,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CRL630_600,Cenaia Cimitero,43.607404,10.528091,bus,3,10,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CRL631_600,La Leccia Fr 12,43.608585,10.523369,bus,1,8,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CRL632_600,Incrocio Per Grecciano,43.609344,10.518514,bus,1,8,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CRL638_600,Roncione,43.547635,10.532053,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CRL666_600,Laura V.Della Tora 47,43.539163,10.526399,bus,1,5,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CRL667_600,Laura,43.544026,10.526192,bus,1,5,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CRL668_600,Laura V.Della Tora 5,43.548364,10.516907,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CRL677_600,Lorenzana C/O Misericordia,43.536715,10.531875,bus,1,7,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CRL678_600,Siberia 15/17,43.583113,10.554226,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CRL679_600,Siberia 6,43.583376,10.55442,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CRL706_600,Cenaia,43.606719,10.537525,bus,3,12,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CRL718_600,Sp Cucigliana Lorenzana/Sp Tora,43.544645,10.52502,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CRL797_600,Crespina P.Za Battisti,43.57421,10.564056,bus,1,2,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CRL798_600,Crespina P.Za Battisti,43.574039,10.564035,bus,1,2,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CRL877_600,Lavoria V.Lavoria 44,43.617511,10.527768,bus,1,2,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CRL934_600,Sp Per Orciano,43.534003,10.527402,bus,1,6,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CRL935_600,V.Valiorbi Bv Orciano,43.526905,10.527943,bus,1,7,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CRL936_600,Le Colombaie,43.525088,10.535944,bus,1,7,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CRL937_600,Ciangherotti Capanne,43.531684,10.535145,bus,1,7,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CSV032_600,Vicarello V.Galilei 3150,43.617297,10.463482,bus,2,18,4
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CSV033_600,Collesalvetti V.Roma 294,43.588328,10.473646,bus,2,9,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CSV038_600,Collesalvetti V.Roma 311,43.588742,10.473972,bus,2,2,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CSV039_600,V.Emilia 40,43.621975,10.463346,bus,1,13,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CSV116_600,Colle P.Za Del Comune 18,43.588626,10.476746,bus,3,7,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CSV120_600,V.Garibaldi/V.Grandi,43.586434,10.478365,bus,3,7,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CSV136_600,Collesalvetti,43.591719,10.475784,bus,3,17,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CSV141_600,Collesalvetti,43.591316,10.475734,bus,3,8,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CSV161_600,Le Casette 39,43.608205,10.470033,bus,1,5,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CSV162_600,V.Volterrana (Fattoria),43.610678,10.477709,bus,1,8,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CSV163_600,V.Volterrana C/O Cabina,43.606253,10.494246,bus,1,8,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CSV355_600,Torretta Vecchia,43.557618,10.478209,bus,1,5,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CSV365_600,V.Emilia Bv Grecciano,43.627609,10.45975,bus,1,13,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CSV366_600,Vicarello 266,43.61778,10.463453,bus,1,13,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CSV369_600,Vicarello,43.612696,10.465668,bus,2,19,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CSV371_600,Vicarello,43.612964,10.465247,bus,2,26,6
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CSV372_600,Vicarello 32,43.608108,10.468948,bus,2,15,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CSV375_600,Collesalvetti V.Roma Scuole,43.596595,10.474811,bus,1,10,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CSV379_600,Collesalvetti Comune,43.588775,10.476686,bus,3,9,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CSV380_600,Collesalvetti Park Bologna,43.601119,10.469481,bus,2,23,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CSV386_600,V.Garibaldi 63,43.586002,10.478692,bus,3,9,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CSV387_600,V.Poggio Pallone Chiesa,43.586561,10.483888,bus,3,9,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CSV388_600,V.Poggio Pallone Bv Cimitero,43.586353,10.487291,bus,3,9,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CSV389_600,V.Botra Fr 9,43.585071,10.490938,bus,3,9,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CSV405_600,Vicarello V.Galilei 37,43.608172,10.468739,bus,2,20,4
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CSV537_600,Ponte Della Tavola,43.604487,10.492135,bus,1,8,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CSV538_600,Guinceri (Fattoria),43.610635,10.47782,bus,1,8,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CSV539_600,Le Casette Di Vicarello 1,43.608331,10.470636,bus,1,3,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CSV654_600,Ponte A Santoro,43.576811,10.475371,bus,1,5,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CSV655_600,Case Nuove Del Colle,43.584716,10.474365,bus,1,5,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CSV675_600,Torretta Vecchia,43.557921,10.478317,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CSV676_600,Collesalvetti V.Roma 4,43.581311,10.47488,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CSV694_600,Collesalvetti V.Roma C. Commerciale,43.581213,10.474582,bus,1,5,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CSV924_600,V.Emilia Ponte Santoro,43.576524,10.475592,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CSV925_600,Collesalvetti V.Roma Case Nuove,43.584896,10.47431,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CSV926_600,Collesalvetti V.Roma Fr 53,43.596324,10.474703,bus,1,11,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CSV927_600,Via Emilia Casa Anas,43.603259,10.472168,bus,1,10,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CSV928_600,Via Emilia Fronte Bivio Azalea,43.602829,10.472244,bus,2,17,3
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CSV929_600,V.Emilia Ponte Scolmatore Fr 40,43.621433,10.463475,bus,1,15,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CSV930_600,V.Emilia Fr Bv Grecciano,43.627801,10.45948,bus,1,15,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CSV931_600,V.Emilia 54,43.634158,10.455442,bus,1,15,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL000_600,Capannina V.D.Commercio 15,43.585527,10.630536,bus,2,11,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL001_600,Capannina V.D.Commercio 4,43.588958,10.631129,bus,2,11,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL007_600,Cevoli P.Za Curtatone 4,43.572361,10.617758,bus,2,4,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL011_600,Casciana A. V.D.Comm. Sud (Loc.Monca),43.535942,10.596533,bus,2,11,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL013_600,Casciana T. V.D.Commercio Sud 135,43.522889,10.617538,bus,2,8,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL014_600,S.Ruffino V.Cardellino Fr 7,43.558264,10.60815,bus,1,2,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL015_600,Casine Di Perignano,43.599485,10.584142,bus,2,7,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL016_600,Lari V.Belvedere Case Popolari,43.559528,10.597432,bus,1,7,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL023_600,Boschi,43.585618,10.585885,bus,1,3,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL024_600,Lari V.Belvedere Fr 29,43.557464,10.598474,bus,1,7,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL025_600,Tre Camini V.D.Colline (Bv. S.Ruffino),43.553447,10.603929,bus,1,6,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL026_600,Gramugnana V.D.Colline (2),43.54895,10.602902,bus,1,6,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL027_600,Croce Fr Bv V.D.Colline,43.543161,10.60097,bus,1,6,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL031_600,Casciana A. V.D.Colline Fr 2,43.541668,10.599521,bus,1,6,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL034_600,Lari V.Sonnino Fr 58,43.564606,10.595973,bus,1,7,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL035_600,Casciana Alta Frantoio,43.535296,10.60002,bus,1,2,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL037_600,Lari V.Del Masso,43.576607,10.589017,bus,1,3,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL038_600,Spinelli V.Spinelli 90,43.594506,10.583243,bus,1,4,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL039_600,Loc.Bendinelli V.Alle Vigne 43,43.587756,10.584696,bus,1,4,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL040_600,Boschi,43.585522,10.585876,bus,1,4,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL041_600,Loc.Cavaticcio V.Del Masso,43.58101,10.586625,bus,1,4,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL042_600,Lari V.D.Rimembranza Fr 5 Bv Aiale,43.564824,10.588081,bus,1,4,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL043_600,Lari V.Del Leccio (Dopo Civ 13),43.563433,10.582662,bus,1,4,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL044_600,Pantaneto Di Lari,43.554207,10.583015,bus,1,4,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL046_600,Pantaneto Di Lari,43.554349,10.583126,bus,1,4,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL047_600,Lari V.Pantaneto,43.56127,10.578925,bus,1,4,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL048_600,Lari V.Del Leccio 13,43.563348,10.582655,bus,1,4,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL049_600,Lari V.D.Rimembranza 5,43.564746,10.588171,bus,1,4,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL050_600,S.Ruffino V.Cardellino 5,43.558158,10.607993,bus,1,2,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL053_600,Casciana T. V.D.Commercio Fr 61,43.533609,10.619719,bus,3,12,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL054_600,Casciana Alta,43.539103,10.599231,bus,1,10,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL055_600,Casciana Terme,43.526895,10.620613,bus,4,36,4
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL056_600,Casciana Terme Scuole,43.531175,10.619602,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL061_600,Quattro Strade Di Cenaia,43.604393,10.569537,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL063_600,Quattro Strade V.Rossini Fr 97,43.607536,10.571405,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL064_600,V.Maremmana,43.614948,10.57251,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL067_600,V.Maremmana Cimitero,43.6221,10.577562,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL068_600,Lavaiano V.D.Repubblica 8,43.625475,10.580767,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL069_600,Lavaiano,43.628096,10.583228,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL075_600,Ceppato,43.529845,10.593177,bus,1,5,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL079_600,Lari V.Belvedere 19,43.56222,10.598029,bus,1,7,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL080_600,Lari V.Belvedere 29,43.5573,10.598834,bus,1,7,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL081_600,Cevoli,43.573355,10.614445,bus,2,4,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL082_600,Cevoli Bivio,43.573281,10.627829,bus,3,12,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL084_600,Casciana A. V.Lunga 14,43.537757,10.596152,bus,1,6,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL085_600,Cevoli Bivio,43.575,10.628102,bus,1,3,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL086_600,V.Maremmana Fr Demoliz.Ruggero,43.619958,10.575513,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL088_600,Collemontanino,43.509822,10.617733,bus,1,5,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL089_600,Casciana T. Stadio,43.519363,10.625011,bus,2,9,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL092_600,Loc.Cavaticcio V. Del Masso Scuola,43.58115,10.58672,bus,1,3,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL093_600,Loc.Bendinelli V.Alle Vigne Fr 39,43.587362,10.584976,bus,1,3,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL100_600,Casciana T. Stadio,43.519029,10.625039,bus,1,8,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL148_600,Lari,43.565439,10.593518,bus,1,17,4
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL156_600,Casciana T. V.D.Commercio Sud Fr 135,43.523015,10.617519,bus,1,2,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL158_600,Lavaiano,43.628065,10.583089,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL160_600,V.Livornese Fr Cantina Sociale,43.601974,10.562651,bus,3,12,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL172_600,Lavaiano V.D.Repubblica 1,43.625347,10.580496,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL174_600,V.Maremmana Cimitero,43.622094,10.577417,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL175_600,V.Maremmana 18,43.618395,10.573901,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL176_600,V.Maremmana 52,43.614246,10.572337,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL177_600,V.Rossini 79,43.607134,10.570925,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL222_600,Orceto Bivio,43.59399,10.594763,bus,1,6,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL231_600,Lari V.Del Masso,43.576545,10.588981,bus,1,4,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL232_600,Lari V.Pantaneto,43.561206,10.578866,bus,1,4,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL237_600,Parlascio,43.523526,10.599084,bus,1,5,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL241_600,Quattro Strade Di Cenaia,43.603888,10.569258,bus,2,2,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL244_600,Perignano,43.605012,10.590397,bus,3,9,3
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL257_600,Poggini,43.61147,10.616784,bus,3,16,4
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL281_600,Quattro Strade Di Cenaia,43.603524,10.569994,bus,2,9,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL287_600,V.Maremmana Demoliz. Ruggero,43.619788,10.575227,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL289_600,Cevoli V.D.Commercio 162,43.571611,10.627026,bus,2,11,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL330_600,Sant'Ermo,43.536147,10.579021,bus,1,10,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL344_600,Spinelli,43.594713,10.583287,bus,1,3,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL363_600,Usigliano,43.549284,10.587399,bus,1,5,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL371_600,Bellavista V.Montevaso,43.510227,10.635162,bus,1,7,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL372_600,S.Leopoldo V.Del Montevaso Fr 7,43.514676,10.631278,bus,1,7,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL373_600,Casciana T. Cimitero,43.521878,10.620332,bus,2,9,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL374_600,Casciana T. V.D.Alighieri Fr 30,43.522894,10.619184,bus,3,15,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL375_600,Casciana T. V.D.Alighieri 69,43.524505,10.62042,bus,3,15,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL381_600,Casciana T. V.D.Commercio Fr 34,43.530102,10.621015,bus,3,12,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL382_600,Casciana T. V.D.Commercio Fr 73,43.53912,10.619332,bus,3,12,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL383_600,Casciana T. V.D.Commercio Fr 83,43.543021,10.619813,bus,3,12,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL384_600,La Muraiola V.D.Commercio 27,43.546071,10.621972,bus,3,12,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL385_600,Giuncaia V.D.Commercio Fr 24,43.550605,10.625721,bus,3,12,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL386_600,V.D.Commercio 141,43.556787,10.627011,bus,3,12,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL387_600,S.Ruffino Bivio Fr Cab.Enel,43.564677,10.627034,bus,3,12,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL391_600,Cevoli V.Cavallini 30,43.576687,10.612332,bus,2,4,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL392_600,Ripoli 1,43.578246,10.618527,bus,2,4,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL400_600,Collemontanino Cimitero,43.513878,10.62062,bus,1,5,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL402_600,Collemontanino V.Don Camillo,43.511555,10.618226,bus,1,5,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL403_600,Collemontanino Bv Ferrone,43.516413,10.605881,bus,1,5,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL404_600,Sant'Ermo V.D.Commercio Sud,43.534307,10.585181,bus,1,5,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL405_600,Ceppato V.Panoramica Cimitero,43.528926,10.596562,bus,1,5,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL406_600,Ceppato V.Panorami Bv V.Pisana,43.528892,10.588508,bus,1,5,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL407_600,Bicchierini V.Panoramica 33,43.53024,10.585796,bus,1,5,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL408_600,Sant'Ermo Cimitero,43.534257,10.58276,bus,1,5,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL409_600,"Le Cave V.D.Commercio Sud Fr Km 15,600",43.535487,10.589533,bus,1,5,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL410_600,Parlascio Bv V.D.Commercio Sud,43.529768,10.600698,bus,1,5,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL425_600,Parlascio V.Panoramica Asilo,43.526131,10.59809,bus,1,5,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL451_600,Perignano V. Livornese Est 165,43.609418,10.611826,bus,3,15,4
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL452_600,Perignano V.Livornese Est Fr 124,43.608609,10.60751,bus,3,15,4
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL453_600,Perignano V.Livornese Est 45,43.608542,10.601904,bus,3,15,4
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL454_600,Perignano V.Livornese Est 5,43.605771,10.595708,bus,3,15,4
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL455_600,Perignano V.Gramsci 46,43.604942,10.592893,bus,3,10,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL456_600,Perignano V.Gramsci,43.605183,10.586099,bus,3,15,4
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL457_600,Perignano V.Livornese Ovest Acquedotto,43.604618,10.580563,bus,3,15,4
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL458_600,Casine V.Casine 329,43.602585,10.579687,bus,2,10,3
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL459_600,Casine V.Casine,43.600683,10.581567,bus,2,10,3
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL471_600,Casine Di Perignano,43.599313,10.584809,bus,2,7,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL475_600,Casine V.Casine 113 (Fattoria),43.598786,10.590807,bus,2,11,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL476_600,Orceto Bivio,43.593709,10.594375,bus,1,5,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL478_600,Lari V.Dei Ciliegi 62 Loc.Catelani,43.590624,10.593316,bus,1,5,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL479_600,"Lari V.Dei Ciliegi Km 2,600",43.583057,10.594361,bus,1,5,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL481_600,Lari V.Dei Ciliegi Bv Boschi 2,43.574924,10.589953,bus,1,9,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL482_600,Lari V.Dei Ciliegi 3,43.573321,10.591958,bus,1,9,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL486_600,Collemontanino (P.Za Della Vittoria 4),43.509146,10.616333,bus,1,5,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL514_600,S.Ruffino,43.561485,10.610036,bus,1,2,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL518_600,Casciana T. Pietraia,43.524082,10.612561,bus,1,3,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL519_600,Casciana T. V.D.Commercio Sud 62,43.523779,10.616088,bus,1,2,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL521_600,Cevoli V.Montecarboni,43.574398,10.627272,bus,1,5,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL522_600,Cevoli P.Za Curtatone 5,43.572258,10.617723,bus,1,5,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL523_600,Cevoli,43.573285,10.614403,bus,1,5,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL526_600,Cevoli V.Cavallini Fr 30,43.576333,10.612024,bus,1,5,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL538_600,Ripoli 2,43.578255,10.617819,bus,1,5,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL539_600,Cevoli V.Montecarboni,43.574432,10.627051,bus,2,4,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL573_600,Bellavista V.Montevaso,43.509954,10.634912,bus,1,7,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL574_600,S.Leopoldo V.Del Montevaso 7,43.514481,10.631079,bus,1,7,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL575_600,Casciana T. Cimitero,43.521799,10.620748,bus,2,12,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL576_600,Perignano V.Matteotti,43.604115,10.588862,bus,1,6,3
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL577_600,Casciana T. V.D.Alighieri 28,43.523045,10.619099,bus,2,12,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL579_600,Perignano V.Matteotti 87,43.59988,10.585487,bus,1,6,3
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL592_600,Casciana T. V.D.Alighieri Fr 69,43.524466,10.620128,bus,2,12,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL594_600,Casciana T. V.D.Commercio Bv V.Gherardi,43.529493,10.620803,bus,2,11,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL595_600,Casciana T. V.D.Commercio 59,43.5334,10.619558,bus,2,11,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL596_600,Casciana T. V.D.Commercio,43.538713,10.619188,bus,2,11,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL605_600,Casciana T. V.D.Commercio Fr 74,43.54279,10.619599,bus,2,11,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL606_600,La Muraiola V.D.Commercio Fr 26,43.545757,10.621578,bus,2,11,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL607_600,Loc.Giuncaia V.D.Commercio,43.55023,10.625523,bus,2,11,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL609_600,Perignano V.Matteotti,43.604422,10.588973,bus,1,5,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL610_600,Perignano V.Matteotti 28,43.599869,10.585343,bus,1,5,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL611_600,V.Del Commercio 214,43.55698,10.626916,bus,2,11,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL612_600,S.Ruffino Bivio (V.Del Commercio),43.564852,10.626853,bus,2,11,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL613_600,Ripoli Bivio V.D.Commercio 84,43.580446,10.629262,bus,1,8,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL614_600,Capannina V.D.Commercio Fr 77,43.582152,10.629658,bus,1,8,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL615_600,Capannina V.D.Commercio Fr 17,43.585113,10.630307,bus,1,8,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL616_600,Capannina V.D.Commercio Ang.V.Leopardi,43.589575,10.631011,bus,1,8,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL659_600,Casciana A. V.N.Sauro (Chiesa),43.537375,10.599216,bus,1,5,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL660_600,Casciana A. V.N.Sauro (Cimitero),43.535534,10.600039,bus,1,5,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL662_600,Casciana A. V.D.Colline 2,43.54151,10.599478,bus,1,6,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL663_600,Croce Bv V.D.Colline,43.543153,10.601077,bus,1,6,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL664_600,Gramugnana V.D.Colline (1),43.548934,10.603065,bus,1,6,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL665_600,Tre Camini V.D.Colline (Bv. S.Ruffino),43.554046,10.604287,bus,1,6,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL667_600,Lari V.Belvedere Case Popolari 1,43.559671,10.597588,bus,1,7,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL670_600,Lari V.Roma 162 La Villa,43.571237,10.593746,bus,1,9,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL671_600,Lari V.Dei Ciliegi 56/58,43.573546,10.591923,bus,1,9,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL672_600,Lari V.Dei Ciliegi Bv V.Boschi 1,43.575898,10.589848,bus,1,6,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL673_600,"Lari V.Dei Ciliegi Km 2,400",43.582579,10.594364,bus,1,6,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL674_600,Lari V.Dei Ciliegi Loc.Catelani,43.590918,10.593324,bus,1,6,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL675_600,Casine V.Casine (Fattoria),43.598917,10.590723,bus,2,12,3
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL676_600,Casine V.Casine,43.601059,10.581333,bus,2,9,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL678_600,Casine V.Casine Fr 353,43.60288,10.579527,bus,2,9,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL679_600,Perignano V.Livornese Ovest,43.604562,10.580805,bus,3,13,3
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL680_600,Perignano V.Gramsci,43.605061,10.58625,bus,3,13,3
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL681_600,Perignano V.Gramsci 21,43.604794,10.593129,bus,3,9,3
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL682_600,Perignano V.Livornese Est,43.606303,10.59619,bus,3,16,4
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL683_600,Perignano V.Livornese Est 106/108,43.608215,10.602817,bus,3,16,4
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL684_600,Perignano V.Livornese Est 124,43.608599,10.608175,bus,3,16,4
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL685_600,Perignano V.Livornese Est 210,43.609436,10.612766,bus,3,16,4
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL688_600,Casciana T. V.D.Commercio Sud 55,43.523777,10.615564,bus,2,8,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL707_600,Quattro Strade Di Cenaia,43.603621,10.570114,bus,2,10,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL739_600,Perignano V.Risorgimento,43.603117,10.594362,bus,2,12,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL742_600,Lari V.Sotto Gli Orti Scuole Elementari,43.56555,10.591291,bus,1,15,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL745_600,Perignano V.Risorgimento,43.603199,10.594594,bus,2,16,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL753_600,Collemontanino Pogg.Farnia,43.512648,10.612119,bus,1,5,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL776_600,Lari V.Sonnino 102,43.564355,10.59611,bus,1,7,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL779_600,Lari V.Roma 83 La Villa,43.570709,10.593532,bus,1,15,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL780_600,Lari V.Roma 3/5,43.567826,10.592317,bus,1,15,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL814_600,Lari V.Belvedere 10,43.562473,10.597881,bus,1,7,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL944_600,Perignano,43.60513,10.590133,bus,3,10,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL957_600,Poggini,43.610703,10.615412,bus,3,15,4
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL998_600,Cevoli V.D.Commercio Bv Ripoli,43.580525,10.629396,bus,2,11,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CTL999_600,Capannina V.D.Commercio 67,43.582598,10.629873,bus,2,11,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CVC055_600,Sp49 Casarsa (Fronte),43.209994,10.852906,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CVC056_600,Podere Colidodoli,43.189465,10.843294,bus,2,2,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CVC057_600,"Sp49 Km 5,500",43.182103,10.846749,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CVC335_600,Sasso Pisano,43.166704,10.864723,bus,2,3,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CVC437_600,Sasso Pisano Bivio,43.164573,10.883282,bus,1,2,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CVC472_600,La Leccia,43.193399,10.846051,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CVC560_600,Sp49 Casarsa,43.210525,10.853083,bus,2,2,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CVC561_600,La Leccia,43.193865,10.846187,bus,2,2,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CVC562_600,"Sp49 Km 5,500",43.181851,10.846131,bus,2,2,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CVC563_600,Sasso Pisano 4,43.165635,10.867514,bus,2,3,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CVC580_600,"Srt439 Km 129,500",43.217846,10.89752,bus,4,10,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CVC581_600,Castelnuovo Cimitero,43.215739,10.898537,bus,4,10,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CVC582_600,Castelnuovo Valdarno,43.210421,10.901351,bus,4,10,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CVC583_600,Castelnuovo Piazzone,43.209964,10.904534,bus,1,2,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CVC584_600,Castelnuovo Lagoni,43.213369,10.906216,bus,1,2,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CVC585_600,Castelnuovo Piazzone,43.209967,10.904421,bus,1,2,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CVC595_600,Castelnuovo Loc.Doccioli,43.194463,10.90805,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CVC627_600,Sasso Pisano 4,43.165893,10.867632,bus,1,2,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CVC628_600,Sasso Pisano,43.166657,10.864864,bus,1,2,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CVC629_600,Sp49 Bv Vecchienne,43.169066,10.857896,bus,1,2,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CVC630_600,Sasso Pisano Fabbriche,43.171508,10.85837,bus,1,2,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CVC631_600,Sp49 Casa Raffaella,43.1754,10.856275,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CVC632_600,Sp49 Km 4.800,43.184278,10.843802,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CVC633_600,Podere Colidodoli,43.189533,10.843463,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CVC634_600,Sp49 Il Poderino (Fronte),43.196482,10.848591,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CVC635_600,Sp49 Podere Bellavista,43.202033,10.849879,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CVC641_600,"Srt439 Km 138,500",43.165292,10.885142,bus,1,2,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CVC642_600,Srt439 Campo Murato,43.174489,10.906807,bus,1,2,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CVC643_600,Srt439 Il Castagno,43.200995,10.90515,bus,1,2,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CVC645_600,Castelnuovo Val Di Cecina,43.208242,10.905809,bus,2,12,3
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CVC646_600,Castelnuovo Incrocio V.Santi,43.212223,10.899454,bus,2,12,3
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CVC649_600,Bagno Al Morbo,43.229358,10.886887,bus,2,12,3
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CVC775_600,Sasso Pisano Bivio,43.164479,10.883266,bus,2,3,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CVC787_600,"Srt439 Fronte Km 129,500",43.218215,10.897462,bus,2,12,3
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CVC788_600,Castelnuovo Cimitero,43.215694,10.898725,bus,2,12,3
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CVC789_600,Castelnuovo Il Canale,43.212457,10.899373,bus,4,10,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CVC790_600,Castelnuovo Valdarno,43.210487,10.901257,bus,2,12,3
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CVC792_600,Castelnuovo Val Di Cecina,43.208629,10.905782,bus,4,10,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CVC793_600,Castelnuovo V.C. Comune,43.20557,10.905359,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CVC794_600,Srt439 Il Castagno,43.200805,10.904848,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CVC795_600,Doccioli,43.194778,10.907766,bus,1,2,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CVC796_600,Srt439 Campo Murato,43.174431,10.906203,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CVC798_600,Srt439 Km 138.500,43.165423,10.885196,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CVC802_600,Sasso Pisano Fabbriche,43.171365,10.858127,bus,2,3,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CVC816_600,Sp49 Podere Bellavista,43.202111,10.849848,bus,2,2,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CVC817_600,Sp49 Il Poderino,43.196306,10.848477,bus,2,2,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CVC818_600,"Sp49 Km 4,800",43.18461,10.843829,bus,2,2,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CVC819_600,Sp49 Casa Raffaella,43.175329,10.856258,bus,2,2,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CVC821_600,Sp49 Bv Vecchienne,43.169022,10.857824,bus,2,3,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CVC990_600,Bruciano,43.189492,10.906113,bus,1,2,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,CVC991_600,Bruciano,43.189493,10.906011,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,EMP349_600,Terrafino,43.702804,10.908779,bus,2,11,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,EMP445_600,Empoli Santa Maria A Ripa Circolo,43.72021,10.927947,bus,1,10,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,EMP449_600,Osteria Bianca Stilnovo,43.695954,10.902728,bus,2,13,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,EMP543_600,Empoli V.Cavour 62,43.717912,10.944808,bus,1,5,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,EMP651_600,Osteria Bianca,43.691871,10.899231,bus,2,11,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,EMP734_600,Empoli V.R.Sanzio Vill.Scolastico,43.71642,10.93245,bus,2,18,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,EMP744_600,Empoli V.Sanzio 178,43.716514,10.932739,bus,1,5,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,EMP746_600,Empoli Bv Fucecchio C/O Distrib.,43.715369,10.921255,bus,2,14,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,EMP752_600,Osteria Bianca,43.692246,10.89941,bus,2,13,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,EMP774_600,Empoli Fr Bar Corsi,43.721971,10.938815,bus,1,10,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,EMP799_600,P.Za Guido Guerra,43.722448,10.947047,bus,1,10,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,EMP844_600,Empoli Bv Ospedale,43.720147,10.933761,bus,1,10,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,EMP848_600,Terrafino Bv Zona Industriale,43.705659,10.911448,bus,2,13,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,EMP857_600,Osteria Bianca V.T.Romagnola 247,43.694511,10.901588,bus,2,11,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,EMP864_600,Empoli V.R.Sanzio Vill.Scolastico,43.716552,10.944399,bus,2,17,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,EMP865_600,Empoli Stazione,43.716385,10.950813,bus,2,32,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,EMP870_600,Empoli P.Za Matteotti,43.722203,10.944124,bus,1,10,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,EMP949_600,Terrafino Bar,43.702398,10.908283,bus,2,13,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,EMP958_600,Terrafino Bv Zona Industriale,43.705659,10.911663,bus,2,11,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,EMP960_600,Empoli Bv Fucecchio,43.715737,10.92173,bus,2,16,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,EMP984_600,Empoli,43.719958,10.949693,bus,2,15,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,FAU001_600,Acciaiolo,43.551491,10.504942,bus,1,5,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,FAU020_600,Poggio Pallone,43.586513,10.483941,bus,3,7,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,FAU025_600,V.Querciole Incrocio,43.571148,10.534762,bus,3,7,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,FAU108_600,Fauglia,43.569322,10.517576,bus,3,7,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,FAU130_600,V.P.Pallone Fr Cimitero Bv Colle,43.5863,10.48723,bus,3,7,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,FAU131_600,V.Botra 9,43.584615,10.491309,bus,3,7,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,FAU134_600,V.Botra 3 Valle Chiara,43.579636,10.498231,bus,3,7,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,FAU142_600,V.Botra Inc.V.Pantane,43.575921,10.500671,bus,3,7,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,FAU145_600,V.Sorbo Fr 72,43.574599,10.504779,bus,3,7,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,FAU156_600,V.Sorbo 33,43.572691,10.507574,bus,3,7,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,FAU164_600,V.Volterra C/O La Gatta,43.607851,10.502401,bus,1,8,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,FAU165_600,Valtriano,43.608277,10.510324,bus,1,8,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,FAU166_600,La Leccia Bv Mazzoncino,43.6094,10.518276,bus,1,8,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,FAU178_600,Fauglia V.Garibaldi 89,43.57064,10.5138,bus,3,7,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,FAU181_600,Fauglia,43.5695,10.517159,bus,3,9,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,FAU367_600,Valtriano,43.607889,10.511419,bus,1,8,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,FAU394_600,V.Botra Fr 3,43.579839,10.498064,bus,3,9,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,FAU395_600,V.Botra Bv V.Pantane,43.576027,10.500761,bus,3,9,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,FAU400_600,V.Sorbo 78,43.574822,10.504397,bus,3,9,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,FAU409_600,V.Sorbo Civico 20,43.572758,10.507625,bus,3,9,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,FAU411_600,V.Garibaldi 30,43.57072,10.513906,bus,3,9,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,FAU414_600,V.Querciole Bv Montalto,43.573675,10.525285,bus,3,9,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,FAU416_600,V.Querciole Il Foro,43.573724,10.52814,bus,3,9,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,FAU444_600,Botteghino Bivio,43.571343,10.534389,bus,3,9,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,FAU458_600,V.Querciole Loc.L Foro,43.573482,10.528606,bus,3,7,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,FAU509_600,Sp Cucigliana-Lorenzana 1,43.563026,10.535546,bus,1,4,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,FAU536_600,Poggio D'Oro,43.607619,10.502202,bus,1,8,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,FAU557_600,V.Querciole Bv Montalto,43.573744,10.525682,bus,3,7,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,FAU581_600,Acciaiolo V.Marconi Fr 20,43.551385,10.507871,bus,1,5,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,FAU650_600,Bivio Acciaiolo,43.551173,10.511407,bus,1,5,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,FAU652_600,Acciaiolo V.Della Tora 1,43.551773,10.50183,bus,1,5,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,FAU653_600,Bivio Luciana,43.547978,10.49227,bus,1,5,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,FAU669_600,Acciaiolo V.Marconi 6,43.551275,10.511061,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,FAU670_600,Acciaiolo V.Marconi 18,43.551447,10.508094,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,FAU671_600,Acciaiolo,43.551646,10.504145,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,FAU672_600,Acciaiolo V.Della Tora 2,43.551827,10.501591,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,FAU673_600,Acciaiolo V.Della Tora 10,43.547996,10.492032,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,FAU674_600,Acciaiolo V.Della Tora Fr 2,43.552036,10.483742,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,FAU695_600,Acciaiolo V.Della Tora,43.551733,10.483913,bus,1,5,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,FAU712_600,Sp Cucigliana-Lorenzana Galliano,43.562594,10.535735,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,FAU754_600,Fauglia Bv Querciole 19,43.570696,10.520194,bus,3,7,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,FAU755_600,Fauglia Querciole 19,43.570534,10.51978,bus,3,9,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,FUC067_600,Fucecchio Ponte Arno,43.72055,10.813006,bus,1,17,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,FUC071_600,Fucecchio V.Dante 126,43.724224,10.803929,bus,3,23,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,FUC072_600,Fucecchio Vivaio,43.721835,10.7999,bus,3,23,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,FUC073_600,Fucecchio Samo,43.720362,10.797412,bus,3,23,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,FUC111_600,Fucecchio Ospedale Park,43.731464,10.807308,bus,1,6,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,FUC119_600,Fucecchio Ospedale,43.732219,10.808584,bus,1,4,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,FUC366_600,S.Pierino Alimentari,43.713926,10.817315,bus,1,17,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,FUC374_600,Fucecchio Concessionaria Scotti,43.718926,10.794975,bus,3,23,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,FUC416_600,S.Pierino,43.715404,10.814991,bus,1,17,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,FUC418_600,Fucecchio,43.727125,10.807255,bus,3,54,3
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,FUC450_600,Fucecchio V.Tea,43.726888,10.81288,bus,1,4,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,FUC451_600,Fucecchio P.Za D.Vergine,43.729379,10.811952,bus,1,4,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,FUC452_600,Fucecchio Panificio V.Sottovalle,43.733662,10.807191,bus,1,4,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,FUC453_600,Fucecchio V.Buonaparte,43.733563,10.803786,bus,1,4,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,FUC454_600,Fucecchio V.Le Buozzi 107,43.731765,10.802325,bus,1,4,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,FUC455_600,Fucecchio V.Le Buozzi Bar Jolly,43.729743,10.804863,bus,1,4,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,FUC456_600,Fucecchio V.Le Buozzi Fr Bar Sport,43.729909,10.804831,bus,1,5,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,FUC457_600,Fucecchio V.Le Buozzi Distributore,43.731834,10.802439,bus,1,5,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,FUC458_600,Fucecchio V.Buonaparte Fr Cen.Ti,43.733504,10.804087,bus,1,5,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,FUC459_600,Fucecchio V.Sottovalle Fr Panificio,43.733492,10.807152,bus,1,5,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,FUC460_600,Fucecchio Ospedale,43.732377,10.808182,bus,1,5,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,FUC461_600,Fucecchio V.Pacchi 4,43.728692,10.811616,bus,1,5,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,FUC462_600,Fucecchio V.Tea Fr P.A.,43.726709,10.812814,bus,1,5,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,FUC505_600,Fucecchio Le Buche Scuole,43.723639,10.81283,bus,1,17,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,FUC524_600,Galleno,43.774481,10.71841,bus,2,5,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,FUC564_600,Fucecchio V.Roma Scuole Ist.Checchi,43.724644,10.811352,bus,2,19,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,FUC619_600,Galleno,43.774664,10.718002,bus,3,6,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,FUC803_600,Fucecchio V.Battisti Centrale Enel,43.726363,10.811956,bus,1,18,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,FUC838_600,Fucecchio Concessionaria Scotti,43.719057,10.795427,bus,3,22,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,FUC839_600,Fucecchio Fr Samo,43.720657,10.798123,bus,3,22,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,FUC840_600,Fucecchio Fr Vivaio,43.721937,10.800325,bus,3,22,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,FUC841_600,Fucecchio V.Dante 120,43.724369,10.804438,bus,3,22,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,FUC843_600,Fucecchio Ponte Arno,43.720328,10.812738,bus,1,16,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,FUC844_600,S.Pierino,43.715349,10.814943,bus,1,16,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,FUC845_600,S.Pierino V.Sanminiatese 126,43.713726,10.817454,bus,1,16,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,FUC846_600,S.Pierino Cimitero,43.70766,10.823132,bus,1,16,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,GUA133_600,Grisella,43.31295,10.675571,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,GUA335_600,Ponte Sul Cecina Sp18 (Dir.Cecina),43.322789,10.669883,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,GUA339_600,Ponte Sul Cecina Sp18 (Dir.Sassa),43.322556,10.669791,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,GUA429_600,Grisella,43.313059,10.675615,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,GUA803_600,Casino Di Terra,43.329027,10.668517,bus,2,3,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,GUA844_600,Casino Di Terra,43.328895,10.668059,bus,2,3,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,LAJ022_600,Bonifica Bivio,43.473568,10.763423,bus,1,11,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,LAJ138_600,Podere San Giovanni,43.442598,10.721837,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,LAJ146_600,Lajatico,43.475369,10.728467,bus,2,7,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,LAJ150_600,La Sterza Sp45,43.498037,10.726094,bus,2,7,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,LAJ154_600,La Sterza Park,43.498252,10.726041,bus,2,15,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,LAJ185_600,La Sterza,43.498903,10.725921,bus,2,12,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,LAJ224_600,Orciatico P.Za Del Popolo,43.434765,10.725121,bus,1,2,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,LAJ244_600,Lajatico Ex Distrib.,43.491384,10.739756,bus,1,11,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,LAJ245_600,Bonifica Bivio,43.473197,10.763277,bus,1,11,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,LAJ246_600,Srt439 Bv Malarampa,43.466206,10.7746,bus,1,13,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,LAJ261_600,La Sterza Sp45,43.498081,10.725964,bus,2,6,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,LAJ308_600,S.Giovanni Val D'Era,43.459023,10.758512,bus,2,6,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,LAJ342_600,Spedaletto Bivio,43.457749,10.782005,bus,1,13,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,LAJ469_600,Quercioli Bivio,43.433498,10.75668,bus,1,2,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,LAJ549_600,Srt 439 Bv Malarampa,43.467044,10.77442,bus,1,14,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,LAJ553_600,Lajatico Chiesa,43.4771,10.729993,bus,2,7,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,LAJ565_600,Madonnine Bivio,43.459314,10.737501,bus,2,6,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,LAJ566_600,Sp45 Km 2.300,43.481138,10.729727,bus,2,7,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,LAJ569_600,La Fornacina,43.468498,10.722031,bus,2,7,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,LAJ570_600,Lajatico Scuole,43.47295,10.728012,bus,2,7,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,LAJ617_600,La Sterza,43.498944,10.725842,bus,2,12,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,LAJ618_600,Lajatico Ex Distrib.,43.490276,10.741605,bus,1,11,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,LAJ890_600,Sp45 Casa Parri,43.471667,10.726676,bus,2,7,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,LAJ897_600,Lajatico Chiesa,43.477371,10.730549,bus,2,6,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,LAJ900_600,Lajatico,43.475658,10.727888,bus,2,6,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,LAJ908_600,Lajatico V.Le Fonti,43.472831,10.726626,bus,2,6,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,LAJ916_600,Madonnine Bivio,43.459267,10.737214,bus,2,6,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,LAJ932_600,Orciatico P.Za Del Popolo,43.43491,10.725072,bus,1,4,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,LAJ934_600,Orciatico P.Za Manzoni,43.435522,10.72341,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,LAJ937_600,Orciatico V.Nuova 21,43.437462,10.721198,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,LAJ938_600,Sp45 San Salvatore,43.458826,10.742328,bus,2,6,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,LAJ946_600,S.Giovanni Val D'Era,43.459127,10.758984,bus,2,6,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,LAJ947_600,Srt439 Podere Lupinelli,43.442573,10.772275,bus,1,3,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,LAJ948_600,Quercioli Bivio,43.433628,10.756623,bus,1,3,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,LAJ949_600,Srt439 Podere Lupinelli,43.442749,10.772449,bus,1,2,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,LAJ950_600,Sp45 San Salvatore,43.458933,10.744224,bus,2,6,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,LAJ951_600,"Sp45 Km 2,300",43.480124,10.729507,bus,2,6,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,LAJ952_600,La Fornacina,43.468027,10.721642,bus,2,6,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,LAJ968_600,Srt439 Quercioli Bivio,43.430919,10.759675,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,LAJ969_600,Srt439 Quercioli Bivio,43.431822,10.759294,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,LAJ974_600,Spedaletto Bivio,43.458037,10.78181,bus,1,14,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,LI0102_600,V.L.Da Vinci Fr Costiero,43.582384,10.32426,bus,1,17,14
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,LI0114_600,V.L.Da Vinci Staz.Calambrone,43.580165,10.323043,bus,1,17,14
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,LI0460_600,V.L.Da Vinci 10,43.572702,10.319238,bus,1,17,14
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,LI0461_600,V.Firenze Fr Floramarket,43.566781,10.323932,bus,1,16,14
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,LI0462_600,V.Firenze C/O Ex Stazione,43.563862,10.324909,bus,1,16,14
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,LI0463_600,V.Nievo Fr Bar Saltarelli,43.559444,10.326406,bus,1,16,14
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,LI0464_600,V.Le Carducci Fr 21,43.553106,10.320861,bus,1,17,14
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,LI0465_600,Livorno P.Za Della Repubblica,43.552709,10.313137,bus,1,33,28
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,LI0705_600,V.Carducci Fr Giardino,43.553105,10.320861,bus,1,16,14
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,LI0706_600,V.L.Da Vinci Fr 10,43.573021,10.319228,bus,1,16,14
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,LI0707_600,V.L.Da Vinci 19,43.585166,10.313874,bus,1,16,14
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,LI0777_600,V.L.Da Vinci 5 (Poulenc),43.574622,10.3201,bus,1,16,14
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,LI1704_600,V.L.Da Vinci Scolmatore,43.585648,10.313395,bus,1,17,14
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,LI1705_600,V.L.Da Vinci Costiero Gas 23,43.582433,10.324122,bus,1,16,14
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,LI1706_600,V.L.Da Vinci Civico 21,43.580181,10.322887,bus,1,16,14
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,LI1707_600,V.L.Da Vinci Fr 9,43.574843,10.320385,bus,1,17,14
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,LI1715_600,Darsena Marzocco,43.583701,10.304545,bus,1,16,14
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,LI1716_600,V.Nievo Fr Cinema Aurora,43.554459,10.326967,bus,1,16,14
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,LI1721_600,V.Firenze Fr Ex Stazione,43.563448,10.325341,bus,1,17,14
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,LI1727_600,V.Firenze C/O Cinema Aurora,43.554573,10.327246,bus,1,17,14
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,LI1728_600,Obelisco Darsena Marzocco,43.583699,10.303926,bus,1,17,14
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,LI2627_600,V.Firenze 19 C/O Bar Saltarelli,43.559351,10.326729,bus,1,17,14
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,LI2628_600,Ss1 Aurelia C/O Cimiteri Comunali,43.568299,10.32371,bus,1,17,14
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,MMO001_600,Viale Matteotti N.18,43.14621,10.858561,bus,2,2,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,MMO002_600,Viale Matteotti Opp. N.18,43.146232,10.858388,bus,1,2,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,MMO207_600,Monterotondo,43.148319,10.854711,bus,2,4,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,MMO208_600,Monterotondo Bivio,43.145779,10.887359,bus,1,2,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,MMO604_600,Monterotondo Bivio (Dir.Monterotondo),43.146023,10.886569,bus,2,2,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,MMO607_600,"Srt398 Km 1,900",43.145426,10.867743,bus,2,2,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,MMO611_600,"Srt398 Km 2,600 (Dir.Monterotondo)",43.145777,10.860053,bus,2,2,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,MMO612_600,"Srt329 Fronte Km 2,600",43.145705,10.859963,bus,1,2,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,MMO613_600,"Srt398 Km 1,900",43.145266,10.867386,bus,1,2,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,MSC592_600,Casagiustri,43.332813,10.560773,bus,2,2,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,MSC610_600,Casagiustri,43.332754,10.560852,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,MVA028_600,Montopoli V.Vallelunga,43.674006,10.762535,bus,1,12,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,MVA029_600,S.Romano Cimitero,43.684289,10.759538,bus,1,12,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,MVA030_600,Angelica V.T.Romagnola 59,43.683181,10.747182,bus,1,4,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,MVA041_600,Capanne,43.67606,10.733834,bus,1,9,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,MVA062_600,Castel Del Bosco,43.667326,10.706668,bus,1,8,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,MVA071_600,Castel Del Bosco Chiesa,43.664016,10.702299,bus,1,8,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,MVA073_600,Pontenuovo Fr Casa Colonica,43.670244,10.717187,bus,1,8,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,MVA074_600,Capanne V.Toscoromagnola,43.675203,10.73096,bus,1,9,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,MVA075_600,Loc.Fontanelle V.T.Romagnola,43.681318,10.743373,bus,1,4,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,MVA106_600,Angelica,43.685108,10.75193,bus,2,5,4
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,MVA107_600,Angelica V.T.Romagnola Fr 49,43.683103,10.746582,bus,2,5,4
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,MVA108_600,Loc.Fontanelle V.T.Romagnola,43.680955,10.74266,bus,2,5,4
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,MVA109_600,Capanne Madonna Buon Viaggio,43.675183,10.730711,bus,1,13,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,MVA110_600,Pontenuovo V.T.Romagnola 51,43.670084,10.716082,bus,1,11,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,MVA111_600,Castel Del Bosco,43.667044,10.70603,bus,1,11,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,MVA114_600,Castel Del Bosco Chiesa,43.664259,10.702462,bus,1,11,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,MVA116_600,Montopoli,43.67157,10.757285,bus,1,12,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,MVA117_600,Montopoli Scuole,43.67177,10.753276,bus,1,12,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,MVA118_600,Montopoli Ang.V.Carducci,43.674323,10.745884,bus,1,12,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,MVA119_600,Capanne V.Dante 20,43.676393,10.739437,bus,1,12,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,MVA120_600,Marti V.Musciana (Ang V.D.Pino),43.668069,10.728348,bus,1,6,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,MVA121_600,Marti V.Musciana (Sgc),43.671945,10.725556,bus,1,6,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,MVA122_600,Marti V.Musciana (Lato V.D.Pino),43.665732,10.735041,bus,1,4,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,MVA123_600,Marti V.Musciana 120,43.662491,10.738452,bus,1,4,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,MVA124_600,Marti V.Musciana 8,43.654737,10.7403,bus,1,4,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,MVA127_600,Marti Porta Fiorentina,43.651797,10.74171,bus,1,4,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,MVA128_600,Marti Porta Fiorentina,43.651977,10.741695,bus,1,4,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,MVA129_600,Marti V.Musciana,43.655302,10.740304,bus,1,4,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,MVA130_600,Marti V.Musciana 73,43.662784,10.738665,bus,1,4,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,MVA131_600,Marti V.Musciana Fr V.D.Pino,43.668816,10.727931,bus,1,5,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,MVA132_600,Marti V.Musciana (Sterrato),43.665953,10.734648,bus,1,4,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,MVA133_600,Marti V.Musciana (Sgc),43.671955,10.725681,bus,1,5,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,MVA134_600,Capanne V.Dante,43.676413,10.738929,bus,2,9,4
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,MVA137_600,Montopoli V.Dante Distributore,43.67429,10.745699,bus,2,9,4
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,MVA139_600,Montopoli V.Vallelunga,43.673931,10.762676,bus,3,9,4
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,MVA140_600,S.Romano Fr Cimitero,43.684291,10.75967,bus,3,9,4
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,MVA187_600,Marti,43.6499,10.743684,bus,1,4,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,MVA211_600,Montopoli Scuole,43.67186,10.753033,bus,2,9,4
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,MVA321_600,S.Romano,43.686774,10.761378,bus,4,9,4
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,MVA322_600,S.Romano Stazione Fs,43.690496,10.760242,bus,4,35,24
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,MVA396_600,Capanne,43.67666,10.736816,bus,1,13,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,MVA397_600,S.Romano,43.686948,10.76185,bus,5,26,4
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,MVA422_600,S.Romano V.Lazio 12,43.685673,10.752037,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,MVA423_600,S.Romano V.Lavialla 20,43.68629,10.752029,bus,4,6,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,MVA445_600,Tesorino Fr Stabilimento Podere Gobbi,43.647704,10.763129,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,MVA446_600,Tesorino V.Xxiv Maggio Ex Scuole,43.644825,10.769442,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,MVA447_600,Montopoli,43.671384,10.757324,bus,3,13,8
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,MVA465_600,Tesorino Stabilimento,43.647965,10.763478,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,MVA466_600,Tesorino V.Xxiv Maggio Ex Scuole,43.645026,10.769265,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,MVA505_600,S.Romano Stazione Fs,43.690179,10.760257,bus,1,6,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,MVA514_600,S.Romano V.Caduti Dei Lager 75,43.688757,10.749747,bus,3,8,6
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,MVA515_600,S.Romano V.Cavour 100,43.690322,10.756549,bus,5,14,6
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,MVA551_600,S.Romano V.Lavialla,43.688416,10.750287,bus,4,6,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,MVA559_600,S.Romano V.Cavour Fr 102,43.690387,10.756795,bus,3,9,6
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,MVA560_600,S.Romano V.Caduti Dei Lager 19,43.688979,10.749572,bus,2,8,6
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,MVA606_600,Marti Bivio V.T.Romagnola,43.672221,10.724247,bus,1,13,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,MVA608_600,Capanne V.Toscoromagnola (Uscita Sgc),43.672993,10.726586,bus,1,16,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,MVA613_600,Angelica,43.685822,10.753525,bus,2,4,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,MVA758_600,S.Romano V.Cavour Fr 156,43.691008,10.752497,bus,3,9,6
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,MVA759_600,S.Romano V.Cavour 154,43.690914,10.752367,bus,5,14,6
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,MVC060_600,Casino Di Terra Bivio,43.329366,10.671274,bus,1,2,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,MVC103_600,Ponteginori Fr Cantoniera,43.335833,10.744921,bus,1,2,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,MVC104_600,"Srt68 Fronte Km 23,300",43.342508,10.750633,bus,1,2,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,MVC112_600,Bivio Querceto Sp18 (Dir.Cecina),43.293089,10.698727,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,MVC113_600,S.Maria Degli Angeli Sp18 (Dir.Cecina),43.296299,10.696189,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,MVC123_600,Gabella Di La Sassa,43.268322,10.7067,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,MVC136_600,Ponteginori,43.335524,10.742162,bus,1,2,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,MVC139_600,La Bacchettona,43.402016,10.782724,bus,2,2,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,MVC198_600,Montecatini Val Di Cecina,43.392229,10.748861,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,MVC271_600,Ponteginori Stazione Fs,43.334881,10.742004,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,MVC279_600,Saline Loc.S.Domenico,43.359416,10.803108,bus,1,2,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,MVC282_600,"Sp32 Km 0,400",43.403591,10.771213,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,MVC290_600,"Sp32 Km 0,600",43.403857,10.76862,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,MVC333_600,"Sp18 Fronte Km 5,900",43.284042,10.701246,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,MVC334_600,Podere Debbioni (Sp18 Dir.Ceci),43.301935,10.690202,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,MVC340_600,S.Maria Degli Angeli Sp18 (Dir.La Sassa),43.296218,10.696136,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,MVC341_600,Bivio Querceto Sp18 (Dir.La Sassa),43.292823,10.698736,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,MVC342_600,"Sp18 Km 5,900",43.284288,10.700968,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,MVC345_600,"Sp32 Km 0,080",43.402853,10.774788,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,MVC346_600,"Sp32 Km 0,060",43.402698,10.774813,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,MVC362_600,"Sp18 Fronte Km 10,700",43.244074,10.713237,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,MVC363_600,"Sp18 Fronte Km 8,600",43.261339,10.709088,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,MVC367_600,"Sp18 Km 8,600",43.260486,10.709508,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,MVC368_600,"Sp18 Km 9,800",43.250967,10.708564,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,MVC369_600,"Sp18 Km 10,300",43.246393,10.711212,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,MVC373_600,"Sp18 Km 10,700",43.244137,10.713089,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,MVC614_600,Gabella Di La Sassa,43.267954,10.706728,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,MVC623_600,"Sp32 Km 1,800",43.403899,10.756731,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,MVC624_600,"Sp32 Km 2,800",43.403695,10.749886,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,MVC625_600,Bivio Ligia,43.400982,10.748792,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,MVC626_600,"Sp32 Km 4,200",43.394876,10.748453,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,MVC721_600,Sp18 Pod.Bottaccina,43.246814,10.71076,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,MVC722_600,"Sp18 Fronte Km 9,800",43.250915,10.708666,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,MVC725_600,Podere Debbioni (Sp18 Dir.Sasso),43.302071,10.689829,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,MVC797_600,"Srt68 Fronte Km 25,600",43.352477,10.773472,bus,1,2,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,MVC801_600,Ponteginori Cantoniera,43.336031,10.74517,bus,1,2,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,MVC802_600,Casino Di Terra Bivio Fr Cantoniera,43.329436,10.671183,bus,1,2,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,MVC848_600,"Srt68 Km 23,300",43.342422,10.750621,bus,1,2,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,MVC850_600,"Srt68 Km 25,600",43.352523,10.77368,bus,1,2,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,MVC856_600,La Bacchettona,43.401934,10.782728,bus,2,2,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,MVC857_600,"Sp32 Km 1,500",43.402743,10.759006,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,MVC858_600,Bivio Ligia (Dir.Montecatini),43.400988,10.74861,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,MVC859_600,"Sp32 Le Tinte Km 4,200",43.394688,10.748224,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,MVC863_600,Montecatini Val Di Cecina,43.392261,10.748662,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,MVC864_600,"Sp32 Km 2,800",43.403825,10.750196,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,MVC867_600,"Sp32 Km 1,500",43.402221,10.759251,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,MVC878_600,"Sp32 Km 1,800",43.403832,10.756787,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,MVC971_600,Ponteginori,43.335628,10.742037,bus,1,2,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,MVM039_600,Canneto,43.200546,10.737607,bus,2,3,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,MVM210_600,Monteverdi Marittimo,43.1772,10.714898,bus,2,3,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,MVM356_600,"Srt329 Fronte Km 25,450",43.196633,10.740538,bus,2,3,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,MVM357_600,Canneto Inizio Paese (Dir.Cecina),43.198701,10.737675,bus,2,3,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,MVM358_600,Podere Le Fornacelle (Dir.Cecina),43.204003,10.734645,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,MVM359_600,Podere Casalino (Dir. Cecina),43.209481,10.732806,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,MVM360_600,Sp18 Monterufoli Bivio,43.22041,10.735646,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,MVM361_600,"Sp18 Fronte Km 12,300",43.231436,10.720291,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,MVM370_600,Podere Casalino (Dir.Canneto),43.209386,10.732747,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,MVM371_600,Sp18 Monterufoli Fronte Bivio,43.220506,10.735362,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,MVM372_600,"Sp18 Km 12,300",43.230639,10.72002,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,MVM374_600,Canneto Inizio Paese (Dir.Larderello),43.198671,10.737558,bus,2,3,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,MVM384_600,"Canneto Sp T329 Fronte Km 24,950",43.197669,10.737881,bus,2,3,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,MVM390_600,Monteverdi Marittimo,43.177161,10.714808,bus,2,3,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,MVM414_600,Monteverdi M.Mo S. Martino,43.179048,10.724201,bus,2,3,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,MVM582_600,"Srt329 Km 25,450",43.196442,10.74048,bus,2,3,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,MVM716_600,Podere Le Fornacelle (Dir.Canneto),43.204259,10.734477,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,MVM939_600,Canneto,43.200322,10.73772,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,MVM955_600,"Canneto Sp 329 Km 25,000",43.19841,10.737864,bus,2,3,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,ORP022_600,Orciano V.Molini A Vento Fr 16,43.495352,10.512915,bus,1,2,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,ORP148_600,Orciano,43.494188,10.51067,bus,1,3,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,ORP662_600,Orciano V.Molini A Vento,43.49536,10.513186,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PAL005_600,Baccanella,43.596948,10.715765,bus,2,9,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PAL029_600,Baccanella Via Puccini,43.598691,10.713466,bus,2,9,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PAL035_600,Montefoscoli V.Giardino 2,43.578902,10.757745,bus,1,6,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PAL036_600,Montefoscoli V.D.Colline Bivio,43.573015,10.76155,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PAL059_600,Montefoscoli V.Rimessa Inc. V.Prov.,43.580366,10.727362,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PAL069_600,Baccanella Via Puccini,43.598728,10.713289,bus,2,9,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PAL090_600,Colleoli,43.61914,10.758451,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PAL097_600,Montanelli,43.591715,10.719158,bus,2,9,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PAL112_600,Forcoli,43.604391,10.703499,bus,2,9,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PAL192_600,Molino Del Carfalo,43.562081,10.748837,bus,2,2,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PAL202_600,Montefoscoli,43.576921,10.754203,bus,1,4,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PAL209_600,Palaia V.Della Pieve 16,43.606369,10.774511,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PAL210_600,Palaia V.S.Martino Cimitero,43.613438,10.771436,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PAL211_600,Loc.La Ripa V.S.Martino Fr 25,43.613597,10.76678,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PAL212_600,Montefoscoli V.Rimessa,43.580279,10.727646,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PAL215_600,Molino Del Carfalo,43.562299,10.748995,bus,2,2,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PAL216_600,Montefoscoli V.Giardino Fr 2,43.578951,10.757903,bus,1,6,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PAL217_600,Fattoria Di Pozzo (Lato Sx Chiesa),43.591923,10.778096,bus,1,6,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PAL218_600,Loc.La Palazzina,43.599404,10.784562,bus,1,6,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PAL219_600,Palaia Scuole,43.605295,10.775869,bus,1,6,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PAL220_600,Palaia V.S.Francesco 3,43.605122,10.774419,bus,3,8,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PAL221_600,Palaia V.Xx Settembre 24,43.60549,10.767523,bus,1,7,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PAL222_600,Palaia V.Palaiese 8,43.602882,10.760892,bus,1,7,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PAL223_600,Partino,43.600554,10.752583,bus,1,7,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PAL224_600,Partino V.Palaiese Dopo Fr 46,43.601581,10.746107,bus,1,7,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PAL226_600,Forcoli V.D.Alighieri 15,43.602402,10.707992,bus,2,9,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PAL227_600,Forcoli V.S.Francesco Fr 9,43.607246,10.695656,bus,2,8,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PAL228_600,S.Andrea V.S.Francesco 42,43.609885,10.689845,bus,2,8,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PAL230_600,Palaia,43.605061,10.771465,bus,2,8,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PAL241_600,"Partino V.Palaiese Km 14,700",43.599978,10.754846,bus,1,7,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PAL249_600,S.Andrea V.S.Francesco 13,43.609003,10.691043,bus,2,9,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PAL250_600,Forcoli V.S.Francesco 7,43.607026,10.695922,bus,2,9,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PAL252_600,Montefoscoli V.D.Colline Fr Bivio,43.573365,10.762204,bus,1,3,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PAL253_600,Forcoli,43.604179,10.703558,bus,2,9,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PAL254_600,Forcoli V.D.Alighieri 24/26,43.602253,10.708064,bus,2,9,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PAL260_600,Baccanella V.Puccini 17,43.596941,10.715635,bus,2,9,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PAL261_600,Montanelli V.Puccini Fr 2,43.591461,10.719205,bus,2,9,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PAL262_600,Villa Saletta V.Palaiese Fr 52,43.597534,10.735351,bus,1,7,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PAL273_600,Partino V.Palaiese 46,43.601436,10.746749,bus,1,7,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PAL274_600,Partino,43.600346,10.752637,bus,1,7,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PAL275_600,"Partino V.Palaiese Fr Km 14,700",43.599884,10.75487,bus,1,7,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PAL276_600,Palaia V.Palaiese Fr 8,43.602988,10.761029,bus,1,7,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PAL295_600,Palaia V.Xx Settembre 1,43.605201,10.768217,bus,1,7,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PAL296_600,Palaia,43.605125,10.771323,bus,2,8,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PAL298_600,Palaia V.S.Francesco 6,43.605187,10.774856,bus,3,8,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PAL299_600,Palaia V.S.Francesco 24,43.604578,10.77616,bus,1,6,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PAL301_600,Loc.La Palazzina V.Palaiese 36,43.5992,10.784657,bus,1,6,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PAL302_600,Loc.La Valle V.Palaiese 40,43.596124,10.783968,bus,1,6,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PAL303_600,Fattoria Di Pozzo,43.591983,10.778028,bus,1,6,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PAL304_600,Montefoscoli Tempio,43.583612,10.759843,bus,1,6,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PAL305_600,S.Gervasio,43.628772,10.713246,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PAL306_600,Montefoscoli,43.576862,10.754038,bus,1,3,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PAL317_600,Montefoscoli V.Rimessa,43.580798,10.736807,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PAL318_600,V.Delle Colline (Poggio),43.573,10.727139,bus,1,0,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PAL319_600,Tabaccaia Di Peccioli,43.56483,10.738644,bus,1,1,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PAL320_600,Montefoscoli Belvedere,43.57694,10.752982,bus,1,3,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PAL321_600,Montefoscoli Belvedere,43.576739,10.752706,bus,1,4,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PAL324_600,Palaia V.Palaiese Pettirosso,43.607892,10.776574,bus,2,2,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PAL325_600,Palaia V.Palaiese Bivio Agliati,43.618793,10.780891,bus,2,2,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PAL326_600,Chiecinella V.Palaiese 20 Caminetto,43.620815,10.777062,bus,2,2,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PAL327_600,Chiecinella V.S.Chiara Fr 14,43.63306,10.772334,bus,2,2,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PAL336_600,V.Delle Colline (Poggio),43.573258,10.727205,bus,1,0,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PAL348_600,Tabaccaia Di Peccioli,43.564837,10.738779,bus,1,1,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PAL353_600,S.Gervasio,43.628375,10.713301,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PAL354_600,S.Gervasio V.S.Gervasio Fr 33,43.627212,10.714323,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PAL355_600,Borgata S.Gervasio Bv Forcoli,43.618922,10.719793,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PAL360_600,Loc.Trivio V.S.Gervasio,43.617844,10.728813,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PAL363_600,Loc.Trivio V.S.Gervasio,43.617647,10.72853,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PAL364_600,Colleoli,43.619069,10.75843,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PAL365_600,Loc.La Ripa V.S.Martino 25,43.613545,10.766562,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PAL366_600,Palaia V.S.Martino Cimitero,43.613209,10.771711,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PAL368_600,Palaia V.Della Pieve Fr 18,43.606409,10.774436,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PAL374_600,Villa Saletta V.Palaiese 52,43.597222,10.73533,bus,1,7,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PAL406_600,Montefoscoli V.Rimessa,43.580389,10.738179,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PAL408_600,Montefoscoli Bivio,43.573391,10.761705,bus,1,4,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PAL441_600,Palaia Fr Pettirosso,43.607914,10.77683,bus,2,2,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PAL442_600,Palaia V.Palaiese Bivio Agliati,43.618754,10.781144,bus,2,2,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PAL443_600,Palaia V.Palaiese Il Caminetto,43.621395,10.776613,bus,2,2,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PAL444_600,Chiecinella V.S.Chiara 14,43.633213,10.77228,bus,2,2,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PAL484_600,Montefoscoli V.Pozzo Tempio,43.584169,10.760007,bus,1,6,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PAL526_600,S.Gervasio V.S.Gervasio 33,43.627297,10.714299,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PAL539_600,Borgata S.Gervasio Fr Bv Forcoli,43.619022,10.719545,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PAL549_600,Loc.La Valle V.Palaiese,43.59566,10.783951,bus,1,6,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PEC052_600,Peccioli,43.549644,10.721488,bus,2,11,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PEC053_600,Peccioli V.Mazzini Fr 55,43.547107,10.719289,bus,2,11,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PEC086_600,Peccioli V.Risorgemento 55,43.544947,10.714982,bus,2,9,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PEC087_600,Peccioli V.Risorgimento Fr 42,43.545326,10.716892,bus,2,9,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PEC088_600,Peccioli V.Garibaldi 54,43.543914,10.720905,bus,1,5,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PEC089_600,Loc.Frantoio Vecchio V.D.Molino 182,43.535923,10.721249,bus,1,5,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PEC090_600,Loc.Poggio V.D.Molino 189,43.531216,10.721515,bus,1,5,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PEC091_600,Loc.Olmo V.D.Molino 201,43.52969,10.723822,bus,1,5,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PEC092_600,Loc.Cavalli V.Del Molino,43.524684,10.733418,bus,1,5,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PEC093_600,Montecchio Cimitero V.Comunale Fr 1,43.521659,10.739632,bus,1,5,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PEC094_600,Loc.Moriani V.Comunale,43.520754,10.746444,bus,1,5,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PEC095_600,Fabbrica V.Comunale Cimitero,43.516764,10.754828,bus,1,5,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PEC096_600,Fabbrica V.Comunale Bv Chiesa,43.512807,10.756163,bus,1,5,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PEC097_600,Fabbrica V.D.Chiesa,43.510155,10.757111,bus,1,5,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PEC107_600,Fabbrica V.Comunale Fr Bv Chiesa,43.512995,10.756267,bus,1,5,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PEC108_600,Fabbrica V.Veneto,43.507172,10.757901,bus,1,6,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PEC109_600,Fabbrica,43.507323,10.75807,bus,1,2,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PEC110_600,Fabbrica V.Di Mezzo 100,43.507881,10.761495,bus,1,2,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PEC129_600,Ghizzano,43.538379,10.79099,bus,2,4,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PEC165_600,Legoli,43.571786,10.794799,bus,1,6,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PEC179_600,V.Di Legoli,43.574461,10.789448,bus,1,4,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PEC180_600,V.Di Legoli,43.574377,10.789759,bus,1,3,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PEC181_600,V.Del Molino,43.527986,10.728344,bus,1,5,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PEC196_600,Loc.Latretino,43.575723,10.782118,bus,1,4,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PEC199_600,Montecchio,43.52594,10.741313,bus,1,5,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PEC205_600,Montelopio,43.508383,10.773323,bus,1,4,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PEC213_600,Loc.Pozzino V.X Ghizzano 46,43.553023,10.757457,bus,2,2,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PEC214_600,Loc.Pozzino V.X Ghizzano,43.553012,10.757577,bus,2,2,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PEC225_600,V.Del Molino Fr 19,43.527887,10.728556,bus,1,5,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PEC232_600,Peccioli Cimitero,43.541685,10.721134,bus,1,5,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PEC233_600,Peccioli Fr Cimitero,43.542236,10.721007,bus,1,5,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PEC243_600,Peccioli,43.549609,10.721671,bus,2,14,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PEC251_600,Legoli V.Di Mezzo 5,43.57334,10.791647,bus,1,4,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PEC255_600,"V.Prov.Di Peccioli Km 4,200",43.559331,10.728719,bus,1,1,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PEC256_600,Peccioli V.Risorgimento 42,43.545378,10.716968,bus,2,8,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PEC257_600,Peccioli V.Risorgimento Fr 55,43.545056,10.714883,bus,2,8,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PEC291_600,Fabbrica V.Della Chiesa 42,43.509997,10.757248,bus,1,5,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PEC292_600,Peccioli Sp Della Fila Impianti Sportivi,43.551023,10.713307,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PEC293_600,Fabbrica V.Di Mezzo Fr 94,43.507847,10.761157,bus,1,2,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PEC294_600,Fabbrica,43.507367,10.758134,bus,1,2,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PEC297_600,Fabbrica Fr Cimitero,43.517045,10.754628,bus,1,5,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PEC307_600,Loc.Latretino,43.575628,10.782137,bus,1,3,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PEC308_600,Loc.Cavalli V.Del Molino,43.524777,10.733136,bus,1,5,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PEC309_600,Loc.Olmo V.D.Molino 202,43.529992,10.723292,bus,1,5,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PEC310_600,Loc.Poggio V.D.Molino Fr 189,43.531348,10.721522,bus,1,5,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PEC311_600,Loc.Frantoio Vecchio V.D.Molino Fr 18,43.535915,10.72132,bus,1,5,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PEC312_600,Peccioli V.Garibaldi 1,43.544055,10.720959,bus,1,5,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PEC313_600,Peccioli S.Sebastiano,43.558186,10.726717,bus,2,11,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PEC314_600,Peccioli V.S.Sebastiano (Carabinieri),43.551254,10.724322,bus,2,11,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PEC315_600,Legoli V.Di Mezzo 24/26,43.573182,10.791894,bus,1,3,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PEC316_600,Legoli V.Di Mezzo 84/86,43.571758,10.795072,bus,1,3,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PEC328_600,"V.Prov.Di Peccioli Fr Km 4,200",43.559838,10.729403,bus,1,1,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PEC329_600,Loc.San Teodoro,43.545296,10.772531,bus,2,2,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PEC344_600,Legoli V.B.Gozzoli 3,43.57169,10.797494,bus,1,3,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PEC345_600,Legoli V.B.Gozzoli 11,43.571484,10.797641,bus,1,3,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PEC407_600,Loc.San Teodoro,43.545523,10.772457,bus,2,2,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PEC615_600,Montecchio V.Casenuove 27,43.523145,10.741625,bus,1,5,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PEC756_600,Peccioli V.Garibaldi 10 Scuole,43.54582,10.719557,bus,1,5,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PEC783_600,V.Di Ghizzano,43.541917,10.781746,bus,2,2,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PEC784_600,V.Di Ghizzano,43.541685,10.781923,bus,2,2,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PEC981_600,Peccioli V.Mazzini 41 (Park),43.547798,10.71936,bus,2,12,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PEC982_600,Montecchio V.Casenuove Fr 31,43.523218,10.741619,bus,1,5,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PEC983_600,Loc.Moriani V.Comunale,43.521037,10.746841,bus,1,5,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PEC984_600,Montecchio V.Comunale 1,43.521779,10.740106,bus,1,5,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PEC988_600,Peccioli V.S.Sebastiano Fr Carabinieri,43.551377,10.724448,bus,2,11,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PI0005_600,Stazione 5,43.708982,10.399135,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PI0006_600,Stazione 6,43.708862,10.399293,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PI0014_600,Pisa Battisti,43.710363,10.396321,bus,1,13,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PI0016_600,Pisa Sesta Porta,43.710255,10.395857,bus,1,13,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PI0032_600,Pisa Sant'Antonio,43.710909,10.397458,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PI0115_600,Calambrone Rondine 2,43.58651,10.300351,bus,1,17,14
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PI0711_600,Calambrone Rondine 1,43.586142,10.300289,bus,1,16,14
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PI0900_600,Nenni - Complesso Marchesi,43.713985,10.42116,bus,1,2,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PI0902_600,Valgimigli - Complesso Marchesi,43.715015,10.419625,bus,1,3,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PI1676_600,Emilia 3 Bis,43.70579,10.408756,bus,1,12,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PI4022_600,Bonanno 1,43.719757,10.390582,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PI4023_600,Torre Di Pisa 2,43.722669,10.392086,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PI4025_600,Bonanno 4,43.718639,10.389637,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PI4053_600,Bonaini 2,43.709666,10.404408,bus,1,14,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PI4055_600,Cattaneo 1,43.707745,10.407192,bus,1,12,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PI4056_600,Cattaneo 2,43.707978,10.407233,bus,1,11,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PI4071_600,Emilia 23,43.693277,10.414065,bus,1,11,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PI4078_600,Crispi 1,43.711495,10.397245,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PI4083_600,Croce 1,43.710448,10.404579,bus,1,13,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PI4106_600,Dell'Aeroporto 1,43.702729,10.400652,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PI4109_600,Dell'Aeroporto 2,43.702625,10.40078,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PI4126_600,Emilia 1,43.697688,10.41389,bus,1,11,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PI4127_600,Emilia 2,43.699183,10.413249,bus,1,12,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PI4130_600,Emilia 5,43.697927,10.413665,bus,1,12,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PI4131_600,Emilia 6,43.693438,10.413887,bus,1,12,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PI4132_600,Emilia 7,43.689343,10.417217,bus,1,12,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PI4133_600,Emilia 8,43.68738,10.419471,bus,1,12,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PI4135_600,Emilia 10,43.685183,10.422336,bus,1,11,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PI4136_600,Emilia 11,43.687741,10.41935,bus,1,11,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PI4137_600,Emilia 12,43.68458,10.423585,bus,1,12,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PI4138_600,Emilia 13,43.683256,10.425194,bus,1,12,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PI4139_600,Emilia 14,43.680933,10.426936,bus,1,12,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PI4140_600,Emilia 15,43.680581,10.42741,bus,1,11,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PI4141_600,Emilia 16,43.682992,10.425567,bus,1,11,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PI4142_600,Emilia 17,43.67685,10.429535,bus,1,15,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PI4143_600,Emilia 18,43.670267,10.433179,bus,1,15,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PI4144_600,Emilia 19,43.670562,10.433236,bus,1,13,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PI4145_600,Emilia 20,43.675862,10.430398,bus,1,13,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PI4146_600,Emilia 21,43.689794,10.416698,bus,1,11,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PI4147_600,Emilia 22,43.699224,10.413363,bus,1,11,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PI4148_600,Fermi 1,43.716464,10.394184,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PI4155_600,Fiorentina 1,43.704816,10.411903,bus,1,11,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PI4156_600,Fiorentina 2,43.706178,10.409029,bus,1,11,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PI4259_600,Matteotti 2,43.71001,10.41113,bus,1,2,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PI4260_600,Matteotti 3,43.709991,10.413046,bus,1,2,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PI4285_600,Torre Di Pisa 1,43.723057,10.392244,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PI4369_600,Stampace,43.711687,10.39193,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PI4386_600,Croce 2,43.710722,10.400124,bus,1,13,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PNS002_600,Ponsacco V.Verdi 32,43.621866,10.629198,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PNS043_600,Ponsacco V.Battisti 67,43.618488,10.633382,bus,5,31,6
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PNS044_600,Leccini V.D.Commercio Enel,43.604542,10.63268,bus,1,8,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PNS051_600,Ponsacco Srt Valdera 64,43.61706,10.638446,bus,4,20,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PNS055_600,Ponsacco Srt Valdera 4,43.619046,10.63498,bus,4,20,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PNS058_600,Ponsacco Srt Valdera Fr 79,43.614891,10.641079,bus,4,20,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PNS059_600,Ponsacco Srt Valdera Fr 65,43.612259,10.642536,bus,4,20,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PNS060_600,Capannoli V.Volterrana Camugliano,43.601587,10.657864,bus,4,20,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PNS070_600,Ponsacco V.Gramsci Fr 105,43.609892,10.632576,bus,2,11,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PNS085_600,Loc.La Valletta,43.630679,10.659058,bus,2,9,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PNS163_600,Leccini,43.598997,10.632153,bus,2,11,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PNS164_600,Leccini,43.598789,10.632045,bus,1,8,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PNS190_600,Loc.La Valletta,43.630845,10.659109,bus,2,8,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PNS237_600,Romito V.Delle Colline 55,43.643999,10.64779,bus,2,4,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PNS263_600,Ponsacco V.Carducci,43.620928,10.633009,bus,9,55,10
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PNS269_600,Capannoli V.Volterrana Camugliano,43.601725,10.657748,bus,4,22,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PNS270_600,Ponsacco Srt Valdera 79,43.61501,10.641133,bus,4,21,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PNS271_600,Ponsacco Srt Valdera 43,43.6174,10.638199,bus,4,21,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PNS272_600,Ponsacco Srt Valdera 11,43.61893,10.635411,bus,4,21,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PNS397_600,Leccini V.Gramsci Enel,43.604605,10.632768,bus,2,11,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PNS398_600,Ponsacco V.Gramsci Fr 82,43.612619,10.63265,bus,2,11,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PNS399_600,Ponsacco V.Gramsci Fr 4,43.616674,10.633289,bus,2,11,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PNS429_600,Le Melorie V.Prov. Di Gello 191,43.63084,10.609538,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PNS437_600,Le Melorie,43.630596,10.610463,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PNS449_600,Ponsacco V.Livornese 18,43.615878,10.626082,bus,3,15,4
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PNS450_600,Ponsacco V.Livornese 78,43.612764,10.622805,bus,3,15,4
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PNS617_600,Srt439 Ponsacco 165,43.61279,10.642509,bus,4,21,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PNS618_600,Ponsacco V.Gramsci 106,43.609627,10.632469,bus,1,8,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PNS627_600,Ponsacco V.Gramsci 91,43.612344,10.632512,bus,1,8,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PNS628_600,Ponsacco V.Gramsci 31,43.616381,10.63305,bus,1,8,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PNS641_600,Ponsacco V.Vanni 67,43.623925,10.629701,bus,8,40,6
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PNS666_600,Ponsacco Srt Valdera 113,43.628565,10.629228,bus,8,40,6
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PNS668_600,Ponsacco Srt Valdera 237,43.632244,10.628875,bus,8,40,6
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PNS677_600,Ponsacco Srt Valdera 209,43.636507,10.628473,bus,8,40,6
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PNS686_600,Ponsacco V.Livornese 65,43.613477,10.623884,bus,4,17,4
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PNS688_600,Ponsacco V.Rimembranza 32,43.618342,10.631043,bus,5,28,6
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PNS689_600,Ponsacco V.N.Sauro 197,43.616081,10.626423,bus,4,17,4
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PNS690_600,Ponsacco V.Vanni 26,43.622049,10.630019,bus,7,44,6
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PNS691_600,Ponsacco V.Vanni 96,43.624333,10.629776,bus,7,44,6
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PNS692_600,Ponsacco Srt Valdera 154,43.629072,10.629315,bus,7,44,6
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PNS693_600,Ponsacco Srt Valdera 226,43.633355,10.628862,bus,7,44,6
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PNS694_600,Ponsacco Srt Valdera 300,43.637151,10.62848,bus,7,44,6
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PNS963_600,Ponsacco Roma,43.620386,10.630396,bus,9,46,8
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,POM003_600,Serrazzano Loc.Serra,43.2118,10.797854,bus,2,4,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,POM019_600,Serrazzano Loc. Serra,43.211888,10.798091,bus,2,4,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,POM027_600,Bulera Bivio,43.275483,10.894058,bus,2,9,3
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,POM054_600,Bivio Casenuove Larderello,43.230309,10.876112,bus,3,5,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,POM077_600,Cerreto Bivio,43.315274,10.847847,bus,1,11,3
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,POM103_600,Due Vie Bivio,43.303625,10.85446,bus,1,11,3
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,POM147_600,Larderello Pensilina Enel,43.238035,10.885163,bus,2,8,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,POM156_600,Due Vie Bivio,43.303427,10.854599,bus,1,11,3
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,POM162_600,Bivio Leccia,43.215423,10.854197,bus,3,5,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,POM176_600,Lustignano Bivio,43.199817,10.792551,bus,2,6,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,POM200_600,Montecerboli,43.248829,10.878831,bus,2,10,3
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,POM204_600,Montegemoli Bivio,43.310718,10.847819,bus,1,11,3
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,POM247_600,Pomarance V.Gallerone 185,43.29121,10.87475,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,POM261_600,Pomarance V.Cercignani,43.299074,10.872104,bus,2,24,6
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,POM276_600,Srt329 Fr Da Pietro,43.198157,10.78763,bus,2,3,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,POM338_600,Serrazzano,43.217814,10.813272,bus,2,4,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,POM347_600,"Srt329 Fronte Km 35,900",43.220206,10.827319,bus,2,4,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,POM348_600,"Srt329 Fronte Km 35,400",43.221781,10.821637,bus,2,4,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,POM349_600,"Srt329 Fronte Km 35,100",43.220663,10.819009,bus,2,4,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,POM350_600,Serrazzano,43.217912,10.812993,bus,2,4,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,POM351_600,Poggio Peloso (Dir.Cecina),43.219343,10.807878,bus,2,4,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,POM352_600,Srt329 Fr Bv Centrale Enel,43.203777,10.793669,bus,2,4,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,POM353_600,Lustignano (Tennis),43.186404,10.802111,bus,2,7,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,POM354_600,Srt329 Da Pietro,43.19823,10.787124,bus,2,3,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,POM355_600,"Srt329 Fronte Km 29,000",43.193405,10.773554,bus,2,3,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,POM375_600,"Srt329 Km 29,000",43.193322,10.773509,bus,2,3,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,POM377_600,Srt329 Bv Centrale Enel,43.203906,10.794067,bus,2,4,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,POM378_600,Podere Perete (Dir.Larderello),43.217594,10.805063,bus,2,4,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,POM379_600,Poggio Peloso (Dir.Larderello),43.218989,10.807695,bus,2,4,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,POM381_600,"Srt329 Km 35,100",43.220404,10.819003,bus,2,4,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,POM382_600,"Srt329 Km 35,400",43.221633,10.822395,bus,2,4,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,POM383_600,"Srt329 Km 35,900",43.220149,10.827733,bus,2,4,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,POM385_600,Larderello Scuole Medie,43.240842,10.88817,bus,1,2,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,POM386_600,Montecerboli V.Ginori 29,43.248663,10.880627,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,POM387_600,Montecerboli V.Matteotti,43.246862,10.878457,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,POM401_600,Srt329 Podere Sant'Apollinare,43.221357,10.847241,bus,2,4,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,POM402_600,Srt329 Podere Sant'Apollinare,43.22082,10.847426,bus,2,4,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,POM415_600,Lustignano Bivio,43.199819,10.79243,bus,2,6,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,POM421_600,Bulera Bivio,43.275059,10.893701,bus,2,10,3
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,POM426_600,Larderello Circolo,43.23938,10.887859,bus,4,17,3
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,POM461_600,Srt439 Podere Monna,43.282709,10.890969,bus,1,8,3
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,POM545_600,Pomarance V.Gallerone Fronte 185,43.291063,10.874768,bus,1,5,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,POM547_600,Srt439 Ponte Sul Cecina,43.332101,10.858833,bus,1,11,3
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,POM548_600,Srt439 Podere Prugnano,43.321924,10.853437,bus,1,11,3
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,POM550_600,Cerreto Bivio,43.315906,10.847619,bus,1,11,3
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,POM552_600,"Srt439 Km 113,550",43.300598,10.867676,bus,1,11,3
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,POM554_600,Pomarance P.Za Dante,43.296223,10.870419,bus,2,8,3
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,POM555_600,Pomarance Paduletto,43.292346,10.875205,bus,1,4,3
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,POM556_600,Srt439 Vannozzi,43.288565,10.881592,bus,1,9,3
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,POM557_600,Srt439 Loc.Casettina,43.28588,10.886576,bus,1,9,3
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,POM559_600,Srt439 Madonnino Bivio,43.245869,10.876903,bus,3,11,3
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,POM575_600,Larderello Centrale Telec.,43.232099,10.888331,bus,4,10,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,POM603_600,Pomarance V.Liberta' 16,43.302506,10.869331,bus,2,24,6
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,POM636_600,Bivio Leccia,43.215522,10.8545,bus,3,4,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,POM637_600,Bivio Casenuove Larderello,43.230051,10.876279,bus,2,3,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,POM639_600,"Srt439 Km 123,700 (Fronte)",43.24522,10.876964,bus,2,3,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,POM655_600,Larderello Centrale Telec.,43.232236,10.888428,bus,2,13,3
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,POM656_600,Larderello Carabinieri,43.236307,10.888774,bus,2,13,3
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,POM657_600,Larderello Ambulatorio,43.237778,10.887849,bus,2,13,3
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,POM658_600,Srt439 Madonnino Bivio,43.24589,10.877125,bus,3,10,3
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,POM659_600,Montecerboli,43.249259,10.879018,bus,2,9,3
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,POM660_600,Montecerboli Acquarella,43.250829,10.879906,bus,1,8,3
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,POM661_600,Pomarance Gallerone,43.293242,10.871622,bus,1,5,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,POM662_600,Srt439 San Giovanni,43.286471,10.888606,bus,1,8,3
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,POM663_600,Srt439 Loc.Casettina,43.286412,10.885958,bus,1,8,3
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,POM665_600,S.Piero Bivio,43.300252,10.856827,bus,1,11,3
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,POM666_600,Montegemoli Bivio,43.311021,10.847582,bus,1,11,3
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,POM667_600,Srt439 Podere Prugnano,43.321998,10.853684,bus,1,11,3
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,POM668_600,Srt439 Ponte Sul Cecina,43.331931,10.858952,bus,1,11,3
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,POM687_600,Pomarance Stadio,43.296273,10.869411,bus,1,7,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,POM701_600,"Srt439 Km 123,700",43.244984,10.87693,bus,3,5,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,POM708_600,Podere Perete,43.217589,10.804587,bus,2,4,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,POM710_600,Pomarance Gallerone,43.293273,10.871679,bus,1,2,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,POM740_600,Srt439 Podere Monna,43.282426,10.890938,bus,1,9,3
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,POM742_600,Srt439 Vannozzi,43.288578,10.881243,bus,1,8,3
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,POM743_600,"Srt439 Fronte Km 115,900",43.289657,10.877808,bus,1,8,3
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,POM744_600,"Srt439 Km 115,900",43.289539,10.877839,bus,1,9,3
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,POM745_600,Casa Cantoniera,43.292376,10.87533,bus,1,7,3
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,POM746_600,Pomarance Gelso,43.297034,10.870833,bus,1,7,3
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,POM747_600,Pomarance P.Za Costituzione,43.29929,10.870543,bus,1,11,3
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,POM749_600,Pomarance Ufficio Postale,43.302217,10.871846,bus,2,24,6
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,POM750_600,"Srt439 Fronte Km 113,550",43.300694,10.86772,bus,1,11,3
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,POM753_600,Montecerboli Acquarella,43.250655,10.879937,bus,1,9,3
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,POM754_600,Montecerboli Fr Scuole,43.24794,10.880792,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,POM776_600,Larderello Circolo,43.239573,10.888088,bus,5,14,3
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,POM781_600,S.Piero Bivio,43.300151,10.856933,bus,1,11,3
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,POM783_600,Larderello Ambulatorio,43.237771,10.887738,bus,4,10,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,POM784_600,Larderello Carabinieri,43.236101,10.888911,bus,4,10,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,POM785_600,Bagno Al Morbo,43.229321,10.886801,bus,4,10,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PTD004_600,La Rotta Botteghino,43.660339,10.681591,bus,2,9,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PTD006_600,Pontedera V.Roma,43.655206,10.6315,bus,8,37,6
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PTD007_600,Piazza Martiri,43.663155,10.638848,bus,8,39,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PTD011_600,Ospedale,43.659239,10.633116,bus,8,37,6
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PTD013_600,La Rotta Botteghino,43.660911,10.682122,bus,2,12,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PTD016_600,Pietroconti,43.663456,10.667054,bus,2,9,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PTD019_600,Pietroconti,43.663693,10.666253,bus,2,12,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PTD020_600,Pontedera V.Toscoromagnola,43.666967,10.644503,bus,2,12,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PTD021_600,Duomo,43.662606,10.635752,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PTD025_600,V.Le Italia,43.663764,10.644778,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PTD029_600,Treggiaia V.D.Colline Inc.V.Vecchia,43.615116,10.679055,bus,2,8,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PTD031_600,V.Leopardi 1,43.662411,10.63343,bus,15,80,8
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PTD033_600,V.V.Veneto 57,43.664585,10.641893,bus,6,30,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PTD037_600,V.T.Romagnola 232,43.665332,10.65643,bus,2,9,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PTD087_600,La Rotta V.San Gervasio 3,43.654054,10.683379,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PTD088_600,Fattoria S.Lucia V.S.Gervasio,43.650414,10.688727,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PTD089_600,La Rotta Stazione,43.656939,10.682765,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PTD097_600,Piaggio 3m,43.662632,10.618877,bus,2,2,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PTD129_600,Gello Podere Silano,43.635897,10.587353,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PTD134_600,V.Dante 22,43.662669,10.633442,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PTD150_600,La Rotta,43.65992,10.673912,bus,2,12,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PTD181_600,Bar Mauro,43.661604,10.6285,bus,2,2,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PTD187_600,Pontedera V.D.Colline 11/13,43.663102,10.641814,bus,4,10,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PTD188_600,Romito V.D.Colline Fr 65,43.644163,10.647604,bus,2,4,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PTD189_600,Val Di Cava,43.638635,10.652135,bus,2,8,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PTD196_600,La Rotta Cimitero,43.652626,10.684657,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PTD206_600,V.T.Romagnola/V.Maremmana,43.667728,10.604525,bus,2,33,28
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PTD207_600,V.T.Romagnola Fr Chiesino,43.667006,10.610442,bus,2,33,28
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PTD208_600,Pontedera Vill.Piaggio 109,43.665482,10.622435,bus,2,33,28
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PTD216_600,Gello Bv.V.D.Calende,43.640849,10.59049,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PTD219_600,V.V.Veneto 182,43.668122,10.642503,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PTD225_600,La Rotta V.T.Romagnola 446,43.659301,10.677082,bus,2,9,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PTD226_600,La Rotta V.T.Romagnola 383,43.659153,10.676125,bus,2,12,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PTD229_600,V.T.Romagnola Fr 234,43.665263,10.657487,bus,2,12,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PTD234_600,Val Di Cava,43.638043,10.652646,bus,2,9,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PTD236_600,Lavaiano Podere Bimbo,43.636687,10.587922,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PTD237_600,Gello Bv V.D.Calende,43.640916,10.590648,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PTD241_600,V.Le Risorgimento Scuola,43.66134,10.636601,bus,10,47,7
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PTD242_600,V.Le Iv Novembre 79,43.660437,10.637897,bus,2,2,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PTD243_600,Poggio Al Vento,43.649979,10.656213,bus,1,4,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PTD245_600,Romito,43.649963,10.644939,bus,2,4,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PTD246_600,Treggiaia I Fabbri,43.622857,10.66937,bus,2,9,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PTD248_600,Treggiaia V.D.Colline Inc.V.Vecchia,43.614769,10.679556,bus,2,9,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PTD260_600,V.Le Della Repubblica,43.661657,10.634132,bus,10,47,7
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PTD261_600,V.Roma 244,43.657321,10.632328,bus,8,37,6
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PTD269_600,Romito V.Gagarin 116,43.648842,10.644868,bus,2,4,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PTD270_600,Romito Chiesa,43.646169,10.644673,bus,2,4,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PTD271_600,Romito V.Gagarin 176,43.646687,10.644823,bus,2,4,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PTD272_600,Romito V.Gagarin 51,43.648746,10.644994,bus,2,4,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PTD280_600,V.Le Italia 21,43.663798,10.642623,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PTD290_600,V.T.Romagnola C/O Park,43.666552,10.650281,bus,2,9,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PTD291_600,V.T.Romagnola C/O Park,43.666685,10.649602,bus,2,12,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PTD293_600,Romito,43.65036,10.64511,bus,2,4,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PTD300_600,Pontedera V.T.Romagnola 150,43.666861,10.643173,bus,1,4,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PTD348_600,La Rotta,43.659403,10.674412,bus,2,9,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PTD350_600,La Rotta Stazione,43.656864,10.682451,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PTD351_600,La Rotta V.S.Gervasio Fr 3,43.653929,10.683347,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PTD352_600,Fattoria S.Lucia V.S.Gervasio,43.650282,10.688802,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PTD357_600,Treggiaia I Fabbri,43.622336,10.670261,bus,2,8,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PTD382_600,La Rotta Cimitero,43.652691,10.684726,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PTD416_600,Pontedera V.Terracini,43.652247,10.624131,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PTD419_600,S.Lucia V.Del Popolo Fr 11,43.647563,10.615857,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PTD420_600,S.Lucia,43.644932,10.613871,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PTD421_600,S.Lucia V.Del Popolo 88,43.643875,10.609985,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PTD422_600,V.S.Lucia Fr 7a,43.641348,10.603461,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PTD424_600,V.Prov.Di Gello Bar,43.641845,10.594871,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PTD441_600,V.S.Lucia 9,43.641334,10.603927,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PTD442_600,S.Lucia,43.645179,10.614166,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PTD443_600,S.Lucia V.Del Popolo 11,43.647213,10.615684,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PTD444_600,V.S.Lucia Fr 8,43.651309,10.620587,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PTD445_600,V.S.Lucia 39,43.650666,10.625141,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PTD448_600,S.Lucia V.Del Popolo Fr 82,43.643889,10.610473,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PTD449_600,V.Le Europa,43.654103,10.632622,bus,8,45,6
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PTD496_600,Fornacette V.T.Romagnola Bv V. Maremmana,43.667594,10.605005,bus,2,31,28
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PTD497_600,V.T.Romagnola Chiesino,43.666858,10.610893,bus,2,31,28
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PTD498_600,V.T.Romagnola Villaggio Piaggio 82,43.66529,10.622903,bus,2,31,28
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PTD513_600,Pontedera V.R.Piaggio 22,43.661025,10.633219,bus,2,2,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PTD624_600,Pontedera V.De Gasperi,43.656586,10.637025,bus,8,44,6
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PTD625_600,Pontedera V.Le Risorgimento 21,43.661438,10.636776,bus,15,80,8
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PTD695_600,La Borra 1 (Srt Valdera),43.641506,10.628061,bus,7,44,6
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PTD696_600,Pontedera V.De Gasperi,43.656486,10.636756,bus,3,10,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PTD697_600,La Borra 2,43.641931,10.627924,bus,8,40,6
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PTD713_600,Pontedera V.Di Montevisi 3,43.656122,10.644126,bus,1,5,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PTD714_600,Pontedera V.Di M.Visi Imp.Sport.,43.655895,10.645968,bus,1,5,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PTD715_600,Pontedera V.Di Montevisi Fr 42,43.655538,10.650343,bus,1,5,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PTD717_600,Pontedera V.Di Montevisi Fr 3,43.656034,10.644269,bus,1,5,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PTD718_600,Pontedera V.Di M.Visi Imp.Sport.,43.65553,10.647186,bus,1,5,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PTD719_600,Pontedera V.Di Montevisi 42,43.65542,10.650877,bus,1,5,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PTD800_600,Pontedera Autostazione,43.66349,10.628655,bus,17,120,38
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PTD801_600,Pontedera Corsia 1,43.663293,10.62859,bus,1,9,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PTD802_600,Pontedera Corsia 2,43.663342,10.628599,bus,1,34,28
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PTD803_600,Pontedera Corsia 3,43.663395,10.628608,bus,2,11,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PTD804_600,Pontedera Corsia 4,43.663445,10.628616,bus,4,25,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PTD805_600,Pontedera Corsia 5,43.663489,10.628624,bus,2,11,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PTD806_600,Pontedera Corsia 6,43.663546,10.628634,bus,3,9,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PTD807_600,Pontedera Corsia 7,43.663596,10.628646,bus,4,15,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PTD808_600,Pontedera Corsia 8,43.663648,10.628654,bus,1,5,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PTD811_600,Pontedera Stadio -A-,43.66937,10.642736,bus,13,38,4
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PTD812_600,Pontedera Stadio -B-,43.669369,10.642759,bus,3,4,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PTD813_600,Pontedera Stadio -C-,43.669367,10.642868,bus,6,7,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PTD814_600,Pontedera Stadio -D-,43.669366,10.642904,bus,2,6,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PTD815_600,Pontedera Stadio -E-,43.669364,10.643046,bus,4,7,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PTD912_600,Pontedera V.Veneto Macelli,43.674389,10.643073,bus,5,28,4
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PTD984_600,V.Veneto Macelli,43.673896,10.642937,bus,4,25,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,PTD985_600,Pontedera Stadio,43.668034,10.64234,bus,5,28,3
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,RIP188_600,La Melatina,43.347231,10.622723,bus,2,2,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,RIP591_600,Srt68 Riparbella Bivio,43.343285,10.581411,bus,2,2,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,RIP805_600,La Melatina (Dir.Ponteginori),43.347195,10.622797,bus,2,2,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SCA075_600,S.Croce V.Francesca Sony,43.716719,10.791575,bus,3,23,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SCA076_600,S.Croce V.Francesca Conceria,43.713862,10.787688,bus,3,23,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SCA077_600,S.Croce V.D.Liberta' 23,43.717423,10.780975,bus,6,32,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SCA157_600,S.Croce V.Francesca 108 Grattino,43.704334,10.767497,bus,4,21,7
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SCA239_600,Staffoli V.Livornese Fr La Botte,43.762614,10.707417,bus,2,5,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SCA323_600,S.Croce P.Za Matteotti,43.710161,10.779394,bus,6,50,8
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SCA398_600,S.Croce P.Za Beini,43.724491,10.768564,bus,1,5,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SCA487_600,S.Croce V.Caravaggio,43.711096,10.778071,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SCA505_600,S.Croce V.Di Vittorio Supermercato,43.711106,10.771224,bus,3,11,6
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SCA506_600,S.Croce V.Di Vittorio Inc.S.Andrea,43.707584,10.769406,bus,3,11,6
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SCA569_600,S.Croce P.Za Partigiani,43.713549,10.776475,bus,6,41,8
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SCA572_600,S.Croce P.Za Beini,43.724083,10.768518,bus,4,25,12
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SCA581_600,S.Croce V.Donica 2,43.71364,10.786604,bus,6,32,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SCA615_600,S.Croce Ponte Arno,43.709881,10.784408,bus,3,9,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SCA616_600,S.Croce Ponte Arno,43.709773,10.784325,bus,3,11,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SCA621_600,Staffoli V.Livornese,43.762955,10.707399,bus,3,6,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SCA713_600,S.Croce V.Francesca 185 Grattino,43.705009,10.768643,bus,4,21,8
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SCA767_600,S.Croce V.San Tommaso,43.71833,10.769025,bus,2,3,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SCA768_600,S.Croce V.Toscana Zona Industriale,43.723263,10.768734,bus,2,3,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SCA792_600,Staffoli Scuole Medie,43.751974,10.701543,bus,1,5,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SCA793_600,Staffoli,43.75344,10.701825,bus,2,7,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SCA804_600,S.Croce V.Di Pelle Ang.V.Allende,43.714738,10.780794,bus,6,73,10
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SCA805_600,S.Croce V.Di Vittorio 1,43.707311,10.769491,bus,5,31,8
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SCA806_600,S.Croce V.Di Vittorio 2 Supermercato,43.711815,10.77307,bus,6,41,8
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SCA809_600,S.Croce V.Del Bosco Cant.Com.,43.716437,10.775892,bus,3,16,6
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SCA810_600,S.Croce V.Del Bosco Conc.Cerrini,43.718459,10.774046,bus,3,16,6
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SCA811_600,S.Croce Bv V.Xxv Luglio,43.722075,10.770792,bus,3,19,6
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SCA812_600,S.Croce V.Del Bosco Bar Bei,43.726823,10.766437,bus,2,7,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SCA813_600,S.Croce V.Del Bosco 336,43.73012,10.76346,bus,2,7,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SCA814_600,S.Croce Loc.Cerri (Madonnina),43.73637,10.758084,bus,1,5,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SCA815_600,S.Croce Loc.Cerri (Mezza Costa),43.742141,10.755551,bus,1,5,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SCA819_600,Staffoli Forrone V.Pinete,43.751257,10.71701,bus,1,5,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SCA820_600,Staffoli V.Pinete Pizzeria,43.751658,10.706724,bus,1,5,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SCA824_600,S.Croce Bv Le Vedute,43.744526,10.753475,bus,2,4,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SCA825_600,S.Croce Loc.Cerri (Mezza Costa),43.74189,10.755686,bus,2,4,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SCA826_600,S.Croce Loc.Cerri,43.735979,10.758143,bus,2,4,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SCA827_600,S.Croce V.Del Bosco (Dopo Semaforo),43.73004,10.763378,bus,3,5,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SCA828_600,S.Croce V.Del Bosco Fr Bar Bei,43.726779,10.766369,bus,3,5,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SCA829_600,S.Croce P.Za Beini,43.724059,10.768803,bus,2,11,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SCA830_600,S.Croce V.Del Bosco Ang.V.Xxv Luglio,43.721432,10.771198,bus,6,23,6
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SCA831_600,S.Croce V.Del Bosco Conc.Cerrini,43.718149,10.774149,bus,3,12,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SCA832_600,S.Croce V.Del Bosco Cant.Com.,43.715999,10.776123,bus,3,12,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SCA833_600,S.Croce Viale Buozzi 41,43.715136,10.776374,bus,6,24,6
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SCA834_600,S.Croce Viale Buozzi 3,43.713808,10.773609,bus,6,24,6
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SCA835_600,S.Croce V.Francesca Ex Distrib.,43.711545,10.784698,bus,6,31,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SCA836_600,S.Croce V.Francesca Fr Conceria,43.714175,10.78828,bus,3,22,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SCA837_600,S.Croce V.Francesca Sony,43.716899,10.792012,bus,3,22,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SCA861_600,S.Croce V.Di Vittorio Distributore,43.705874,10.768829,bus,4,21,7
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SCA945_600,Staffoli,43.753531,10.701713,bus,3,7,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMI035_600,Ponte A Egola Bv Rezzaia V.Pannocchia 1,43.688291,10.802388,bus,4,16,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMI045_600,S.Miniato Riposo Rotatoria,43.682629,10.854594,bus,2,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMI056_600,Ponte A Elsa Palazzo Torto,43.692046,10.879093,bus,2,13,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMI057_600,La Scala La Favorita,43.691699,10.870916,bus,2,13,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMI064_600,S.Miniato B. Bv Roffia,43.703546,10.828761,bus,1,17,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMI077_600,Casotti V.Matteotti (Basket),43.68689,10.770502,bus,2,7,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMI078_600,Ponte A Egola V.Diaz 410,43.688021,10.786544,bus,5,19,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMI097_600,Ponte A Egola Bv Stibbio,43.684855,10.777972,bus,4,12,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMI106_600,S.Miniato V.Serra Borghigiana,43.663524,10.836346,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMI111_600,S.Miniato B. V.Le Marconi 100,43.696771,10.837211,bus,2,17,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMI112_600,S.Miniato B. V.Le Marconi,43.699423,10.833825,bus,2,17,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMI136_600,La Serra Fr Mugnana,43.652822,10.814701,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMI140_600,La Catena,43.687968,10.81837,bus,4,16,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMI153_600,La Serra,43.64722,10.80999,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMI170_600,La Scala V.Trento Scuole,43.696695,10.866406,bus,5,18,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMI198_600,Casotti V.T.Romagnola 128,43.687206,10.770033,bus,4,12,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMI208_600,S.Miniato V.Serra 8 Borghigiana,43.662311,10.83245,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMI217_600,La Catena,43.68782,10.818912,bus,4,0,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMI218_600,S.Miniato Basso,43.694005,10.8406,bus,1,13,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMI221_600,S.Miniato Fr Bv Bottega Arzilli,43.666715,10.838331,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMI222_600,La Scala V.Sanminiatese,43.691611,10.863078,bus,2,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMI227_600,S.Miniato Ang.V.Sanminiatese 40,43.685287,10.857699,bus,2,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMI265_600,Ponte A Egola,43.686754,10.795135,bus,5,25,4
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMI266_600,Ponte A Elsa,43.690162,10.894214,bus,1,10,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMI312_600,S.Miniato P.Za Dante,43.682139,10.852311,bus,2,3,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMI313_600,S.Miniato Basso,43.69407,10.840604,bus,2,17,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMI314_600,S.Miniato B. Stazione Fs V.Le Marconi,43.700987,10.831725,bus,2,19,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMI318_600,S.Donato V.Puccini 6,43.70397,10.786279,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMI415_600,Bivio Stibbio,43.684655,10.778282,bus,2,7,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMI416_600,Ponte A Egola V.Diaz 315,43.688003,10.78794,bus,3,10,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMI428_600,Ponte A Egola Bv Rezzaia V.Pannocchia,43.688202,10.80279,bus,4,12,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMI429_600,La Catena Bv Molino D'Egola,43.688086,10.808173,bus,4,14,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMI430_600,S.Miniato B. Casa Cantoniera,43.688808,10.825721,bus,5,15,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMI431_600,S.Miniato B. P.Te Di Ribecco V.T.Rom.,43.690069,10.830005,bus,5,15,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMI436_600,La Serra Mugnana,43.653158,10.815111,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMI437_600,Enzi V.Serra Fr 58 Le Tombe,43.660076,10.823389,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMI439_600,Enzi V. Serra Fr 8,43.662294,10.83271,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMI440_600,Enzi V.Serra Borghigiana,43.663602,10.836585,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMI445_600,S.Miniato P.Za Eufemi,43.677245,10.84001,bus,6,31,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMI447_600,La Serra La Casaccia Bar Tabacchi,43.642217,10.778506,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMI448_600,La Serra V.Xxiv Maggio 95,43.644065,10.783212,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMI449_600,La Serra S.Barbara Crossodromo,43.643661,10.796436,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMI455_600,S.Miniato V.T.Romagnola Est (Ferramenta),43.693365,10.844231,bus,5,22,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMI457_600,S.Miniato B. V.T.Romagnola Case Nuove,43.69313,10.848214,bus,5,22,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMI458_600,S.Miniato B. V.T.Romagnola 761,43.692843,10.853108,bus,5,22,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMI459_600,La Scala Stab.Parri,43.69244,10.859071,bus,5,22,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMI461_600,La Scala Cimitero S.Lorenzo,43.690153,10.860493,bus,1,2,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMI462_600,La Scala Nocicchio,43.687866,10.859926,bus,1,2,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMI463_600,La Scala Poggio,43.684977,10.857089,bus,1,2,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMI464_600,S.Miniato Riposo Rotatoria,43.683182,10.855146,bus,1,2,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMI467_600,La Serra Bar Tabacchi,43.642368,10.779885,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMI468_600,La Serra S.Barbara V.Xxiv Maggio,43.64374,10.796386,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMI469_600,La Serra V.Xxiv Maggio Fr95,43.644136,10.783153,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMI485_600,S.Miniato Bv Bottega Arzilli,43.666607,10.838328,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMI486_600,S.Miniato Le Colline Fr Dalmazia,43.673389,10.83989,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMI490_600,S.Miniato V.Dalmazia 10,43.673356,10.839705,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMI491_600,La Scala Nocicchio,43.688009,10.860014,bus,2,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMI499_600,S.Miniato B. P.Te Di Ribecco,43.690151,10.829941,bus,5,13,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMI500_600,S.Miniato B. V.T.Romagnola (Officina),43.691706,10.835472,bus,5,15,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMI503_600,Ponte A Egola V.Gramsci Giuncheto,43.690366,10.779807,bus,3,5,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMI504_600,Ponte A Egola V.Gramsci Giuncheto,43.690447,10.77992,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMI509_600,S.Miniato B. Casa Cantoniera La Catena,43.6887,10.824996,bus,5,13,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMI510_600,Enzi V.Serra 58 Le Tombe,43.660124,10.823256,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMI524_600,La Scala V.T.Romagnola,43.691932,10.865145,bus,3,14,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMI529_600,Molino D'Egola,43.682254,10.807926,bus,2,6,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMI530_600,S.Donato,43.705267,10.784707,bus,3,11,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMI531_600,La Catena Bv Molino D'Egola,43.688209,10.807748,bus,4,16,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMI533_600,Ponte A Egola Scuole Medie,43.686542,10.796197,bus,3,4,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMI539_600,S.Donato,43.704927,10.785076,bus,3,9,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMI557_600,S.Romano V.Gramsci 301,43.692004,10.768039,bus,3,5,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMI558_600,Ponte A Egola V.Gramsci 253,43.688972,10.789822,bus,3,4,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMI583_600,S.Romano V.Gramsci 550,43.69208,10.768216,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMI601_600,S.Donato V.Cilea,43.705836,10.783805,bus,1,2,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMI604_600,S.Donato P.Za Boito,43.704903,10.781965,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMI605_600,S.Donato V.Cimarosa 20,43.70529,10.779147,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMI606_600,S.Donato V.Cimarosa 72,43.702748,10.781474,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMI607_600,S.Donato V.Pratuccio 4,43.703204,10.784912,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMI609_600,S.Donato V.S.Donato 71,43.705612,10.788402,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMI610_600,S.Donato V.Arginale Est 50,43.707167,10.786922,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMI614_600,Ponte A Egola,43.686751,10.795762,bus,5,11,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMI653_600,La Scala P.Za Capoquadri,43.691866,10.867807,bus,1,4,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMI703_600,Casotti,43.687693,10.76614,bus,2,7,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMI710_600,Casotti V.T.Romagnola 156,43.688016,10.767283,bus,4,12,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMI757_600,S.Miniato Bv V.Le Marconi 61,43.696459,10.837464,bus,1,13,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMI799_600,La Scala,43.69197,10.867894,bus,2,25,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMI800_600,Ponte A Elsa,43.689894,10.894727,bus,1,9,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMI801_600,Ponte A Elsa Bv Calenzano,43.690792,10.889332,bus,1,9,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMI813_600,S.Miniato Basso V.T.Romagnola,43.693104,10.840241,bus,5,15,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMI847_600,S.Miniato B. Bivio Roffia,43.703264,10.828927,bus,1,16,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMI848_600,S.Miniato B. V.T.Romagnola Oromoda,43.693207,10.845088,bus,4,20,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMI849_600,S.Miniato B. V.T.Rom.706 Case Nuove,43.692982,10.849279,bus,4,20,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMI850_600,S.Miniato B. V.T.Rom.753 Pista Atletica,43.692757,10.85296,bus,4,20,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMI851_600,La Scala V.T.Romagnola Arrivo,43.692342,10.859577,bus,4,20,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMI852_600,S.Miniato B. V.Le Marconi,43.698978,10.83426,bus,1,13,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMI853_600,La Scala V.T.Romagnola 1070 Favorita,43.691598,10.871256,bus,2,11,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMI854_600,La Scala Palazzo Torto,43.691748,10.876676,bus,2,11,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMI856_600,Ponte A Elsa V.Nazionale 20 Bv Calenzano,43.690792,10.889707,bus,1,10,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMI874_600,La Scala Cimitero S.Lorenzo,43.69011,10.861329,bus,2,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMI875_600,S.Miniato Basso V.T.Romagnola,43.693022,10.839535,bus,5,13,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMI876_600,S.Miniato B. V.T.Romagnola 387,43.691634,10.834974,bus,5,13,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMI891_600,La Serra,43.647331,10.8102,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMI914_600,S.Miniato B. Stazione Fs V.Le Marconi,43.700654,10.832007,bus,1,16,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMI966_600,La Scala V.Sanminiatese,43.69164,10.863002,bus,1,2,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMT046_600,Ponticelli V.Francesca Z.Industriale 2,43.695583,10.711634,bus,1,11,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMT048_600,S.Maria A Monte Fondo Costa 2,43.697253,10.695844,bus,3,24,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMT049_600,Montecalvoli Bv S.Donato,43.684579,10.666534,bus,1,13,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMT072_600,Cinque Case V.Del Fosso 26,43.679364,10.669166,bus,1,4,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMT079_600,Cerretti,43.722206,10.701836,bus,1,2,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMT168_600,Ponticelli V.Francesca Fr 3,43.69692,10.720792,bus,1,11,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMT169_600,Ponticelli Rotatoria,43.694609,10.705307,bus,1,14,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMT183_600,Montecalvoli,43.684758,10.663457,bus,1,14,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMT193_600,Montecalvoli Alto,43.68748,10.65748,bus,1,7,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMT194_600,Montecalvoli 33,43.687223,10.664217,bus,1,7,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMT202_600,Quattro Strade V.Di Bientina 1,43.708076,10.66609,bus,2,5,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMT203_600,Quattro Strade V.Di Bientina 2 (Rodolfo),43.704646,10.671631,bus,2,5,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMT204_600,S.Maria A Monte V.Di Bientina 3,43.702758,10.679137,bus,2,5,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMT205_600,S.Maria A M. V.Di Bientina 4 Fr Divo,43.703346,10.684244,bus,2,5,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMT206_600,S.Maria A Monte V.Pregiuntino 54,43.705278,10.68838,bus,1,2,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMT239_600,S.Donato V.S.Donato Ang.V.Callette,43.690462,10.703882,bus,1,3,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMT240_600,S.Donato V.S.Donato 38,43.682975,10.701412,bus,1,3,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMT242_600,Cerretti Le Tre Pale,43.710751,10.697568,bus,1,2,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMT243_600,S.Maria A Monte V.Pregiuntino 114,43.70794,10.691626,bus,1,2,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMT244_600,Ponticelli Rotatoria,43.694619,10.705838,bus,1,13,3
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMT272_600,Ponticelli,43.69452,10.700439,bus,1,18,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMT289_600,Cerretti Fr Inc.V.Privata,43.72782,10.70169,bus,1,2,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMT302_600,S.Donato Di S.Maria A M.,43.677344,10.689871,bus,1,3,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMT328_600,S.Maria A Monte,43.698895,10.690934,bus,3,27,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMT392_600,Ponticelli V.Usciana Fr 106 Stadio,43.694898,10.699884,bus,1,17,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMT393_600,Montecalvoli Via I Maggio,43.685543,10.663086,bus,1,7,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMT422_600,S.Maria A Monte Fondo Costa 1,43.697287,10.695572,bus,3,23,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMT485_600,Ponticelli V.Francesca,43.69342,10.699573,bus,1,9,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMT486_600,Cinque Case V.Firenzuola,43.676484,10.685586,bus,1,3,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMT488_600,Cinque Case V.Firenzuola,43.675556,10.6819,bus,1,3,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMT489_600,Cinque Case V.Del Fosso Bv Centro Paese,43.675523,10.673597,bus,1,3,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMT495_600,Cinque Case V.Del Fosso Fr.24,43.679702,10.669132,bus,1,3,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMT496_600,Cinque Case V.Del Fosso Bv Centro Paese,43.675459,10.673834,bus,1,4,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMT497_600,Cinque Case V.Firenzuola,43.675599,10.682297,bus,1,4,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMT498_600,Cinque Case V.Firenzuola 19,43.676354,10.685317,bus,1,4,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMT499_600,S.Donato Di S.Maria A M.,43.677515,10.691191,bus,1,4,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMT500_600,S.Donato V.S.Donato,43.6804,10.697131,bus,1,4,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMT502_600,S.Donato V.S.Donato Bv Sterrato,43.683115,10.701823,bus,1,4,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMT503_600,S.Donato V.S.Donato 17,43.690489,10.704063,bus,1,4,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMT512_600,Cerretti Ang. V.Tonzana,43.716741,10.70327,bus,1,2,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMT513_600,Ponticelli V.Francesca 321,43.690325,10.690062,bus,1,9,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMT515_600,Ponticelli V.Francesca 313 Bandecchi,43.692066,10.695301,bus,1,9,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMT516_600,Ponticelli V.Francesca 3,43.696817,10.720983,bus,1,11,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMT523_600,S. Donato V.S.Donato Fr 95,43.680321,10.696855,bus,1,3,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMT530_600,S.Maria A Monte S.Sebastiano,43.702105,10.687225,bus,3,22,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMT531_600,S.Maria A Monte Mezza Costa,43.700126,10.69064,bus,3,24,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMT532_600,Ponticelli V.Francesca,43.693675,10.700115,bus,1,11,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMT533_600,Ponticelli V.Francesca Mat.Edili,43.692013,10.694927,bus,1,11,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMT534_600,Ponticelli V.Francesca Distrib.Ip,43.690309,10.689693,bus,1,11,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMT540_600,Ponticelli V.Francesca I Platani,43.686668,10.6752,bus,1,11,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMT541_600,Montecalvoli V.Francesca Distrib.Q8,43.685774,10.671325,bus,1,11,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMT542_600,Montecalvoli Fr Bv S.Donato,43.684589,10.666233,bus,1,14,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMT543_600,Montecalvoli V.Valle 24,43.688151,10.659386,bus,1,7,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMT544_600,Ponticelli V.Trav.Usciana 110,43.695237,10.699828,bus,2,6,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMT550_600,Montecalvoli,43.684752,10.664235,bus,1,13,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMT551_600,Montecalvoli Bv V.Franc. Fr Maxi Traccia,43.68582,10.671931,bus,1,9,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMT552_600,Montecalvoli Bv V.Franc. Fr Merc.,43.686481,10.674951,bus,1,9,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMT575_600,Cerretti Fr Fal.Buti,43.725067,10.702556,bus,1,2,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMT616_600,Cerretti Bv Prov.Valdinievole,43.742602,10.693675,bus,1,2,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMT623_600,Staffoli Bv Cerretti,43.742466,10.694027,bus,1,3,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMT624_600,Cerretti Inc.V.Privata,43.727911,10.701531,bus,1,3,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMT632_600,Cerretti Inc.V.Privata,43.725135,10.702472,bus,1,3,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMT634_600,Cerretti,43.722286,10.70176,bus,1,3,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMT635_600,Cerretti Ang.V.Bonci,43.716668,10.703193,bus,1,3,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMT639_600,Cerretti Fr Le Tre Pale,43.710721,10.697391,bus,1,3,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMT640_600,Pregiuntino Fr 104,43.707703,10.691493,bus,1,3,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMT641_600,S.Maria A Monte V.Di Bientina 1 Divo,43.703549,10.684698,bus,2,4,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMT642_600,S.Maria A M. V.Di Bientina 2 Malloggi,43.702763,10.678209,bus,2,4,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMT643_600,S.Maria A M. V.Di Bientina 3 (V.Privata),43.705191,10.671217,bus,2,4,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMT644_600,Quattro Strade V.Di Bientina 4 (Pino),43.708115,10.666252,bus,2,4,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMT740_600,Ponticelli V.Francesca Z.Industriale 1,43.695577,10.712352,bus,1,11,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMT741_600,S.Maria A Monte Scuola,43.698428,10.687147,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMT763_600,Ponticelli V.L.Da Vinci,43.694568,10.710846,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,SMT764_600,Ponticelli V.Galilei,43.692792,10.709251,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,TER042_600,Selvatelle V.Volterrana 317,43.555252,10.694098,bus,4,22,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,TER044_600,Selvatelle V.Volterrana Fr 119,43.554827,10.694227,bus,4,19,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,TER045_600,Terricciola V.Gen.Martini 8,43.525755,10.674584,bus,1,5,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,TER051_600,Casanova,43.543933,10.684725,bus,2,3,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,TER054_600,La Rosa V.Volterrana Distributore,43.546909,10.698115,bus,5,25,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,TER079_600,Selvatelle V.Volterrana Fr 1,43.570138,10.686705,bus,4,19,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,TER080_600,Selvatelle V.Volterrana Fr Distr.,43.567505,10.688882,bus,4,19,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,TER081_600,Selvatelle V.Volterrana 38,43.564801,10.690279,bus,4,19,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,TER082_600,Selvatelle,43.560024,10.692525,bus,5,20,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,TER083_600,Selvatelle V.Volterrana 190 Bv Casanova,43.557854,10.692981,bus,4,19,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,TER084_600,La Rosa Fr Park,43.54182,10.700842,bus,2,8,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,TER085_600,La Rosa V.Salaiola 84,43.542559,10.70642,bus,2,8,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,TER121_600,Soianella V.Del Pino 6/D,43.561887,10.635813,bus,1,5,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,TER122_600,Soianella,43.555312,10.641208,bus,1,5,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,TER123_600,Soiana V.Pertini 25,43.552658,10.645665,bus,1,5,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,TER128_600,Soiana,43.552131,10.650272,bus,1,5,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,TER133_600,Stibbiolo V.Del Vino 99,43.548283,10.656015,bus,1,5,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,TER139_600,Morrona,43.534166,10.661593,bus,1,5,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,TER145_600,Pian Della Fonte,43.53183,10.665752,bus,1,5,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,TER149_600,La Rosa V.Volterrana,43.547232,10.697894,bus,5,20,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,TER150_600,Montemurlo V.D.Chianti 7,43.529362,10.669303,bus,1,5,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,TER151_600,Terricciola V.Gen.Martini Fr 6,43.525746,10.674319,bus,1,5,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,TER152_600,Terricciola,43.524526,10.677134,bus,2,6,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,TER153_600,Terricciola V.Terricciolese 43,43.526137,10.683718,bus,2,2,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,TER154_600,Terricciola V.Terricciolese Fr 6,43.537794,10.683802,bus,2,2,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,TER155_600,Casanova,43.543984,10.684882,bus,2,2,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,TER159_600,La Sterza V.Volterrana 500,43.501635,10.72076,bus,1,15,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,TER160_600,V.Volterrana 463,43.529251,10.70222,bus,2,16,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,TER163_600,La Rosa V.Volterrana Fr 276,43.537128,10.700734,bus,2,16,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,TER164_600,La Rosa V.Volterrana,43.540988,10.700098,bus,2,14,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,TER171_600,La Rosa V.Volterrana 276,43.536537,10.700772,bus,1,13,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,TER172_600,V.Volterrana Bv Poggiarellini,43.529792,10.702073,bus,1,13,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,TER173_600,V.Volterrana Bv Terricciola,43.525537,10.703113,bus,1,13,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,TER174_600,V.Volterrana Bv Etruschi,43.517851,10.712641,bus,1,13,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,TER175_600,Terricciola V.Terricciolese 37,43.527785,10.685216,bus,2,2,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,TER176_600,La Sterza V.Volterrana 505,43.50147,10.720731,bus,1,13,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,TER177_600,Terricciola V.Terricciolese Fr 37,43.52773,10.68511,bus,2,4,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,TER182_600,Terricciola V.Poggiarelli,43.525723,10.701144,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,TER186_600,Terricciola V.Poggiarelli 13,43.525246,10.691661,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,TER194_600,La Rosa V.Volterrana,43.541345,10.700119,bus,3,18,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,TER213_600,Morrona,43.53429,10.661455,bus,1,5,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,TER258_600,La Rosa V.Salaiola 33,43.542608,10.705927,bus,2,8,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,TER259_600,La Rosa Park,43.541963,10.701363,bus,6,42,6
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,TER263_600,Selvatelle V.Volterrana Fr 30,43.565036,10.690298,bus,4,22,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,TER264_600,Selvatelle V.Volterrana 1,43.568462,10.688361,bus,4,22,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,TER278_600,Montemurlo V.D.Chianti 4,43.529125,10.669631,bus,1,5,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,TER283_600,Soiana V.Pertini 30,43.552724,10.645493,bus,1,5,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,TER285_600,Terricciola V.Terricciolese 21,43.532353,10.686,bus,2,2,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,TER286_600,Terricciola V.Terricciolese Fr 21,43.531883,10.686304,bus,2,3,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,TER322_600,V.Volterrana,43.517623,10.713415,bus,1,15,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,TER323_600,V.Volterrana Bv Terricciola,43.525518,10.703217,bus,1,15,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,TER337_600,Selvatelle,43.560582,10.692448,bus,5,23,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,TER340_600,Soiana,43.552203,10.650321,bus,1,5,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,TER341_600,Soianella,43.555412,10.641222,bus,1,5,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,TER350_600,Terricciola,43.524645,10.677214,bus,2,6,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,TER467_600,Terricciola V. Terricciolese Fr 43,43.526397,10.68379,bus,2,4,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,TER777_600,Soianella V.Solferino 90,43.55708,10.639793,bus,1,5,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,TER778_600,Soianella V.Solferino Park,43.55714,10.639643,bus,1,5,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,TER979_600,Selvatelle V.Volterrana 1,43.570384,10.686633,bus,4,22,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,TER980_600,Selvatelle V.Volterrana Bv Costa,43.557587,10.693228,bus,4,22,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,TER987_600,"S.Marco Sp26 Km 9,000",43.572717,10.635459,bus,2,6,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,TER988_600,Soianella V.Del Pino,43.56233,10.635964,bus,1,5,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,TER989_600,Stibbiolo V.Del Vino Fr 101,43.548514,10.655685,bus,1,5,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,TER990_600,Pian Della Fonte V.D.Chianti,43.531903,10.665737,bus,1,5,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,TER991_600,Terricciola V.Terricciolese 8,43.537433,10.683565,bus,2,3,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,VOL008_600,S.Lazzaro (Pensilina),43.399828,10.87019,bus,3,9,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,VOL011_600,Monumenti V.Carducci,43.399278,10.866571,bus,3,9,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,VOL021_600,Porta S.Francesco,43.404364,10.854935,bus,2,14,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,VOL032_600,Villaggio Scuole,43.401374,10.856958,bus,2,15,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,VOL035_600,Monumenti V.Garibaldi,43.399161,10.864763,bus,4,25,4
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,VOL037_600,S.Alessandro,43.400391,10.857868,bus,3,13,3
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,VOL038_600,V.Landini Dispensario A,43.398747,10.857242,bus,3,13,3
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,VOL040_600,Monumenti V.Garibaldi,43.399278,10.864091,bus,4,27,4
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,VOL046_600,Monumenti V.Carducci,43.399225,10.86669,bus,3,10,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,VOL067_600,Ospedale Spaccio,43.401343,10.872089,bus,3,10,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,VOL086_600,Citerna,43.409414,10.833045,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,VOL091_600,Fontanella,43.398804,10.857327,bus,3,13,3
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,VOL100_600,Porta S.Francesco,43.404307,10.855094,bus,1,14,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,VOL109_600,V.Le Trento E Trieste,43.402678,10.855935,bus,2,15,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,VOL115_600,Podere Campus (Dir.Volterra),43.381069,10.832434,bus,2,12,3
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,VOL116_600,La Chiostra,43.38486,10.83765,bus,2,12,3
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,VOL117_600,Bivio Villa,43.398461,10.849058,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,VOL118_600,Il Cipresso (Dir.Montecatini),43.401413,10.846816,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,VOL119_600,Citerna,43.40899,10.833447,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,VOL124_600,V.Garibaldi 26 Lato Bar,43.399948,10.85885,bus,4,25,4
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,VOL231_600,Volterra Loc.Casato,43.396654,10.852779,bus,2,12,3
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,VOL247_600,"Srt439dir Km 5,400",43.451972,10.81601,bus,1,13,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,VOL248_600,Molino D'Era,43.454254,10.827382,bus,1,13,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,VOL249_600,"Sp15 Km 7,200",43.446384,10.840683,bus,1,13,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,VOL250_600,"Sp15 Km 6,000",43.435421,10.844022,bus,1,13,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,VOL251_600,S.Cipriano,43.432073,10.842934,bus,1,13,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,VOL252_600,Bivio Cerbaiola,43.418667,10.852517,bus,1,13,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,VOL253_600,Badia Montebradoni,43.415502,10.851417,bus,1,13,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,VOL254_600,Volterra Istituto D'Arte,43.4083,10.85316,bus,2,15,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,VOL259_600,Villa Otium,43.422647,10.839937,bus,1,14,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,VOL260_600,Villa Otium,43.422787,10.839854,bus,1,13,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,VOL269_600,Molino D'Era,43.454316,10.827447,bus,1,14,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,VOL277_600,Volterra Loc.Casato,43.396883,10.852672,bus,2,12,3
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,VOL280_600,Saline Loc.S.Domenico,43.359278,10.805498,bus,1,2,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,VOL299_600,Saline Di Volterra,43.362927,10.812675,bus,3,14,3
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,VOL300_600,S.Cipriano,43.429856,10.84294,bus,1,14,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,VOL377_600,Volterra,43.400928,10.859492,bus,4,53,8
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,VOL425_600,Saline Di Volterra,43.362855,10.812584,bus,3,13,3
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,VOL427_600,"Srt439 Km 104,000",43.353197,10.823712,bus,1,11,3
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,VOL448_600,Saline Stazione Fs,43.359888,10.8097,bus,2,23,8
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,VOL504_600,Volterra Colombaie,43.400734,10.854331,bus,3,13,3
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,VOL507_600,Citerna Bivio,43.399045,10.852611,bus,3,13,3
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,VOL508_600,Podere Poggiarone,43.395193,10.848932,bus,2,12,3
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,VOL511_600,Podere Campiano,43.385977,10.837786,bus,2,12,3
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,VOL512_600,Podere Campus,43.381232,10.832681,bus,2,12,3
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,VOL513_600,Saline V.Volterrana,43.364563,10.813342,bus,2,12,3
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,VOL514_600,Saline Smith,43.368613,10.807505,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,VOL517_600,Saline Ex Coop,43.36046,10.81199,bus,2,14,7
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,VOL520_600,Saline Ex Coop,43.360141,10.812173,bus,3,13,3
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,VOL521_600,Saline Stabilimento Salina,43.359209,10.81365,bus,1,11,3
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,VOL531_600,Saline Cavallaro,43.355448,10.815216,bus,1,11,3
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,VOL532_600,Srt439 Casa Bianca,43.342696,10.843018,bus,1,11,3
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,VOL533_600,Srt439 Casa Bianca,43.342407,10.843756,bus,1,11,3
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,VOL544_600,Srt439 S.Lorenzo,43.345782,10.838126,bus,1,11,3
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,VOL546_600,Srt439 Casa Rossa,43.337384,10.850928,bus,1,11,3
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,VOL551_600,Srt439dir Ex Splash,43.451685,10.801461,bus,1,13,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,VOL571_600,"Sp15 Km 6,000",43.435898,10.844283,bus,1,14,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,VOL572_600,"Sp15 Km 6,700",43.441546,10.842885,bus,1,13,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,VOL573_600,"Sp15 Km 7,200",43.445988,10.841286,bus,1,14,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,VOL593_600,Badia Montebradoni,43.415624,10.851633,bus,1,14,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,VOL594_600,Bivio Cerbaiola,43.41871,10.852425,bus,1,14,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,VOL599_600,Saline Ex Coop,43.360402,10.812277,bus,3,16,3
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,VOL620_600,Bivio Villa,43.398211,10.849184,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,VOL621_600,Il Cipresso,43.401107,10.846753,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,VOL622_600,"Sp16 Km 5,000",43.406492,10.838508,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,VOL669_600,Srt439 Casa Rossa,43.337452,10.85096,bus,1,11,3
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,VOL670_600,Srt439 S.Lorenzo,43.345769,10.838333,bus,1,11,3
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,VOL671_600,Saline Cavallaro,43.355438,10.815582,bus,1,11,3
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,VOL672_600,Saline Caserma Vvf,43.35722,10.813064,bus,1,11,3
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,VOL703_600,Saline Stabilimento Salina,43.359471,10.813388,bus,1,11,3
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,VOL752_600,Saline V.Volterrana,43.364695,10.813595,bus,2,12,3
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,VOL756_600,Saline La Cantoniera,43.367318,10.815079,bus,2,12,3
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,VOL757_600,Il Casato,43.400675,10.854236,bus,3,13,3
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,VOL758_600,Madonnina,43.401472,10.8515,bus,3,13,3
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,VOL759_600,Citerna Bivio,43.398653,10.85219,bus,3,13,3
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,VOL760_600,Podere Biscondola,43.397202,10.848849,bus,2,12,3
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,VOL761_600,Poggiarone,43.395016,10.849334,bus,2,12,3
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,VOL762_600,Podere Campiano,43.386252,10.838031,bus,2,12,3
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,VOL763_600,La Chiostra,43.383919,10.836639,bus,2,12,3
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,VOL764_600,Saline Casa Cantoniera,43.367403,10.814901,bus,2,12,3
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,VOL772_600,Podere Biscondola,43.396944,10.849263,bus,2,12,3
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,VOL783_600,Volterra Istituto D'Arte,43.408464,10.853116,bus,1,14,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,VOL823_600,Casa Del Vento,43.405973,10.814493,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,VOL824_600,Podere Termine,43.408235,10.796418,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,VOL855_600,Casa Del Vento,43.406038,10.814504,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,VOL878_600,S.Cipriano 39,43.433229,10.843118,bus,1,14,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,VOL879_600,Podere Termine,43.407876,10.797213,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,VOL886_600,"Sp16 Km 5,000",43.406229,10.838997,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,VOL925_600,Saline Caserma Vvf,43.356982,10.813272,bus,1,11,3
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,VOL972_600,"Sp15 Km 6,700",43.441543,10.842966,bus,1,14,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,VOL973_600,"Srt439dir Km 4,200",43.452365,10.799146,bus,1,14,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,VOL995_600,"Srt439dir Km 5,400",43.451844,10.81535,bus,1,14,1
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,VPI005_600,Chiesino Di Valle 2,43.683455,10.56019,bus,2,4,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,VPI006_600,Cucigliana Piave 2,43.684769,10.556994,bus,2,4,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,VPI009_600,Lugnano Nenni 2,43.686089,10.549348,bus,2,4,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,VPI028_600,V.Vicarese Fr F.Di Luna,43.686829,10.5921,bus,2,4,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,VPI047_600,Caprona 2,43.706269,10.505306,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,VPI099_600,Cucigliana 2,43.685045,10.552907,bus,2,4,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,VPI307_600,San Giovanni Alla Vena 2,43.684582,10.577197,bus,2,4,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,VPI362_600,Uliveto Terme Parco Termale 2,43.692975,10.52298,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,VPI370_600,Vicopisano 1,43.699274,10.583825,bus,2,5,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,VPI434_600,Cascine Di Buti Le Risaie,43.721629,10.616896,bus,2,10,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,VPI436_600,Bientina V.Francesca Martinelli,43.703983,10.60519,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,VPI478_600,Lugnano Vicarese 1,43.686143,10.544898,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,VPI501_600,Lugnano 1,43.686367,10.546734,bus,2,4,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,VPI587_600,San Giovanni Magellano Foscolo 1,43.682101,10.567768,bus,2,4,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,VPI656_600,Vicopisano Diaz Municipale 2,43.695594,10.583811,bus,2,6,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,VPI657_600,Vicopisano Diaz Municipale 1,43.695332,10.583733,bus,2,4,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,VPI664_600,San Giovanni Magellano Grandi 1,43.683044,10.572486,bus,2,4,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,VPI665_600,San Giovanni Magellano Grandi 2,43.683189,10.572882,bus,2,4,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,VPI702_600,Lugnano 2,43.686149,10.546442,bus,2,4,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,VPI717_600,V.Prov.Francesca D.F. 33,43.703734,10.60324,bus,1,2,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,VPI719_600,V.Prov.Francesca 16,43.701196,10.595367,bus,1,2,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,VPI720_600,V.Francesca Bv V.Bientinese,43.701375,10.595411,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,VPI737_600,Vicopisano Scuole,43.689514,10.583115,bus,2,1,4
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,VPI833_600,Vicopisano Diaz De Gasperi 1,43.692327,10.583646,bus,2,4,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,VPI834_600,Vicopisano V.Le Diaz Scuole,43.688711,10.583548,bus,2,4,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,VPI835_600,San Giovanni Due Ponti 2,43.687263,10.579638,bus,2,4,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,VPI838_600,Lugnano Vicarese 2,43.686558,10.544204,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,VPI860_600,Francesca Vicopisano 1,43.689289,10.586782,bus,2,4,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,VPI861_600,Francesca Vicopisano 2,43.689055,10.586634,bus,2,5,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,VPI862_600,Vicopisano Quattro Porte 1,43.70068,10.586849,bus,2,5,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,VPI868_600,Lugnano Zona Industriale 2,43.688022,10.539496,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,VPI869_600,La Noce 2,43.690052,10.530573,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,VPI874_600,Uliveto Terme Cave,43.694861,10.519868,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,VPI882_600,Uliveto Terme Chiesa 2,43.697635,10.517954,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,VPI907_600,San Giovanni Alla Vena 1,43.684794,10.577533,bus,2,4,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,VPI915_600,V.Vicarese Calz.Fior Di Luna,43.686787,10.591978,bus,2,5,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,VPI917_600,Vicopisano Quattro Porte 2,43.70061,10.587015,bus,2,7,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,VPI923_600,Cucigliana Piave 1,43.684646,10.556576,bus,2,4,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,VPI947_600,Caprona 1,43.705946,10.505399,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,VPI959_600,Uliveto Terme Chiesa 1,43.69762,10.517818,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,VPI960_600,La Noce 1,43.689803,10.531229,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,VPI961_600,Lugnano Zona Industriale 1,43.687746,10.540212,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,VPI962_600,Uliveto Terme Parco Termale 1,43.692975,10.522668,bus,1,1,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,VPI965_600,Lugnano Nenni 1,43.685934,10.549649,bus,2,4,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,VPI970_600,Vicopisano 2,43.69925,10.584009,bus,2,7,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,VPI973_600,San Giovanni Due Ponti 1,43.687451,10.580041,bus,2,4,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,VPI975_600,Vicopisano V.Le Diaz Fr Scuole,43.688549,10.583609,bus,2,5,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,VPI976_600,Vicopisano Diaz De Gasperi 2,43.692627,10.583722,bus,2,6,2
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,VPI978_600,Chiesino Di Valle 1,43.68307,10.561074,bus,2,4,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,VPI998_600,San Giovanni Magellano Foscolo 2,43.68209,10.567316,bus,2,4,0
+tld-6967,Autolinee Toscane - ExtraUrbano Pisa,VPI999_600,Cucigliana 1,43.684992,10.553135,bus,2,4,0

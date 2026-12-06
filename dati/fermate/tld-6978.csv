@@ -1,0 +1,144 @@
+id_feed,gestore,id_fermata,nome,lat,lon,mezzi,linee,partenze_feriale,partenze_domenica
+tld-6978,Autolinee Toscane - Urbano Portoferraio,PFE001_600,"Portoferraio, Calata Matteotti",42.814042,10.331708,bus,8,105,51
+tld-6978,Autolinee Toscane - Urbano Portoferraio,PFE001_A_600,"Portoferraio, Calata Matteotti (Arrivo)",42.814042,10.331708,bus,1,39,0
+tld-6978,Autolinee Toscane - Urbano Portoferraio,PFE002_600,"Portoferraio, Calata Mazzini 21",42.814319,10.32945,bus,8,70,25
+tld-6978,Autolinee Toscane - Urbano Portoferraio,PFE003_600,V. V.Emanuele Ii14,42.813725,10.326498,bus,8,70,25
+tld-6978,Autolinee Toscane - Urbano Portoferraio,PFE004_600,"Val Di Denari, V. Roster 1",42.808032,10.307141,bus,5,16,9
+tld-6978,Autolinee Toscane - Urbano Portoferraio,PFE005_600,"Val Di Denari, V. Aldo Moro 76",42.808797,10.30528,bus,5,16,9
+tld-6978,Autolinee Toscane - Urbano Portoferraio,PFE006_600,V. Carducci 166,42.814485,10.320666,bus,7,52,25
+tld-6978,Autolinee Toscane - Urbano Portoferraio,PFE007_600,V. Manganaro 20,42.81444,10.318369,bus,7,38,25
+tld-6978,Autolinee Toscane - Urbano Portoferraio,PFE008_600,V. Manganaro Ufficio Postale,42.812452,10.315538,bus,7,38,25
+tld-6978,Autolinee Toscane - Urbano Portoferraio,PFE009_600,"Ponte Del Brogi,  Bar Stella",42.810602,10.309748,bus,7,37,25
+tld-6978,Autolinee Toscane - Urbano Portoferraio,PFE010_600,V. Sghinghetta 28,42.808798,10.308269,bus,4,20,17
+tld-6978,Autolinee Toscane - Urbano Portoferraio,PFE011_600,V. Carpani 8,42.806098,10.307933,bus,4,21,18
+tld-6978,Autolinee Toscane - Urbano Portoferraio,PFE012_600,V. Carpani 74,42.803827,10.306924,bus,4,21,18
+tld-6978,Autolinee Toscane - Urbano Portoferraio,PFE013_600,"V. Carpani,  Scuole Elementari",42.801523,10.30589,bus,4,21,18
+tld-6978,Autolinee Toscane - Urbano Portoferraio,PFE014_600,"Sp Marciana, Loc. Le Foci",42.79823,10.30378,bus,3,12,11
+tld-6978,Autolinee Toscane - Urbano Portoferraio,PFE015_600,"Sp  Marciana,  Alberone",42.797955,10.301565,bus,3,12,11
+tld-6978,Autolinee Toscane - Urbano Portoferraio,PFE016_600,"Sp Marciana, Val Carene",42.796583,10.29769,bus,3,12,11
+tld-6978,Autolinee Toscane - Urbano Portoferraio,PFE017_600,Bivio S.Martino,42.795736,10.29478,bus,1,0,0
+tld-6978,Autolinee Toscane - Urbano Portoferraio,PFE018_600,V. San .Martino 40,42.794321,10.291612,bus,2,12,11
+tld-6978,Autolinee Toscane - Urbano Portoferraio,PFE019_600,San Martino  Villa Napoleonica,42.78706,10.284438,bus,2,24,22
+tld-6978,Autolinee Toscane - Urbano Portoferraio,PFE020_600,V. S.Martino 11,42.794406,10.291882,bus,1,12,11
+tld-6978,Autolinee Toscane - Urbano Portoferraio,PFE021_600,Bivio S.Martino,42.795713,10.294882,bus,1,0,0
+tld-6978,Autolinee Toscane - Urbano Portoferraio,PFE022_600,"Sp Marciana, Val Carene",42.796621,10.298007,bus,2,12,11
+tld-6978,Autolinee Toscane - Urbano Portoferraio,PFE023_600,"Sp Marciana,  Alberone",42.797873,10.301704,bus,2,12,11
+tld-6978,Autolinee Toscane - Urbano Portoferraio,PFE024_600,Sp Marciana Bivio Le Foci,42.797938,10.303605,bus,2,12,11
+tld-6978,Autolinee Toscane - Urbano Portoferraio,PFE025_600,Localit  Orti,42.802029,10.309477,bus,2,11,9
+tld-6978,Autolinee Toscane - Urbano Portoferraio,PFE026_600,Terme Di San Giovanni,42.800297,10.31355,bus,2,11,9
+tld-6978,Autolinee Toscane - Urbano Portoferraio,PFE027_600,"S. Giovanni, Impianti Sportivi",42.799567,10.318384,bus,2,11,9
+tld-6978,Autolinee Toscane - Urbano Portoferraio,PFE028_600,"V. Casa Del Duca-Strada, Rsa",42.797703,10.318237,bus,2,11,10
+tld-6978,Autolinee Toscane - Urbano Portoferraio,PFE029_600,V. Casa Del Duca 25,42.79568,10.317788,bus,2,11,10
+tld-6978,Autolinee Toscane - Urbano Portoferraio,PFE030_600,"Bucine, Arco Di San Michele",42.794209,10.321578,bus,2,11,10
+tld-6978,Autolinee Toscane - Urbano Portoferraio,PFE031_600,"San.Giovanni, V. Damiani 1",42.799512,10.323084,bus,2,11,9
+tld-6978,Autolinee Toscane - Urbano Portoferraio,PFE032_600,"San Giovanni,  Capolinea",42.801684,10.324592,bus,2,22,19
+tld-6978,Autolinee Toscane - Urbano Portoferraio,PFE033_600,"S.Giovanni, V. Damiani 1",42.799522,10.323047,bus,2,11,10
+tld-6978,Autolinee Toscane - Urbano Portoferraio,PFE034_600,San Giovanni Impianti Sportivi,42.799644,10.318113,bus,2,11,10
+tld-6978,Autolinee Toscane - Urbano Portoferraio,PFE035_600,Terme Di San Giovanni,42.800545,10.313103,bus,2,11,10
+tld-6978,Autolinee Toscane - Urbano Portoferraio,PFE036_600,Localit   Orti,42.802112,10.309364,bus,2,11,10
+tld-6978,Autolinee Toscane - Urbano Portoferraio,PFE037_600,V. Carpani Lena,42.801598,10.305991,bus,5,21,25
+tld-6978,Autolinee Toscane - Urbano Portoferraio,PFE038_600,V. Carpani 219,42.804083,10.307102,bus,5,21,31
+tld-6978,Autolinee Toscane - Urbano Portoferraio,PFE039_600,V. Carpani  35,42.806162,10.308031,bus,5,21,25
+tld-6978,Autolinee Toscane - Urbano Portoferraio,PFE040_600,V. Sghinghetta 9,42.809155,10.30843,bus,6,36,27
+tld-6978,Autolinee Toscane - Urbano Portoferraio,PFE041_600,Ponte Del Brogi  Ex Cesa,42.81059,10.310123,bus,8,36,26
+tld-6978,Autolinee Toscane - Urbano Portoferraio,PFE042_600,V. Manganaro Ufficio Postale,42.812023,10.315206,bus,9,75,26
+tld-6978,Autolinee Toscane - Urbano Portoferraio,PFE043_600,"V. Manganaro,  P.Zza Pietri",42.814327,10.318345,bus,8,36,26
+tld-6978,Autolinee Toscane - Urbano Portoferraio,PFE044_600,"V. Carducci, V.  Zambelli",42.814269,10.321267,bus,8,52,26
+tld-6978,Autolinee Toscane - Urbano Portoferraio,PFE045_600,Bivio Albereto,42.816122,10.29874,bus,2,2,0
+tld-6978,Autolinee Toscane - Urbano Portoferraio,PFE047_600,"V. Vittorio Emanuele Ii, 14",42.813959,10.326263,bus,8,71,26
+tld-6978,Autolinee Toscane - Urbano Portoferraio,PFE048_600,"Calata Mazzini, 21",42.814198,10.32944,bus,8,71,26
+tld-6978,Autolinee Toscane - Urbano Portoferraio,PFE049_600,Calata Matteotti Capolinea,42.814019,10.331675,bus,8,71,26
+tld-6978,Autolinee Toscane - Urbano Portoferraio,PFE050_600,V. Carducci 31,42.814331,10.323093,bus,8,65,26
+tld-6978,Autolinee Toscane - Urbano Portoferraio,PFE051_600,Albereto V.Le S.Pertini 7,42.81614,10.306909,bus,5,16,9
+tld-6978,Autolinee Toscane - Urbano Portoferraio,PFE052_600,"Albereto, Villaggio  Pep",42.813514,10.304981,bus,1,2,0
+tld-6978,Autolinee Toscane - Urbano Portoferraio,PFE053_600,"Albereto, Villaggio  Pep",42.813684,10.305117,bus,5,16,9
+tld-6978,Autolinee Toscane - Urbano Portoferraio,PFE054_600,Bivio Albereto Località Seccione,42.816251,10.298759,bus,1,2,0
+tld-6978,Autolinee Toscane - Urbano Portoferraio,PFE055_600,Bivio Albereto,42.816576,10.298529,bus,1,0,0
+tld-6978,Autolinee Toscane - Urbano Portoferraio,PFE057_600,Sottobomba,42.818394,10.307825,bus,1,0,0
+tld-6978,Autolinee Toscane - Urbano Portoferraio,PFE058_600,V. S. Martino  15,42.789425,10.286614,bus,2,12,11
+tld-6978,Autolinee Toscane - Urbano Portoferraio,PFE059_600,Capo Bianco,42.818401,10.313697,bus,1,0,0
+tld-6978,Autolinee Toscane - Urbano Portoferraio,PFE060_600,San Martino 15,42.789559,10.286876,bus,1,12,11
+tld-6978,Autolinee Toscane - Urbano Portoferraio,PFE061_600,Padulella,42.817983,10.317822,bus,1,0,0
+tld-6978,Autolinee Toscane - Urbano Portoferraio,PFE062_600,Strada Provinciale Viticcio 3,42.811088,10.306337,bus,6,16,9
+tld-6978,Autolinee Toscane - Urbano Portoferraio,PFE063_600,Le Ghiaie,42.816862,10.323068,bus,1,0,0
+tld-6978,Autolinee Toscane - Urbano Portoferraio,PFE064_600,"Val Di Denari, V. Aldo Moro 12",42.810148,10.305386,bus,5,16,9
+tld-6978,Autolinee Toscane - Urbano Portoferraio,PFE066_600,"Strada Provinciale Viticcio, Casermette",42.814408,10.300205,bus,1,2,0
+tld-6978,Autolinee Toscane - Urbano Portoferraio,PFE069_600,V.Le Enaudi Casa Pietri,42.817347,10.30422,bus,5,14,9
+tld-6978,Autolinee Toscane - Urbano Portoferraio,PFE070_600,Albereto Capolinea,42.815451,10.307649,bus,3,17,8
+tld-6978,Autolinee Toscane - Urbano Portoferraio,PFE071_600,Via Teseo Tesei,42.811095,10.318555,bus,1,39,0
+tld-6978,Autolinee Toscane - Urbano Portoferraio,PFE072_600,Albereto V.Le S.Pertini Df 7,42.816287,10.306889,bus,1,2,0
+tld-6978,Autolinee Toscane - Urbano Portoferraio,PFE073_600,Via Zambelli,42.812206,10.320369,bus,1,39,0
+tld-6978,Autolinee Toscane - Urbano Portoferraio,PFE074_600,Strada Provinciale Viticcio-Elba Bevande,42.810962,10.306669,bus,5,16,9
+tld-6978,Autolinee Toscane - Urbano Portoferraio,PFE075_600,V. Carducci 52,42.814468,10.323406,bus,2,17,0
+tld-6978,Autolinee Toscane - Urbano Portoferraio,PFE076_600,Via San Martino,42.795321,10.294485,bus,1,12,11
+tld-6978,Autolinee Toscane - Urbano Portoferraio,PFE077_600,Via San Martino,42.795345,10.294316,bus,2,12,11
+tld-6978,Autolinee Toscane - Urbano Portoferraio,PFE078_600,Ospedale,42.815523,10.319631,bus,1,22,0
+tld-6978,Autolinee Toscane - Urbano Portoferraio,PFE079_600,V. Degli Altiforni 12,42.80935,10.310051,bus,1,9,0
+tld-6978,Autolinee Toscane - Urbano Portoferraio,PFE080_600,"V. Giannutri, Deposito Atl",42.806265,10.312078,bus,1,9,0
+tld-6978,Autolinee Toscane - Urbano Portoferraio,PFE081_600,V. Della Ferriera 1,42.806353,10.309846,bus,1,18,0
+tld-6978,Autolinee Toscane - Urbano Portoferraio,PFE082_600,San Rocco,42.816707,10.32036,bus,1,5,0
+tld-6978,Autolinee Toscane - Urbano Portoferraio,PFE083_600,P.Zza Gramsci,42.815482,10.329889,bus,1,3,0
+tld-6978,Autolinee Toscane - Urbano Portoferraio,PFE084_600,Palazzina Dei Mulini,42.816835,10.331942,bus,1,6,0
+tld-6978,Autolinee Toscane - Urbano Portoferraio,PFE085_600,Calata Italia 33,42.813035,10.322715,bus,2,40,0
+tld-6978,Autolinee Toscane - Urbano Portoferraio,PFE086_600,Porto - Molo N  3,42.811648,10.322412,bus,1,0,0
+tld-6978,Autolinee Toscane - Urbano Portoferraio,PFE087_600,Calata Italia 48,42.810953,10.321412,bus,1,0,0
+tld-6978,Autolinee Toscane - Urbano Portoferraio,PFE088_600,"V. Zambelli, Parcheggio Ex Enel",42.811434,10.320186,bus,1,0,0
+tld-6978,Autolinee Toscane - Urbano Portoferraio,PFE089_600,P.Zza Dante,42.813886,10.321415,bus,3,42,0
+tld-6978,Autolinee Toscane - Urbano Portoferraio,PFE090_600,V. Ninci 31,42.816058,10.326432,bus,1,6,0
+tld-6978,Autolinee Toscane - Urbano Portoferraio,PFE091_600,V. Ninci 9,42.815324,10.326412,bus,1,3,0
+tld-6978,Autolinee Toscane - Urbano Portoferraio,PFE093_600,V. Xx Settembre,42.815051,10.317548,bus,1,2,0
+tld-6978,Autolinee Toscane - Urbano Portoferraio,PFE096_600,V. De Nicola Park,42.817755,10.306611,bus,4,14,9
+tld-6978,Autolinee Toscane - Urbano Portoferraio,PFE097_600,V.Le Einaudi 2,42.816477,10.298924,bus,5,14,9
+tld-6978,Autolinee Toscane - Urbano Portoferraio,PFE098_600,Ex Provinciale Enfola,42.814164,10.300648,bus,6,16,9
+tld-6978,Autolinee Toscane - Urbano Portoferraio,PFE201_600,Portoferraio Calata Italia,42.813258,10.322127,bus,9,104,25
+tld-6978,Autolinee Toscane - Urbano Portoferraio,PFE201_A_600,Portoferraio Calata Italia (Arrivo),42.813258,10.322127,bus,1,0,0
+tld-6978,Autolinee Toscane - Urbano Portoferraio,PFE202_600,Seccione,42.817887,10.295704,bus,2,2,0
+tld-6978,Autolinee Toscane - Urbano Portoferraio,PFE203_600,Acquaviva Bivio Fonteviva,42.818223,10.286807,bus,2,2,0
+tld-6978,Autolinee Toscane - Urbano Portoferraio,PFE204_600,"Acquaviva, Bar Tre Colonne",42.820765,10.282964,bus,2,2,0
+tld-6978,Autolinee Toscane - Urbano Portoferraio,PFE205_600,Viticcio Bivio Enfola,42.820601,10.277375,bus,2,2,0
+tld-6978,Autolinee Toscane - Urbano Portoferraio,PFE206_600,Viticcio Capolinea,42.817972,10.276173,bus,2,4,0
+tld-6978,Autolinee Toscane - Urbano Portoferraio,PFE207_600,"Viticcio, Bivio Enfola",42.820464,10.277487,bus,2,2,0
+tld-6978,Autolinee Toscane - Urbano Portoferraio,PFE208_600,"Acquaviva, Bar Tre Colonne",42.820746,10.283224,bus,2,2,0
+tld-6978,Autolinee Toscane - Urbano Portoferraio,PFE209_600,"Acquaviva, Bivio Fonteviva",42.81788,10.286912,bus,2,2,0
+tld-6978,Autolinee Toscane - Urbano Portoferraio,PFE210_600,Seccione,42.817757,10.295579,bus,2,2,0
+tld-6978,Autolinee Toscane - Urbano Portoferraio,PFE211_600,"Tre Acque, La Piana",42.796324,10.282969,bus,1,0,0
+tld-6978,Autolinee Toscane - Urbano Portoferraio,PFE213_600,"Capannone, Bivio Biodola",42.795291,10.272282,bus,1,0,0
+tld-6978,Autolinee Toscane - Urbano Portoferraio,PFE214_600,Sp Marciana Loc. Le Foci,42.802381,10.27051,bus,1,0,0
+tld-6978,Autolinee Toscane - Urbano Portoferraio,PFE215_600,Biodola,42.80124,10.268843,bus,1,0,0
+tld-6978,Autolinee Toscane - Urbano Portoferraio,PFE216_600,"Scaglieri, Bivio Scaglieri",42.802308,10.270601,bus,1,0,0
+tld-6978,Autolinee Toscane - Urbano Portoferraio,PFE217_600,"Capannone, Bivio Biodola",42.795229,10.271887,bus,1,0,0
+tld-6978,Autolinee Toscane - Urbano Portoferraio,PFE270_600,"Tre Acque, La Piana",42.796236,10.282965,bus,1,0,0
+tld-6978,Autolinee Toscane - Urbano Portoferraio,PFE290_600,Bivio Boni,42.802055,10.307624,bus,2,11,9
+tld-6978,Autolinee Toscane - Urbano Portoferraio,PFE324_600,Bivio San Giovanni,42.799063,10.323093,bus,1,0,0
+tld-6978,Autolinee Toscane - Urbano Portoferraio,PFE325_600,"Le Grotte,  Villa Romana",42.799588,10.331713,bus,1,0,0
+tld-6978,Autolinee Toscane - Urbano Portoferraio,PFE326_600,"Le Grotte,  Villa Lucchesi",42.794917,10.336617,bus,1,0,0
+tld-6978,Autolinee Toscane - Urbano Portoferraio,PFE399_600,"Le Grotte, Hotel Garden",42.795028,10.336322,bus,1,0,0
+tld-6978,Autolinee Toscane - Urbano Portoferraio,PFE400_600,"Le Grotte, Villa Romana",42.799528,10.331546,bus,1,0,0
+tld-6978,Autolinee Toscane - Urbano Portoferraio,PFE401_600,Bivio San Giovanni,42.799102,10.32311,bus,1,0,0
+tld-6978,Autolinee Toscane - Urbano Portoferraio,PFE402_600,"Bivio Bagnaia, V. Schiopparello",42.793113,10.336785,bus,1,0,0
+tld-6978,Autolinee Toscane - Urbano Portoferraio,PFE403_600,"V. Schiopparello 52, La Curva",42.794034,10.344227,bus,1,0,0
+tld-6978,Autolinee Toscane - Urbano Portoferraio,PFE404_600,V. Schiopparello 146,42.79186,10.3485,bus,1,0,0
+tld-6978,Autolinee Toscane - Urbano Portoferraio,PFE405_600,"Schiopparello, Hotel Fabricia",42.794535,10.355291,bus,1,0,0
+tld-6978,Autolinee Toscane - Urbano Portoferraio,PFE406_600,"Magazzini,  Bivio Le Trane",42.795081,10.361534,bus,1,0,0
+tld-6978,Autolinee Toscane - Urbano Portoferraio,PFE407_600,Bivio Magazzini,42.798079,10.359914,bus,1,0,0
+tld-6978,Autolinee Toscane - Urbano Portoferraio,PFE408_600,"Ottone,  Acqua Riese",42.799479,10.364705,bus,1,0,0
+tld-6978,Autolinee Toscane - Urbano Portoferraio,PFE409_600,Villa Ottone,42.800864,10.363156,bus,1,0,0
+tld-6978,Autolinee Toscane - Urbano Portoferraio,PFE410_600,Concia Di Mare,42.803393,10.362036,bus,1,0,0
+tld-6978,Autolinee Toscane - Urbano Portoferraio,PFE411_600,"Punta Pina, Bagnaia",42.809013,10.358799,bus,1,0,0
+tld-6978,Autolinee Toscane - Urbano Portoferraio,PFE412_600,Bagnaia,42.810307,10.363569,bus,1,0,0
+tld-6978,Autolinee Toscane - Urbano Portoferraio,PFE413_600,"Bagnaia, Punta Pina",42.809234,10.358695,bus,1,0,0
+tld-6978,Autolinee Toscane - Urbano Portoferraio,PFE414_600,Concia Di Mare,42.803369,10.361926,bus,1,0,0
+tld-6978,Autolinee Toscane - Urbano Portoferraio,PFE415_600,Villa Ottone,42.800706,10.363658,bus,1,0,0
+tld-6978,Autolinee Toscane - Urbano Portoferraio,PFE416_600,"Ottone, Acqua Riese",42.799575,10.36353,bus,1,0,0
+tld-6978,Autolinee Toscane - Urbano Portoferraio,PFE417_600,Bivio Magazzini,42.79821,10.359727,bus,1,0,0
+tld-6978,Autolinee Toscane - Urbano Portoferraio,PFE418_600,"Magazzini, Bivio Le Trane",42.79534,10.361619,bus,1,0,0
+tld-6978,Autolinee Toscane - Urbano Portoferraio,PFE419_600,"Magazzini, Hotel  Fabricia",42.794702,10.355685,bus,1,0,0
+tld-6978,Autolinee Toscane - Urbano Portoferraio,PFE420_600,Localit  Schiopparello 146,42.792165,10.348315,bus,1,0,0
+tld-6978,Autolinee Toscane - Urbano Portoferraio,PFE421_600,"Schiopparello, La Curva",42.793995,10.345127,bus,1,0,0
+tld-6978,Autolinee Toscane - Urbano Portoferraio,PFE422_600,"Bivio Bagnaia, V. Schiopparello",42.793087,10.336315,bus,1,0,0
+tld-6978,Autolinee Toscane - Urbano Portoferraio,PFE460_600,V.Le Tesei I.T.C.,42.81134,10.316645,bus,2,40,0
+tld-6978,Autolinee Toscane - Urbano Portoferraio,PFE461_600,Portoferraio Cimiteri Comunali,42.814,10.314888,bus,1,6,0
+tld-6978,Autolinee Toscane - Urbano Portoferraio,PFE466_600,"Portoferraio, V.Le Elba Scuola Media",42.813534,10.318743,bus,1,39,0
+tld-6978,Autolinee Toscane - Urbano Portoferraio,PFE490_600,Via Zambelli Park,42.813099,10.321014,bus,1,0,0
+tld-6978,Autolinee Toscane - Urbano Portoferraio,PFE491_600,V. Carducci 21,42.814477,10.324185,bus,2,56,0
+tld-6978,Autolinee Toscane - Urbano Portoferraio,PFE492_600,Calata Italia 1,42.814248,10.324273,bus,2,40,0

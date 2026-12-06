@@ -1,0 +1,361 @@
+id_feed,gestore,id_fermata,nome,lat,lon,mezzi,linee,partenze_feriale,partenze_domenica
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,CAN149_600,Di Cantagallo 3,43.97832,11.102113,bus,1,11,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,CAN150_600,Di Cantagallo 5,43.978848,11.101804,bus,1,11,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,CAN151_600,Chiusoli 1,43.979959,11.094926,bus,1,11,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,CAN152_600,Bivio Usella 1,43.980463,11.094282,bus,1,11,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,CAN153_600,Di Cantagallo 7,43.983571,11.09467,bus,1,11,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,CAN154_600,La Ghiffa 1,43.985029,11.094403,bus,1,11,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,CAN155_600,Migliana 1,43.986839,11.096465,bus,1,11,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,CAN156_600,Montini 1,43.993942,11.102666,bus,1,10,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,CAN157_600,Migliana,43.987847,11.098956,bus,1,11,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,CAN158_600,Case Di Sotto 1,43.98958,11.098642,bus,1,10,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,CAN159_600,Per Masseto 1,43.992329,11.10265,bus,1,10,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,CAN160_600,Localita' Masseto,43.995653,11.103906,bus,1,20,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,CAN161_600,Per Masseto 2,43.992392,11.102863,bus,1,10,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,CAN162_600,Case Di Sotto 2,43.989286,11.098056,bus,1,10,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,CAN163_600,Migliana,43.987671,11.098782,bus,1,11,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,CAN164_600,Montini 2,43.994002,11.102521,bus,1,10,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,CAN165_600,Migliana 2,43.986948,11.096538,bus,1,11,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,CAN166_600,La Ghiffa 2,43.985025,11.094261,bus,1,11,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,CAN167_600,Di Cantagallo 2,43.98366,11.094586,bus,1,11,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,CAN168_600,Bivio Usella 2,43.980597,11.094128,bus,1,11,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,CAN169_600,Chiusoli 2,43.979977,11.094796,bus,1,11,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,CAN170_600,Di Cantagallo 4,43.978717,11.10181,bus,1,11,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,CAN171_600,Di Cantagallo 6,43.977873,11.102038,bus,1,11,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,CAN343_600,La Vergine 2,43.991387,11.100578,bus,1,10,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,CAN346_600,La Vergine 1,43.991276,11.100513,bus,1,10,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,CGN636_600,Vittorio Veneto 2,43.792438,11.058406,bus,1,6,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,CGN637_600,Vittorio Veneto 1,43.79247,11.05832,bus,1,6,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,CGN664_600,Vergheretana 1,43.813789,11.018706,bus,1,1,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,CGN750_600,Casa Rossa 3,43.83417,11.025422,bus,1,2,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,CGN751_600,Quattro Strade 1,43.830913,11.021665,bus,1,2,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,CGN752_600,Il Mulino 1,43.829035,11.018744,bus,1,6,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,CGN762_600,Bacchereto,43.807282,10.98674,bus,1,9,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,CGN818_600,Rossini,43.793428,11.056435,bus,1,6,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,CGN819_600,Poggiorsoli,43.796049,11.052137,bus,1,11,15
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,CGN820_600,Comeana,43.793953,11.054707,bus,1,17,15
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,CGN821_600,Beethoven,43.795579,11.053805,bus,1,11,15
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,CGN822_600,Le Corti 1,43.796347,11.04923,bus,1,11,15
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,CGN823_600,Palazzino Delle Stelle 1,43.796955,11.043647,bus,1,11,15
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,CGN824_600,Podere Macia 1,43.797594,11.038532,bus,1,11,15
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,CGN825_600,Il Termine 1,43.797341,11.033737,bus,1,11,15
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,CGN826_600,La Serra Parcheggio 1,43.803105,11.031827,bus,1,11,15
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,CGN827_600,La Serra 1,43.805141,11.029078,bus,1,11,15
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,CGN828_600,Il Bagno 1,43.81,11.021754,bus,1,11,15
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,CGN829_600,Granaio 1,43.813255,11.022271,bus,1,11,15
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,CGN830_600,Carmignano,43.814007,11.019072,bus,1,1,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,CGN831_600,Piazza Della Chiesa 1,43.812396,11.01641,bus,1,1,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,CGN832_600,Il Trenino 1,43.808996,11.01395,bus,1,1,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,CGN833_600,Marcignano 1,43.805758,11.013215,bus,1,1,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,CGN834_600,Carmignano Cimitero 1,43.804795,11.011528,bus,1,1,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,CGN835_600,Santa Cristina A Mezzana,43.803666,11.007985,bus,1,2,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,CGN836_600,Carmignano Cimitero 2,43.804714,11.011665,bus,1,1,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,CGN837_600,Marcignano 2,43.805856,11.013291,bus,1,1,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,CGN838_600,Il Trenino 2,43.809086,11.014087,bus,1,1,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,CGN839_600,Carmignano Pucci E Verdini 1,43.81456,11.019278,bus,1,9,15
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,CGN840_600,Carmignano,43.814023,11.018697,bus,1,6,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,CGN841_600,Granaio 2,43.813116,11.022227,bus,1,11,15
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,CGN842_600,Il Bagno 2,43.810013,11.021532,bus,1,11,15
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,CGN843_600,La Serra 2,43.805032,11.029109,bus,1,11,15
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,CGN844_600,La Serra Parcheggio 2,43.803179,11.031694,bus,1,11,15
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,CGN845_600,Il Termine 2,43.797288,11.033951,bus,1,11,15
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,CGN846_600,Podere Macia 2,43.797524,11.038373,bus,1,11,15
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,CGN847_600,Palazzino Delle Stelle 2,43.796927,11.044009,bus,1,11,15
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,CGN848_600,Le Corti 2,43.796069,11.050585,bus,1,11,15
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,CGN849_600,Carmignano Pucci E Verdini 2,43.814615,11.019417,bus,1,10,15
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,CGN850_600,Comeana,43.793615,11.054749,bus,1,17,15
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,CGN852_600,Piazza Cesare Battisti,43.792717,11.059113,bus,1,2,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,CGN853_600,Scuola Elementare,43.793721,11.062921,bus,1,2,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,CGN854_600,Comeana Cimitero 2,43.796062,11.065607,bus,1,2,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,CGN855_600,Comeana Zona Industriale 2,43.800868,11.060995,bus,1,2,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,CGN856_600,Loretino 2,43.80314,11.060218,bus,1,2,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,CGN877_600,Ficarello 1,43.831601,11.033776,bus,1,1,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,CGN878_600,Ficarello 3,43.833745,11.030392,bus,1,2,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,CGN879_600,Casa Rossa 1,43.835647,11.027429,bus,1,2,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,CGN882_600,Seano Scuole Elementari 1,43.828105,11.020511,bus,1,6,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,CGN884_600,Bivio Verrucola 1,43.824476,11.025173,bus,1,11,15
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,CGN885_600,Seano Parco Museo,43.826615,11.021188,bus,1,33,30
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,CGN890_600,Bivio Malinocci 1,43.820373,11.024748,bus,1,11,15
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,CGN891_600,Castelvecchio 1,43.819329,11.020692,bus,1,11,15
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,CGN892_600,Renacci 1,43.816971,11.020976,bus,1,11,15
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,CGN895_600,Renacci 2,43.817157,11.020942,bus,1,13,15
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,CGN896_600,Castelvecchio 2,43.819471,11.020687,bus,1,13,15
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,CGN897_600,Bivio Malinocci 2,43.820514,11.024846,bus,1,13,15
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,CGN898_600,Bivio Verrucola 2,43.824613,11.025149,bus,1,13,15
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,CGN899_600,Seano Pistoiese,43.827861,11.020853,bus,1,6,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,CGN900_600,Seano Scuole Elementari 2,43.828653,11.020131,bus,1,6,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,CGN901_600,Quattro Strade 2,43.83113,11.022025,bus,1,1,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,CGN902_600,Casa Rossa 2,43.833948,11.025355,bus,1,1,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,CGN903_600,Casa Rossa 4,43.835636,11.027297,bus,1,1,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,CGN904_600,Ficarello 2,43.833618,11.03044,bus,1,1,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,CGN918_600,Seano Piazza 4 Novembre 1,43.828627,11.017063,bus,1,6,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,CGN919_600,La Palazzina 1,43.828963,11.011879,bus,1,5,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,CGN920_600,Vannucci Villa 1,43.828085,11.008665,bus,1,5,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,CGN921_600,Vannucci Madonnina 1,43.825115,11.004866,bus,1,5,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,CGN922_600,Bivio Casone 1,43.823363,11.005387,bus,1,5,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,CGN923_600,Le Barche 1,43.815763,10.998326,bus,1,5,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,CGN924_600,Viticciana 1,43.816307,10.994003,bus,1,5,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,CGN925_600,La Fornace 1,43.813461,10.98706,bus,1,5,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,CGN926_600,Scuola Materna 1,43.809938,10.983195,bus,1,5,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,CGN927_600,Fontemorana,43.809916,10.984852,bus,1,5,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,CGN928_600,Scuola Materna 2,43.810033,10.983243,bus,1,4,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,CGN929_600,La Fornace 2,43.813476,10.987472,bus,1,4,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,CGN930_600,Viticciana 2,43.816326,10.993818,bus,1,4,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,CGN931_600,Le Barche 2,43.815699,10.998147,bus,1,4,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,CGN932_600,Bivio Casone 2,43.823231,11.00549,bus,1,4,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,CGN933_600,Vannucci Madonnina 2,43.82573,11.004935,bus,1,4,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,CGN934_600,Vannucci Villa 2,43.828153,11.009078,bus,1,4,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,CGN935_600,La Palazzina 2,43.828928,11.012089,bus,1,4,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,CGN936_600,Seano Piazza 4 Novembre 2,43.828599,11.017182,bus,1,5,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,CGN937_600,Il Mulino 2,43.828787,11.018434,bus,1,5,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,CGN938_600,La Rivolta 1,43.789962,11.057313,bus,1,6,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,CGN941_600,Bivio Poggio Alla Malva 3,43.777687,11.062413,bus,1,6,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,CGN942_600,Buricchi,43.774999,11.059957,bus,1,6,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,CGN943_600,Lupino,43.771653,11.057459,bus,1,6,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,CGN944_600,Poggio Alla Malva Piazza Naldi,43.769606,11.054808,bus,1,6,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,CGN945_600,Poggio Alla Malva Scuole,43.771065,11.05332,bus,1,6,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,CGN946_600,Poggio Alla Malva Cimitero,43.771083,11.050906,bus,1,6,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,CGN947_600,Artimino Villa Medicea,43.782604,11.040527,bus,1,6,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,CGN948_600,Artimino,43.782964,11.037045,bus,1,12,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,CGN949_600,Artimino Giovanni Xxiii,43.782514,11.040708,bus,1,6,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,CGN956_600,Carmignano Stazione Fs,43.776765,11.064236,bus,1,6,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,CGN958_600,La Rivolta 2,43.789841,11.057351,bus,1,6,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,CGN959_600,Prato Di Rosello,43.779963,11.046402,bus,1,6,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,CGN969_600,Nannini 2,43.788238,11.053235,bus,1,6,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,CGN970_600,Leopardi 3,43.791815,11.067068,bus,1,2,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,CGN971_600,Leopardi 2,43.790862,11.065186,bus,1,2,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,CGN972_600,Leopardi 1,43.791587,11.062908,bus,1,2,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,CGN973_600,Bivio Poggio Alla Malva 1,43.78306,11.055809,bus,1,6,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,CGN976_600,Nannini 1,43.788366,11.05335,bus,1,6,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,CGN980_600,Montefortini,43.792462,11.064886,bus,1,2,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,MMU489_600,Primo Maggio 4,43.902158,11.033435,bus,1,14,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,MMU501_600,Parugiano 3,43.907716,11.041417,bus,1,1,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,MMU502_600,Labriola 3,43.912209,11.056232,bus,1,1,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,MMU508_600,Carducci 3,43.925883,11.035836,bus,1,14,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,MMU585_600,Mazzone 3,43.901766,11.030607,bus,1,14,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,MMU600_600,Di Oste 4,43.906536,11.03216,bus,1,14,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,MMU601_600,Di Oste 2,43.903414,11.029528,bus,1,14,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,MMU602_600,Oste Toti,43.904696,11.030601,bus,1,14,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,MMU604_600,Scarpettini 2,43.907876,11.031339,bus,1,13,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,MMU605_600,Scarpettini 4,43.909408,11.028167,bus,1,13,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,MMU606_600,Scarpettini 6,43.91055,11.02607,bus,1,13,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,MMU607_600,Scarpettini 8,43.912929,11.027885,bus,1,13,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,MMU608_600,Scarpettini 10,43.916276,11.03032,bus,1,13,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,MMU609_600,Scarpettini 12,43.919068,11.032352,bus,1,13,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,MMU613_600,Montemurlo,43.926652,11.036911,bus,1,28,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,MMU614_600,Montemurlo,43.924934,11.039817,bus,1,29,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,MMU620_600,Alighieri,43.925515,11.037902,bus,1,15,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,MMU621_600,Fratelli Rosselli,43.924738,11.035242,bus,1,14,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,MMU622_600,Scarpettini 5,43.918514,11.031814,bus,1,14,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,MMU623_600,Scarpettini 7,43.915971,11.029986,bus,1,14,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,MMU624_600,Scarpettini 9,43.912282,11.027282,bus,1,14,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,MMU625_600,Scarpettini 11,43.910703,11.026074,bus,1,14,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,MMU626_600,Scarpettini 13,43.909523,11.027789,bus,1,14,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,MMU627_600,Scarpettini 15,43.908064,11.030917,bus,1,14,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,MMU628_600,Di Oste 1,43.906573,11.032058,bus,1,14,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,MMU629_600,Toti,43.905051,11.031908,bus,1,14,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,MMU643_600,Strozzi,43.908099,11.037322,bus,1,1,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,MMU646_600,Palarciano 1,43.907225,11.033587,bus,1,1,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,MMU647_600,Palarciano 3,43.90645,11.034984,bus,1,1,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,MMU649_600,Bisenzio 1,43.908091,11.044838,bus,1,1,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,MMU653_600,Labriola 1,43.907209,11.052851,bus,1,1,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,MMU654_600,Santorezzo 1,43.910061,11.055089,bus,1,1,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,MMU655_600,Labriola 5,43.914818,11.056508,bus,1,1,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,MMU660_600,Bagnolo 3,43.91919,11.056805,bus,1,1,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,MMU661_600,Montalese 9,43.921574,11.054568,bus,1,1,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,MMU662_600,Montalese 11,43.923879,11.048489,bus,1,1,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,MMU663_600,Montemurlo 1,43.92478,11.041609,bus,1,1,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,MMU665_600,Montemurlo 5,43.929751,11.031984,bus,1,1,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,MMU666_600,Montemurlo 7,43.930876,11.026874,bus,1,1,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,MMU676_600,Pistoiese 9,43.902272,11.026467,bus,1,14,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,MMU692_600,Pistoiese 6,43.902168,11.026769,bus,1,14,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,MMU693_600,Montemurlo 3,43.929041,11.033026,bus,1,1,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,MMU697_600,Scarpettini 17,43.90733,11.032073,bus,1,14,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,MMU769_600,Labriola 7,43.918471,11.056903,bus,1,1,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,MMU913_600,Bisenzio 3,43.905692,11.050836,bus,1,1,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,MTL488_600,Tobagi 4,43.909607,11.018086,bus,1,14,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,MTL490_600,Smilea 2,43.931199,11.023432,bus,1,16,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,MTL491_600,Garibaldi 2,43.927127,11.01927,bus,1,16,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,MTL492_600,Garibaldi 4,43.922101,11.016112,bus,1,16,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,MTL493_600,Garibaldi 6,43.919908,11.014062,bus,1,16,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,MTL494_600,Garibaldi 8,43.915563,11.010521,bus,1,16,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,MTL495_600,Montale/Agliana Stazione Fs,43.913658,11.008725,bus,1,31,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,MTL496_600,Garibaldi 1,43.915605,11.010681,bus,1,16,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,MTL497_600,Garibaldi 3,43.919939,11.014307,bus,1,16,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,MTL498_600,Garibaldi 5,43.926755,11.019165,bus,1,16,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,MTL499_600,Smilea 1,43.93103,11.023429,bus,1,16,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,MTL538_600,Tobagi 3,43.913917,11.012197,bus,1,14,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,MTL539_600,Tobagi 2,43.913894,11.011925,bus,1,14,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,MTL631_600,Boito,43.934116,11.017891,bus,1,15,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,MTL632_600,Rio,43.93385,11.020559,bus,1,15,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,MTL667_600,Montale 1,43.932209,11.022805,bus,1,16,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,MTL668_600,Montale 3,43.934041,11.020716,bus,1,16,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,MTL669_600,Montale,43.934819,11.015801,bus,1,31,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,MTL671_600,Montale 4,43.93205,11.022913,bus,1,15,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,MTL677_600,Pistoiese 11,43.90406,11.022269,bus,1,14,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,MTL691_600,Pistoiese 4,43.903692,11.022751,bus,1,14,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,MTL771_600,Tobagi 1,43.90861,11.018234,bus,1,14,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,PCA002_600,Ginepraia,43.816748,11.045079,bus,1,2,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,PCA003_600,Madonna Del Violo,43.81689,11.041614,bus,1,2,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,PCA004_600,Foscolo,43.814235,11.040563,bus,1,2,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,PCA005_600,Galilei 2,43.815007,11.047076,bus,1,2,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,PCA007_600,Rossini,43.812215,11.05087,bus,1,2,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,PCA011_600,Calcinaia,43.808797,11.051967,bus,1,1,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,PCA507_600,Santa Cristina In Pilli,43.806599,11.049138,bus,1,1,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,PCA519_600,Poggio Scuole Don Milani,43.812631,11.049351,bus,1,4,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,PCA772_600,Poggetto,43.828443,11.037649,bus,1,2,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,PCA811_600,Le Fornaci 1,43.812489,11.053097,bus,1,1,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,PCA857_600,Lombarda Enel 2,43.807711,11.057678,bus,1,2,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,PCA858_600,Garibaldi 1,43.812635,11.05541,bus,1,2,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,PCA859_600,Garibaldi 2,43.81269,11.055272,bus,1,4,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,PCA865_600,Calcinaia 2,43.810949,11.052491,bus,1,1,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,PCA866_600,Le Fornaci 2,43.812097,11.052846,bus,1,1,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,PCA867_600,Villa Medicea,43.816652,11.055277,bus,1,1,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,PCA873_600,Il Bargo 1,43.820272,11.050267,bus,1,2,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,PCA874_600,Poggetto Campo Sportivo 1,43.825963,11.042517,bus,1,3,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,PCA875_600,Poggetto Centro 1,43.827931,11.039586,bus,1,3,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,PCA876_600,Ponte La Furba 1,43.829552,11.037017,bus,1,1,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,PCA878_600,Donatello,43.810433,11.060397,bus,1,2,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,PCA907_600,Poggetto Centro 2,43.827696,11.039797,bus,1,2,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,PCA908_600,Poggetto Campo Sportivo 2,43.825756,11.042656,bus,1,2,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,PCA910_600,Poggio Regina Margherita,43.818684,11.052221,bus,1,3,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,PCA912_600,Galilei 1,43.816405,11.047705,bus,1,2,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,PCA914_600,Via Matteotti 2,43.816312,11.049762,bus,1,3,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,PCA916_600,Via Aldo Moro,43.814004,11.052397,bus,1,2,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,PCA987_600,Brunelleschi 1,43.808481,11.058679,bus,1,2,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,PCA988_600,Brunelleschi 2,43.808232,11.058177,bus,1,4,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,PCA989_600,Artigianato 2,43.809864,11.058992,bus,1,4,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,PCA990_600,Artigianato 4,43.811109,11.057027,bus,1,4,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,PCA991_600,Cavour 2,43.812501,11.056585,bus,1,4,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,PCA993_600,Calcinaia 1,43.809745,11.051973,bus,1,1,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,PCA994_600,Poggiale 1,43.809752,11.049922,bus,1,1,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,PCA996_600,Giotto,43.811217,11.060619,bus,1,2,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,PCA997_600,Via Matteotti 1,43.818004,11.050635,bus,1,1,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,PCA998_600,Poggio A Caiano,43.814504,11.057131,bus,1,4,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,VAI012_600,Borgonuovo 2,43.95609,11.131969,bus,1,10,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,VAI013_600,Vaiano Stazione Fs 2,43.961456,11.129887,bus,1,10,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,VAI014_600,Mazzini 1,43.96304,11.129553,bus,1,16,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,VAI015_600,Vaiano,43.963492,11.124981,bus,1,35,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,VAI021_600,Vaiano Stazione Fs 1,43.961385,11.1298,bus,1,9,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,VAI022_600,Borgonuovo 1,43.959858,11.130554,bus,1,9,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,VAI136_600,Vaiano,43.963157,11.124664,bus,1,15,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,VAI138_600,Vaiano Alighieri,43.968278,11.124239,bus,1,1,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,VAI139_600,Per Schignano 1,43.966458,11.123114,bus,1,12,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,VAI140_600,Vaiano Scuole Medie 1,43.964807,11.121351,bus,1,12,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,VAI141_600,Mulinaccio 1,43.961636,11.118464,bus,1,12,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,VAI142_600,Pratallame 1,43.962414,11.11274,bus,1,12,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,VAI143_600,Per Schignano 3,43.964628,11.110913,bus,1,12,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,VAI144_600,Per Schignano 5,43.96722,11.106319,bus,1,12,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,VAI145_600,Schignano,43.965247,11.106181,bus,1,13,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,VAI146_600,Schignano 1,43.965267,11.103739,bus,1,12,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,VAI147_600,Di Cantagallo 1,43.967733,11.103493,bus,1,11,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,VAI148_600,Monte Vado 1,43.970141,11.103257,bus,1,11,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,VAI172_600,Monte Vado 2,43.970262,11.103232,bus,1,11,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,VAI173_600,Di Cantagallo 8,43.967767,11.103354,bus,1,11,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,VAI174_600,Schignano 2,43.965087,11.103757,bus,1,12,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,VAI175_600,Schignano,43.965152,11.106238,bus,1,12,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,VAI176_600,Per Schignano 2,43.967143,11.106388,bus,1,12,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,VAI177_600,Per Schignano 4,43.964498,11.110874,bus,1,12,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,VAI178_600,Pratallame 2,43.962566,11.113344,bus,1,12,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,VAI179_600,Mulinaccio 2,43.961542,11.118443,bus,1,12,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,VAI180_600,Vaiano Scuole Medie 2,43.965141,11.123076,bus,1,14,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,VAI181_600,Per Schignano 6,43.966646,11.123064,bus,1,14,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,VAI183_600,Di Sofignano 3,43.955588,11.13324,bus,1,9,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,VAI184_600,Di Sofignano 5,43.957838,11.136858,bus,1,9,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,VAI185_600,Di Sofignano 7,43.960475,11.141107,bus,1,9,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,VAI186_600,Savignano 1,43.961115,11.145355,bus,1,9,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,VAI187_600,Le Fornaci 1,43.966279,11.145831,bus,1,9,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,VAI188_600,Lavatoi 1,43.967999,11.145191,bus,1,9,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,VAI189_600,Sofignano,43.969068,11.141815,bus,1,19,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,VAI190_600,Sofignano 2,43.968291,11.144446,bus,1,10,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,VAI191_600,Lavatoi 2,43.967944,11.145103,bus,1,10,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,VAI192_600,Le Fornaci 2,43.966127,11.145835,bus,1,10,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,VAI193_600,Di Sofignano 2,43.961179,11.145409,bus,1,10,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,VAI194_600,Di Sofignano 4,43.960522,11.141018,bus,1,10,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,VAI195_600,Di Sofignano 6,43.957994,11.136931,bus,1,10,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,VAI196_600,Di Sofignano 8,43.956492,11.13595,bus,1,10,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,VAI240_600,Rosselli 2,43.963524,11.129669,bus,1,7,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,VAI241_600,Mazzini 3,43.962969,11.127989,bus,1,16,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,VAI242_600,Vaiano Scuole Medie,43.966808,11.124178,bus,1,15,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,VAI243_600,Vaiano Cimitero,43.957638,11.132571,bus,1,10,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,VAI256_600,Vaiano Sr 325,43.967353,11.124073,bus,1,12,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,VAI261_600,Vaiano Fs,43.961907,11.130433,bus,1,17,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,VAI262_600,Bertini 2,43.963618,11.102623,bus,1,13,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,VAI344_600,Schignano Cimitero 2,43.965986,11.108751,bus,1,12,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,VAI345_600,Schignano Cimitero 1,43.966291,11.108419,bus,1,12,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,VAI354_600,Localita' La Bertaccia,43.961507,11.101177,bus,1,13,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,VAI356_600,Bivio Vallupaia,43.959304,11.100005,bus,1,9,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,VAI357_600,Bertini 1,43.955522,11.099274,bus,1,9,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,VAI358_600,Localita' Cassigoli,43.954582,11.101353,bus,1,9,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,VAI612_600,Di Vittorio,43.956277,11.129424,bus,1,9,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,VAI775_600,Casa Della Musica,43.965183,11.102154,bus,1,13,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,VER027_600,Vernio-Montepiano-Cantagallo Fs,44.044014,11.152022,bus,1,23,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,VER052_600,Vernio Scuola Mercatale,44.042644,11.149973,bus,1,13,3
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,VER053_600,Vernio 1,44.044021,11.149756,bus,1,13,3
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,VER054_600,Vernio Stazione Fs 1,44.045969,11.151261,bus,1,27,5
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,VER055_600,Vernio Bivio Costozze 1,44.047301,11.152997,bus,1,27,5
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,VER056_600,Vernio Serilli 1,44.048998,11.156432,bus,1,27,5
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,VER057_600,Vernio,44.051225,11.156434,bus,1,51,10
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,VER058_600,Vernio 3,44.052779,11.155836,bus,1,8,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,VER059_600,Costabellina 1,44.056301,11.152299,bus,1,8,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,VER060_600,Pucci 1,44.058679,11.151147,bus,1,8,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,VER061_600,Mulin Dei Fossi 1,44.065059,11.146576,bus,1,8,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,VER062_600,Sasseta 1,44.060337,11.154575,bus,1,8,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,VER063_600,Sasseta 3,44.06132,11.155004,bus,1,8,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,VER064_600,Sasseta 7,44.065606,11.152161,bus,1,8,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,VER102_600,Sasseta 2,44.065021,11.152256,bus,1,4,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,VER103_600,Sasseta 4,44.062741,11.153432,bus,1,4,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,VER104_600,Sasseta 6,44.061134,11.155245,bus,1,4,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,VER105_600,Sasseta 8,44.060397,11.154602,bus,1,4,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,VER106_600,Mulin Dei Fossi 2,44.065027,11.14645,bus,1,4,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,VER107_600,Pucci 2,44.058698,11.151011,bus,1,4,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,VER108_600,Costabellina 2,44.055827,11.152296,bus,1,4,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,VER109_600,Vernio 2,44.052487,11.155924,bus,1,4,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,VER111_600,Vernio Serilli 2,44.048941,11.156306,bus,1,17,5
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,VER112_600,Vernio Bivio Costozze 2,44.047846,11.153577,bus,1,17,5
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,VER113_600,Vernio Stazione Fs 2,44.046013,11.15117,bus,1,19,5
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,VER114_600,Vernio 4,44.043898,11.149582,bus,1,14,3
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,VER115_600,Vernio 6,44.041378,11.15083,bus,1,14,3
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,VER198_600,Di Sant'Ippolito 1,44.0385,11.152127,bus,1,2,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,VER199_600,Pianatino 1,44.039353,11.14537,bus,1,2,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,VER200_600,Sant'Ippolito Campo Sportivo 1,44.037937,11.147699,bus,1,2,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,VER201_600,Sant'Ippolito 1,44.032655,11.143634,bus,1,14,3
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,VER202_600,Sant'Ippolito 2,44.033881,11.139881,bus,1,13,3
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,VER203_600,Sant'Ippolito 4,44.032599,11.14353,bus,1,13,3
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,VER204_600,Sant'Ippolito Campo Sportivo 2,44.03786,11.14781,bus,1,13,3
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,VER205_600,Pianatino 2,44.03928,11.14557,bus,1,13,3
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,VER206_600,Di Sant'Ippolito 4,44.038425,11.152022,bus,1,13,3
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,VER207_600,Vernio Mercatale,44.044665,11.150311,bus,1,5,2
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,VER220_600,Il Trebbio 1,44.055405,11.128288,bus,1,5,2
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,VER221_600,Bettarello 1,44.0563,11.124922,bus,1,5,2
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,VER222_600,Cavarzano 1,44.056869,11.127355,bus,1,5,2
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,VER223_600,Cavarzano,44.057486,11.127271,bus,1,17,2
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,VER224_600,Gagnaia,44.056178,11.116959,bus,1,12,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,VER225_600,Cavarzano 2,44.056895,11.127597,bus,1,9,2
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,VER226_600,Bettarello 2,44.056342,11.125181,bus,1,9,2
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,VER227_600,Il Trebbio 2,44.055324,11.12813,bus,1,9,2
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,VER228_600,Luciana Bivio Gagnaia 2,44.059004,11.12439,bus,1,4,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,VER229_600,Luciana Parco 2,44.067099,11.125079,bus,1,4,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,VER230_600,Luciana 2,44.067891,11.138873,bus,1,4,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,VER231_600,Luciana,44.06894,11.144422,bus,1,4,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,VER232_600,Luciana Bivio Sr 325 2,44.071195,11.149459,bus,1,4,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,VER233_600,Luciana Bivio Sr 325 1,44.071056,11.149691,bus,1,8,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,VER234_600,Luciana 1,44.067948,11.138761,bus,1,8,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,VER235_600,Luciana Parco 1,44.066936,11.124997,bus,1,8,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,VER236_600,Luciana Bivio Gagnaia 1,44.059042,11.124249,bus,1,8,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,VER250_600,Sant'Ippolito 3,44.033885,11.140192,bus,1,14,3
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,VER251_600,Stavolaccio 1,44.035183,11.138628,bus,1,14,3
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,VER252_600,Sant'Ippolito Di Vernio,44.034197,11.13494,bus,1,27,6
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,VER253_600,Stavolaccio 2,44.035122,11.138527,bus,1,13,3
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,VER260_600,Vernio Sp 104 4,44.044411,11.149236,bus,1,9,2
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,VER270_600,Luciana,44.068921,11.14429,bus,1,8,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,VER272_600,Cavarzano,44.057561,11.127459,bus,1,9,2
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,VER273_600,Sant'Ippolito Cimitero 1,44.034314,11.146407,bus,1,14,3
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,VER274_600,Sant'Ippolito Cimitero 2,44.034231,11.146496,bus,1,13,3
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,VER275_600,Vernio Scuole Elementari,44.046569,11.155278,bus,1,10,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,VER310_600,Di Sant'Ippolito 3,44.040893,11.147298,bus,1,2,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,VER311_600,Di Sant'Ippolito 2,44.04083,11.147132,bus,1,13,3
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,VER348_600,Sasseta 5,44.062747,11.153716,bus,1,8,0
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,VER761_600,Morandaccio 1,44.035959,11.152333,bus,1,12,3
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,VER902_600,Morandaccio 2,44.035316,11.150869,bus,1,12,3
+tld-6984,Autolinee Toscane - Debole Extraurbano Prato,VER905_600,Vernio Scuole Medie,44.045134,11.153739,bus,1,10,0

@@ -1,0 +1,354 @@
+id_feed,gestore,id_fermata,nome,lat,lon,mezzi,linee,partenze_feriale,partenze_domenica
+tld-6992,Autolinee Toscane - Urbano Massa,CA0041_600,Carrara Poste,44.074868,10.096457,bus,1,25,13
+tld-6992,Autolinee Toscane - Urbano Massa,CA0052_600,San Ceccardo Dir.Monti,44.071076,10.09113,bus,1,25,13
+tld-6992,Autolinee Toscane - Urbano Massa,CA0091_600,Carrara Ospedale,44.079788,10.103529,bus,1,25,13
+tld-6992,Autolinee Toscane - Urbano Massa,CA0111_600,Piazza Allende Dir.Monti,44.07581,10.100142,bus,1,25,13
+tld-6992,Autolinee Toscane - Urbano Massa,CA1012_600,Fabbrica Dir.Monti,44.070575,10.088132,bus,1,25,13
+tld-6992,Autolinee Toscane - Urbano Massa,CA1032_600,Stadio Carrara Dir.Monti,44.065727,10.074958,bus,1,25,13
+tld-6992,Autolinee Toscane - Urbano Massa,CA1052_600,Gildona Dir.Monti,44.063216,10.072169,bus,1,25,13
+tld-6992,Autolinee Toscane - Urbano Massa,CA1182_600,Turigliano Dir.Monti,44.056565,10.064713,bus,1,25,13
+tld-6992,Autolinee Toscane - Urbano Massa,CA2032_600,Xx Settembre/Petacchi Dir.Monti,44.052094,10.059726,bus,2,26,13
+tld-6992,Autolinee Toscane - Urbano Massa,CA2041_600,Via Petacchi Ponte Fs Dir. Est,44.052249,10.060243,bus,1,1,0
+tld-6992,Autolinee Toscane - Urbano Massa,CA2051_600,Avenza Fs,44.051233,10.06231,bus,1,1,0
+tld-6992,Autolinee Toscane - Urbano Massa,CA2132_600,Verrazzano/Cadorna Dir.Ovest,44.033554,10.050634,bus,2,26,13
+tld-6992,Autolinee Toscane - Urbano Massa,CA2142_600,Garibaldi/Savonarola,44.036204,10.048838,bus,1,1,0
+tld-6992,Autolinee Toscane - Urbano Massa,CA2152_600,Piazza Menconi,44.037841,10.045348,bus,2,26,13
+tld-6992,Autolinee Toscane - Urbano Massa,CA2162_600,Avenza Angolo Covetta Dir.Monti,44.04776,10.054945,bus,2,26,13
+tld-6992,Autolinee Toscane - Urbano Massa,CA2172_600,Avenza Centrale Dir.Monti,44.0501,10.057567,bus,2,26,13
+tld-6992,Autolinee Toscane - Urbano Massa,CA2342_600,Pinete/Alberti Dir.Ovest,44.032548,10.056856,bus,2,26,13
+tld-6992,Autolinee Toscane - Urbano Massa,CA3062_600,Ortomurano Dir.Monti,44.070223,10.08572,bus,1,25,13
+tld-6992,Autolinee Toscane - Urbano Massa,CA3072_600,Fossola Dir.Monti,44.069611,10.082241,bus,1,25,13
+tld-6992,Autolinee Toscane - Urbano Massa,CA3082_600,Tramonti Dir.Monti,44.068239,10.078547,bus,1,25,13
+tld-6992,Autolinee Toscane - Urbano Massa,CA3092_600,S.Antonio Dir.Monti,44.060335,10.06893,bus,1,25,13
+tld-6992,Autolinee Toscane - Urbano Massa,CA3101_600,Turigliano Supermercato,44.054504,10.062206,bus,1,1,0
+tld-6992,Autolinee Toscane - Urbano Massa,CA3112_600,Doganella Dir.Monti,44.045424,10.052283,bus,2,26,13
+tld-6992,Autolinee Toscane - Urbano Massa,CA3122_600,Gianpaoli Dir.Monti,44.040983,10.047645,bus,2,26,13
+tld-6992,Autolinee Toscane - Urbano Massa,CA5481_600,Xx Settembre/Molina Dir.Monti,44.057933,10.066246,bus,1,25,13
+tld-6992,Autolinee Toscane - Urbano Massa,MA0003_600,Via Delle Pinete/Via Verona,44.011308,10.097792,bus,1,45,28
+tld-6992,Autolinee Toscane - Urbano Massa,MA0011_600,Viale Fs Piazza Misericordia,44.033934,10.137942,bus,9,145,71
+tld-6992,Autolinee Toscane - Urbano Massa,MA0012_600,Viale Fs Piazza Misericordia,44.033838,10.138039,bus,10,145,71
+tld-6992,Autolinee Toscane - Urbano Massa,MA0021_600,Massa Via Europa,44.037153,10.138946,bus,10,283,142
+tld-6992,Autolinee Toscane - Urbano Massa,MA0021_A_600,Massa Via Europa (Arrivo),44.037153,10.138946,bus,1,1,0
+tld-6992,Autolinee Toscane - Urbano Massa,MA0032_600,V.Le Stazione/Poggioletto Dir.Centro,44.025276,10.136532,bus,2,3,0
+tld-6992,Autolinee Toscane - Urbano Massa,MA0041_600,Centro Comm. Carrefour Dir.Ovest,44.021914,10.109495,bus,1,4,1
+tld-6992,Autolinee Toscane - Urbano Massa,MA0042_600,Centro Comm. Carrefour Dir.Est,44.021655,10.109907,bus,2,50,29
+tld-6992,Autolinee Toscane - Urbano Massa,MA0051_600,Massa Fs,44.024485,10.135821,bus,5,195,124
+tld-6992,Autolinee Toscane - Urbano Massa,MA0052_600,Massa Fs,44.024458,10.136099,bus,5,82,20
+tld-6992,Autolinee Toscane - Urbano Massa,MA0061_600,Via Carducci/Viale Roma Dir.Ovest,44.026881,10.133347,bus,2,6,1
+tld-6992,Autolinee Toscane - Urbano Massa,MA0062_600,Via Carducci/Viale Roma Dir.Est,44.026836,10.133097,bus,2,5,1
+tld-6992,Autolinee Toscane - Urbano Massa,MA0081_600,Viale Roma Ponte Fs Dir.Mare,44.025257,10.129132,bus,2,42,33
+tld-6992,Autolinee Toscane - Urbano Massa,MA0082_600,Viale  Roma/Via Carducci Dir.Monti,44.027114,10.13114,bus,1,41,33
+tld-6992,Autolinee Toscane - Urbano Massa,MA0101_600,Marina Vecchia Itis Dir.Monti,44.028367,10.129152,bus,2,50,29
+tld-6992,Autolinee Toscane - Urbano Massa,MA0102_600,Marina Vecchia Itis Dir.Mare,44.028527,10.129167,bus,2,50,29
+tld-6992,Autolinee Toscane - Urbano Massa,MA0121_600,Marina Vecchia Oviesse Dir.Monti,44.03411,10.137393,bus,3,48,28
+tld-6992,Autolinee Toscane - Urbano Massa,MA0122_600,Marina Vecchia Oviesse Dir.Mare,44.034182,10.137338,bus,3,47,28
+tld-6992,Autolinee Toscane - Urbano Massa,MA0141_600,Martini/Spallanzani Dir.Est,44.02467,10.142572,bus,1,7,0
+tld-6992,Autolinee Toscane - Urbano Massa,MA0142_600,Martini/Spallanzani Dir.Ovest,44.024839,10.142388,bus,1,6,0
+tld-6992,Autolinee Toscane - Urbano Massa,MA0161_600,Papino Cimiterodir.Mare,44.022859,10.141497,bus,1,7,0
+tld-6992,Autolinee Toscane - Urbano Massa,MA0162_600,Papino Cimitero Dir.Monti,44.022741,10.141537,bus,1,6,0
+tld-6992,Autolinee Toscane - Urbano Massa,MA0181_600,Pellegrini/Camponuovo Dir.Ovest,44.023472,10.138469,bus,1,3,0
+tld-6992,Autolinee Toscane - Urbano Massa,MA0182_600,Pellegrini/Camponuovo Dir.Est,44.023307,10.138462,bus,1,2,0
+tld-6992,Autolinee Toscane - Urbano Massa,MA0201_600,Stadio Massa,44.031756,10.115569,bus,3,2,0
+tld-6992,Autolinee Toscane - Urbano Massa,MA0202_600,Stadio Massa Dir.Mare,44.031561,10.115194,bus,1,0,0
+tld-6992,Autolinee Toscane - Urbano Massa,MA0221_600,Foce Bivio Bergiola Dir.Massa,44.044045,10.135464,bus,1,8,2
+tld-6992,Autolinee Toscane - Urbano Massa,MA0222_600,Foce Bivio Bergiola Dir.Carrara,44.04418,10.135492,bus,1,8,2
+tld-6992,Autolinee Toscane - Urbano Massa,MA0242_600,Portone Dir.Mare,44.038747,10.1436,bus,1,8,2
+tld-6992,Autolinee Toscane - Urbano Massa,MA0261_600,Ss1/Via Sforza,44.037307,10.137112,bus,1,1,0
+tld-6992,Autolinee Toscane - Urbano Massa,MA0281_600,Ss1/Sede Alberghiero,44.040288,10.122656,bus,1,1,0
+tld-6992,Autolinee Toscane - Urbano Massa,MA0282_600,Ss1/Sede Alberghiero,44.040226,10.124439,bus,2,4,0
+tld-6992,Autolinee Toscane - Urbano Massa,MA0301_600,Ss1/Albania Dir.Ovest,44.038488,10.1148,bus,1,0,0
+tld-6992,Autolinee Toscane - Urbano Massa,MA0302_600,Ss1/Albania Dir.Est,44.038546,10.115674,bus,1,3,0
+tld-6992,Autolinee Toscane - Urbano Massa,MA0321_600,Ss1/Istria Dir.Ovest,44.037676,10.111413,bus,1,0,0
+tld-6992,Autolinee Toscane - Urbano Massa,MA0322_600,Ss1/Istria Dir.Est,44.037657,10.112023,bus,1,1,0
+tld-6992,Autolinee Toscane - Urbano Massa,MA0361_600,Castagnara,44.042241,10.117658,bus,1,4,0
+tld-6992,Autolinee Toscane - Urbano Massa,MA0362_600,Castagnara,44.04241,10.11763,bus,1,4,0
+tld-6992,Autolinee Toscane - Urbano Massa,MA0381_600,Mirteto Basso Dir.Monti,44.048402,10.128817,bus,1,4,2
+tld-6992,Autolinee Toscane - Urbano Massa,MA0402_600,Foce Mirteto Alto Dir.Massa,44.050929,10.128141,bus,1,3,2
+tld-6992,Autolinee Toscane - Urbano Massa,MA0471_600,Ss1/Pomezia Dir.Est,44.040022,10.131991,bus,2,4,0
+tld-6992,Autolinee Toscane - Urbano Massa,MA0472_600,Ss1/Pomezia Dir.Ovest,44.040191,10.131491,bus,1,1,0
+tld-6992,Autolinee Toscane - Urbano Massa,MA0481_600,Salvetti/Sala Dir Mare,44.044977,10.127644,bus,1,2,0
+tld-6992,Autolinee Toscane - Urbano Massa,MA0482_600,Salvetti/Sala Dir.Monti,44.045527,10.127868,bus,1,2,0
+tld-6992,Autolinee Toscane - Urbano Massa,MA0491_600,Marina Vecchia/Tacca Dir.Monti,44.032246,10.134557,bus,3,48,28
+tld-6992,Autolinee Toscane - Urbano Massa,MA0492_600,Marina Vecchia/Tacca Dir.Mare,44.031499,10.133283,bus,3,47,28
+tld-6992,Autolinee Toscane - Urbano Massa,MA0501_600,Catagnina/Tinelli Dir.Est,44.032949,10.122978,bus,1,1,0
+tld-6992,Autolinee Toscane - Urbano Massa,MA0502_600,Catagnina/Tinelli Dir.Ovest,44.032957,10.123613,bus,2,2,0
+tld-6992,Autolinee Toscane - Urbano Massa,MA0511_600,Oliveti/Aprilia Dir.Monti,44.039556,10.123135,bus,1,2,0
+tld-6992,Autolinee Toscane - Urbano Massa,MA0521_600,Catagnina,44.034651,10.114612,bus,1,0,0
+tld-6992,Autolinee Toscane - Urbano Massa,MA0522_600,Catagnina,44.034714,10.114627,bus,1,1,0
+tld-6992,Autolinee Toscane - Urbano Massa,MA1001_600,Bassa Tambura/Palestro Dir.Monti,44.041362,10.142248,bus,3,23,6
+tld-6992,Autolinee Toscane - Urbano Massa,MA1002_600,Bassa Tambura/Palestro Dir.Mare,44.040886,10.141247,bus,3,23,6
+tld-6992,Autolinee Toscane - Urbano Massa,MA1021_600,Canevara Dir.Monti,44.057274,10.166709,bus,3,23,6
+tld-6992,Autolinee Toscane - Urbano Massa,MA1022_600,Canevara Dir.Mare,44.05766,10.167133,bus,3,23,6
+tld-6992,Autolinee Toscane - Urbano Massa,MA1041_600,Cartaro Dir.Mare,44.068415,10.170285,bus,2,14,4
+tld-6992,Autolinee Toscane - Urbano Massa,MA1042_600,Cartaro Dir.Monti,44.068295,10.170319,bus,2,14,4
+tld-6992,Autolinee Toscane - Urbano Massa,MA1051_600,Lungomare Poveromo,43.986815,10.131318,bus,1,1,0
+tld-6992,Autolinee Toscane - Urbano Massa,MA1061_600,Biforco,44.091363,10.182954,bus,1,22,4
+tld-6992,Autolinee Toscane - Urbano Massa,MA1071_600,Resceto,44.090307,10.210063,bus,1,6,4
+tld-6992,Autolinee Toscane - Urbano Massa,MA1081_600,Casette,44.07518,10.162841,bus,1,18,4
+tld-6992,Autolinee Toscane - Urbano Massa,MA1091_600,Bergiola Chiesa,44.054043,10.144378,bus,1,12,4
+tld-6992,Autolinee Toscane - Urbano Massa,MA1092_600,Bergiola Ruota,44.056283,10.141,bus,1,6,2
+tld-6992,Autolinee Toscane - Urbano Massa,MA1101_600,Antona,44.058789,10.180927,bus,1,16,4
+tld-6992,Autolinee Toscane - Urbano Massa,MA1111_600,Bargana Dir.Mare,44.050136,10.143623,bus,1,6,2
+tld-6992,Autolinee Toscane - Urbano Massa,MA1112_600,Bargana Dir.Monti,44.050246,10.143587,bus,1,6,2
+tld-6992,Autolinee Toscane - Urbano Massa,MA1121_600,Lavacchio Dir.Mare,44.048628,10.142078,bus,1,6,2
+tld-6992,Autolinee Toscane - Urbano Massa,MA1122_600,Lavacchio Dir.Monti,44.048762,10.141837,bus,1,6,2
+tld-6992,Autolinee Toscane - Urbano Massa,MA1131_600,Castagnetola Dir.Mare,44.046889,10.139991,bus,1,6,2
+tld-6992,Autolinee Toscane - Urbano Massa,MA1132_600,Castagnetola Dir.Monti,44.046862,10.140165,bus,1,6,2
+tld-6992,Autolinee Toscane - Urbano Massa,MA1141_600,Frangola Dir.Mare,44.046224,10.13797,bus,1,6,2
+tld-6992,Autolinee Toscane - Urbano Massa,MA1142_600,Frangola Dir.Monti,44.046145,10.137962,bus,1,6,2
+tld-6992,Autolinee Toscane - Urbano Massa,MA1151_600,Casette Parcheggio Dir.Mare,44.075922,10.167047,bus,1,9,2
+tld-6992,Autolinee Toscane - Urbano Massa,MA1152_600,Casette Parcheggio Dir.Monti,44.075983,10.166861,bus,1,9,2
+tld-6992,Autolinee Toscane - Urbano Massa,MA1161_600,Caglieglia Dir.Mare,44.07042,10.168598,bus,1,9,2
+tld-6992,Autolinee Toscane - Urbano Massa,MA1162_600,Caglieglia Dir.Monti,44.070458,10.16865,bus,1,9,2
+tld-6992,Autolinee Toscane - Urbano Massa,MA1171_600,Casette La Polla Dir.Mare,44.065493,10.166962,bus,1,9,2
+tld-6992,Autolinee Toscane - Urbano Massa,MA1172_600,Casette La Polla Dir.Monti,44.065428,10.167042,bus,1,9,2
+tld-6992,Autolinee Toscane - Urbano Massa,MA1181_600,Forno Filanda Dir.Mare,44.08691,10.182639,bus,1,11,2
+tld-6992,Autolinee Toscane - Urbano Massa,MA1182_600,Forno Filanda Dir.Monti,44.086523,10.182906,bus,1,11,2
+tld-6992,Autolinee Toscane - Urbano Massa,MA1191_600,Forno 1 Dir.Mare,44.081274,10.177028,bus,1,11,2
+tld-6992,Autolinee Toscane - Urbano Massa,MA1192_600,Forno 1 Dir.Monti,44.081172,10.177105,bus,1,11,2
+tld-6992,Autolinee Toscane - Urbano Massa,MA1201_600,Guadine Dir.Mare,44.075953,10.191444,bus,1,3,2
+tld-6992,Autolinee Toscane - Urbano Massa,MA1202_600,Guadine Dir.Monti,44.075862,10.19141,bus,1,3,2
+tld-6992,Autolinee Toscane - Urbano Massa,MA1211_600,Gronda Bv Redicesi Dir.Mare,44.073041,10.201735,bus,1,3,2
+tld-6992,Autolinee Toscane - Urbano Massa,MA1212_600,Gronda Bv Redicesi Dir.Monti,44.07296,10.201707,bus,1,3,2
+tld-6992,Autolinee Toscane - Urbano Massa,MA1221_600,Bassa Tambura Capannelle Dir.Monti,44.048238,10.15823,bus,3,23,6
+tld-6992,Autolinee Toscane - Urbano Massa,MA1222_600,Bassa Tambura Capannelle Dir.Mare,44.048346,10.158204,bus,3,23,6
+tld-6992,Autolinee Toscane - Urbano Massa,MA1231_600,Capaccola,44.043668,10.14389,bus,3,23,6
+tld-6992,Autolinee Toscane - Urbano Massa,MA1232_600,Capaccola,44.043667,10.143768,bus,3,23,6
+tld-6992,Autolinee Toscane - Urbano Massa,MA1241_600,Capaccola Dir.Mare,44.041615,10.145716,bus,1,8,2
+tld-6992,Autolinee Toscane - Urbano Massa,MA1242_600,Capaccola Dir.Monti,44.041496,10.145815,bus,1,8,2
+tld-6992,Autolinee Toscane - Urbano Massa,MA1251_600,San Carlo Terme Dir.Mare,44.040762,10.155372,bus,1,8,2
+tld-6992,Autolinee Toscane - Urbano Massa,MA1252_600,San Carlo Terme Dir.Monti,44.040836,10.155675,bus,1,8,2
+tld-6992,Autolinee Toscane - Urbano Massa,MA1261_600,Pariana Dir.Mare,44.046373,10.163419,bus,1,8,2
+tld-6992,Autolinee Toscane - Urbano Massa,MA1262_600,Pariana Dir.Monti,44.046243,10.163437,bus,1,8,2
+tld-6992,Autolinee Toscane - Urbano Massa,MA1271_600,Altagnana Dir.Mare,44.054042,10.175061,bus,1,8,2
+tld-6992,Autolinee Toscane - Urbano Massa,MA1272_600,Altagnana Dir.Monti,44.05405,10.175409,bus,1,8,2
+tld-6992,Autolinee Toscane - Urbano Massa,MA2001_600,Viale Roma/Via Balico Dir.Mare,44.013981,10.118265,bus,1,41,33
+tld-6992,Autolinee Toscane - Urbano Massa,MA2002_600,Viale Roma/Via Balico Dir.Monti,44.013746,10.118187,bus,1,41,33
+tld-6992,Autolinee Toscane - Urbano Massa,MA2021_600,Viale Roma/Via Rossini Dir.Mare,44.003585,10.108294,bus,1,41,33
+tld-6992,Autolinee Toscane - Urbano Massa,MA2022_600,Viale Roma/Via Rossini Dir.Monti,44.00354,10.10843,bus,1,41,33
+tld-6992,Autolinee Toscane - Urbano Massa,MA2041_600,Piazza Bad Kissingen,44.003577,10.106219,bus,2,45,33
+tld-6992,Autolinee Toscane - Urbano Massa,MA2042_600,Piazza Bad Kissingen,44.003627,10.105807,bus,2,45,33
+tld-6992,Autolinee Toscane - Urbano Massa,MA2061_600,Repubblica/Bozzo Dir.Mare,44.018176,10.137719,bus,2,9,0
+tld-6992,Autolinee Toscane - Urbano Massa,MA2062_600,Repubblica/Bozzo Dir.Monti,44.018293,10.137913,bus,2,7,0
+tld-6992,Autolinee Toscane - Urbano Massa,MA2071_600,Via Romana Poggi,44.017081,10.125343,bus,1,1,0
+tld-6992,Autolinee Toscane - Urbano Massa,MA2091_600,Repubblica/Romana Dir.Monti,44.014177,10.132774,bus,2,7,0
+tld-6992,Autolinee Toscane - Urbano Massa,MA2092_600,Repubblica/Romana Dir.Mare,44.013739,10.131842,bus,2,8,0
+tld-6992,Autolinee Toscane - Urbano Massa,MA2111_600,Repubblica/Stradella Dir.Monti,44.008007,10.125368,bus,2,7,0
+tld-6992,Autolinee Toscane - Urbano Massa,MA2112_600,Repubblica/Stradella Dir.Mare,44.008135,10.125345,bus,2,8,0
+tld-6992,Autolinee Toscane - Urbano Massa,MA2131_600,Stradella/Pioppi Dir.Ovest,44.004576,10.129736,bus,2,2,0
+tld-6992,Autolinee Toscane - Urbano Massa,MA2132_600,Stradella/Pioppi Dir.Est,44.004454,10.129778,bus,1,1,0
+tld-6992,Autolinee Toscane - Urbano Massa,MA2151_600,San Domenichino/Fichi,44.000927,10.130384,bus,2,2,0
+tld-6992,Autolinee Toscane - Urbano Massa,MA2152_600,San Domenichino/Fichi,44.001013,10.130367,bus,1,1,0
+tld-6992,Autolinee Toscane - Urbano Massa,MA2171_600,Via Ronchi/Via S.Domenichino,44.004697,10.126521,bus,2,7,0
+tld-6992,Autolinee Toscane - Urbano Massa,MA2172_600,Via Ronchi/Via S.Domenichino,44.00424,10.126253,bus,1,6,0
+tld-6992,Autolinee Toscane - Urbano Massa,MA2181_600,Ronchi Lungomare,43.996344,10.117403,bus,1,1,0
+tld-6992,Autolinee Toscane - Urbano Massa,MA2191_600,Ronchi,43.997738,10.118259,bus,2,9,0
+tld-6992,Autolinee Toscane - Urbano Massa,MA2192_600,Ronchi,43.997627,10.11796,bus,1,6,0
+tld-6992,Autolinee Toscane - Urbano Massa,MA2211_600,Don Milani,44.002152,10.110018,bus,2,6,0
+tld-6992,Autolinee Toscane - Urbano Massa,MA2212_600,Don Milani,44.002497,10.109677,bus,2,7,0
+tld-6992,Autolinee Toscane - Urbano Massa,MA3001_600,Marina Viale Vespucci/Via Battisti,44.00715,10.100348,bus,2,45,33
+tld-6992,Autolinee Toscane - Urbano Massa,MA3002_600,Marina Viale Vespucci/Via Battisti,44.007075,10.100265,bus,2,45,33
+tld-6992,Autolinee Toscane - Urbano Massa,MA3021_600,Marina Di Massa Piazza Betti,44.009119,10.100596,bus,2,45,33
+tld-6992,Autolinee Toscane - Urbano Massa,MA3022_600,Marina Di Massa Piazza Betti,44.009306,10.100457,bus,3,90,61
+tld-6992,Autolinee Toscane - Urbano Massa,MA3042_600,Via San Leonardo/Via Gorizia Dir.Mare,44.014036,10.106856,bus,1,45,28
+tld-6992,Autolinee Toscane - Urbano Massa,MA3050_600,Pignone Direzione Ovest,44.023647,10.114443,bus,1,1,0
+tld-6992,Autolinee Toscane - Urbano Massa,MA3062_600,San Leonardo/Massa Avenza Dir.Mare,44.018886,10.113703,bus,1,45,28
+tld-6992,Autolinee Toscane - Urbano Massa,MA3081_600,Marina Vecchia/Dorsale Dir.Monti,44.022082,10.117319,bus,2,50,29
+tld-6992,Autolinee Toscane - Urbano Massa,MA3082_600,Marina Vecchia/Dorsale Dir.Mare,44.022185,10.117358,bus,2,50,29
+tld-6992,Autolinee Toscane - Urbano Massa,MA3101_600,Ospedale Delle Apuane,44.01751,10.099986,bus,1,0,0
+tld-6992,Autolinee Toscane - Urbano Massa,MA3102_600,Ospedale Delle Apuane,44.017638,10.099786,bus,3,118,69
+tld-6992,Autolinee Toscane - Urbano Massa,MA3121_600,Massa Avenza/Motorizzazione Dir.Ovest,44.027553,10.096782,bus,3,4,1
+tld-6992,Autolinee Toscane - Urbano Massa,MA3122_600,Massa Avenza Motorizzazione Dir.Est,44.027202,10.096124,bus,1,1,0
+tld-6992,Autolinee Toscane - Urbano Massa,MA3141_600,Ricortola/Sottoricortola Dir.Mare,44.023679,10.091961,bus,2,1,0
+tld-6992,Autolinee Toscane - Urbano Massa,MA3192_600,Baracchini/Bozzone Dir.Mare,44.033627,10.074745,bus,1,4,2
+tld-6992,Autolinee Toscane - Urbano Massa,MA3202_600,Baracchini/Massa Avenza Dir.Mare,44.036456,10.07799,bus,1,3,1
+tld-6992,Autolinee Toscane - Urbano Massa,MA3212_600,Massa Avenza/Baracchini Dir.Est,44.037082,10.077689,bus,1,2,0
+tld-6992,Autolinee Toscane - Urbano Massa,MA3231_600,Dorsale/Martiri Cefalonia Dir. Monti,44.031398,10.096783,bus,1,1,0
+tld-6992,Autolinee Toscane - Urbano Massa,MA3251_600,Oliveti/Massa Avenza Dir.Mare,44.02328,10.107184,bus,1,0,0
+tld-6992,Autolinee Toscane - Urbano Massa,MA3252_600,Oliveti/Massa Avenza Dir.Monti,44.023282,10.107256,bus,3,2,0
+tld-6992,Autolinee Toscane - Urbano Massa,MA3261_600,Massa Avenza/Unni Dir.Ovest,44.033393,10.085822,bus,1,1,1
+tld-6992,Autolinee Toscane - Urbano Massa,MA3272_600,Dorsale/Martiri Cefalonia Dir. Ovest,44.031723,10.097503,bus,1,1,0
+tld-6992,Autolinee Toscane - Urbano Massa,MA3282_600,Via Dorsale Cinema Direzione Ovest,44.027679,10.10647,bus,1,1,0
+tld-6992,Autolinee Toscane - Urbano Massa,MA3291_600,Pinete/Bondano Dir.Est,44.014279,10.093098,bus,2,6,1
+tld-6992,Autolinee Toscane - Urbano Massa,MA3292_600,Pinete/Bondano Dir.Ovest,44.014349,10.093198,bus,2,26,13
+tld-6992,Autolinee Toscane - Urbano Massa,MA3301_600,Ricortola,44.017773,10.087416,bus,2,6,1
+tld-6992,Autolinee Toscane - Urbano Massa,MA3302_600,Ricortola,44.018197,10.086885,bus,2,26,13
+tld-6992,Autolinee Toscane - Urbano Massa,MA3311_600,Alberghiero,44.020976,10.081504,bus,1,6,1
+tld-6992,Autolinee Toscane - Urbano Massa,MA3312_600,Alberghiero,44.021111,10.081457,bus,2,27,13
+tld-6992,Autolinee Toscane - Urbano Massa,MA3321_600,Pinete/Baracchini Dir.Est,44.027019,10.069246,bus,1,3,1
+tld-6992,Autolinee Toscane - Urbano Massa,MA3322_600,Pinete/Baracchini Dir.Ovest,44.02754,10.068416,bus,2,26,13
+tld-6992,Autolinee Toscane - Urbano Massa,MA3331_600,Massa Avenza/Bozzone Dir.Ovest,44.030632,10.091172,bus,1,1,1
+tld-6992,Autolinee Toscane - Urbano Massa,MA3342_600,Alteta Dir.Ovest,44.03457,10.090499,bus,1,2,0
+tld-6992,Autolinee Toscane - Urbano Massa,MA4101_600,Largo Viale Roma Dir.Mare,44.017144,10.121314,bus,1,41,33
+tld-6992,Autolinee Toscane - Urbano Massa,MA4102_600,Largo Viale Roma Dir. Monti,44.017238,10.121569,bus,1,41,33
+tld-6992,Autolinee Toscane - Urbano Massa,MA5000_600,Bergiola Maggiore,44.056743,10.141079,bus,1,12,4
+tld-6992,Autolinee Toscane - Urbano Massa,MA5100_600,Pian Della Fioba,44.057759,10.206492,bus,1,0,0
+tld-6992,Autolinee Toscane - Urbano Massa,MA5151_600,Ss1 Romagnano Dir.Est,44.039498,10.119704,bus,1,2,0
+tld-6992,Autolinee Toscane - Urbano Massa,MA5161_600,Carducci/Celi Direzione Ovest,44.030041,10.128936,bus,2,2,0
+tld-6992,Autolinee Toscane - Urbano Massa,MA5162_600,Carducci/Celi Direzione Est,44.02995,10.128813,bus,1,1,0
+tld-6992,Autolinee Toscane - Urbano Massa,MA5192_600,Oliveti/Acquale Dir.Monti,44.037125,10.120782,bus,1,2,0
+tld-6992,Autolinee Toscane - Urbano Massa,MA5241_600,Bivio Casette Dir.Casette,44.061619,10.170073,bus,1,9,2
+tld-6992,Autolinee Toscane - Urbano Massa,MA5242_600,Bivio Casette Dir.Canevara,44.061514,10.170057,bus,1,9,2
+tld-6992,Autolinee Toscane - Urbano Massa,MA5251_600,Bivio Resceto Dir.Mare,44.073262,10.178606,bus,2,14,4
+tld-6992,Autolinee Toscane - Urbano Massa,MA5252_600,Bivio Resceto Dir.Monti,44.073251,10.17867,bus,2,14,4
+tld-6992,Autolinee Toscane - Urbano Massa,MA5261_600,Gronda Molino Dir.Mare,44.07384,10.19694,bus,1,3,2
+tld-6992,Autolinee Toscane - Urbano Massa,MA5262_600,Gronda Molino Dir.Monti,44.073989,10.196678,bus,1,3,2
+tld-6992,Autolinee Toscane - Urbano Massa,MA5271_600,Gronda Dir.Mare,44.073672,10.204176,bus,1,3,2
+tld-6992,Autolinee Toscane - Urbano Massa,MA5272_600,Gronda Dir.Monti,44.073705,10.204276,bus,1,3,2
+tld-6992,Autolinee Toscane - Urbano Massa,MA5281_600,Resceto Cimitero Dir.Mare,44.083589,10.209544,bus,1,3,2
+tld-6992,Autolinee Toscane - Urbano Massa,MA5282_600,Resceto Cimitero Dir.Monti,44.083498,10.209654,bus,1,3,2
+tld-6992,Autolinee Toscane - Urbano Massa,MA5291_600,Resceto 1 Dir.Mare,44.087212,10.210769,bus,1,3,2
+tld-6992,Autolinee Toscane - Urbano Massa,MA5292_600,Resceto 1 Dir.Monti,44.087176,10.210849,bus,1,3,2
+tld-6992,Autolinee Toscane - Urbano Massa,MA5842_600,Pinete Ostello Dir.Ovest,44.029756,10.063618,bus,2,26,13
+tld-6992,Autolinee Toscane - Urbano Massa,MA5851_600,Forno Dir.Monti,44.084059,10.178592,bus,1,11,2
+tld-6992,Autolinee Toscane - Urbano Massa,MA5852_600,Forno Dir.Mare,44.084007,10.178457,bus,1,11,2
+tld-6992,Autolinee Toscane - Urbano Massa,MA5861_600,Via Xxvii Aprile/Via Palestro Dir.Monti,44.040214,10.141735,bus,4,31,8
+tld-6992,Autolinee Toscane - Urbano Massa,MA5871_600,Bassa Tambura Pesa Dir.Monti,44.045793,10.151545,bus,3,23,6
+tld-6992,Autolinee Toscane - Urbano Massa,MA5872_600,Bassa Tambura Pesa Dir.Mare,44.045881,10.151511,bus,3,23,6
+tld-6992,Autolinee Toscane - Urbano Massa,MA5881_600,Casette Bivio Cave 1 Dir.Mare,44.072435,10.167265,bus,1,9,2
+tld-6992,Autolinee Toscane - Urbano Massa,MA5882_600,Casette Bivio Cave 1 Dir.Monti,44.072413,10.167445,bus,1,9,2
+tld-6992,Autolinee Toscane - Urbano Massa,MA5891_600,Casette Bivio Cave 2 Dir.Mare,44.071992,10.169583,bus,1,9,2
+tld-6992,Autolinee Toscane - Urbano Massa,MA5892_600,Casette Bivio Cave 2 Dir.Monti,44.071911,10.169682,bus,1,9,2
+tld-6992,Autolinee Toscane - Urbano Massa,MA5901_600,Casette Cimitero 2 Dir.Mare,44.072285,10.170946,bus,1,9,2
+tld-6992,Autolinee Toscane - Urbano Massa,MA5902_600,Casette Cimitero 2 Dir.Monti,44.072363,10.170972,bus,1,9,2
+tld-6992,Autolinee Toscane - Urbano Massa,MA5911_600,Casette Cimitero 1 Dir.Mare,44.072546,10.169604,bus,1,9,2
+tld-6992,Autolinee Toscane - Urbano Massa,MA5912_600,Casette Cimitero 1 Dir.Monti,44.072656,10.169578,bus,1,9,2
+tld-6992,Autolinee Toscane - Urbano Massa,MA5921_600,Casette Scuole Dir.Mare,44.073786,10.170612,bus,1,9,2
+tld-6992,Autolinee Toscane - Urbano Massa,MA5922_600,Casette Scuole Dir.Monti,44.0739,10.170626,bus,1,9,2
+tld-6992,Autolinee Toscane - Urbano Massa,MA5931_600,Casette Garage Dir.Mare,44.074885,10.168418,bus,1,9,2
+tld-6992,Autolinee Toscane - Urbano Massa,MA5932_600,Casette Garage Dir.Monti,44.074957,10.168385,bus,1,9,2
+tld-6992,Autolinee Toscane - Urbano Massa,MA5941_600,Volpigliano Dir.Monti,44.038089,10.151137,bus,1,8,2
+tld-6992,Autolinee Toscane - Urbano Massa,MA5942_600,Volpigliano Dir.Mare,44.03821,10.151217,bus,1,8,2
+tld-6992,Autolinee Toscane - Urbano Massa,MA5951_600,Colli/Tecchioni Dir.Monti,44.035653,10.152066,bus,1,8,2
+tld-6992,Autolinee Toscane - Urbano Massa,MA5952_600,Colli/Tecchioni Dir.Mare,44.035729,10.151903,bus,1,8,2
+tld-6992,Autolinee Toscane - Urbano Massa,MA5961_600,Via Dei Colli Ripetitore Dir.Monti,44.038152,10.152453,bus,1,8,2
+tld-6992,Autolinee Toscane - Urbano Massa,MA5962_600,Via Dei Colli Ripetitore Dir.Mare,44.03802,10.152447,bus,1,8,2
+tld-6992,Autolinee Toscane - Urbano Massa,MA5971_600,Via Dei Colli Hotel Dir.Monti,44.038374,10.153686,bus,1,8,2
+tld-6992,Autolinee Toscane - Urbano Massa,MA5972_600,Via Dei Colli Hotel Dir.Mare,44.038291,10.153744,bus,1,8,2
+tld-6992,Autolinee Toscane - Urbano Massa,MA5981_600,San Carlo Scalette Dir.Monti,44.03891,10.154445,bus,1,8,2
+tld-6992,Autolinee Toscane - Urbano Massa,MA5982_600,San Carlo Scalette Dir.Mare,44.039029,10.154435,bus,1,8,2
+tld-6992,Autolinee Toscane - Urbano Massa,MA5991_600,San Carlo Cimitero Dir.Monti,44.04394,10.158261,bus,1,8,2
+tld-6992,Autolinee Toscane - Urbano Massa,MA5992_600,San Carlo Cimitero Dir.Mare,44.044076,10.158358,bus,1,8,2
+tld-6992,Autolinee Toscane - Urbano Massa,MA6001_600,Polla Di Tommaso Dir.Monti,44.044175,10.163187,bus,1,8,2
+tld-6992,Autolinee Toscane - Urbano Massa,MA6002_600,Polla Di Tommaso Dir.Mare,44.044059,10.162943,bus,1,8,2
+tld-6992,Autolinee Toscane - Urbano Massa,MA6011_600,Via Antona Capannelle Dir.Monti,44.048944,10.168337,bus,1,8,2
+tld-6992,Autolinee Toscane - Urbano Massa,MA6012_600,Via Antona Capannelle Dir.Mare,44.048945,10.168242,bus,1,8,2
+tld-6992,Autolinee Toscane - Urbano Massa,MA6021_600,Altagnana Villette Dir.Monti,44.051331,10.171166,bus,1,8,2
+tld-6992,Autolinee Toscane - Urbano Massa,MA6022_600,Altagnana Villette Dir.Mare,44.051451,10.171152,bus,1,8,2
+tld-6992,Autolinee Toscane - Urbano Massa,MA6031_600,Darola Dir.Monti,44.053287,10.190298,bus,1,8,2
+tld-6992,Autolinee Toscane - Urbano Massa,MA6032_600,Darola Dir.Mare,44.053234,10.190069,bus,1,8,2
+tld-6992,Autolinee Toscane - Urbano Massa,MA6041_600,Bertuccelli Dir.Monti,44.054376,10.186062,bus,1,8,2
+tld-6992,Autolinee Toscane - Urbano Massa,MA6042_600,Bertuccelli Dir.Mare,44.054211,10.186504,bus,1,8,2
+tld-6992,Autolinee Toscane - Urbano Massa,MA6051_600,Antona 1 Dir.Monti,44.056071,10.181872,bus,1,8,2
+tld-6992,Autolinee Toscane - Urbano Massa,MA6052_600,Antona 1 Dir.Mare,44.055994,10.181724,bus,1,8,2
+tld-6992,Autolinee Toscane - Urbano Massa,MA6061_600,Antona 2 Dir.Monti,44.057532,10.181615,bus,1,8,2
+tld-6992,Autolinee Toscane - Urbano Massa,MA6062_600,Antona 2 Dir.Mare,44.057591,10.181435,bus,1,8,2
+tld-6992,Autolinee Toscane - Urbano Massa,MA6071_600,Castagnetola Presepe Dir.Monti,44.047861,10.140743,bus,1,6,2
+tld-6992,Autolinee Toscane - Urbano Massa,MA6072_600,Castagnetola Presepe Dir.Mare,44.047936,10.140698,bus,1,6,2
+tld-6992,Autolinee Toscane - Urbano Massa,MA6081_600,Lavacchio Curvone Dir.Monti,44.049476,10.140775,bus,1,6,2
+tld-6992,Autolinee Toscane - Urbano Massa,MA6082_600,Lavacchio Curvone Dir.Mare,44.049283,10.140696,bus,1,6,2
+tld-6992,Autolinee Toscane - Urbano Massa,MA6091_600,Lavacchio 1 Dir.Monti,44.047264,10.143062,bus,1,6,2
+tld-6992,Autolinee Toscane - Urbano Massa,MA6092_600,Lavacchio 1 Dir.Mare,44.047378,10.143005,bus,1,6,2
+tld-6992,Autolinee Toscane - Urbano Massa,MA6101_600,Bargana 1 Dir.Monti,44.048552,10.145601,bus,1,6,2
+tld-6992,Autolinee Toscane - Urbano Massa,MA6102_600,Bargana 1 Dir.Mare,44.048645,10.145814,bus,1,6,2
+tld-6992,Autolinee Toscane - Urbano Massa,MA6111_600,Bargana 2 Dir.Monti,44.048932,10.145605,bus,1,6,2
+tld-6992,Autolinee Toscane - Urbano Massa,MA6112_600,Bargana 2 Dir.Mare,44.04882,10.145674,bus,1,6,2
+tld-6992,Autolinee Toscane - Urbano Massa,MA6131_600,Salvetti/Castagnara Dir.Mare,44.042144,10.124998,bus,1,2,0
+tld-6992,Autolinee Toscane - Urbano Massa,MA6132_600,Salvetti/Castagnara Dir.Monti,44.042045,10.125048,bus,1,2,0
+tld-6992,Autolinee Toscane - Urbano Massa,MA6141_600,Castagnara Edicola Dir.Monti,44.043508,10.120758,bus,1,2,0
+tld-6992,Autolinee Toscane - Urbano Massa,MA6142_600,Castagnara Edicola Dir.Mare,44.043589,10.120782,bus,1,2,0
+tld-6992,Autolinee Toscane - Urbano Massa,MA6151_600,Pinete/S.Francesco Dir.Est,44.023938,10.075903,bus,1,3,1
+tld-6992,Autolinee Toscane - Urbano Massa,MA6152_600,Pinete/S.Francesco Dir.Ovest,44.024015,10.075973,bus,2,26,13
+tld-6992,Autolinee Toscane - Urbano Massa,MA6161_600,Resceto 2 Dir.Mare,44.089074,10.209762,bus,1,3,2
+tld-6992,Autolinee Toscane - Urbano Massa,MA6162_600,Resceto 2 Dir.Monti,44.088962,10.209862,bus,1,3,2
+tld-6992,Autolinee Toscane - Urbano Massa,MA6221_600,Mirteto Basso Dir.Ovest,44.047778,10.130674,bus,1,5,2
+tld-6992,Autolinee Toscane - Urbano Massa,MA6222_600,Mirteto Basso Dir.Est,44.047679,10.130666,bus,1,2,0
+tld-6992,Autolinee Toscane - Urbano Massa,MA6332_600,Carducci Mazzi Direzione Est,44.033711,10.118959,bus,1,1,0
+tld-6992,Autolinee Toscane - Urbano Massa,MA6572_600,Piazza Albania Dir.Mare,44.039692,10.114847,bus,1,2,0
+tld-6992,Autolinee Toscane - Urbano Massa,MA6581_600,Ss1/Carbonia Dir.Est,44.040176,10.128367,bus,2,4,0
+tld-6992,Autolinee Toscane - Urbano Massa,MA6582_600,Ss1/Carbonia Dir.Ovest,44.040337,10.128497,bus,1,1,0
+tld-6992,Autolinee Toscane - Urbano Massa,MA6601_600,V.Le Stazione/V. Delle Carre Dir.Fs,44.032144,10.137635,bus,1,5,0
+tld-6992,Autolinee Toscane - Urbano Massa,MA6602_600,V.Le Stazione/V.Delle Carre Dir.Centro,44.032183,10.137738,bus,2,3,0
+tld-6992,Autolinee Toscane - Urbano Massa,MA6611_600,Viale Stazione Liceo Pascoli,44.030593,10.137359,bus,9,145,71
+tld-6992,Autolinee Toscane - Urbano Massa,MA6612_600,Viale Stazione Liceo Pascoli,44.030604,10.137449,bus,10,145,71
+tld-6992,Autolinee Toscane - Urbano Massa,MA6622_600,V.Le Stazione/Martini Dir.Centro,44.028749,10.137139,bus,2,3,0
+tld-6992,Autolinee Toscane - Urbano Massa,MA6631_600,Viale Stazione/Via Alfieri,44.027638,10.13685,bus,9,138,71
+tld-6992,Autolinee Toscane - Urbano Massa,MA6632_600,Viale Stazione/Via Alfieri,44.027671,10.136966,bus,10,139,71
+tld-6992,Autolinee Toscane - Urbano Massa,MA6642_600,V.Le Stazione Scuole Dir.Centro,44.026405,10.136735,bus,2,3,0
+tld-6992,Autolinee Toscane - Urbano Massa,MA6651_600,Viale Roma/Via Carducci Dir.Mare,44.027387,10.131159,bus,2,42,33
+tld-6992,Autolinee Toscane - Urbano Massa,MA6661_600,Viale Roma/Via Fantoni Dir.Mare,44.021967,10.125974,bus,2,42,33
+tld-6992,Autolinee Toscane - Urbano Massa,MA6662_600,Viale Roma/Via Marchetti Dir.Monti,44.021832,10.126,bus,1,41,33
+tld-6992,Autolinee Toscane - Urbano Massa,MA6671_600,Viale Roma Esselunga Dir.Mare,44.019858,10.123964,bus,2,42,33
+tld-6992,Autolinee Toscane - Urbano Massa,MA6672_600,Viale Roma Esselunga Dir.Monti,44.019127,10.123399,bus,1,41,33
+tld-6992,Autolinee Toscane - Urbano Massa,MA6681_600,Viale Roma/Via Isola Dir.Mare,44.011539,10.115948,bus,1,41,33
+tld-6992,Autolinee Toscane - Urbano Massa,MA6682_600,Viale Roma/Via Isola Dir.Monti,44.011443,10.116023,bus,1,41,33
+tld-6992,Autolinee Toscane - Urbano Massa,MA6691_600,Viale Roma/Via Muro Dei Frati Dir.Mare,44.009373,10.113821,bus,1,41,33
+tld-6992,Autolinee Toscane - Urbano Massa,MA6692_600,Viale Roma/Via Arezzo Dir.Monti,44.00954,10.114205,bus,1,41,33
+tld-6992,Autolinee Toscane - Urbano Massa,MA6701_600,Viale Roma/Via Firenze,44.007419,10.111967,bus,1,41,33
+tld-6992,Autolinee Toscane - Urbano Massa,MA6702_600,Viale Roma/Via Firenze,44.007664,10.112463,bus,1,41,33
+tld-6992,Autolinee Toscane - Urbano Massa,MA6711_600,Viale Roma/Via Empoli Dir.Mare,44.006187,10.110799,bus,1,41,33
+tld-6992,Autolinee Toscane - Urbano Massa,MA6712_600,Viale Roma/Via Empoli Dir.Monti,44.005722,10.110598,bus,1,41,33
+tld-6992,Autolinee Toscane - Urbano Massa,MA6721_600,Viale Vespucci Angolo Via Veneto,44.006148,10.102008,bus,2,45,33
+tld-6992,Autolinee Toscane - Urbano Massa,MA6722_600,Viale Vespucci Angolo Via Veneto,44.005368,10.102961,bus,2,45,33
+tld-6992,Autolinee Toscane - Urbano Massa,MA6732_600,Via San Leonardo/Via Aulla Dir.Mare,44.010874,10.102532,bus,1,45,28
+tld-6992,Autolinee Toscane - Urbano Massa,MA6742_600,San Leonardo/Lungobrugiano Dir.Mare,44.012477,10.104473,bus,1,45,28
+tld-6992,Autolinee Toscane - Urbano Massa,MA6752_600,Via San Leonardo/Via Fiume Dir.Mare,44.014917,10.108577,bus,1,45,28
+tld-6992,Autolinee Toscane - Urbano Massa,MA6762_600,Via San Leonardo/Via San Luigi Dir.Mare,44.016755,10.111288,bus,1,45,28
+tld-6992,Autolinee Toscane - Urbano Massa,MA6781_600,Marina Vecchia/Gioconda Dir.Monti,44.022641,10.121022,bus,2,50,29
+tld-6992,Autolinee Toscane - Urbano Massa,MA6782_600,Marina Vecchia/Gioconda Dir.Mare,44.022668,10.120769,bus,2,50,29
+tld-6992,Autolinee Toscane - Urbano Massa,MA6791_600,Marina Vecchia Ponte Fs Dir.Monti,44.024573,10.124009,bus,2,50,29
+tld-6992,Autolinee Toscane - Urbano Massa,MA6792_600,Marina Vecchia Ponte Fs Dir.Mare,44.024939,10.12427,bus,2,50,29
+tld-6992,Autolinee Toscane - Urbano Massa,MA6801_600,Elementari Carducci Dir.Monti,44.02927,10.130532,bus,3,48,28
+tld-6992,Autolinee Toscane - Urbano Massa,MA6802_600,Elementari Carducci Dir.Mare,44.029951,10.131244,bus,3,47,28
+tld-6992,Autolinee Toscane - Urbano Massa,MA6811_600,Marina Vecchia/Poggioletto Dir.Monti,44.030447,10.132099,bus,3,48,28
+tld-6992,Autolinee Toscane - Urbano Massa,MA6821_600,Oliveti/Catagnina Dir.Mare,44.033647,10.117237,bus,1,0,0
+tld-6992,Autolinee Toscane - Urbano Massa,MA6822_600,Oliveti/Catagnina Dir.Monti,44.033531,10.117277,bus,3,2,0
+tld-6992,Autolinee Toscane - Urbano Massa,MA6831_600,Oliveti/Bordigona Dir.Mare,44.028593,10.112333,bus,1,0,0
+tld-6992,Autolinee Toscane - Urbano Massa,MA6832_600,Oliveti/Bordigona Dir.Monti,44.028657,10.112524,bus,3,2,0
+tld-6992,Autolinee Toscane - Urbano Massa,MA6901_600,Castagnara 1 Dir.Mare,44.041367,10.116184,bus,1,2,0
+tld-6992,Autolinee Toscane - Urbano Massa,MA6902_600,Castagnara 1 Dir.Monti,44.041269,10.116176,bus,1,2,0
+tld-6992,Autolinee Toscane - Urbano Massa,MA6911_600,Bivio Casette Dir.Mare,44.061787,10.170006,bus,2,14,4
+tld-6992,Autolinee Toscane - Urbano Massa,MA6912_600,Bivio Casette Dir.Monti,44.06173,10.170129,bus,2,14,4
+tld-6992,Autolinee Toscane - Urbano Massa,MA6931_600,Massa Avenza/Martin Ferraro Ovest,44.035233,10.081737,bus,1,1,1
+tld-6992,Autolinee Toscane - Urbano Massa,MA6941_600,Baracchini/Pinete Dir.Mare,44.03,10.071082,bus,1,3,1
+tld-6992,Autolinee Toscane - Urbano Massa,MA6951_600,Massa Avenza/Martiri Cefalonia,44.029311,10.094268,bus,1,1,0
+tld-6992,Autolinee Toscane - Urbano Massa,MA6961_600,Casa Cantoniera Dir.Ovest,44.02484,10.101152,bus,3,4,1
+tld-6992,Autolinee Toscane - Urbano Massa,MA6962_600,Casa Cantoniera Dir.Est,44.024842,10.100962,bus,1,1,0
+tld-6992,Autolinee Toscane - Urbano Massa,MA6971_600,Martini/Cervara Dir.Ovest,44.02644,10.140506,bus,1,6,0
+tld-6992,Autolinee Toscane - Urbano Massa,MA6972_600,Martini/Cervara Dir.Est,44.026222,10.140623,bus,1,7,0
+tld-6992,Autolinee Toscane - Urbano Massa,MA6981_600,Martini/Canaletto Dir.Ovest,44.02773,10.138961,bus,1,6,0
+tld-6992,Autolinee Toscane - Urbano Massa,MA6982_600,Martini/Canaletto Dir.Est,44.027545,10.139083,bus,1,7,0
+tld-6992,Autolinee Toscane - Urbano Massa,MA7011_600,Repubblica/Godola Dir.Mare,44.015714,10.135235,bus,1,7,0
+tld-6992,Autolinee Toscane - Urbano Massa,MA7012_600,Repubblica/Godola Dir.Monti,44.015626,10.135283,bus,2,7,0
+tld-6992,Autolinee Toscane - Urbano Massa,MA7021_600,Repubblica/Volpina Dir.Monti,44.011045,10.128879,bus,2,7,0
+tld-6992,Autolinee Toscane - Urbano Massa,MA7022_600,Repubblica/Volpina Dir.Mare,44.011134,10.128762,bus,2,8,0
+tld-6992,Autolinee Toscane - Urbano Massa,MA7031_600,Ronchi/Fortini Dir. Mare,44.002187,10.123946,bus,1,6,0
+tld-6992,Autolinee Toscane - Urbano Massa,MA7032_600,Ronchi/Fortini Dir.Monti,44.002099,10.124017,bus,2,8,0
+tld-6992,Autolinee Toscane - Urbano Massa,MA7041_600,Via Ronchi/Via Delle Macchie,43.999147,10.119995,bus,1,6,0
+tld-6992,Autolinee Toscane - Urbano Massa,MA7042_600,Via Ronchi/Via Delle Macchie,43.999057,10.120066,bus,2,8,0
+tld-6992,Autolinee Toscane - Urbano Massa,MA7051_600,Rossini/Sacro Cuore Dir.Ovest,43.999822,10.11408,bus,2,6,0
+tld-6992,Autolinee Toscane - Urbano Massa,MA7052_600,Rossini/Sacro Cuore Dir.Est,43.999934,10.113644,bus,2,6,0
+tld-6992,Autolinee Toscane - Urbano Massa,MA7072_600,Ricortola Edicola Dir.Mare,44.018186,10.08743,bus,2,1,0
+tld-6992,Autolinee Toscane - Urbano Massa,MA7082_600,Ricortola/Fivizzano Dir.Mare,44.019448,10.089089,bus,2,1,0
+tld-6992,Autolinee Toscane - Urbano Massa,MA7092_600,Ricortola Ponte Autostrada Dir.Mare,44.026001,10.09395,bus,2,1,0
+tld-6992,Autolinee Toscane - Urbano Massa,MA7101_600,Via Mattei/Via Pontremoli Dir.Mare,44.015411,10.096891,bus,2,26,13
+tld-6992,Autolinee Toscane - Urbano Massa,MA7102_600,Via Mattei/Via Pontremoli Dir.Monti,44.015267,10.096902,bus,4,52,29
+tld-6992,Autolinee Toscane - Urbano Massa,MA7111_600,Via Foce Ortola Dir.Massa,44.047568,10.132382,bus,1,3,2
+tld-6992,Autolinee Toscane - Urbano Massa,MA7141_600,Via Mattei/Via Casola Dir.Monti,44.01233,10.094136,bus,2,2,0
+tld-6992,Autolinee Toscane - Urbano Massa,MA7142_600,Via Casola,44.012571,10.094185,bus,2,3,0
+tld-6992,Autolinee Toscane - Urbano Massa,MA7201_600,Viale Roma/Via Poggioletto Dir.Monti,44.029054,10.132961,bus,1,41,33
+tld-6992,Autolinee Toscane - Urbano Massa,MA7202_600,Viale Roma/Via Poggioletto Dir.Mare,44.02919,10.132926,bus,2,42,33
+tld-6992,Autolinee Toscane - Urbano Massa,MA7211_600,Viale Roma/Via Tacca Dir.Monti,44.031415,10.135224,bus,1,41,33
+tld-6992,Autolinee Toscane - Urbano Massa,MA7212_600,Viale Roma/Via Tacca Dir.Mare,44.03154,10.135259,bus,2,42,33
+tld-6992,Autolinee Toscane - Urbano Massa,MA7221_600,Viale Roma/Piazza Misericordia Dir.Monti,44.033795,10.137499,bus,1,41,33
+tld-6992,Autolinee Toscane - Urbano Massa,MA7222_600,Viale Roma/Piazza Misericordia Dir.Mare,44.033786,10.13734,bus,2,42,33
+tld-6992,Autolinee Toscane - Urbano Massa,MA7241_600,Romana/S.Cristoforo Dir.Mare,44.008768,10.145954,bus,1,2,0
+tld-6992,Autolinee Toscane - Urbano Massa,MA7261_600,Sei Ponti 1 Dir.Monti,44.013494,10.149683,bus,1,2,0
+tld-6992,Autolinee Toscane - Urbano Massa,MA7271_600,Sei Ponti 2 Dir.Monti,44.015055,10.147903,bus,1,2,0
+tld-6992,Autolinee Toscane - Urbano Massa,MA7281_600,Due Madonne,44.016734,10.145601,bus,1,2,0
+tld-6992,Autolinee Toscane - Urbano Massa,MA7291_600,Due Madonne,44.019442,10.144558,bus,1,4,0
+tld-6992,Autolinee Toscane - Urbano Massa,MA7301_600,Via Delle Gorine Dir.Monti,44.020742,10.142582,bus,1,2,0
+tld-6992,Autolinee Toscane - Urbano Massa,MA7311_600,Via Due Madonne/Via Bozzo Sud,44.012086,10.140936,bus,1,2,0
+tld-6992,Autolinee Toscane - Urbano Massa,MTG001_600,Cinquale Capolinea,43.978763,10.145925,bus,1,2,0
+tld-6992,Autolinee Toscane - Urbano Massa,MTG022_600,Cinquale Gramsci Dir.Ovest,43.982138,10.141705,bus,1,1,0
+tld-6992,Autolinee Toscane - Urbano Massa,MTG251_600,S.Cristoforo Castagneta Dir.Monti,44.010545,10.148935,bus,1,2,0

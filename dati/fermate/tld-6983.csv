@@ -1,0 +1,508 @@
+id_feed,gestore,id_fermata,nome,lat,lon,mezzi,linee,partenze_feriale,partenze_domenica
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,ABE155_600,Cutigliano (Scuole),44.097658,10.756375,bus,1,1,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,ABE156_600,Cutigliano (Scuole),44.098302,10.756781,bus,1,3,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,ABE157_600,Bivio Cutigliano/Lima/Abetone,44.098132,10.751281,bus,1,3,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,ABE158_600,Bivio Cutigliano/Lima/Abetone,44.098051,10.751322,bus,1,2,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,ABE159_600,Piazzale Sant'Antonio,44.099385,10.753582,bus,1,3,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,ABE160_600,Piazzale Sant'Antonio,44.099331,10.753823,bus,1,2,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,ABE161_600,Cutigliano (Poste),44.099441,10.754899,bus,1,2,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,ABE162_600,Cutigliano (Bivio Funivia),44.099688,10.755787,bus,1,2,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,ABE163_600,Cutigliano (Funivia),44.09943,10.757971,bus,1,1,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,ABE164_600,Cutigliano (P.Za Catilina),44.1004,10.754571,bus,1,1,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,ABE165_600,Cutigliano (P.Za Catilina),44.100459,10.754529,bus,1,2,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,ABE166_600,Via Dante Alighieri,44.102533,10.754025,bus,1,1,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,ABE167_600,Via Dante Alighieri,44.102427,10.753944,bus,1,2,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,ABE168_600,Via Dante Alighieri (Via Felciaio),44.105799,10.75477,bus,1,1,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,ABE169_600,Via Dante Alighieri (Via Felciaio),44.105882,10.754627,bus,1,2,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,ABE170_600,Bivio Le Cavi,44.106842,10.753127,bus,1,1,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,ABE171_600,Bivio Le Cavi,44.106715,10.752845,bus,1,2,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,ABE172_600,La Palazzina,44.121263,10.74144,bus,1,1,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,ABE173_600,La Palazzina,44.121221,10.741293,bus,1,2,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,ABE174_600,Melo,44.12937,10.74294,bus,1,3,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,ABE175_600,Bivio Campolungo,44.135234,10.741387,bus,1,1,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,ABE176_600,Pianosinatico (Chiesa),44.120996,10.727893,bus,1,2,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,ABE177_600,Pianosinatico (Chiesa),44.120833,10.727717,bus,1,1,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,ABE178_600,V.Le Rivoreta,44.124132,10.726835,bus,1,2,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,ABE179_600,V.Le Rivoreta,44.124112,10.726642,bus,1,1,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,ABE180_600,Rio Botre,44.129937,10.715599,bus,1,2,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,ABE181_600,Rio Botre,44.129867,10.715485,bus,1,1,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,ABE182_600,Rivoreta,44.13046,10.720047,bus,1,3,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,ABE183_600,Bivio Pian Degli Ontani,44.101197,10.746925,bus,1,3,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,ABE184_600,Bivio Pian Degli Ontani,44.101294,10.747047,bus,1,3,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,ABE185_600,Via Del Sestaione,44.100367,10.738166,bus,1,3,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,ABE186_600,Via Del Sestaione,44.100259,10.738163,bus,1,3,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,ABE187_600,Bivio Pian Degli Agneti,44.099366,10.737118,bus,1,3,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,ABE188_600,Bivio Pian Degli Agneti,44.099473,10.737113,bus,1,3,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,ABE190_600,Pian Degli Ontani,44.102755,10.725008,bus,1,3,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,ABE191_600,Pian Degli Ontani,44.102998,10.724102,bus,1,3,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,ABE192_600,Pian Degli Ontani (Cimitero),44.103516,10.72375,bus,1,3,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,ABE193_600,Pian Degli Ontani (Via Del Piano),44.102813,10.722055,bus,1,3,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,ABE194_600,Pian Degli Ontani (Via Del Piano),44.10286,10.721891,bus,1,3,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,ABE195_600,Bivio Villaggio Cimone,44.104663,10.719933,bus,1,3,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,ABE196_600,Bivio Villaggio Cimone,44.104661,10.720084,bus,1,3,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,ABE197_600,Il Prato,44.106451,10.717188,bus,1,3,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,ABE198_600,Il Prato,44.106554,10.71727,bus,1,3,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,ABE199_600,Pian Di Novello (Chiesa),44.114635,10.693075,bus,1,3,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,ABE200_600,Pian Di Novello (Chiesa),44.114668,10.693269,bus,1,3,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,ABE201_600,Pian Di Novello 1,44.115911,10.691102,bus,1,3,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,ABE202_600,Pian Di Novello 1,44.115994,10.691269,bus,1,3,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,ABE203_600,Pian Di Novello 2,44.116788,10.690539,bus,1,3,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,ABE204_600,Pian Di Novello 2,44.116786,10.690717,bus,1,3,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,ABE205_600,Albergo Alpino,44.118643,10.687197,bus,1,3,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,ABE206_600,Albergo Alpino,44.118804,10.687284,bus,1,3,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,ABE207_600,Pianaccina,44.117222,10.687692,bus,1,6,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,ABE287_600,Bivio Faggeta,44.113519,10.69425,bus,1,3,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,ABE288_600,Bivio Faggeta,44.113598,10.69439,bus,1,3,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,ABE350_600,Casa Voltraia,44.110568,10.703799,bus,1,3,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,ABE351_600,Casa Voltraia,44.110754,10.703126,bus,1,3,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,ABE364_600,Rio Piastroso,44.124959,10.740583,bus,1,1,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,ABE365_600,Rio Piastroso,44.124739,10.740526,bus,1,2,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,ABE443_600,Bivio Le Avacchie,44.126757,10.739859,bus,1,2,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,ABE444_600,Bivio Le Avacchie,44.127367,10.74032,bus,1,1,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,ABE522_600,Rivoreta Bassa,44.129273,10.7276,bus,1,1,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,ABE523_600,Rivoreta Bassa,44.129244,10.727862,bus,1,2,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,ABE524_600,Bivio La Capannina,44.135451,10.731384,bus,1,1,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,ABE525_600,Bivio La Capannina,44.135362,10.731316,bus,1,2,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,ABE526_600,La Casetta,44.133648,10.738452,bus,1,1,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,ABE527_600,La Casetta,44.133713,10.738711,bus,1,2,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,ABE528_600,Bivio Campolungo,44.135179,10.741239,bus,1,2,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,ABE530_600,Rio Maggiore,44.133789,10.729515,bus,1,2,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,ABE531_600,Rio Maggiore,44.134003,10.729127,bus,1,1,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,ABE534_600,Cutigliano (Via Alighieri),44.101779,10.75326,bus,1,1,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,ABE535_600,Cutigliano (Via Alighieri),44.101661,10.753291,bus,1,2,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,ABE538_600,Casotti (Bivio Pian Degli Ontani),44.10133,10.747868,bus,1,2,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,ABE581_600,Ponte Sestaione,44.101674,10.746014,bus,1,1,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,ABE582_600,Ponte Sestaione,44.101706,10.746216,bus,1,2,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,ABE790_600,Cutigliano (Poste),44.09948,10.754997,bus,1,1,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,ABE791_600,Cutigliano (Bivio Funivia),44.099754,10.75618,bus,1,1,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,ABE936_600,"Via Brennero, 4",44.091492,10.75779,bus,1,1,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,ABE938_600,Casotti,44.096245,10.753152,bus,1,1,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,ABE940_600,Bivio Cutigliano,44.097623,10.751296,bus,1,1,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,ABE943_600,Casotti (Capolinea),44.09998,10.749694,bus,1,11,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,ABE943_A_600,Casotti Piazzale At (Arrivo),44.09998,10.749694,bus,1,3,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,ABE944_600,Via Brennero (Via Acacie),44.103028,10.744672,bus,1,2,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,ABE945_600,Via Brennero (Via Acacie),44.10303,10.744493,bus,1,1,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,ABE946_600,Bivio Centrale Sestaione,44.10462,10.742703,bus,1,2,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,ABE947_600,Bivio Centrale Sestaione,44.104672,10.742552,bus,1,1,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,ABE948_600,Via Brennero,44.104766,10.741405,bus,1,2,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,ABE949_600,Via Brennero,44.104645,10.741334,bus,1,1,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,ABE950_600,Pian Dei Sisi (Bacino),44.115564,10.733191,bus,1,2,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,ABE951_600,Pian Dei Sisi (Bacino),44.115626,10.732974,bus,1,1,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,ABE952_600,Pian Dei Sisi,44.115452,10.732274,bus,1,2,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,ABE953_600,Pian Dei Sisi,44.115391,10.732147,bus,1,1,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,MCZ108_600,Macchino (Colonia),43.943124,10.750083,bus,1,2,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,MOT096_600,Via Pozzarello (Via Solferino),43.860799,10.821875,bus,1,4,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,MOT098_600,Via Pozzarello (Via Picasso),43.860067,10.824896,bus,1,4,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,MOT100_600,Pozzarello,43.859103,10.829456,bus,1,4,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,MOT102_600,Pozzarello (Circolo),43.857548,10.834172,bus,1,4,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,MOT104_600,Pozzarello (Bivio Montevettolini),43.856636,10.836171,bus,1,4,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,MOT106_600,Montevettolini (Donello),43.858106,10.838293,bus,1,4,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,MOT108_600,Montevettolini (Via Castelvecchio),43.859254,10.840495,bus,1,4,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,MOT110_600,Montevettolini,43.857262,10.846225,bus,1,8,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,MOT116_600,Montevettolini (Via Castelvecchio),43.859101,10.840767,bus,1,4,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,MOT118_600,Montevettolini (Donello),43.85831,10.838193,bus,1,4,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,MOT120_600,Pozzarello (Bivio Montevettolini),43.856684,10.835715,bus,1,4,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,MOT122_600,Pozzarello (Circolo),43.857638,10.834161,bus,1,4,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,MOT124_600,Pozzarello,43.85906,10.82989,bus,1,4,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,MOT126_600,Via Pozzarello (Via Picasso),43.860047,10.825321,bus,1,4,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,MOT128_600,Via Pozzarello (Via Solferino),43.860923,10.821761,bus,1,4,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,MOT989_600,Monsummano Terme (P.Za Giusti),43.87062,10.814074,bus,1,8,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,MOT991_600,Via Giacomo Matteotti,43.868834,10.814887,bus,1,4,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,MOT992_600,Via Della Bartolina,43.86471,10.818264,bus,1,4,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,MOT993_600,Via Della Bartolina,43.86443,10.818354,bus,1,4,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,MOT994_600,Vergine Dei Pini,43.861146,10.819352,bus,1,4,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,MOT995_600,Vergine Dei Pini,43.861056,10.81962,bus,1,4,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,MRL018_600,Goraiolo,43.943759,10.756467,bus,1,2,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,MRL071_600,"Via Delle Croci, 12",43.946494,10.80543,bus,1,3,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,MRL092_600,Goraiolo,43.943692,10.756182,bus,1,4,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,MRL112_600,Bivio Macchino,43.943374,10.755721,bus,1,4,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,MRL113_600,Val Di Prata,43.938285,10.826552,bus,1,2,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,MRL114_600,Bivio Pagliaine,43.938872,10.81877,bus,1,3,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,MRL115_600,Bivio Pagliaine,43.938806,10.818682,bus,1,2,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,MRL116_600,La Bianca,43.939059,10.810709,bus,1,3,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,MRL117_600,La Bianca,43.938976,10.810808,bus,1,2,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,MRL118_600,Casore Del Monte (Cimitero),43.934508,10.809003,bus,1,5,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,MRL120_600,Case Sermo,43.945191,10.829064,bus,1,3,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,MRL121_600,Case Sermo,43.945225,10.829171,bus,1,2,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,MRL122_600,Val Di Prata,43.938351,10.826323,bus,1,3,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,MRL143_600,"Via Delle Croci, 12",43.946514,10.805294,bus,1,2,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,MRL144_600,"Via Delle Croci, 16",43.948112,10.805277,bus,1,3,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,MRL145_600,"Via Delle Croci, 16",43.94816,10.805098,bus,1,2,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,MRL146_600,Monte Delle Croci,43.954501,10.803831,bus,1,3,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,MRL147_600,Monte Delle Croci,43.954481,10.803672,bus,1,2,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,MRL148_600,I Castagni,43.958153,10.800331,bus,1,3,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,MRL149_600,I Castagni,43.957955,10.800297,bus,1,2,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,MRL168_600,Case Berso,43.964146,10.814742,bus,1,3,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,MRL169_600,Case Berso,43.964153,10.814597,bus,1,2,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,MRL170_600,Cotoro,43.963546,10.810562,bus,1,3,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,MRL171_600,Cotoro,43.963548,10.810693,bus,1,2,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,MRL172_600,Case Arienti 1,43.966386,10.804655,bus,1,3,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,MRL173_600,Case Arienti 1,43.966343,10.804749,bus,1,2,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,MRL174_600,Il Pero,43.939647,10.808835,bus,1,3,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,MRL175_600,Il Pero,43.939644,10.808715,bus,1,2,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,MRL176_600,Case Arienti 2,43.965349,10.806136,bus,1,2,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,MRL178_600,Case Arienti 2,43.965535,10.806366,bus,1,3,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,MRL179_600,Montaddona,43.941417,10.806763,bus,1,2,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,MRL180_600,Montaddona,43.941469,10.806939,bus,1,3,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,MRL196_600,Case Ballotto,43.946386,10.825253,bus,1,5,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,MRL197_600,Case Ballotto,43.946296,10.825266,bus,1,5,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,MRL198_600,Petrolo,43.949017,10.823684,bus,1,5,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,MRL329_600,Casore Del Monte (Cimitero),43.934537,10.809177,bus,1,5,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,MRL330_600,Casore Del Monte,43.93308,10.808743,bus,1,5,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,MRL378_600,Montagnana,43.955117,10.824246,bus,1,1,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,MRL379_600,Montagnana,43.954975,10.824144,bus,1,3,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,MRL380_600,Montagnana (Campo Sportivo),43.957226,10.82499,bus,1,1,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,MRL381_600,Montagnana (Campo Sportivo),43.957235,10.824716,bus,1,3,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,MRL404_600,"Provinciale Per Montagnana, 66",43.966153,10.801979,bus,1,2,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,MRL405_600,"Provinciale Per Montagnana, 66",43.966205,10.802138,bus,1,3,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,MRL681_600,Margine Di Momigno,43.9861,10.800006,bus,1,1,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,MRL682_600,Margine Di Momigno,43.986156,10.80013,bus,1,1,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PES000_600,Pescia (P.Za Xx Settembre),43.901026,10.688397,bus,1,33,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PES002_600,Torre Dell'Orologio,43.904216,10.689219,bus,1,15,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PES004_600,Piazzetta Del Moro,43.906348,10.689126,bus,1,15,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PES006_600,Bivio Santa Margherita,43.911513,10.69088,bus,1,15,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PES008_600,Via Antonio Pacinotti,43.914641,10.693074,bus,1,15,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PES010_600,San Lorenzo,43.921408,10.693565,bus,1,15,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PES012_600,Pietrabuona (Via Remigliari),43.926094,10.692399,bus,1,15,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PES014_600,Pietrabuona,43.928622,10.690674,bus,1,15,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PES016_600,Museo Della Carta,43.929559,10.693371,bus,1,15,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PES018_600,Bivio San Quirico,43.932557,10.694034,bus,1,15,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PES020_600,Ponte Di Gemolano,43.934787,10.698752,bus,1,9,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PES022_600,"Via Val Di Forfora, 2",43.938906,10.703579,bus,1,7,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PES024_600,Cartiere Carrara,43.942666,10.704717,bus,1,7,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PES026_600,"Via Val Di Forfora, 45",43.945172,10.706201,bus,1,7,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PES028_600,Calamari,43.947493,10.707081,bus,1,7,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PES030_600,Ex Cartiera Magnani,43.950346,10.70776,bus,1,7,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PES032_600,"Via Val Di Forfora, 34",43.953129,10.707964,bus,1,7,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PES034_600,"Via Val Di Forfora, 89",43.955055,10.709219,bus,1,7,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PES036_600,Ponte Di Sorana,43.958757,10.709421,bus,1,7,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PES038_600,Bivio Frateschi,43.964096,10.716315,bus,1,1,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PES040_600,Ponte Coscia,43.967115,10.731634,bus,1,1,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PES042_600,Ponte Coscia,43.967139,10.731856,bus,1,2,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PES044_600,Bivio Frateschi,43.964212,10.716399,bus,1,2,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PES046_600,Ponte Di Sorana,43.958808,10.709331,bus,1,8,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PES048_600,"Via Val Di Forfora, 89",43.955039,10.709086,bus,1,8,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PES050_600,"Via Val Di Forfora, 34",43.953167,10.707743,bus,1,8,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PES052_600,Ex Cartiera Magnani,43.950585,10.707695,bus,1,8,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PES054_600,Calamari,43.947639,10.706928,bus,1,8,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PES056_600,"Via Val Di Forfora, 45",43.9455,10.706112,bus,1,8,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PES058_600,Cartiere Carrara,43.942919,10.704678,bus,1,8,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PES060_600,"Via Val Di Forfora, 2",43.939065,10.703769,bus,1,8,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PES062_600,Ponte Di Gemolano,43.934766,10.698634,bus,1,12,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PES064_600,Bivio San Quirico,43.932783,10.694231,bus,1,18,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PES066_600,Museo Della Carta,43.929739,10.693598,bus,1,18,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PES068_600,Pietrabuona,43.928476,10.690555,bus,1,18,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PES070_600,Pietrabuona (Via Remigliari),43.926258,10.692276,bus,1,18,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PES072_600,San Lorenzo,43.921439,10.693316,bus,1,18,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PES074_600,Via Antonio Pacinotti,43.915047,10.693009,bus,1,18,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PES076_600,Bivio Santa Margherita,43.911711,10.690898,bus,1,18,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PES078_600,Piazzetta Del Moro,43.90621,10.689022,bus,1,18,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PES080_600,Torre Dell'Orologio,43.904053,10.689098,bus,1,18,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PES082_600,Molino Di San Quirico,43.961925,10.70365,bus,1,6,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PES084_600,"Via Ponte Di Sorana, 8",43.964934,10.704691,bus,1,6,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PES086_600,Ortochiaro,43.968075,10.705826,bus,1,6,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PES088_600,Trattoria Da Sandrino,43.969875,10.706468,bus,1,6,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PES090_600,"Via Di Sorana, 2",43.969128,10.707978,bus,1,6,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PES092_600,"Via Di Sorana, 4",43.966846,10.707658,bus,1,6,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PES094_600,Sorana,43.965527,10.709469,bus,1,6,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PES096_600,Sorana (Capolinea),43.963494,10.709024,bus,1,12,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PES098_600,Sorana,43.965447,10.709586,bus,1,6,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PES100_600,"Via Di Sorana, 4",43.966803,10.707785,bus,1,6,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PES102_600,"Via Di Sorana, 2",43.969047,10.707948,bus,1,6,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PES104_600,Trattoria Da Sandrino,43.970145,10.706491,bus,1,6,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PES106_600,Ortochiaro,43.968554,10.70562,bus,1,6,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PES108_600,"Via Ponte Di Sorana, 8",43.965262,10.704427,bus,1,6,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PES110_600,Molino Di San Quirico,43.962171,10.703402,bus,1,6,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PES112_600,Bivio Medicina,43.934984,10.69426,bus,1,6,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PES114_600,Macchino (Colonia),43.943239,10.750475,bus,1,4,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PES116_600,"Via Val Di Torbola, 15",43.943338,10.695214,bus,1,3,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PES118_600,Fibbialla,43.947356,10.689018,bus,1,0,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PES120_600,"Via Val Di Torbola, 15",43.94349,10.695023,bus,1,3,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PES122_600,"Via Val Di Torbola, 3",43.940125,10.693963,bus,1,3,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PES124_600,Bivio Medicina,43.934931,10.69417,bus,1,6,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PES126_600,Fattoria Di Pietrabuona,43.931855,10.692347,bus,1,3,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PES128_600,Via Di Medicina,43.937264,10.690789,bus,1,3,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PES130_600,Medicina,43.941851,10.683214,bus,1,3,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PES132_600,Medicina (Capolinea),43.942719,10.678661,bus,1,6,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PES134_600,Medicina,43.941758,10.683107,bus,1,3,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PES136_600,Via Di Medicina,43.937101,10.690881,bus,1,3,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PES138_600,Fattoria Di Pietrabuona,43.931952,10.692588,bus,1,3,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PES140_600,Bivio Fibbialla,43.950149,10.696166,bus,1,3,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PES142_600,"Via Val Di Torbola, 20",43.951237,10.697482,bus,1,3,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PES144_600,"Via Val Di Torbola, 24",43.95405,10.698707,bus,1,3,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PES146_600,"Via Val Di Torbola, 30",43.955166,10.700269,bus,1,3,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PES148_600,Aramo,43.954917,10.703001,bus,1,6,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PES150_600,Bivio Aramo,43.959505,10.696658,bus,1,3,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PES152_600,"Via Val Di Torbola, 34",43.959399,10.693525,bus,1,3,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PES154_600,Bivio Ca' Sauro,43.962117,10.688139,bus,1,3,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PES156_600,Bivio Valdiflora,43.964258,10.687287,bus,1,3,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PES158_600,San Quirico (Via Delle Fonti),43.966978,10.690901,bus,1,3,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PES160_600,San Quirico,43.968787,10.694568,bus,1,3,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PES162_600,San Quirico (Cimitero),43.971426,10.69454,bus,1,3,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PES163_600,Bivio Castelvecchio,43.974072,10.696473,bus,1,3,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PES164_600,Castelvecchio,43.976123,10.701355,bus,1,6,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PES166_600,"Via Val Di Torbola, 70",43.976925,10.696712,bus,1,3,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PES168_600,"Via Val Di Torbola, 43",43.97858,10.697181,bus,1,3,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PES170_600,Via Val Di Torbola (Chiesa),43.981295,10.69776,bus,1,3,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PES172_600,"Via Val Di Torbola, 49",43.987004,10.700434,bus,1,3,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PES174_600,Stiappa,43.992745,10.708816,bus,1,6,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PES176_600,Stiappa (Circolo),43.993955,10.709465,bus,1,3,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PES178_600,"Via Val Di Torbola, 85",43.995336,10.712219,bus,1,3,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PES180_600,Pontito,43.996336,10.722359,bus,1,6,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PES182_600,Pontito (Misericordia),43.996738,10.723769,bus,1,3,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PES184_600,Le Serrine,43.996463,10.733338,bus,1,3,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PES186_600,Le Serrine,43.996446,10.733422,bus,1,3,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PES188_600,Pontito (Misericordia),43.996873,10.723687,bus,1,3,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PES190_600,"Via Val Di Torbola, 85",43.995251,10.712193,bus,1,3,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PES192_600,Stiappa (Circolo),43.993921,10.709377,bus,1,3,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PES194_600,Stiappa,43.992822,10.708736,bus,1,6,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PES196_600,"Via Val Di Torbola, 49",43.98709,10.700421,bus,1,3,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PES198_600,Via Val Di Torbola (Chiesa),43.981357,10.697844,bus,1,3,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PES200_600,"Via Val Di Torbola, 43",43.978587,10.697027,bus,1,3,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PES202_600,"Via Val Di Torbola, 70",43.977018,10.696574,bus,1,3,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PES204_600,San Quirico (Cimitero),43.97145,10.694452,bus,1,3,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PES206_600,San Quirico,43.968781,10.694382,bus,1,3,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PES208_600,San Quirico (Via Delle Fonti),43.967105,10.690847,bus,1,3,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PES210_600,Bivio Valdiflora,43.964362,10.687307,bus,1,3,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PES212_600,Bivio Ca' Sauro,43.962073,10.688034,bus,1,3,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PES214_600,"Via Val Di Torbola, 34",43.95933,10.693309,bus,1,3,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PES216_600,Bivio Aramo,43.959363,10.696869,bus,1,3,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PES218_600,"Via Val Di Torbola, 30",43.955364,10.700312,bus,1,3,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PES220_600,"Via Val Di Torbola, 24",43.954473,10.69877,bus,1,3,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PES222_600,"Via Val Di Torbola, 20",43.951608,10.697393,bus,1,3,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PES224_600,Bivio Fibbialla,43.950546,10.696147,bus,1,3,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PES408_600,Ponte Di Cerreto,43.940074,10.710107,bus,1,2,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PES410_600,Via Mammianese Nord,43.943507,10.711272,bus,1,2,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PES412_600,Podere Forcole,43.944247,10.716241,bus,1,2,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PES414_600,Le Valli,43.946338,10.714738,bus,1,2,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PES416_600,"Via Mammianese Nord, 240",43.949843,10.719631,bus,1,2,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PES418_600,Podere Bottingo,43.948005,10.720318,bus,1,2,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PES420_600,Vellano,43.949388,10.724053,bus,1,2,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PES422_600,Vellano (La Miniera Di Publio),43.952654,10.721622,bus,1,2,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PES424_600,Vellano (Pieve),43.953423,10.718941,bus,1,2,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PES426_600,Vellano (Via Di Paccherino),43.954937,10.718181,bus,1,2,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PES428_600,Vellano (Cimitero),43.955988,10.721336,bus,1,2,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PES430_600,Macchino,43.939437,10.743673,bus,1,2,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PES432_600,Macchino,43.939591,10.74344,bus,1,4,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PES434_600,Vellano (Cimitero),43.956125,10.721456,bus,1,4,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PES436_600,Vellano (Via Di Paccherino),43.955388,10.718425,bus,1,4,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PES438_600,Vellano (Pieve),43.953305,10.718442,bus,1,4,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PES440_600,Vellano (La Miniera Di Publio),43.952781,10.721259,bus,1,4,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PES442_600,Vellano,43.949708,10.723732,bus,1,4,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PES444_600,Podere Bottingo,43.947599,10.719963,bus,1,4,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PES446_600,"Via Mammianese Nord, 240",43.949782,10.720001,bus,1,4,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PES448_600,Le Valli,43.946368,10.714576,bus,1,4,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PES450_600,Podere Forcole,43.94447,10.716409,bus,1,4,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PES452_600,Via Mammianese Nord,43.943715,10.711313,bus,1,4,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PES454_600,Ponte Di Cerreto,43.940062,10.710283,bus,1,4,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PES514_600,"Via Val Di Torbola, 3",43.939944,10.694025,bus,1,3,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PES560_600,Bivio Sorana,43.970897,10.706869,bus,1,6,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PES562_600,Bivio Sorana,43.971093,10.706491,bus,1,6,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PT0329_600,Porta Lucchese,43.929718,10.907766,bus,1,1,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PT0331_600,Istituto Einaudi,43.929602,10.910957,bus,1,1,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PT0333_600,Hotel Milano,43.929271,10.913811,bus,1,1,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PT0437_600,V.Le Macallè (Porta Lucchese),43.929948,10.906184,bus,1,2,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PT0438_600,V.Le Macallè (Porta Lucchese),43.930014,10.906155,bus,1,1,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PT0439_600,V.Le Macallè (Coop),43.929046,10.901657,bus,1,2,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PT0440_600,V.Le Macallè (Coop),43.929265,10.902053,bus,1,1,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PT0499_600,V.Le Macallè (Distributore),43.927833,10.899868,bus,1,1,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PT2364_600,Castagno Di Montagnana,43.94311,10.836964,bus,1,5,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PT2923_600,V.Le Macallè (Distributore),43.927873,10.900185,bus,1,2,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PT3316_600,Vignano Di Sotto,43.942305,10.835794,bus,1,3,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PT3317_600,Vignano Di Sotto,43.942253,10.835667,bus,1,2,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PT3318_600,Via Vecchia Montanina Di Pieve A Celle,43.944638,10.833478,bus,1,3,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PT3319_600,Via Vecchia Montanina Di Pieve A Celle,43.944464,10.833387,bus,1,2,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PT3348_600,P.Za Alighieri (Stazione 3),43.927117,10.914101,bus,1,3,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PT3410_600,Biblioteca San Giorgio,43.927232,10.908565,bus,1,2,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PT3450_600,Polizia Municipale,43.928901,10.906596,bus,1,2,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG000_600,Cartiera Della Basilica,43.97611,10.741966,bus,1,1,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG002_600,Cartiera Panigada,43.97941,10.74545,bus,1,1,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG004_600,Lanciole (Via Del Poggetto),43.989604,10.740905,bus,1,1,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG008_600,Lanciole (Via Del Poggetto),43.989638,10.740712,bus,1,2,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG010_600,Cartiera Panigada,43.9795,10.745495,bus,1,2,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG012_600,Cartiera Della Basilica,43.976253,10.74181,bus,1,2,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG014_600,Le Panche,43.991907,10.736888,bus,1,3,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG016_600,Via Di Pontito,43.992695,10.738025,bus,1,3,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG018_600,Lanciole (Area Sosta),43.991959,10.74146,bus,1,3,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG022_600,Crespole (Cimitero),43.992955,10.749018,bus,2,4,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG030_600,"Via Pesciatina, 52",43.99255,10.768935,bus,1,1,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG061_600,Maresca,44.051546,10.849486,bus,1,6,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG063_600,Maresca (Chiesa),44.05319,10.848607,bus,1,3,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG064_600,Maresca (Corpo Forestale),44.056683,10.848901,bus,1,3,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG065_600,Bivio Case Alte,44.055782,10.850874,bus,1,3,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG066_600,Case Paolacci,44.055874,10.854377,bus,1,3,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG067_600,Bivio Case Paradiso,44.055167,10.85602,bus,1,3,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG068_600,Bivio Case Marchionni,44.054806,10.859437,bus,1,6,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG069_600,Case Martini,44.053368,10.858435,bus,1,3,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG070_600,Case Zuccheri,44.05378,10.855521,bus,1,3,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG071_600,Case Milea,44.054508,10.854236,bus,1,3,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG072_600,Calancone,44.052144,10.853171,bus,1,3,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG073_600,Maresca (Pubblica Assistenza),44.05228,10.852244,bus,1,3,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG129_600,Via Massimo D'Azeglio (Ospedale),44.056547,10.787586,bus,1,2,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG130_600,Via Massimo D'Azeglio (Ospedale),44.056442,10.787419,bus,1,5,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG131_600,Via Lisa Dei Lapi (Via Giovanni Pascoli),44.057652,10.783111,bus,1,5,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG132_600,Via Lisa Dei Lapi (Via Giovanni Pascoli),44.057759,10.783186,bus,1,2,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG133_600,Torrente Verdiana,44.070342,10.783139,bus,1,5,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG134_600,Torrente Verdiana,44.070235,10.783337,bus,1,2,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG135_600,Segheria Castelli,44.07121,10.786941,bus,1,5,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG136_600,Segheria Castelli,44.071256,10.787144,bus,1,2,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG137_600,Spignana (Via Lizzanese),44.071564,10.791361,bus,1,5,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG138_600,Spignana (Via Lizzanese),44.071661,10.791753,bus,1,2,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG139_600,Spignana,44.073654,10.78924,bus,1,5,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG140_600,Spignana,44.07372,10.789372,bus,1,2,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG141_600,Lancisa,44.076287,10.782648,bus,1,5,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG142_600,Lancisa,44.076358,10.782714,bus,1,2,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG143_600,Via Bebbio,44.080062,10.781589,bus,1,5,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG144_600,Via Bebbio,44.080207,10.781579,bus,1,2,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG145_600,Pieve Santa Maria,44.082868,10.77774,bus,1,5,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG146_600,Pieve Santa Maria,44.083319,10.777404,bus,1,2,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG147_600,Lizzano Pistoiese,44.083366,10.776431,bus,1,5,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG148_600,Lizzano Pistoiese,44.083406,10.776181,bus,1,2,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG149_600,Via La Sala,44.082099,10.776281,bus,1,2,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG150_600,Via La Sala,44.082192,10.776385,bus,1,5,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG151_600,Via La Sala (Via Aldo Moro),44.081561,10.775554,bus,1,5,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG152_600,Via La Sala (Via Aldo Moro),44.081652,10.775462,bus,1,2,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG153_600,Bivio Pratale,44.079029,10.773975,bus,1,5,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG154_600,Bivio Pratale,44.079033,10.773708,bus,1,2,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG156_600,Bivio Lizzano/Lima/Abetone,44.074191,10.767493,bus,1,5,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG162_600,Piteglio,44.028199,10.765768,bus,1,1,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG190_600,San Marcello Pistoiese (Capolinea),44.056526,10.792584,bus,1,7,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG208_600,Statale Abetone E Brennero (Lima),44.062271,10.764583,bus,1,7,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG209_600,Statale Abetone E Brennero (Lima),44.062421,10.76475,bus,2,7,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG210_600,Bivio Piantaglio,44.059202,10.764467,bus,1,7,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG211_600,Bivio Piantaglio,44.059003,10.76455,bus,2,7,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG212_600,Bivio Torri Di Popiglio,44.056802,10.763967,bus,1,7,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG213_600,Bivio Torri Di Popiglio,44.056858,10.764092,bus,2,7,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG214_600,Popiglio (Pieve),44.045841,10.754536,bus,1,7,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG215_600,Popiglio (Pieve),44.045807,10.754702,bus,2,7,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG216_600,Popiglio,44.044818,10.752592,bus,1,7,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG217_600,Popiglio,44.044815,10.752773,bus,2,7,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG218_600,Popiglio (Capolinea),44.045738,10.750103,bus,2,14,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG235_600,Prunetta,44.007138,10.804169,bus,1,2,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG236_600,Prunetta,44.007937,10.803864,bus,1,1,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG237_600,Prunetta (Poste),44.007837,10.801786,bus,1,1,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG238_600,Prunetta (Poste),44.007952,10.801631,bus,1,1,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG239_600,Prunetta (Via Del Podere),44.008095,10.798573,bus,1,1,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG240_600,Prunetta (Via Del Podere),44.008283,10.798644,bus,1,1,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG241_600,Prunetta (Via Del Poderaccio),44.008744,10.795904,bus,1,1,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG242_600,Prunetta (Via Del Poderaccio),44.00886,10.796023,bus,1,1,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG243_600,Cecafumo,44.013914,10.791187,bus,1,1,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG244_600,Cecafumo,44.013966,10.79134,bus,1,1,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG245_600,Bivio Capanne Di Sotto,44.016601,10.788373,bus,1,1,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG246_600,Bivio Capanne Di Sotto,44.016575,10.788554,bus,1,1,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG247_600,Prataccio (Misericordia),44.019369,10.791524,bus,1,1,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG248_600,Prataccio (Misericordia),44.019295,10.791658,bus,1,1,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG249_600,Prataccio,44.020308,10.789665,bus,1,1,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG250_600,Prataccio,44.020413,10.789561,bus,1,1,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG251_600,L'Aiale 1,44.022138,10.787783,bus,1,1,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG252_600,L'Aiale 1,44.022171,10.787965,bus,1,1,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG253_600,L'Aiale 2,44.022667,10.785633,bus,1,1,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG254_600,L'Aiale 2,44.022748,10.785311,bus,1,1,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG255_600,Croce Di Piteglio,44.024382,10.778694,bus,1,1,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG256_600,Croce Di Piteglio,44.024492,10.77856,bus,1,1,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG257_600,Bivio Piteglio,44.026387,10.77161,bus,1,1,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG258_600,Bivio Piteglio,44.026425,10.771784,bus,1,1,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG259_600,Piteglio,44.028166,10.765781,bus,1,1,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG260_600,Migliorini,44.036889,10.768201,bus,1,1,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG261_600,Migliorini,44.037321,10.767897,bus,1,1,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG262_600,Bivio Lolle,44.041618,10.764791,bus,1,1,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG263_600,Bivio Lolle,44.041571,10.764962,bus,1,1,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG264_600,Valli,44.051189,10.770627,bus,1,1,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG265_600,Valli,44.051325,10.770545,bus,1,1,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG267_600,Bivio Le Ferriere,44.052479,10.772468,bus,1,1,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG268_600,Bivio Le Ferriere,44.052457,10.772698,bus,1,1,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG269_600,Mammiano Basso,44.054142,10.771762,bus,1,1,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG270_600,Mammiano Basso,44.054126,10.771913,bus,1,1,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG271_600,Mammiano (Colonna Leopoldina),44.057287,10.771281,bus,1,1,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG272_600,Mammiano (Colonna Leopoldina),44.057276,10.771417,bus,1,1,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG302_600,Piteglio (Scuola),44.027917,10.763234,bus,1,1,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG303_600,Piteglio (Scuola),44.027842,10.763404,bus,1,1,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG338_600,"Via Pesciatina, 52",43.992686,10.768863,bus,1,2,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG344_600,Crespole (Cimitero),43.993066,10.74912,bus,1,3,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG346_600,Lanciole (Area Sosta),43.992004,10.74143,bus,1,3,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG348_600,Via Di Pontito,43.992717,10.73809,bus,1,3,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG350_600,Le Panche,43.991989,10.736835,bus,1,3,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG437_600,Prunetta (Cimitero),44.004746,10.805399,bus,1,1,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG438_600,Prunetta (Cimitero),44.004616,10.805629,bus,1,1,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG460_600,Statale Abetone E Brennero (Cava),44.088734,10.760559,bus,1,1,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG500_600,La Fornace,44.02151,10.784299,bus,1,1,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG501_600,La Fornace,44.021324,10.784036,bus,1,1,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG536_600,Ponte Sospeso,44.05299,10.763897,bus,1,7,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG537_600,Ponte Sospeso,44.05304,10.764224,bus,2,7,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG621_600,Frattari 2,44.004083,10.751548,bus,1,1,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG622_600,Frattari 2,44.00406,10.75179,bus,1,2,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG670_600,Lanciole,43.992254,10.742402,bus,2,6,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG671_600,Lanciole,43.992086,10.742294,bus,2,6,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG672_600,Crespole,43.992245,10.752187,bus,2,4,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG673_600,Crespole,43.992096,10.752207,bus,2,4,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG674_600,Bivio Calamecca,43.993052,10.763799,bus,2,5,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG675_600,Bivio Calamecca,43.993197,10.76376,bus,2,5,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG676_600,Calamecca,43.990043,10.768893,bus,2,6,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG677_600,Bivio Casa Di Monte,43.99532,10.77373,bus,2,4,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG678_600,Bivio Casa Di Monte,43.995212,10.773741,bus,2,4,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG679_600,Macchia Antonini,43.989094,10.786461,bus,1,1,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG680_600,Macchia Antonini,43.989002,10.786328,bus,1,1,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG683_600,Prunetta (Chiesa),44.00675,10.80411,bus,1,1,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG684_600,Prunetta (Chiesa),44.00677,10.804178,bus,1,1,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG685_600,Casa Di Monte,43.998748,10.760774,bus,2,4,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG686_600,Casa Di Monte,43.998814,10.76093,bus,2,4,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG687_600,Frattari 1,44.000724,10.759405,bus,2,5,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG688_600,Frattari 1,44.000833,10.759331,bus,2,3,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG689_600,La Valle,44.008347,10.749072,bus,1,2,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG690_600,La Valle,44.008268,10.749124,bus,1,2,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG691_600,Pian Del Meo,44.011709,10.747843,bus,1,2,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG766_600,Bivio Lizzano/Lima/Abetone,44.074299,10.76746,bus,1,2,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG906_600,San Marcello Pistoiese (Capolinea),44.056607,10.792638,bus,3,20,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG907_600,San Marcello Pistoiese (P.Za Matteotti),44.055436,10.790393,bus,2,13,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG908_600,San Marcello Pistoiese (Ospedale),44.055602,10.788973,bus,3,14,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG910_600,Il Cacciatore,44.056623,10.783036,bus,3,12,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG911_600,Il Cacciatore,44.05653,10.78323,bus,2,8,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG912_600,Mammiano (Ex Stazione),44.057086,10.779612,bus,3,12,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG913_600,Mammiano (Ex Stazione),44.056981,10.779702,bus,2,8,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG914_600,Mammiano,44.055535,10.775388,bus,3,12,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG915_600,Mammiano,44.055641,10.775237,bus,2,8,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG916_600,Mammiano (Cimitero),44.057517,10.775633,bus,3,12,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG917_600,Mammiano (Cimitero),44.057687,10.775379,bus,2,8,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG918_600,Bivio Piteglio,44.057646,10.771391,bus,3,11,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG919_600,Bivio Piteglio,44.057496,10.771436,bus,2,7,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG920_600,Bivio Ponte Sospeso,44.059079,10.768335,bus,3,11,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG921_600,Bivio Ponte Sospeso,44.059,10.768216,bus,2,7,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG922_600,Via Del Granduca,44.061651,10.767696,bus,3,11,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG923_600,Via Del Granduca,44.061489,10.767697,bus,2,7,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG924_600,Ponte Lima,44.064118,10.767027,bus,3,12,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG925_600,Ponte Lima,44.064202,10.766749,bus,2,9,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG926_600,Strada Statale 12 (Casa Cantoniera),44.067525,10.765069,bus,2,6,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG927_600,Strada Statale 12 (Casa Cantoniera),44.06706,10.76491,bus,1,2,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG928_600,Centrale Enel Sperando,44.069896,10.765501,bus,2,6,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG929_600,Centrale Enel Sperando,44.069966,10.765329,bus,1,2,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG930_600,Bivio Lizzano,44.07446,10.767254,bus,1,1,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG932_600,Diga Di Tistino,44.080888,10.766098,bus,1,1,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,PTG934_600,"Statale Abetone E Brennero, 161",44.084498,10.763517,bus,1,1,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,SRP057_600,Masotti,43.910442,10.85364,bus,1,2,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,SRP270_600,Masotti (P.Le Amedeo Sorghi),43.910856,10.855592,bus,1,2,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,SRP525_600,Bivio Groppoli,43.9122,10.859892,bus,1,2,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,SRP526_600,Bivio Groppoli,43.912566,10.860621,bus,1,1,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,SRP529_600,Masotti (La Perla),43.911507,10.857938,bus,1,2,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,SRP530_600,Masotti (P.Le Amedeo Sorghi),43.911066,10.856225,bus,1,1,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,SRP533_600,Masotti,43.91035,10.853738,bus,1,2,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,SRP534_600,Bivio Castellina,43.908543,10.841366,bus,1,2,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,SRP535_600,Bivio Castellina,43.908576,10.841241,bus,1,2,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,SRP536_600,"Via Castellina, 8",43.910015,10.841087,bus,1,2,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,SRP537_600,"Via Castellina, 8",43.910052,10.840984,bus,1,2,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,SRP538_600,"Via Castellina, 30",43.911961,10.840693,bus,1,2,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,SRP539_600,"Via Castellina, 30",43.911831,10.840682,bus,1,2,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,SRP540_600,Marrazzano,43.914613,10.838178,bus,1,2,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,SRP541_600,Marrazzano,43.91457,10.83833,bus,1,2,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,SRP542_600,Via Castellina (Agriturismo),43.913581,10.836533,bus,1,2,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,SRP543_600,Via Castellina (Agriturismo),43.913511,10.836739,bus,1,2,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,SRP544_600,Comunali,43.91577,10.83536,bus,1,2,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,SRP545_600,Comunali,43.915749,10.835253,bus,1,2,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,SRP546_600,I Giacchini,43.917321,10.832388,bus,1,2,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,SRP547_600,I Giacchini,43.917292,10.832263,bus,1,2,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,SRP548_600,Castellina (Cimitero),43.919693,10.83411,bus,1,2,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,SRP549_600,Castellina (Cimitero),43.919618,10.834014,bus,1,2,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,SRP550_600,Castellina (Chiesa),43.922031,10.837637,bus,1,4,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,SRP587_600,Serravalle Pistoiese (Capolinea),43.90613,10.835772,bus,1,4,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,SRP968_600,Bivio Castellina,43.908288,10.841819,bus,1,2,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,SRP969_600,Bivio Castellina,43.908183,10.841915,bus,1,2,0
+tld-6983,Autolinee Toscane - Debole Extraurbano Pistoia,SRP970_600,Serravalle Pistoiese (Arco),43.9042,10.834774,bus,1,2,0

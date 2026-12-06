@@ -1,0 +1,235 @@
+id_feed,gestore,id_fermata,nome,lat,lon,mezzi,linee,partenze_feriale,partenze_domenica
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP000_600,Empoli Autostazione,43.7162,10.950139,bus,6,104,18
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP014_600,Carrucci 3,43.720961,10.959427,bus,1,6,0
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP016_600,Masini 2,43.722229,10.956572,bus,4,35,7
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP020_600,Masini 4,43.72203,10.954318,bus,2,33,7
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP022_600,Masini 6,43.721752,10.95114,bus,2,33,7
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP024_600,Gramsci,43.721662,10.950045,bus,2,46,9
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP028_600,Roma,43.719294,10.948891,bus,3,43,9
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP032_600,Vittoria,43.72007,10.949639,bus,3,52,9
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP034_600,Rosselli,43.720228,10.951523,bus,3,39,7
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP036_600,Carrucci 1,43.720489,10.955828,bus,3,39,7
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP042_600,Mazzini,43.722417,10.946888,bus,1,13,2
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP044_600,Matteotti 1,43.722247,10.94468,bus,1,13,2
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP046_600,Matteotti 2,43.721182,10.945204,bus,1,10,2
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP048_600,Ristori,43.721524,10.941031,bus,1,13,2
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP050_600,Giotto 1,43.722006,10.938606,bus,1,13,2
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP052_600,Alighieri,43.721549,10.940235,bus,1,10,2
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP054_600,Ospedale 1,43.720988,10.935995,bus,1,13,2
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP056_600,Ospedale 2,43.721354,10.934495,bus,1,10,2
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP058_600,Ospedale 3,43.722443,10.931427,bus,1,13,2
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP060_600,Boccaccio 4,43.722126,10.93205,bus,1,10,2
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP062_600,Boccaccio 1,43.72345,10.927951,bus,1,13,2
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP064_600,Boccaccio 2,43.723199,10.928586,bus,1,10,2
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP068_600,Avane 1,43.724453,10.924308,bus,2,24,4
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP070_600,Avane 2,43.724504,10.923919,bus,2,23,4
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP072_600,Lari,43.724691,10.921831,bus,2,23,4
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP074_600,Avane 3,43.72543,10.920818,bus,1,1,0
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP078_600,Motta 1,43.726769,10.915406,bus,1,1,0
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP082_600,Motta 3,43.727657,10.911818,bus,1,1,0
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP086_600,Motta 5,43.728836,10.906953,bus,1,1,0
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP090_600,Motta 7,43.729655,10.903266,bus,1,1,0
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP094_600,Vitiana 1,43.728866,10.897938,bus,1,1,0
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP098_600,Motta 9,43.728063,10.895562,bus,1,1,0
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP102_600,Pagnana 1,43.727006,10.891899,bus,1,1,0
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP103_600,Tartagliana 2,43.684838,10.973813,bus,1,5,0
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP109_600,Livornese 6,43.717754,10.924262,bus,1,11,2
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP110_600,Pagnana 5,43.722835,10.890276,bus,1,1,0
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP114_600,Marcignana 1,43.720211,10.886137,bus,2,2,0
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP133_600,Livornese 4,43.715434,10.921407,bus,3,41,9
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP135_600,Martignana 1,43.677237,10.986494,bus,1,5,0
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP137_600,Martignana 6,43.677259,10.986555,bus,1,5,0
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP138_600,Fabiani,43.716606,10.947502,bus,4,26,0
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP140_600,Fucini Artistico,43.71825,10.954347,bus,4,22,0
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP142_600,Fucini Geometri,43.718072,10.95145,bus,4,22,0
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP144_600,Sanzio 3,43.716235,10.938515,bus,5,51,9
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP161_600,Via Cappuccini 71,43.711775,10.948054,bus,2,14,0
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP164_600,Pozzale 2,43.6931,10.958503,bus,1,5,0
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP165_600,Via Dei Cappuccini,43.709093,10.948226,bus,1,5,0
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP167_600,Livornese 1,43.715411,10.921292,bus,2,38,9
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP177_600,Sanzio 5,43.716511,10.932627,bus,2,38,9
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP184_600,Terrafino Grandi,43.707859,10.909535,bus,1,5,0
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP188_600,Maggio 1,43.707555,10.906065,bus,1,5,0
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP192_600,Maggio 3,43.707365,10.90366,bus,1,6,0
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP194_600,Valdorme 7,43.678414,10.983557,bus,1,5,0
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP198_600,Sanzio Scuole 1,43.716551,10.936482,bus,5,51,9
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP202_600,Empoli Autostazione,43.716247,10.950285,bus,1,44,14
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP203_600,Empoli Autostazione,43.716266,10.950437,bus,2,38,2
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP204_600,Empoli Autostazione,43.716278,10.950548,bus,3,22,2
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP222_600,Bastia,43.696111,10.897312,bus,1,7,0
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP224_600,Elsa 3,43.697639,10.896507,bus,1,7,0
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP226_600,Elsa 1,43.700115,10.895322,bus,1,7,0
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP235_600,Ponte A Elsa 1,43.693164,10.899092,bus,1,7,0
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP306_600,Pagnana 3,43.724539,10.889845,bus,1,1,0
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP318_600,Ponzano 1,43.713439,10.948745,bus,3,14,0
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP320_600,Ponzano 3,43.71257,10.952756,bus,3,14,0
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP322_600,Ponzano 5,43.712015,10.955359,bus,3,14,0
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP324_600,Ponzano 7,43.711309,10.957943,bus,3,14,0
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP325_600,Cavallotti,43.711721,10.958951,bus,3,14,0
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP326_600,Tozzetti,43.713124,10.958244,bus,3,14,0
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP328_600,Pratignone 1,43.713815,10.95681,bus,3,14,0
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP330_600,Pratignone 3,43.717462,10.957338,bus,3,14,0
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP332_600,Cherubini 1,43.718342,10.961289,bus,1,7,0
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP334_600,Zandonai,43.720251,10.961372,bus,1,6,0
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP348_600,Fucini 4,43.718514,10.957174,bus,4,21,0
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP354_600,Paisiello,43.719384,10.956764,bus,1,1,0
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP360_600,Berni 1,43.72396,10.960011,bus,3,35,7
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP362_600,Berni 2,43.723898,10.959809,bus,4,36,7
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP364_600,Basilicata,43.726,10.96041,bus,3,35,7
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP366_600,Olimpiadi 1,43.727804,10.957711,bus,2,33,7
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP368_600,Olimpiadi 3,43.729682,10.959453,bus,2,33,7
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP370_600,Ticino,43.730509,10.958444,bus,2,33,7
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP372_600,Adda,43.729236,10.957268,bus,2,33,7
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP382_600,Olimpiadi 5,43.731836,10.961884,bus,2,33,7
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP384_600,Olimpiadi 7,43.731309,10.965157,bus,1,16,0
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP386_600,Cortenuova 1,43.729021,10.970207,bus,1,7,0
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP388_600,Della Tinaia 1,43.733496,10.967619,bus,1,9,0
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP390_600,Della Tinaia 3,43.735967,10.969849,bus,1,9,0
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP392_600,Tinaia,43.738865,10.974426,bus,1,9,0
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP394_600,Piano 1,43.737643,10.976726,bus,1,9,0
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP395_600,Piano 3,43.737336,10.978731,bus,1,9,0
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP396_600,Piano 5,43.734269,10.98209,bus,1,9,0
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP398_600,Arno Vecchio 1,43.731323,10.983574,bus,1,9,0
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP400_600,Arno Vecchio 3,43.729199,10.978561,bus,1,9,0
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP404_600,Cortenuova 3,43.72762,10.972,bus,1,16,0
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP406_600,Cortenuova 5,43.726334,10.969987,bus,1,16,0
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP408_600,Cortenuova 7,43.725238,10.968228,bus,1,16,0
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP410_600,Cortenuova 9,43.723701,10.966079,bus,1,16,0
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP412_600,Pontorme 1,43.722893,10.962571,bus,1,16,0
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP414_600,Pontorme 3,43.723615,10.960928,bus,1,16,0
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP416_600,Piovola 1,43.718453,10.964015,bus,1,6,0
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP418_600,Piovola 12,43.718355,10.964635,bus,1,7,0
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP420_600,Piovola 3,43.717024,10.967256,bus,1,6,0
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP422_600,Piovola 10,43.717086,10.967418,bus,1,7,0
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP424_600,Piovola 5,43.715418,10.970026,bus,1,6,0
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP426_600,Piovola 8,43.715592,10.96998,bus,1,7,0
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP428_600,Piovola 7,43.71206,10.976435,bus,1,6,0
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP430_600,Piovola 6,43.712131,10.976551,bus,1,7,0
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP432_600,Piovola 9,43.709495,10.981714,bus,1,6,0
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP434_600,Piovola 4,43.709368,10.982099,bus,1,7,0
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP436_600,Piovola 11,43.707587,10.986542,bus,1,6,0
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP438_600,Piovola 2,43.707604,10.986617,bus,1,7,0
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP440_600,Villanuova 1,43.706433,10.989501,bus,1,6,0
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP442_600,Villanuova 2,43.706034,10.990761,bus,1,7,0
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP444_600,Villanuova 3,43.705332,10.992026,bus,1,11,0
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP446_600,Villanuova,43.705584,10.992491,bus,1,2,0
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP448_600,Villanuova 5,43.705907,10.993268,bus,1,1,0
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP458_600,Cappuccini 1,43.70903,10.94686,bus,1,8,0
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP460_600,Cappuccini 2,43.708548,10.946661,bus,1,9,0
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP462_600,Salaiola 1,43.705711,10.943945,bus,1,8,0
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP464_600,Salaiola 8,43.705911,10.944259,bus,1,9,0
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP466_600,Corniola Bivio 1,43.702782,10.941282,bus,1,8,0
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP468_600,Corniola Bivio 2,43.702946,10.941538,bus,1,9,0
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP470_600,Corniola,43.699536,10.936962,bus,1,2,0
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP472_600,Salaiola 3,43.698511,10.941439,bus,1,8,0
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP474_600,Salaiola 6,43.698702,10.941569,bus,1,8,0
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP476_600,Salaiola 5,43.693572,10.941618,bus,1,8,0
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP478_600,Salaiola 4,43.693448,10.941716,bus,1,8,0
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP480_600,Salaiola 7,43.688853,10.9437,bus,1,8,0
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP482_600,Salaiola 2,43.688319,10.944121,bus,1,8,0
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP484_600,Monterappoli 1,43.683534,10.944935,bus,1,8,0
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP486_600,Monterappoli 10,43.683749,10.945426,bus,1,8,0
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP492_600,Monterappoli 3,43.679668,10.943357,bus,1,8,0
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP494_600,Monterappoli 8,43.679759,10.943574,bus,1,8,0
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP496_600,Monterappoli 5,43.677504,10.9423,bus,1,8,0
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP498_600,Monterappoli 6,43.677536,10.942394,bus,1,8,0
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP500_600,Monterappoli 7,43.676527,10.942062,bus,1,8,0
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP502_600,Monterappoli 4,43.676409,10.942297,bus,1,8,0
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP504_600,Monterappoli 9,43.675641,10.943125,bus,1,8,0
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP506_600,Monterappoli 2,43.675557,10.943222,bus,1,8,0
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP508_600,Monterappoli,43.674293,10.946024,bus,1,8,0
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP510_600,Cascialla  1,43.671032,10.945877,bus,1,4,0
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP512_600,Cascialla  2,43.671051,10.945957,bus,1,4,0
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP514_600,Cascialla,43.667926,10.945354,bus,1,4,0
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP526_600,Pozzale 12,43.703154,10.950625,bus,1,5,0
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP527_600,Pozzale 14,43.703309,10.95041,bus,1,1,0
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP528_600,Pozzale 10,43.701428,10.952097,bus,1,5,0
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP530_600,Pozzale 1,43.700135,10.953418,bus,1,1,0
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP534_600,Pozzale 3,43.699156,10.953886,bus,1,1,0
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP538_600,Pozzale 5,43.694964,10.956827,bus,1,1,0
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP542_600,Pozzale 7,43.693665,10.9578,bus,1,1,0
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP545_600,Case Nuove 1,43.692285,10.959233,bus,1,1,0
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP547_600,Case Nuove 3,43.69036,10.960543,bus,1,1,0
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP548_600,Case Nuove 5,43.688867,10.961839,bus,1,1,0
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP585_600,Case Bosco,43.706868,10.891819,bus,2,2,0
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP586_600,Elsa Maggio,43.704527,10.893057,bus,1,7,0
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP600_600,Olimpiadi 4,43.726971,10.956741,bus,1,17,7
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP601_600,Monaco,43.725772,10.958402,bus,1,17,7
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP604_600,Osteria  Bianca 1,43.692739,10.901187,bus,1,20,7
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP605_600,Gobetti 1,43.694762,10.903923,bus,1,20,7
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP606_600,Gobetti 3,43.693481,10.90335,bus,1,20,7
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP610_600,Castelluccio,43.714437,10.901027,bus,1,2,0
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP622_600,Oberdan,43.720011,10.938846,bus,1,10,2
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP626_600,Magolo 1,43.724406,10.92636,bus,1,11,2
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP634_600,Fucini 2,43.718619,10.959082,bus,4,21,0
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP644_600,Magolo 2,43.725363,10.925753,bus,1,13,2
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP646_600,Case Nuove 6,43.692336,10.959294,bus,1,5,0
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP649_600,Case Nuove 4,43.690489,10.960561,bus,1,5,0
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP650_600,Case Nuove 2,43.688814,10.961958,bus,1,5,0
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP652_600,Valdorme Nuova,43.701019,10.956129,bus,1,4,0
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP654_600,San Donato,43.699291,10.957418,bus,1,4,0
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP656_600,Valdorme 3,43.693833,10.959928,bus,1,4,0
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP660_600,Zona Sportiva,43.732938,10.964554,bus,1,17,7
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP662_600,Olimpiadi 2,43.731868,10.961415,bus,1,17,7
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP672_600,Santa Maria 1,43.720237,10.914097,bus,1,2,0
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP674_600,Castelluccio Maggio,43.708,10.904209,bus,1,1,0
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP676_600,Marcignana 3,43.718041,10.886173,bus,2,2,0
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP716_600,Alamanni 2,43.719019,10.923216,bus,1,13,2
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP719_600,Lucchese 1,43.720201,10.928625,bus,1,11,2
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP721_600,Lucchese 3,43.720199,10.925235,bus,1,11,2
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP724_600,Valdorme Nuova Incrocio Vacchereccia,43.705427,10.949396,bus,1,5,0
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP726_600,Livornese 10,43.719453,10.928869,bus,1,11,2
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP728_600,Lorenzoni,43.690037,10.902151,bus,1,27,7
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP730_600,Osteria Bianca 2,43.693453,10.904399,bus,1,27,7
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP732_600,Concordia,43.695778,10.903945,bus,1,27,7
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP736_600,Pozzale 6,43.699286,10.95397,bus,1,5,0
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP740_600,Sanzio 1,43.716558,10.94254,bus,5,51,9
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP742_600,Sanzio 8,43.716477,10.942711,bus,3,41,9
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP754_600,Cappuccini 3,43.712408,10.947868,bus,2,13,0
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP756_600,Cimitero 1,43.709155,10.948104,bus,1,5,0
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP760_600,Valdorme 5,43.690963,10.961883,bus,1,4,0
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP770_600,Tartagliana 1,43.684856,10.973644,bus,1,5,0
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP776_600,Valdorme 2,43.678463,10.983684,bus,1,5,0
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP828_600,Cavour,43.717882,10.944489,bus,5,51,9
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP830_600,Verdi 2,43.716878,10.94843,bus,4,47,9
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP832_600,Verdi 4,43.716567,10.944551,bus,6,53,9
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP840_600,Pozzale 4,43.694889,10.95695,bus,1,5,0
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP846_600,Sanzio 6,43.716235,10.940268,bus,3,41,9
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP856_600,Sanzio 4,43.716435,10.932334,bus,3,41,9
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP858_600,Sanzio 7,43.716218,10.927853,bus,2,38,9
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP859_600,Centro Commerciale 1,43.715964,10.924192,bus,2,38,9
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP860_600,Sanzio 2,43.716153,10.928177,bus,3,41,9
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP868_600,Livornese 8,43.718665,10.926953,bus,1,11,2
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP873_600,Centro Commerciale 2,43.715837,10.924211,bus,3,41,9
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP878_600,Terrafino,43.707581,10.911343,bus,1,5,0
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP880_600,Livornese Maggio 1,43.705999,10.911788,bus,1,20,7
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP882_600,Livornese Maggio 2,43.705954,10.911904,bus,1,27,7
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP904_600,Livornese Castelluccio 1,43.70239,10.908285,bus,1,20,7
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP906_600,Livornese Castelluccio 2,43.702825,10.90877,bus,1,27,7
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP908_600,Livornese 5,43.699901,10.906114,bus,1,20,7
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP910_600,Livornese 2,43.700112,10.906408,bus,1,27,7
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP914_600,Cappuccini 1,43.714613,10.947629,bus,4,26,0
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP916_600,Imperiale Dir. Emp.,43.714449,10.947727,bus,2,13,0
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP932_600,Pozzale 8,43.700395,10.953045,bus,1,5,0
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP940_600,Ponte A Elsa 3,43.691593,10.900352,bus,1,27,7
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP944_600,D'Acquisto,43.690792,10.901883,bus,1,27,7
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP946_600,Fratelli Cervi,43.69166,10.902189,bus,1,27,7
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP950_600,Sanzio Scuole 2,43.716475,10.934829,bus,3,41,9
+tld-6990,Autolinee Toscane - Urbano Empoli,EMP952_600,Bonistallo Scuole,43.715593,10.935852,bus,3,13,0
+tld-6990,Autolinee Toscane - Urbano Empoli,MSP602_600,Ortimino 3,43.635033,11.020546,bus,1,1,0
+tld-6990,Autolinee Toscane - Urbano Empoli,MSP604_600,Ortimino 1,43.63629,11.023811,bus,1,1,0
+tld-6990,Autolinee Toscane - Urbano Empoli,MSP606_600,Ortimino 1,43.636243,11.023667,bus,1,1,0
+tld-6990,Autolinee Toscane - Urbano Empoli,MSP666_600,Martignana 3,43.674413,10.99048,bus,1,5,0
+tld-6990,Autolinee Toscane - Urbano Empoli,MSP668_600,Martignana 4,43.674563,10.990571,bus,1,5,0
+tld-6990,Autolinee Toscane - Urbano Empoli,MSP672_600,Martignana 5,43.672037,10.993206,bus,1,5,0
+tld-6990,Autolinee Toscane - Urbano Empoli,MSP674_600,Martignana 2,43.672182,10.993338,bus,1,5,0
+tld-6990,Autolinee Toscane - Urbano Empoli,MSP676_600,Martignana 2,43.666204,11.000097,bus,1,3,0
+tld-6990,Autolinee Toscane - Urbano Empoli,MSP678_600,Martignana 2,43.667499,10.999265,bus,1,3,0
+tld-6990,Autolinee Toscane - Urbano Empoli,MSP680_600,Martignana 1,43.662542,11.003984,bus,1,1,0
+tld-6990,Autolinee Toscane - Urbano Empoli,MSP682_600,Martignana  1,43.663482,11.002882,bus,1,3,0
+tld-6990,Autolinee Toscane - Urbano Empoli,MSP684_600,Cortina 2,43.657536,11.008398,bus,1,1,0
+tld-6990,Autolinee Toscane - Urbano Empoli,MSP686_600,Cortina 2,43.657343,11.008421,bus,1,1,0
+tld-6990,Autolinee Toscane - Urbano Empoli,MSP692_600,Cortina 1,43.647749,11.016347,bus,1,1,0
+tld-6990,Autolinee Toscane - Urbano Empoli,MSP694_600,Cortina 1,43.647602,11.016444,bus,1,1,0
+tld-6990,Autolinee Toscane - Urbano Empoli,MSP836_600,Arniano 1,43.642995,11.020346,bus,1,1,0
+tld-6990,Autolinee Toscane - Urbano Empoli,MSP838_600,Arniano 2,43.643428,11.020217,bus,1,1,0

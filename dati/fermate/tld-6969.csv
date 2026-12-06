@@ -1,0 +1,504 @@
+id_feed,gestore,id_fermata,nome,lat,lon,mezzi,linee,partenze_feriale,partenze_domenica
+tld-6969,Autolinee Toscane - Urbano Livorno,CSV018_600,"Stagno, P.Zza Di Vittorio",43.58894,10.353999,bus,1,55,22
+tld-6969,Autolinee Toscane - Urbano Livorno,CSV151_600,"Stagno, Raffineria",43.582149,10.343777,bus,1,27,11
+tld-6969,Autolinee Toscane - Urbano Livorno,CSV152_600,Strada Statale 1 Fronte Mercedes,43.587228,10.346132,bus,1,27,11
+tld-6969,Autolinee Toscane - Urbano Livorno,CSV153_600,Stagno Hotel,43.590338,10.347687,bus,1,27,11
+tld-6969,Autolinee Toscane - Urbano Livorno,CSV327_600,Ponte Ugione,43.58094,10.343307,bus,1,28,11
+tld-6969,Autolinee Toscane - Urbano Livorno,CSV340_600,Ponte Ugione,43.581018,10.343187,bus,1,27,11
+tld-6969,Autolinee Toscane - Urbano Livorno,CSV666_600,Cimitero Colognole,43.508808,10.445055,bus,1,4,0
+tld-6969,Autolinee Toscane - Urbano Livorno,CSV672_600,Cimitero Colognole,43.508923,10.444887,bus,1,4,0
+tld-6969,Autolinee Toscane - Urbano Livorno,CSV704_600,"V. Aiaccia, V. Aurelia Sud",43.581615,10.344098,bus,1,28,11
+tld-6969,Autolinee Toscane - Urbano Livorno,CSV705_600,"V. Aiaccia, V. Costa",43.581538,10.347501,bus,1,28,11
+tld-6969,Autolinee Toscane - Urbano Livorno,CSV706_600,"V. Aiaccia, V.Umbria",43.581434,10.351594,bus,1,28,11
+tld-6969,Autolinee Toscane - Urbano Livorno,CSV707_600,"V. Aiaccia, V. Martiri Di V. Fani",43.585928,10.354268,bus,1,28,11
+tld-6969,Autolinee Toscane - Urbano Livorno,CSV708_600,"Impianti Sportivi, V. Marx",43.590442,10.353311,bus,1,27,11
+tld-6969,Autolinee Toscane - Urbano Livorno,CSV709_600,"V. Marx, V.Curiel",43.591212,10.350374,bus,1,27,11
+tld-6969,Autolinee Toscane - Urbano Livorno,CSV710_600,V. Curiel Scuole,43.592758,10.35081,bus,1,27,11
+tld-6969,Autolinee Toscane - Urbano Livorno,CSV711_600,"V. Curiel, C.So Italia",43.59407,10.3514,bus,1,27,11
+tld-6969,Autolinee Toscane - Urbano Livorno,CSV995_600,Colognole,43.509129,10.447527,bus,1,8,0
+tld-6969,Autolinee Toscane - Urbano Livorno,LI0003_600,Via Lomi,43.539222,10.345168,bus,1,81,36
+tld-6969,Autolinee Toscane - Urbano Livorno,LI0004_600,Viale Petrarca,43.547349,10.327901,bus,3,70,32
+tld-6969,Autolinee Toscane - Urbano Livorno,LI0005_600,Largo Petrolini,43.532447,10.329759,bus,1,40,21
+tld-6969,Autolinee Toscane - Urbano Livorno,LI0006_600,Via Gamerra,43.52957,10.331477,bus,1,39,21
+tld-6969,Autolinee Toscane - Urbano Livorno,LI0008_600,Via Marrucci,43.530191,10.324633,bus,1,40,21
+tld-6969,Autolinee Toscane - Urbano Livorno,LI0009_600,Via Lando Conti W,43.533545,10.340052,bus,4,102,28
+tld-6969,Autolinee Toscane - Urbano Livorno,LI0010_600,V.Le Mameli,43.538314,10.314202,bus,1,45,23
+tld-6969,Autolinee Toscane - Urbano Livorno,LI0011_600,Via Lando Conti E,43.53374,10.340088,bus,1,14,0
+tld-6969,Autolinee Toscane - Urbano Livorno,LI0012_600,Via Dino Livio Frangioni,43.556172,10.340883,bus,1,14,0
+tld-6969,Autolinee Toscane - Urbano Livorno,LI0013_600,Via Antonio Francesco Pigafetta,43.490245,10.327291,bus,1,4,7
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8001_600,Stazione Centrale A,43.554297,10.335726,bus,5,297,126
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8001_A_600,Stazione Centrale A (Arrivo),43.554297,10.335726,bus,1,4,7
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8002_600,Carducci 1,43.554002,10.332202,bus,4,169,78
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8003_600,Carducci 3,43.553651,10.327992,bus,2,116,55
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8004_600,Carducci 5 Ospedale,43.553265,10.323252,bus,2,116,55
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8005_600,Carducci 7 Cisternone,43.55301,10.320221,bus,2,116,55
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8006_600,De Larderel,43.552687,10.316378,bus,3,120,61
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8007_600,Repubblica 6,43.552183,10.314984,bus,4,225,100
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8008_600,Repubblica 1,43.552585,10.31335,bus,6,341,155
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8009_600,Grande 1,43.551369,10.310711,bus,6,341,155
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8011_600,Grande 7 Porto Mediceo,43.5496,10.305664,bus,4,200,98
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8013_600,Mazzini,43.544598,10.304007,bus,5,202,98
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8014_600,Orlando,43.541914,10.302733,bus,3,161,77
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8015_600,Italia 1 Scoglio Della Regina,43.539717,10.301821,bus,4,163,77
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8016_600,Italia 3 Terrazza Mascagni,43.536332,10.301564,bus,2,116,55
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8017_600,Italia 5,43.532691,10.302362,bus,2,116,55
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8018_600,Italia 7 Accademia Navale,43.530096,10.306126,bus,2,116,55
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8019_600,Italia 9 Barriera Margherita,43.527892,10.309867,bus,2,113,54
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8020_600,Italia 11 San Leopoldo,43.525149,10.310586,bus,2,117,57
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8021_600,Italia 15,43.519181,10.31522,bus,2,117,57
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8022_600,Ardenza Mare,43.517271,10.316584,bus,6,172,82
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8022_A_600,Ardenza Mare (Arrivo),43.517271,10.316584,bus,1,0,0
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8023_600,Italia 17 Casini D'Ardenza,43.515239,10.316988,bus,2,62,32
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8024_600,Antignano 1 Spiaggia Tre Ponti,43.509386,10.319208,bus,2,62,32
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8025_600,Antignano 5,43.504224,10.320432,bus,2,62,32
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8026_600,Antignano 7,43.501085,10.321191,bus,2,62,32
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8027_600,Antignano 9,43.497484,10.322405,bus,2,62,32
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8028_600,Vespucci 1,43.494955,10.323539,bus,2,62,32
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8029_600,Vespucci 3,43.492203,10.325186,bus,2,62,32
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8030_600,Capraia,43.492001,10.327278,bus,1,27,0
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8031_600,Littorale 4,43.494165,10.326761,bus,3,31,7
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8032_600,Antignano,43.497739,10.325282,bus,3,31,7
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8033_600,Antignano 2,43.497713,10.322403,bus,1,58,25
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8034_600,Antignano 4,43.501472,10.321212,bus,1,58,25
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8035_600,Antignano 6,43.504252,10.320556,bus,1,58,25
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8036_600,Antignano 10 Spiaggia Tre Ponti,43.509887,10.319239,bus,1,58,25
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8037_600,Italia 4 Casini D'Ardenza,43.514874,10.317298,bus,1,58,25
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8038_600,Ardenza Mare,43.517278,10.316747,bus,6,167,79
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8039_600,Italia 6,43.519233,10.315388,bus,2,115,55
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8040_600,Italia 10 San Leopoldo,43.525738,10.310568,bus,2,115,55
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8041_600,Italia 12 Barriera Margherita,43.528065,10.310088,bus,2,113,52
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8042_600,Italia 14 Accademia Navale,43.530263,10.305887,bus,2,118,54
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8043_600,Italia 16,43.534138,10.30164,bus,2,118,54
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8044_600,Italia 18 Terrazza Mascagni,43.536625,10.301816,bus,2,118,54
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8045_600,Italia 20 Scoglio  Della Regina,43.5399,10.301926,bus,3,163,77
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8046_600,Orlando,43.541824,10.302924,bus,3,163,77
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8047_600,Mazzini,43.545094,10.30424,bus,4,202,98
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8049_600,Grande 2 Porto Mediceo,43.549522,10.305775,bus,4,202,98
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8051_600,Grande 6,43.55212,10.313061,bus,6,343,154
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8052_600,Repubblica 4,43.552087,10.315097,bus,2,118,54
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8053_600,De Larderel,43.55268,10.317541,bus,2,118,54
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8054_600,Carducci 2 Cisternone,43.552902,10.320224,bus,2,118,54
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8055_600,Carducci 4 Ospedale,43.553152,10.323258,bus,2,118,54
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8056_600,Carducci 6,43.55361,10.328668,bus,4,169,76
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8057_600,Carducci 8,43.553919,10.33254,bus,5,212,97
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8058_600,Donnini 1,43.554799,10.33283,bus,5,203,86
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8059_600,Donnini 3,43.557964,10.332437,bus,4,178,75
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8060_600,Donnini 5,43.56007,10.332396,bus,4,178,75
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8061_600,"V. Mastacchi, V. Provinciale Pisana",43.56311,10.329416,bus,3,97,44
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8062_600,"V. Mastacchi, V. Gobetti",43.562733,10.327089,bus,1,27,11
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8063_600,V. Mastacchi Impianti Sportivi,43.561882,10.322204,bus,1,27,11
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8064_600,"V. Mastacchi, S.Marco",43.561022,10.317015,bus,3,151,69
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8065_600,P.Zza Xi Maggio,43.559815,10.31456,bus,2,106,47
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8070_600,Cogorano E,43.551309,10.308278,bus,3,174,56
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8071_600,V. Dei Funaioli,43.53763,10.303587,bus,1,45,22
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8072_600,"V. Montebello, V. Goito",43.537352,10.309916,bus,1,45,22
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8073_600,P.Zza Matteotti,43.538285,10.313207,bus,1,39,21
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8074_600,Marradi 2,43.539828,10.316582,bus,3,172,70
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8075_600,V. Calzabigi,43.542064,10.315348,bus,2,86,37
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8076_600,"V.Le Marconi, V. Calzabigi",43.543075,10.319936,bus,2,86,37
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8079_600,"V.Le Petrarca, 4",43.544691,10.32738,bus,3,70,32
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8081_600,"V.Le Del Risorgimento, Salesiani",43.549067,10.331818,bus,1,43,21
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8082_600,"V.Le Del Risorgimento, V. Baroni",43.551068,10.331644,bus,1,43,21
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8083_600,"V. Roma, V. Del Bosco",43.540186,10.312733,bus,1,39,21
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8084_600,Borgo Cappuccini,43.539773,10.310387,bus,1,39,21
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8085_600,"V.Le Del Risorgimento, V. Trento",43.551234,10.33152,bus,1,43,23
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8088_600,"V.Le Petrarca, Ferrigni",43.544449,10.32692,bus,2,69,35
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8091_600,"V.Le Marconi, V. Demi",43.543774,10.319728,bus,2,87,36
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8092_600,V. Calzabigi,43.542132,10.315211,bus,2,87,36
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8093_600,Marradi,43.540484,10.316043,bus,3,175,69
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8094_600,P.Zza Matteotti,43.538255,10.31304,bus,1,39,21
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8095_600,"V. Montebello, V. Goito",43.5374,10.309498,bus,1,45,23
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8096_600,"V. Funaioli,",43.537748,10.304029,bus,1,45,23
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8097_600,Cogorano D,43.551276,10.308437,bus,3,85,44
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8098_600,V. Borra,43.553472,10.307732,bus,1,43,23
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8099_600,V. S. Marco,43.555362,10.309081,bus,1,43,23
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8100_600,Scali Del Pontino,43.556127,10.311572,bus,1,43,23
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8101_600,V. Solferino,43.557697,10.313619,bus,1,43,23
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8102_600,P.Zza Xi Maggio,43.559842,10.314687,bus,3,150,68
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8103_600,"V. Mastacchi, V. Pera",43.560961,10.317012,bus,3,150,68
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8104_600,V. Mastacchi Impianti Sportivi,43.561599,10.320796,bus,1,28,11
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8105_600,"V. Mastacchi, V. Gobetti",43.562728,10.327475,bus,1,28,11
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8106_600,Lunardi 2,43.562903,10.330803,bus,5,215,101
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8107_600,Lunardi 4,43.560697,10.33198,bus,3,161,78
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8108_600,Donnini,43.557435,10.332366,bus,4,175,78
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8109_600,Marzocchini,43.555757,10.333732,bus,5,200,89
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8110_600,Stazione Centrale B,43.554346,10.335871,bus,5,337,146
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8110_A_600,Stazione Centrale B (Arrivo),43.554346,10.335871,bus,3,88,50
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8111_600,Provinciale Pisana 1,43.563009,10.329833,bus,2,119,53
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8112_600,Provinciale Pisana 3,43.561173,10.327978,bus,2,119,53
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8113_600,Barriera Garibaldi,43.559322,10.325402,bus,2,119,53
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8114_600,Garibaldi 1,43.558469,10.323902,bus,2,119,53
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8115_600,Garibaldi 5 Istituti Scolastici,43.556766,10.317483,bus,3,121,53
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8116_600,Garibaldi 7,43.554587,10.315011,bus,3,221,94
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8118_600,Cavour,43.547152,10.311213,bus,5,261,106
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8120_600,Attias,43.543754,10.313805,bus,5,261,106
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8121_600,Libertà  1,43.53824,10.317584,bus,2,119,53
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8122_600,Libertà  3 Villa Fabbricotti,43.536881,10.318518,bus,2,119,53
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8123_600,Libertà  5,43.534726,10.319915,bus,2,119,53
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8124_600,Ardenza 1 Cimiteri Misericordia,43.531246,10.319799,bus,3,149,66
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8125_600,Ardenza 3 Cimiteri Di Ardenza,43.529288,10.321063,bus,3,149,66
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8126_600,Ardenza 5,43.526609,10.322177,bus,3,149,66
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8127_600,Ardenza La Rosa,43.524139,10.322913,bus,5,117,55
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8128_600,Ardenza 9 Vannucci,43.521679,10.323839,bus,5,117,55
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8129_600,Ardenza Terra,43.517515,10.324719,bus,8,143,58
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8130_600,Montenero1 Pascoli,43.511201,10.32942,bus,3,47,28
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8131_600,Montenero 3,43.509374,10.333654,bus,3,47,28
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8132_600,Montenero 5 Villa Serena,43.508415,10.335574,bus,3,47,28
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8133_600,Montenero 7,43.506567,10.336366,bus,2,34,28
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8134_600,Montenero 13,43.501679,10.340517,bus,2,34,28
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8135_600,Montenero 15 Cimitero,43.499206,10.342875,bus,1,34,25
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8136_600,Montenero,43.49795,10.344632,bus,1,68,50
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8137_600,Montenero 2 Cimitero,43.499645,10.342616,bus,1,34,25
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8138_600,Montenero 4,43.501728,10.340562,bus,2,34,28
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8139_600,Montenero 6,43.503857,10.338528,bus,2,34,28
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8140_600,Montenero 10 Villa Serena,43.507073,10.336395,bus,2,34,28
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8141_600,Montenero 12,43.510144,10.331734,bus,2,34,28
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8142_600,Montenero 14 Pascoli,43.511131,10.329737,bus,2,34,28
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8143_600,Ardenza Terra,43.5175,10.324856,bus,8,160,60
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8143_A_600,Ardenza Terra (Arrivo),43.5175,10.324856,bus,1,13,0
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8144_600,Ardenza 2  Vannucci,43.521812,10.323894,bus,5,121,57
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8145_600,Ardenza 4 La Rosa,43.524203,10.323032,bus,5,121,57
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8146_600,Ardenza 6,43.526578,10.322311,bus,3,150,67
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8147_600,Ardenza 8 Cimiteri Di Ardenza,43.529579,10.321067,bus,3,150,67
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8148_600,Ardenza 10 Cimiteri Misericordia,43.531335,10.319817,bus,3,150,67
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8149_600,Libertà  4,43.534411,10.320296,bus,2,118,54
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8150_600,Libertà  6 Villa Fabbricotti,43.536129,10.319166,bus,2,118,54
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8151_600,Libertà  8,43.538266,10.317659,bus,2,118,54
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8152_600,Marradi 4,43.5419,10.315154,bus,3,172,70
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8153_600,Attias,43.543649,10.313977,bus,5,259,106
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8154_600,Cavour,43.546974,10.311653,bus,5,259,106
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8156_600,Garibaldi 2,43.55469,10.315259,bus,4,225,100
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8157_600,Garibaldi 4 Istituti Scolastici,43.55664,10.317487,bus,2,118,55
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8158_600,Garibaldi 8,43.558397,10.324103,bus,2,118,55
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8159_600,Barriera Garibaldi,43.559251,10.325629,bus,2,118,55
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8160_600,Provinciale Pisana,43.561334,10.328287,bus,2,118,55
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8161_600,Mondolfi 1,43.508457,10.327334,bus,2,27,0
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8163_600,Mondolfi 5,43.500988,10.325912,bus,2,27,0
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8164_600,Antignano,43.498191,10.325167,bus,2,27,0
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8165_600,Littorale 1,43.494176,10.326679,bus,2,27,0
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8166_600,Mondolfi 2,43.500981,10.326067,bus,3,31,7
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8168_600,Mondolfi 6,43.508697,10.327379,bus,3,31,7
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8169_600,Cimiteri Comunali,43.568568,10.324606,bus,3,228,103
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8170_600,"V.Filzi, V. Paretti",43.566427,10.320948,bus,3,149,69
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8171_600,"V. Cestoni, V. Stenone",43.563685,10.318377,bus,2,124,58
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8172_600,V. Palestro,43.55733,10.316437,bus,2,106,47
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8173_600,Montenero 11,43.503832,10.338428,bus,2,34,28
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8174_600,V. Dei Pelaghi,43.536225,10.335642,bus,4,164,62
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8175_600,"V. Gramsci, V. Liverani",43.548968,10.324276,bus,2,86,37
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8176_600,"V. Gramsci, Ospedale",43.548595,10.326485,bus,2,86,37
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8177_600,P.Zza Damiano Chiesa,43.548226,10.328099,bus,3,113,48
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8178_600,"V. Lorenzini, Rotatoria",43.54544,10.331586,bus,3,113,48
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8181_600,"V. Di Salviano, Rombolino",43.544266,10.336564,bus,2,19,1
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8182_600,"V. Di Salviano, V. Boccherini",43.54189,10.338701,bus,2,19,1
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8183_600,"V. Di Salviano, V. Haiphong",43.539415,10.341252,bus,3,100,37
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8186_600,"V. Di Collinaia, V Del Crocino",43.53098,10.342167,bus,3,95,27
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8187_600,Leccia 1,43.52912,10.344116,bus,2,70,22
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8188_600,La Leccia,43.527438,10.345766,bus,3,141,45
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8189_600,Collinaia 1,43.526844,10.344693,bus,5,153,35
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8190_600,"V. Di Collinaia, V. Della Leccia",43.529271,10.342923,bus,4,95,27
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8191_600,"V. Di Collinaia, V. Del Crocino",43.530872,10.342325,bus,4,95,27
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8192_600,V. Di Salviano Park,43.532591,10.342427,bus,4,84,28
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8193_600,"V. Di Salviano, V. De' Pelaghi",43.536199,10.341904,bus,4,87,28
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8194_600,"V. Di Salviano, V. Haiphong",43.539397,10.341362,bus,3,20,1
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8195_600,"V. Di Salviano, V. Boccherini",43.542061,10.338601,bus,2,19,1
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8196_600,"V. Di Salviano, Rombolino",43.544403,10.336554,bus,2,19,1
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8199_600,V. Gramsci Ospedale,43.548827,10.325571,bus,2,87,36
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8200_600,"V.Le Marconi, Caserma Pisacane",43.549173,10.321699,bus,2,86,37
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8203_600,V. Palestro,43.557294,10.316551,bus,2,107,45
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8204_600,"V. Cestoni, V. Stenone",43.563738,10.318481,bus,2,122,57
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8205_600,"V. Filzi, V. Giolitti",43.566841,10.322014,bus,2,122,57
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8206_600,Cimiteri Comunali,43.568825,10.324846,bus,3,149,67
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8212_600,"V. Roma, Museo Storia Naturale",43.535555,10.314441,bus,1,39,21
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8213_600,V. Caduti Del Lavoro,43.533664,10.31629,bus,1,39,21
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8215_600,"V. Dei Pensieri, V. Montelungo",43.528129,10.31486,bus,1,39,21
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8216_600,V. Dei Pensieri Stadio,43.526503,10.315461,bus,1,39,21
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8217_600,V. Dei Pensieri Ippodromo,43.523606,10.316189,bus,1,39,21
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8218_600,"V. Degli Oleandri,  V. Dell'Agave",43.521646,10.318128,bus,1,39,21
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8219_600,"V. Degli Oleandri, V. Tommasi",43.523368,10.320889,bus,1,39,21
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8221_600,"V. Del Mare, V. Sgarallino",43.517134,10.322193,bus,3,56,30
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8222_600,P.Zza Cappiello,43.518708,10.32057,bus,2,0,0
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8224_600,"V. Degli Oleandri, V. Tommasi",43.523394,10.320808,bus,1,39,21
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8225_600,"V. Degli Oleandri,  V. Dell'Agave",43.521457,10.317602,bus,1,39,21
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8226_600,V. Dei Pensieri Ippodromo,43.523737,10.316349,bus,1,39,21
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8227_600,V. Dei Pensieri Stadio,43.525579,10.315852,bus,1,39,21
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8228_600,"V.Le N.Sauro, V. Dei Pensieri",43.530267,10.314789,bus,1,39,21
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8230_600,P.Zza Fioravanti,43.534128,10.316074,bus,1,39,21
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8231_600,"V. Roma, Museo Storia Naturale",43.535717,10.31437,bus,1,39,21
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8233_600,"Borgo Cappuccini, Villa Regina",43.540213,10.310079,bus,1,39,21
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8234_600,"C.So Mazzini, V. Bini",43.542601,10.305876,bus,1,39,21
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8237_600,"V. Gobetti, V. Gigli",43.564885,10.326529,bus,2,69,35
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8238_600,"V. Gobetti, V. Mastacchi",43.562945,10.327185,bus,2,69,35
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8239_600,"V. Toscana, V. Meucci",43.540034,10.326473,bus,2,82,28
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8241_600,"V. Toscana, V. Campania",43.537258,10.329101,bus,1,26,12
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8242_600,V. Campania,43.535194,10.326824,bus,1,26,12
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8244_600,"V. Del Mare, V. Sgarallino",43.517017,10.321282,bus,2,55,25
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8245_600,V. Campania,43.535224,10.32709,bus,1,25,11
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8246_600,"V. Toscana, V. Campania",43.53728,10.3292,bus,1,25,11
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8247_600,"V. Toscana, V. Meucci",43.540014,10.326689,bus,3,81,27
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8248_600,"V. Gobetti, V. Mastacchi",43.563232,10.327182,bus,3,72,33
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8250_600,Machiavelli Cavalcavia,43.524823,10.32477,bus,4,125,56
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8255_600,Machiavelli 4 Cavalcavia,43.524804,10.323879,bus,3,82,34
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8256_600,V. Della Venezia,43.554258,10.305226,bus,1,38,21
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8257_600,"V.Le Marconi, Caserma Pisacane",43.549079,10.321586,bus,2,87,36
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8258_600,"V.Le Marconi, V. Del Fagiano",43.545931,10.320397,bus,2,87,36
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8260_600,V.Le Mameli Carabinieri,43.540724,10.323307,bus,2,101,38
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8261_600,V. Dei Pelaghi,43.536147,10.33534,bus,3,164,63
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8262_600,V. Costanza,43.537184,10.339548,bus,2,95,36
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8263_600,V. Di Collinaia 18 La Leccia,43.528485,10.343231,bus,3,95,27
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8264_600,"V. Di Collinaia, V. Giotto",43.526782,10.344524,bus,3,95,27
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8265_600,"V. Di Collinaia, Villa Corridi",43.52295,10.34623,bus,1,13,0
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8268_600,"V. Di Popogna,  V. Filippelli",43.518107,10.341828,bus,2,14,0
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8269_600,"V. Di Collinet, Grotta Delle Fate",43.518657,10.33746,bus,1,13,0
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8270_600,"V. Di Collinet, V. Garzelli",43.517144,10.337744,bus,1,13,0
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8276_600,V. Di Collinet Fontina,43.516987,10.337838,bus,1,13,0
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8281_600,Villa Corridi,43.522877,10.346346,bus,1,13,0
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8282_600,V. Costanza,43.537291,10.339526,bus,6,264,99
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8283_600,V.Le Mameli Carabinieri,43.540731,10.323173,bus,2,99,39
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8285_600,"V.Le Marconi, V. Del Fagiano",43.546488,10.320678,bus,2,86,37
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8287_600,"V. Della Valle Benedetta , V. Di Levante",43.531899,10.349649,bus,1,7,2
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8288_600,"V.  Della Valle Benedetta , V. Del Giagg",43.534304,10.347174,bus,1,7,2
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8289_600,"V. Della Valle Benedetta, V. Di Salviano",43.53336,10.342512,bus,1,7,2
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8292_600,"V .U. Foscolo, V. Delle Sorgenti",43.559757,10.335198,bus,1,25,11
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8296_600,Amedeo,43.544814,10.313771,bus,5,259,106
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8310_600,Amedeo,43.545432,10.314224,bus,5,261,106
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8314_600,"V. U. Foscolo, V. Delle Sorgenti",43.559799,10.335107,bus,1,26,12
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8315_600,"V. U. Foscolo, Corallo",43.557316,10.33456,bus,1,26,12
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8316_600,"V. Di Salviano, Colline",43.546864,10.331102,bus,4,156,69
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8317_600,"V. Della Valle Benedetta, V. Di Salviano",43.53342,10.342917,bus,1,7,2
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8318_600,"V. Della Valle Benedetta, V. Del Giaggio",43.534278,10.34713,bus,1,7,2
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8319_600,"V. Della Valle Benedetta, V. Di Levante",43.531873,10.349625,bus,1,7,2
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8323_600,"Provinciale Pisana, Cappella S.Stefano",43.57109,10.333013,bus,1,28,11
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8324_600,"V. Prov.Le Pisana, V. Dell'Artigianato",43.573941,10.336713,bus,1,28,11
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8325_600,"V. Prov.Le Pisana, Pian Di Rota",43.575196,10.339594,bus,1,28,11
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8326_600,V. Pian Di Rota,43.576968,10.340132,bus,1,28,11
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8341_600,V. Pian Di Rota,43.576829,10.340118,bus,1,27,11
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8342_600,"V. Prov.Le Pisana, Pian Di Rota",43.575159,10.339324,bus,1,27,11
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8343_600,"V. Prov.Le Pisana, V. Dell'Artigianato",43.573842,10.336145,bus,1,27,11
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8344_600,"Provinciale Pisana, Cappella S.Stefano",43.571193,10.332931,bus,1,27,11
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8347_600,V. Della Valle Benedetta Polveriera,43.530525,10.353474,bus,1,7,2
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8348_600,"V. Della Valle Benedetta, V. Delle More",43.528984,10.360609,bus,1,7,2
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8349_600,V. Della Valle Benedetta Ex Barcali,43.528709,10.363155,bus,1,7,2
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8350_600,Villa Mugnai,43.527538,10.368404,bus,1,7,2
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8351_600,Limoncino,43.527198,10.374476,bus,1,7,2
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8352_600,Burchietto,43.523227,10.378832,bus,1,7,2
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8353_600,Bivio Burchietto,43.52227,10.380672,bus,1,7,2
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8354_600,Belvedere,43.52115,10.384068,bus,1,7,2
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8355_600,V. Della Valle Benedetta 183 S,43.519059,10.389616,bus,1,7,2
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8356_600,V. Della Valle Benedetta 191 S,43.517605,10.393014,bus,1,7,2
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8357_600,V. Della Valle Benedetta Montioni,43.517727,10.395979,bus,1,7,2
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8358_600,V. Della Valle Benedetta 217,43.520789,10.402759,bus,1,7,2
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8359_600,V. Della V.Benedetta 242,43.521621,10.404961,bus,1,7,2
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8361_600,Valle Benedetta Sambuca,43.522218,10.412172,bus,1,14,4
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8363_600,V. Della Valle Benedetta 242,43.521688,10.404928,bus,1,7,2
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8364_600,V. Della Valle Benedetta 217,43.520811,10.40268,bus,1,7,2
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8365_600,V. Della Valle Benedetta Montioni,43.517787,10.395875,bus,1,7,2
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8366_600,V. Della Valle Benedetta 191 N,43.517637,10.393039,bus,1,7,2
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8367_600,Ginestraia,43.519086,10.389672,bus,1,7,2
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8368_600,Belvedere,43.521179,10.384111,bus,1,7,2
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8369_600,Bivio Burchietto,43.522298,10.380716,bus,1,7,2
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8370_600,Burchietto,43.523393,10.378995,bus,1,7,2
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8371_600,Limoncino,43.527302,10.374303,bus,1,7,2
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8372_600,V. Della Valle Benedetta 98,43.528691,10.363326,bus,1,7,2
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8373_600,V. Della Valle Benedetta 107,43.529042,10.360722,bus,1,7,2
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8374_600,V. Della Valle Benedetta Polveriera,43.53057,10.353503,bus,1,7,2
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8410_600,Grotta Delle Fate Lato Sud,43.516761,10.330583,bus,1,13,0
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8411_600,V. Grotta Delle Fate 139,43.518938,10.336776,bus,2,26,0
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8412_600,Grotta Delle Fate Lato Nord,43.516966,10.330872,bus,2,26,0
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8417_600,V. Dell'Artigianato Aamps,43.566898,10.341559,bus,1,14,0
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8418_600,V. Dell' Artigianato Aamps,43.567236,10.341536,bus,1,14,0
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8422_600,V. Di Montenero Cimitero,43.499685,10.342682,bus,1,0,3
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8423_600,Via Del Castellaccio Scalinata,43.498588,10.345129,bus,1,0,3
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8424_600,"V. Del Castellaccio,Le Casine",43.497847,10.35032,bus,1,0,3
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8425_600,Savolano,43.49807,10.352755,bus,1,0,3
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8426_600,V. Del Castellaccio 55,43.499638,10.353384,bus,1,0,3
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8427_600,V. Del Castellaccio 57,43.499558,10.354852,bus,1,0,3
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8428_600,"V. Del Castellaccio, V. Byron",43.497472,10.355319,bus,1,0,3
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8429_600,V. Del Castellaccio Belvedere,43.495628,10.357392,bus,1,0,3
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8430_600,"V. Del Castellaccio,Pian Della Rena",43.495351,10.359464,bus,1,0,3
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8431_600,V. Del Castellaccio Forestale,43.492704,10.358616,bus,1,0,3
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8432_600,V. Di Quercianella Poggio,43.490706,10.35836,bus,1,0,3
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8433_600,V. Di Quercianella  Ciaponi,43.48974,10.360774,bus,1,0,3
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8434_600,Castellaccio,43.486066,10.362831,bus,1,0,3
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8435_600,V. Di Quercianella 319,43.482769,10.364395,bus,1,0,3
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8436_600,V. Di Quercianella Tenuta Paradiso,43.481558,10.36672,bus,1,0,3
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8437_600,V. Di Quercianella Capolinea,43.479789,10.369,bus,1,0,6
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8438_600,V. Di Quercianella Tenuta Paradiso,43.481598,10.366774,bus,1,0,3
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8439_600,V. Di Quercianella 319,43.482693,10.364571,bus,1,0,3
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8440_600,Castellaccio,43.486177,10.362935,bus,1,0,3
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8441_600,V. Di Quercianella Ciaponi,43.489889,10.361197,bus,1,0,3
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8442_600,V. Di Quercianella Poggio,43.490781,10.35839,bus,1,0,3
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8443_600,V. Di Quercianella Forestale,43.492674,10.358684,bus,1,0,3
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8444_600,"V. Del Castellaccio, Pian Della Rena",43.495374,10.359514,bus,1,0,3
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8445_600,V. Del Castellaccio Belvedere,43.495587,10.357664,bus,1,0,3
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8446_600,"V. Del Castellaccio, V. Byron",43.497403,10.355432,bus,1,0,3
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8447_600,V. Del Castellaccio 57,43.499602,10.354855,bus,1,0,3
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8448_600,V. Del Castellaccio 16,43.499524,10.35326,bus,1,0,3
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8449_600,Savolano,43.497947,10.352627,bus,1,0,3
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8450_600,"V. Del Castellaccio, Le Casine",43.497925,10.350101,bus,1,0,3
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8451_600,Via Del Castellaccio Scalinata,43.498706,10.344958,bus,1,0,3
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8452_600,Cimitero Di Montenero,43.499684,10.34278,bus,1,0,3
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8453_600,Hotel Rex,43.489064,10.329469,bus,1,0,0
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8454_600,Cimitero Di Antignano,43.485785,10.331255,bus,1,0,0
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8455_600,Maroccone,43.480327,10.333308,bus,1,0,0
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8456_600,Castello Del Boccale,43.47758,10.33089,bus,1,0,0
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8457_600,Calafuria,43.472739,10.33278,bus,1,0,0
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8458_600,Sassoscritto,43.465803,10.341796,bus,1,0,0
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8459_600,Calignaia,43.465068,10.347091,bus,1,0,0
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8460_600,Castel Sonnino,43.464504,10.356353,bus,1,0,0
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8461_600,Rogiolo,43.461812,10.364117,bus,1,0,0
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8462_600,V. Del Littorale Sottopasso Ff.Ss.,43.458151,10.369694,bus,1,0,0
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8463_600,Quercianella Stazione,43.456426,10.372385,bus,1,0,0
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8464_600,V. Del Littorale Convento,43.454591,10.374592,bus,1,0,0
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8465_600,Chioma Capolinea,43.450013,10.379315,bus,1,0,0
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8466_600,V. Del Littorale Convento,43.454662,10.374657,bus,1,0,0
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8467_600,Quercianella Stazione,43.45675,10.372132,bus,1,0,0
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8468_600,Quercianella Chiesa,43.459872,10.367463,bus,1,0,0
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8469_600,Rogiolo,43.461927,10.364075,bus,1,0,0
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8470_600,Castel Sonnino,43.464508,10.356484,bus,1,0,0
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8471_600,Calignaia,43.465138,10.347085,bus,1,0,0
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8472_600,Sassoscritto,43.465832,10.341857,bus,1,0,0
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8473_600,Calafuria,43.472805,10.332787,bus,1,0,0
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8474_600,Castello Del Boccale,43.475625,10.330983,bus,1,0,0
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8476_600,Cimitero Di Antignano,43.485811,10.331379,bus,1,0,0
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8477_600,Hotel Rex,43.488924,10.329659,bus,1,0,0
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8478_600,Miramare,43.489753,10.327968,bus,1,116,50
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8480_600,Miramare,43.490101,10.327779,bus,2,112,25
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8481_600,"V. Del Mare, V. Frediani",43.517166,10.32432,bus,2,55,25
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8482_600,"V. Del Mare, V. Frediani",43.517249,10.324478,bus,3,56,30
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8484_600,Cairoli,43.549091,10.310131,bus,5,261,106
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8486_600,Cairoli,43.549247,10.310108,bus,5,259,106
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8489_600,Italia 13 Ippodromo,43.523088,10.31109,bus,2,117,57
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8490_600,Italia 8 Ippodromo,43.522722,10.311315,bus,2,115,55
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8491_600,Italia 2 Rotonda D'Ardenza Mare,43.513691,10.318549,bus,1,58,25
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8492_600,"V. Del Littorale, V. Elba",43.491056,10.328481,bus,2,4,7
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8493_600,Lunardi,43.561982,10.331395,bus,5,216,97
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8494_600,Garibaldi 3,43.557571,10.320517,bus,2,119,53
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8495_600,Garibaldi 6,43.55756,10.320891,bus,2,118,55
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8496_600,"V. Lorenzini, Rotatoria",43.545474,10.331786,bus,3,113,47
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8497_600,"V. Filzi, V. Pini",43.566368,10.321018,bus,2,122,57
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8498_600,"V. Filzi, V. Giolitti",43.567006,10.322169,bus,3,149,69
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8499_600,"V. Cestoni, V. Mastacchi",43.561416,10.318769,bus,2,124,58
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8506_600,"V.Le N.Sauro, V. Dei Pensieri",43.530352,10.314514,bus,1,39,21
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8507_600,"V. Dei Pensieri, V. Montelungo",43.528916,10.314613,bus,1,39,21
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8514_600,V. Grotta Delle Fate 79,43.517388,10.332618,bus,2,26,0
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8515_600,"V. Grotta Delle Fate, V. Di Collinet",43.518843,10.336723,bus,1,13,0
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8516_600,"V.Le Del Risorgimento, Salesiani",43.549369,10.331689,bus,1,43,23
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8517_600,"V. Cestoni, V. Mastacchi",43.562001,10.318776,bus,2,122,57
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8518_600,V. Fratelli Gigli,43.566287,10.32735,bus,3,72,33
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8519_600,V. Fratelli Gigli,43.56634,10.3273,bus,2,69,35
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8520_600,V. Montebello Villa Tirrena,43.537359,10.307083,bus,1,45,23
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8521_600,V. Montebello Villa Tirrena,43.537329,10.30774,bus,1,45,22
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8522_600,V. U. Foscolo Corallo,43.557341,10.334674,bus,1,25,11
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8524_600,Piazza Matteotti Sud,43.538061,10.313282,bus,1,45,22
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8530_600,V. Stenone,43.563316,10.319382,bus,1,51,23
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8531_600,"V.Le Mameli, Palazzi Rossi",43.539418,10.318564,bus,2,99,39
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8532_600,"V.Le Mameli, Palazzi Rossi",43.539404,10.318798,bus,2,101,38
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8533_600,V. Giolitti Chiesa,43.566726,10.322284,bus,1,26,12
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8534_600,V. Gramsci Rotondina,43.549075,10.324102,bus,2,87,36
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8535_600,"V.Le Petrarca, 2",43.541782,10.325223,bus,3,70,32
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8536_600,Libertà Parcheggio,43.533702,10.32067,bus,2,118,54
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8537_600,Libertà  7 Parcheggio,43.533099,10.319857,bus,2,119,53
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8542_600,Italia 19 Rotonda D'Ardenza Mare,43.512481,10.318049,bus,2,62,32
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8543_600,V. Della Padula Rombolino,43.545112,10.336498,bus,1,14,0
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8547_600,V. Della Padula Rombolino,43.545282,10.336758,bus,1,14,0
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8548_600,V. Della Valle Benedetta Villa Mugnai,43.527528,10.368633,bus,1,7,2
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8549_600,P.Zza Cappiello,43.518556,10.3205,bus,2,0,0
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8550_600,Cimitero S.Giulia,43.568155,10.324693,bus,2,69,35
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8551_600,P.Zza S. Trinit  Stazione Marittima,43.553302,10.302954,bus,1,76,42
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8553_600,Machiavelli 2,43.525273,10.326609,bus,3,121,55
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8561_600,V. Don Bosco,43.548709,10.329026,bus,4,156,70
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8563_600,Olanda,43.524851,10.342916,bus,2,86,35
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8564_600,V. Della Cinta Esterna Dogana D'Acqua,43.559734,10.311478,bus,1,45,22
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8566_600,Vespucci 2,43.492163,10.325322,bus,1,58,25
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8567_600,Vespucci 4,43.494964,10.323636,bus,1,58,25
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8576_600,V. Della Valle Benedetta Falchi,43.52452,10.377659,bus,1,7,2
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8577_600,V. Della Valle Benedetta Falchi,43.524684,10.377875,bus,1,7,2
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8580_600,"V. Della Cinta Esterna, P.Zza Xi Maggio",43.560311,10.314039,bus,1,45,22
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8583_600,Fonte Santo Stefano,43.569554,10.333337,bus,1,28,11
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8584_600,V.Della Valle Benedetta Belvedere,43.519632,10.38818,bus,1,7,2
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8585_600,V.Della Valle Benedetta Belvedere,43.519684,10.388196,bus,1,7,2
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8589_600,Antignano 3,43.506443,10.319908,bus,2,62,32
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8590_600,Inghilterra 4,43.525866,10.335776,bus,3,138,34
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8591_600,Inghilterra 6,43.525369,10.334247,bus,2,82,34
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8592_600,Scopaia P.Zza Europa,43.525117,10.335721,bus,2,110,0
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8593_600,V. Grecia,43.524824,10.337097,bus,2,54,0
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8595_600,V. Dei Cipressi,43.567709,10.327019,bus,3,72,33
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8596_600,V. Dei Cipressi,43.567566,10.327,bus,2,69,35
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8599_600,Antignano 8,43.506411,10.320038,bus,1,58,25
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8610_600,Littorale 3,43.49236,10.327584,bus,2,27,0
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8611_600,"V. Giolitti, V. Dell' Antimonio",43.564515,10.322764,bus,1,26,12
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8612_600,V. Della Valle Benedetta 169 N,43.52009,10.38473,bus,1,7,2
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8613_600,V. Della Valle Benedetta 169 S,43.52006,10.384654,bus,1,7,2
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8629_600,Garzelli Corridi,43.517336,10.341546,bus,2,14,0
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8630_600,V. Garzelli,43.517704,10.34331,bus,2,14,0
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8632_600,V. Veneto,43.539397,10.328959,bus,2,56,16
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8633_600,V. Veneto,43.53943,10.329169,bus,1,56,16
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8640_600,Francia,43.526323,10.343861,bus,3,138,34
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8642_600,V. Cimarosa,43.543683,10.335057,bus,1,5,1
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8643_600,V. Olanda,43.526815,10.34138,bus,1,56,0
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8644_600,Inghilterra 2,43.526936,10.338215,bus,3,138,34
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8645_600,Scopaia 4,43.527025,10.339694,bus,4,136,34
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8647_600,V. Olanda,43.526505,10.341428,bus,2,54,0
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8648_600,Francia,43.526121,10.34405,bus,4,140,35
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8650_600,Magenta,43.546662,10.314727,bus,5,259,106
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8652_600,V. Cimarosa,43.54372,10.335264,bus,1,5,1
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8655_600,"V. Dell'Artigianato, V. Delle Sorgenti",43.563227,10.342071,bus,1,14,0
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8658_600,"V. Dell'Artigianato, V. Delle Sorgenti",43.564022,10.342003,bus,1,14,0
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8660_600,Magenta,43.546847,10.314119,bus,5,261,106
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8661_600,V. Degli Etruschi,43.542313,10.330302,bus,3,113,48
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8662_600,V. Gozzano,43.567445,10.335399,bus,2,41,11
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8664_600,"V. Delle Sorgenti, V. Donnini",43.56039,10.332972,bus,3,68,23
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8665_600,V. Del Littorale Sottopasso Ff.Ss.,43.458234,10.369664,bus,1,0,0
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8668_600,Montenero 8,43.504659,10.338089,bus,2,34,28
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8669_600,Montenero 9,43.504483,10.338052,bus,2,34,28
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8671_600,V. Degli Etruschi,43.542412,10.330497,bus,3,113,47
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8673_600,V. Martin Luther King,43.524562,10.32963,bus,1,79,42
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8674_600,"V. Cimarosa, V. Boccherini",43.54057,10.335129,bus,1,5,1
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8675_600,V. Leopardi,43.568133,10.335141,bus,1,28,11
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8677_600,V. Verga,43.564796,10.337012,bus,2,42,11
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8678_600,V. Verga,43.565891,10.336095,bus,2,41,11
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8688_600,Scopaia,43.525962,10.340398,bus,2,86,35
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8691_600,Mercatino Americano,43.554511,10.304395,bus,2,83,43
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8692_600,V. Meucci,43.540504,10.325396,bus,2,82,28
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8694_600,"V. Bacchelli, P.Ta A Terra Leroy Merlin",43.548675,10.339325,bus,1,14,0
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8695_600,V. Bacchelli,43.548564,10.339399,bus,1,14,0
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8698_600,Grande 3,43.551044,10.309726,bus,3,200,89
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8699_600,Grande 4,43.55093,10.309776,bus,6,346,155
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8700_600,Grande 5,43.550546,10.308349,bus,5,201,98
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8701_600,Città   Del Vaticano,43.523513,10.338072,bus,3,83,34
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8702_600,Scopaia 2,43.525452,10.341001,bus,3,83,34
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8703_600,"V. Cimarosa, V. Boccherini",43.540516,10.334971,bus,1,5,1
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8713_600,Inghilterra 1,43.525397,10.334652,bus,2,86,35
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8714_600,Inghilterra 5,43.527083,10.33871,bus,2,86,35
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8715_600,S. Marino,43.522501,10.339838,bus,2,86,35
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8716_600,S. Marino,43.522756,10.340268,bus,2,82,34
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8717_600,Olanda,43.524709,10.342916,bus,2,82,34
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8718_600,V. Del Vecchio Lazzeretto,43.524374,10.347788,bus,1,2,0
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8719_600,V. Lomi,43.539693,10.344399,bus,1,1,0
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8720_600,V. Renucci,43.537517,10.342744,bus,1,1,0
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8721_600,Inghilterra 3,43.525982,10.336208,bus,2,86,35
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8722_600,Risorgimento 2,43.54745,10.331948,bus,4,156,68
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8750_600,Stazione Park V. Masi,43.553644,10.337477,bus,1,28,0
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8751_600,P.Ta A Terra Ipercoop,43.55083,10.341787,bus,1,14,0
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8753_600,P.Ta A Terra Ipercoop,43.551076,10.341954,bus,1,14,0
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8764_600,"V. Delle Sorgenti, V. Donnini",43.560585,10.333249,bus,3,66,22
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8765_600,"C.So Mazzini, V. Corcos",43.542688,10.306541,bus,1,39,21
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8770_600,Montessori,43.52549,10.328036,bus,3,125,56
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8773_600,Città  Del Vaticano,43.523689,10.33768,bus,2,86,35
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8774_600,Fonte Di S. Stefano,43.569419,10.333427,bus,1,27,11
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8775_600,V. Numa Campi,43.507422,10.34183,bus,1,13,0
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8776_600,V. Giambruni,43.509226,10.341668,bus,1,13,0
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8779_600,"V. Del Pino, V. Dell'Olivara",43.510708,10.338755,bus,1,13,0
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8780_600,"V. Del Pino, V. Curiel",43.512036,10.334023,bus,1,13,0
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8781_600,V. Curiel,43.512692,10.337925,bus,1,13,0
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8782_600,"V. Curiel, Basaglia",43.513908,10.339198,bus,1,13,0
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8783_600,V. Filippelli,43.520135,10.346368,bus,1,13,0
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8784_600,La Leccia,43.527491,10.345912,bus,3,29,32
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8785_600,"V.Le Alfieri, V. Tripoli - Poliambulator",43.552094,10.327486,bus,2,51,22
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8786_600,"V.Le Alfieri, Poliambulatorio",43.552017,10.327155,bus,2,53,23
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8788_600,"V. Risorgimento, V. Fattori",43.553341,10.331341,bus,1,43,23
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8791_600,"V. Filippelli, Stillo",43.520242,10.346224,bus,1,13,0
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8950_600,Valle Benedetta Fontina,43.521739,10.40766,bus,1,11,2
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8952_600,Valle Benedetta Fontina 2,43.522234,10.408043,bus,1,11,2
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8953_600,V. Schiavazzi,43.525166,10.327923,bus,1,39,21
+tld-6969,Autolinee Toscane - Urbano Livorno,LI8991_600,Stazione C.Le C,43.554165,10.335702,bus,2,51,22

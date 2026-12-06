@@ -1,0 +1,521 @@
+id_feed,gestore,id_fermata,nome,lat,lon,mezzi,linee,partenze_feriale,partenze_domenica
+mdb-855,Trenord,S00023,Novara Nord,45.452102,8.625791,bus|treno,2,43,34
+mdb-855,Trenord,S00030,Garbagna,45.385638,8.666421,bus|treno,2,10,2
+mdb-855,Trenord,S00031,Vespolate,45.351425,8.671866,bus|treno,2,10,2
+mdb-855,Trenord,S00032,Borgo Lavezzaro,45.318727,8.703082,bus|treno,2,10,2
+mdb-855,Trenord,S00033,Albonese,45.29802,8.714591,bus|treno,2,10,2
+mdb-855,Trenord,S00034,Mortara,45.252204,8.732141,bus|treno,4,93,56
+mdb-855,Trenord,S00036,Olevano,45.212119,8.712043,treno,2,12,3
+mdb-855,Trenord,S00037,Valle Lomellina,45.150478,8.685657,treno,2,12,3
+mdb-855,Trenord,S00038,Sartirana,45.111797,8.66994,treno,2,12,3
+mdb-855,Trenord,S00039,Torreberetti,45.060436,8.66085,bus|treno,4,43,20
+mdb-855,Trenord,S00041,Valenza,45.023451,8.62607,bus|treno,4,42,20
+mdb-855,Trenord,S00042,Valmadonna,44.972738,8.610899,bus|treno,4,42,20
+mdb-855,Trenord,S00245,Vercelli,45.329719,8.416362,bus|treno,2,31,14
+mdb-855,Trenord,S00248,Novara,45.451092,8.624528,bus|treno,3,83,75
+mdb-855,Trenord,S00252,Trecate,45.428802,8.739325,treno,1,73,73
+mdb-855,Trenord,S00271,Palestro,45.307191,8.534381,bus|treno,2,31,14
+mdb-855,Trenord,S00272,Robbio,45.2934,8.597161,bus|treno,2,31,14
+mdb-855,Trenord,S00273,Nicorvo,45.275905,8.672713,bus|treno,2,31,14
+mdb-855,Trenord,S00274,Gambolo'-Remondo',45.235317,8.799751,bus|treno,2,31,16
+mdb-855,Trenord,S00275,Tromello,45.2119,8.872147,bus|treno,2,31,16
+mdb-855,Trenord,S00276,Garlasco,45.198938,8.927094,bus|treno,2,31,16
+mdb-855,Trenord,S00277,Gropello Cairoli,45.173222,8.99165,bus|treno,2,31,16
+mdb-855,Trenord,S00278,Villanova D'Ardenghi,45.156962,9.03743,bus|treno,2,31,16
+mdb-855,Trenord,S00279,Cava Carbonara,45.146264,9.070061,bus|treno,3,32,16
+mdb-855,Trenord,S00400,Sairano Zinasco,45.133788,9.030231,bus|treno,2,30,17
+mdb-855,Trenord,S00401,Zinasco Nuovo,45.124527,8.999737,bus|treno,2,30,17
+mdb-855,Trenord,S00402,Pieve Albignola,45.116222,8.95963,bus|treno,2,30,17
+mdb-855,Trenord,S00403,Sannazzaro,45.105453,8.905213,bus|treno,2,30,17
+mdb-855,Trenord,S00404,Ferrera Lomellina,45.111857,8.862877,bus|treno,2,30,17
+mdb-855,Trenord,S00405,Lomello,45.11735,8.799164,bus|treno,2,30,17
+mdb-855,Trenord,S00406,Mede,45.095125,8.742553,bus|treno,2,30,17
+mdb-855,Trenord,S00408,Sairano,45.138885,9.047112,bus|treno,2,29,17
+mdb-855,Trenord,S00462,Asti,44.895194,8.206574,treno,1,11,10
+mdb-855,Trenord,S00470,Alessandria,44.908797,8.607536,bus|treno,5,55,31
+mdb-855,Trenord,S01002,Edolo,46.177007,10.329482,bus|treno,4,28,27
+mdb-855,Trenord,S01003,Domodossola,46.115438,8.296413,bus,3,24,25
+mdb-855,Trenord,S01005,Breno,45.959015,10.305803,bus|treno,4,33,29
+mdb-855,Trenord,S01006,Darfo-Corna,45.884297,10.181062,bus|treno,4,33,29
+mdb-855,Trenord,S01008,Vogogna Ossola,46.005887,8.294683,bus,2,0,1
+mdb-855,Trenord,S01009,Premosello Chiovenda,46.002453,8.327185,bus,3,1,2
+mdb-855,Trenord,S01010,Cuzzago,45.993821,8.372872,bus,2,0,1
+mdb-855,Trenord,S01012,Mergozzo,45.961302,8.440908,bus,2,0,1
+mdb-855,Trenord,S01013,Verbania-Pallanza,45.943785,8.47203,bus,3,24,25
+mdb-855,Trenord,S01014,Pisogne,45.806558,10.105941,bus|treno,5,35,35
+mdb-855,Trenord,S01015,Baveno,45.909154,8.502079,bus,2,0,1
+mdb-855,Trenord,S01016,Stresa,45.884624,8.531605,bus,3,24,25
+mdb-855,Trenord,S01017,Belgirate,45.843339,8.571102,bus,2,0,1
+mdb-855,Trenord,S01018,Lesa,45.825714,8.558696,bus,2,0,1
+mdb-855,Trenord,S01019,Meina,45.794399,8.535968,bus,2,0,1
+mdb-855,Trenord,S01020,Arona,45.75573,8.559818,bus,3,49,41
+mdb-855,Trenord,S01021,Iseo,45.656582,10.050068,bus|treno,5,71,68
+mdb-855,Trenord,S01022,Milano Tibaldi - Bocconi,45.443694,9.184083,bus|treno,4,177,104
+mdb-855,Trenord,S01025,Dormelletto,45.723398,8.582262,bus,2,20,16
+mdb-855,Trenord,S01026,Sesto Calende,45.725978,8.628505,bus,3,58,40
+mdb-855,Trenord,S01027,Vergiate,45.717278,8.693356,bus,1,20,16
+mdb-855,Trenord,S01028,Somma Lombardo,45.686358,8.712925,bus,1,20,16
+mdb-855,Trenord,S01029,Casorate Sempione,45.674963,8.743964,bus,1,20,16
+mdb-855,Trenord,S01030,Gallarate,45.659621,8.79834,bus|treno,10,307,289
+mdb-855,Trenord,S01031,Busto Arsizio,45.616031,8.864698,bus|treno,7,191,182
+mdb-855,Trenord,S01032,Milano Romolo,45.443211,9.167404,bus|treno,4,177,104
+mdb-855,Trenord,S01033,Legnano,45.593698,8.910837,treno,3,115,107
+mdb-855,Trenord,S01034,Canegrate,45.569322,8.926718,treno,2,73,72
+mdb-855,Trenord,S01035,Parabiago,45.552506,8.946562,bus|treno,4,75,73
+mdb-855,Trenord,S01036,Vanzago Pogliano,45.525447,8.995853,treno,2,73,73
+mdb-855,Trenord,S01037,Rho,45.524071,9.043581,treno,3,178,178
+mdb-855,Trenord,S01039,Rho Fiera Milano,45.521505,9.087869,bus|treno,8,268,254
+mdb-855,Trenord,S01040,Magenta,45.468092,8.880741,treno,1,73,73
+mdb-855,Trenord,S01041,Corbetta S.Stefano,45.481089,8.918085,treno,1,73,73
+mdb-855,Trenord,S01042,Vittuone Arluno,45.490995,8.947603,treno,1,73,73
+mdb-855,Trenord,S01058,Pregnana M.,45.51028,9.003479,treno,1,73,73
+mdb-855,Trenord,S01059,Albairate,45.404354,8.958227,bus|treno,4,178,104
+mdb-855,Trenord,S01060,Parona Lomellina,45.280205,8.780257,treno,1,48,36
+mdb-855,Trenord,S01061,Vigevano,45.312778,8.86189,treno,1,48,36
+mdb-855,Trenord,S01062,Abbiategrasso,45.397589,8.920445,treno,2,52,36
+mdb-855,Trenord,S01063,Gaggiano,45.408791,9.031338,bus|treno,4,132,70
+mdb-855,Trenord,S01064,Corsico,45.436052,9.109018,bus|treno,4,132,70
+mdb-855,Trenord,S01065,Trezzano Sul Naviglio,45.420163,9.066996,bus|treno,4,132,70
+mdb-855,Trenord,S01066,Milano Cadorna,45.468359,9.175596,bus|treno,10,487,395
+mdb-855,Trenord,S01067,Milano Domodossola,45.480896,9.162241,bus|treno,10,486,394
+mdb-855,Trenord,S01069,Milano Quarto Oggiaro,45.519185,9.145623,bus|treno,3,138,109
+mdb-855,Trenord,S01070,Novate Milanese,45.533067,9.132299,bus|treno,3,138,109
+mdb-855,Trenord,S01071,Bollate Centro,45.542795,9.123,bus|treno,5,186,109
+mdb-855,Trenord,S01072,Bollate Nord,45.552694,9.112022,treno,2,137,108
+mdb-855,Trenord,S01073,Garbagnate Parco Delle Groane,45.571089,9.090977,treno,2,137,108
+mdb-855,Trenord,S01074,Garbagnate Milanese,45.580271,9.080171,bus|treno,5,186,109
+mdb-855,Trenord,S01075,Cesate,45.590796,9.066427,bus|treno,3,138,109
+mdb-855,Trenord,S01076,Caronno Pertusella,45.5982,9.057898,bus|treno,3,138,109
+mdb-855,Trenord,S01077,Saronno Sud,45.612351,9.045529,bus|treno,5,203,174
+mdb-855,Trenord,S01078,Milano Affori,45.520444,9.167481,bus|treno,4,190,105
+mdb-855,Trenord,S01079,Milano Bruzzano Parco Nord,45.533746,9.172806,bus|treno,4,135,73
+mdb-855,Trenord,S01082,Paderno Dugnano,45.564985,9.161357,bus|treno,4,135,73
+mdb-855,Trenord,S01083,Palazzolo Milanese,45.581,9.156622,bus|treno,4,135,73
+mdb-855,Trenord,S01084,Varedo,45.595605,9.153331,bus|treno,4,105,73
+mdb-855,Trenord,S01085,Bovisio Masciago,45.611998,9.141282,bus|treno,4,105,73
+mdb-855,Trenord,S01086,Cesano Maderno,45.630644,9.14224,bus|treno,6,226,171
+mdb-855,Trenord,S01087,Meda,45.662452,9.158918,bus|treno,2,61,38
+mdb-855,Trenord,S01088,Cabiate,45.675922,9.168439,bus|treno,2,60,38
+mdb-855,Trenord,S01089,Mariano Comense,45.693589,9.181411,bus|treno,2,62,38
+mdb-855,Trenord,S01091,Carugo-Giussano,45.70582,9.19886,bus|treno,2,56,36
+mdb-855,Trenord,S01092,Arosio,45.718338,9.210148,bus|treno,2,58,36
+mdb-855,Trenord,S01093,Inverigo,45.740414,9.224372,bus|treno,2,58,36
+mdb-855,Trenord,S01094,Lambrugo-Lurago D'Erba,45.761513,9.23852,bus|treno,2,56,36
+mdb-855,Trenord,S01096,Erba,45.81309,9.230066,bus|treno,2,74,36
+mdb-855,Trenord,S01097,Pontelambro-Castelmarte,45.829169,9.225603,bus|treno,2,58,36
+mdb-855,Trenord,S01098,Caslino D'Erba,45.835146,9.232295,bus|treno,2,54,35
+mdb-855,Trenord,S01099,Canzo,45.849063,9.270296,bus|treno,2,58,36
+mdb-855,Trenord,S01101,Asso,45.854957,9.269382,bus|treno,2,58,36
+mdb-855,Trenord,S01104,Pieve Emanuele,45.339661,9.203513,bus|treno,2,75,75
+mdb-855,Trenord,S01109,Cormano-Cusano Milanino,45.545711,9.174093,bus|treno,4,135,73
+mdb-855,Trenord,S01110,Pino-Tronzano,46.098658,8.737064,bus|treno,2,14,15
+mdb-855,Trenord,S01111,Colmegna,46.024095,8.752318,bus|treno,2,17,18
+mdb-855,Trenord,S01112,Cesano Boscone,45.430335,9.091401,bus|treno,4,132,70
+mdb-855,Trenord,S01113,Luino,45.996876,8.737411,bus|treno,3,46,37
+mdb-855,Trenord,S01116,Porto Valtravaglia,45.958397,8.674062,bus|treno,3,34,27
+mdb-855,Trenord,S01117,Calde',45.94566,8.663224,bus|treno,3,32,26
+mdb-855,Trenord,S01118,Laveno Mombello,45.903293,8.624398,bus|treno,3,46,27
+mdb-855,Trenord,S01120,Leggiuno Monvalle,45.867482,8.630845,bus,1,12,0
+mdb-855,Trenord,S01121,Ispra,45.811684,8.621033,bus,1,12,0
+mdb-855,Trenord,S01122,Taino Angera,45.772364,8.605757,bus,1,12,0
+mdb-855,Trenord,S01135,Rescaldina,45.622296,8.946664,bus|treno,3,83,75
+mdb-855,Trenord,S01136,Castellanza,45.609762,8.877329,bus|treno,3,83,75
+mdb-855,Trenord,S01137,Busto Arsizio Nord,45.606162,8.851394,bus|treno,5,233,224
+mdb-855,Trenord,S01138,Ferno-Lonate Pozzolo,45.608549,8.755256,bus|treno,3,81,81
+mdb-855,Trenord,S01139,Malpensa Aeroporto T1,45.627287,8.711342,bus|treno,4,190,190
+mdb-855,Trenord,S01140,Sangiano,45.874531,8.630975,bus|treno,3,32,26
+mdb-855,Trenord,S01141,Besozzo,45.842332,8.663181,bus|treno,3,34,27
+mdb-855,Trenord,S01142,Travedona Biandronno,45.80961,8.696242,bus|treno,3,32,26
+mdb-855,Trenord,S01143,Ternate Varano Borghi,45.781843,8.700699,bus|treno,3,34,27
+mdb-855,Trenord,S01144,Mornago Cimbro,45.729841,8.734413,bus|treno,3,33,26
+mdb-855,Trenord,S01145,Besnate,45.695469,8.761312,bus|treno,3,32,26
+mdb-855,Trenord,S01146,Malpensa Aeroporto T2,45.65013,8.721327,bus|treno,4,190,190
+mdb-855,Trenord,S01200,Porto Ceresio,45.903773,8.900404,treno,1,34,34
+mdb-855,Trenord,S01202,Bisuschio Viggiu',45.870714,8.887792,treno,1,34,34
+mdb-855,Trenord,S01203,Arcisate,45.858723,8.862649,treno,3,104,74
+mdb-855,Trenord,S01204,Induno Olona,45.847067,8.838758,treno,3,104,74
+mdb-855,Trenord,S01205,Varese,45.816231,8.833016,bus|treno,6,184,150
+mdb-855,Trenord,S01206,Cantello Gaggiolo,45.837801,8.907243,treno,2,70,40
+mdb-855,Trenord,S01207,Gazzada Schianno Morazzone,45.77868,8.824735,bus|treno,3,76,76
+mdb-855,Trenord,S01208,Castronno,45.745172,8.810666,bus|treno,3,76,76
+mdb-855,Trenord,S01209,Albizzate Solbiate Arno,45.723431,8.806133,bus|treno,3,76,76
+mdb-855,Trenord,S01210,Cavaria Oggiona Ierago,45.698179,8.803742,bus|treno,3,76,76
+mdb-855,Trenord,S01301,Chiasso,45.832164,9.031777,treno,4,135,105
+mdb-855,Trenord,S01307,Como S.Giovanni,45.809019,9.072792,bus|treno,7,231,176
+mdb-855,Trenord,S01312,Cucciago,45.740786,9.082147,bus|treno,2,73,74
+mdb-855,Trenord,S01313,Cantu'-Cermenate,45.716228,9.099479,bus|treno,3,75,74
+mdb-855,Trenord,S01315,Carimate,45.697184,9.107376,bus|treno,2,73,74
+mdb-855,Trenord,S01316,Camnago-Lentate,45.668385,9.133277,bus|treno,3,145,145
+mdb-855,Trenord,S01318,Seregno,45.646094,9.203043,bus|treno,6,226,178
+mdb-855,Trenord,S01320,Desio,45.62007,9.218165,bus|treno,5,143,143
+mdb-855,Trenord,S01321,Lissone-Muggio',45.606099,9.235484,bus|treno,4,142,143
+mdb-855,Trenord,S01322,Monza,45.578009,9.272752,bus|treno,13,369,338
+mdb-855,Trenord,S01325,Sesto S.Giovanni,45.541307,9.238858,bus|treno,10,292,264
+mdb-855,Trenord,S01326,Milano Greco Pirelli,45.512875,9.214162,bus|treno,13,373,337
+mdb-855,Trenord,S01400,Chiavenna,46.319667,9.404874,bus|treno,3,36,33
+mdb-855,Trenord,S01401,S.Cassiano Valchiavenna,46.274156,9.397865,bus|treno,2,35,31
+mdb-855,Trenord,S01402,Samolaco,46.247775,9.42237,bus|treno,2,35,31
+mdb-855,Trenord,S01403,Novate-Mezzola,46.216632,9.446748,bus|treno,3,36,33
+mdb-855,Trenord,S01404,Verceia,46.202724,9.458547,bus|treno,3,35,33
+mdb-855,Trenord,S01405,Dubino,46.172736,9.432369,bus|treno,3,36,33
+mdb-855,Trenord,S01406,Piona,46.124753,9.350645,bus|treno,3,31,29
+mdb-855,Trenord,S01407,Dorio,46.102706,9.319217,bus|treno,3,31,29
+mdb-855,Trenord,S01408,Dervio,46.077596,9.306139,bus|treno,3,32,30
+mdb-855,Trenord,S01409,Bellano Tartavalle Terme,46.039872,9.302775,bus|treno,3,66,64
+mdb-855,Trenord,S01411,Varenna Esino,46.014914,9.28621,bus|treno,3,66,64
+mdb-855,Trenord,S01412,Fiumelatte,45.999004,9.292712,bus|treno,3,30,28
+mdb-855,Trenord,S01413,Lierna,45.960908,9.302791,bus|treno,3,31,29
+mdb-855,Trenord,S01414,Olcio,45.938003,9.314002,bus|treno,3,30,28
+mdb-855,Trenord,S01415,Mandello Del Lario,45.915073,9.321937,bus|treno,3,66,64
+mdb-855,Trenord,S01416,Abbadia Lariana,45.895595,9.334995,bus|treno,3,31,29
+mdb-855,Trenord,S01417,Prata Camportaccio,46.307727,9.39772,bus|treno,2,35,31
+mdb-855,Trenord,S01420,Colico,46.137793,9.3756,bus|treno,4,109,101
+mdb-855,Trenord,S01422,Delebio,46.138315,9.461276,bus|treno,2,29,25
+mdb-855,Trenord,S01424,Cosio Traona,46.135445,9.525535,bus|treno,2,29,25
+mdb-855,Trenord,S01425,Morbegno,46.136588,9.568786,bus|treno,3,64,59
+mdb-855,Trenord,S01426,Talamona,46.139817,9.600408,bus|treno,2,30,25
+mdb-855,Trenord,S01427,Ardenno Masino,46.161629,9.650937,bus|treno,2,30,25
+mdb-855,Trenord,S01428,S.Pietro Berbenno,46.161241,9.740547,bus|treno,2,30,25
+mdb-855,Trenord,S01429,Castione Andevenno,46.161568,9.806027,bus|treno,2,26,22
+mdb-855,Trenord,S01430,Sondrio,46.167202,9.872882,bus|treno,4,73,62
+mdb-855,Trenord,S01433,Poggiridenti-Tresivio-Piateda,46.166966,9.934001,bus|treno,3,10,4
+mdb-855,Trenord,S01434,Ponte In Valtellina,46.162853,9.975937,bus|treno,3,11,4
+mdb-855,Trenord,S01435,Chiuro,46.164592,9.992248,bus|treno,3,9,3
+mdb-855,Trenord,S01436,S.Giacomo Di Teglio,46.15982,10.027307,bus|treno,3,9,3
+mdb-855,Trenord,S01437,Tresenda-Aprica-Teglio,46.162235,10.083826,bus|treno,3,41,33
+mdb-855,Trenord,S01438,Bianzone,46.179663,10.11206,bus|treno,3,11,4
+mdb-855,Trenord,S01439,Villa Di Tirano,46.196256,10.130532,bus|treno,3,10,3
+mdb-855,Trenord,S01440,Tirano,46.215607,10.167072,bus|treno,3,41,33
+mdb-855,Trenord,S01450,Albate-Trecallo,45.777575,9.095851,treno,1,22,0
+mdb-855,Trenord,S01451,Cantu',45.752315,9.130076,treno,1,23,0
+mdb-855,Trenord,S01452,Brenna-Alzate,45.754185,9.18324,treno,1,22,0
+mdb-855,Trenord,S01453,Anzano Del Parco,45.765152,9.20245,treno,1,22,0
+mdb-855,Trenord,S01454,Merone,45.780321,9.243423,bus|treno,3,82,36
+mdb-855,Trenord,S01456,Moiana,45.787248,9.255772,bus|treno,2,23,0
+mdb-855,Trenord,S01457,Casletto-Rogeno,45.786263,9.275449,bus|treno,2,23,0
+mdb-855,Trenord,S01458,Molteno,45.780839,9.301783,bus|treno,3,60,22
+mdb-855,Trenord,S01460,Oggiono,45.788912,9.337667,bus|treno,3,41,22
+mdb-855,Trenord,S01461,Sala Al Barro-Galbiate,45.821334,9.359252,treno,2,37,22
+mdb-855,Trenord,S01462,Civate,45.831272,9.352756,treno,2,34,22
+mdb-855,Trenord,S01463,Valmadrera,45.846499,9.368071,treno,2,40,22
+mdb-855,Trenord,S01480,Monza Sobborghi,45.581905,9.284495,treno,2,28,22
+mdb-855,Trenord,S01481,Villasanta,45.60332,9.30505,bus|treno,3,30,24
+mdb-855,Trenord,S01482,Buttafava,45.621382,9.301289,treno,1,0,0
+mdb-855,Trenord,S01483,Biassono-Lesmo Parco,45.632282,9.298296,bus|treno,2,2,2
+mdb-855,Trenord,S01484,Macherio-Canonica,45.645627,9.2868,bus|treno,2,2,2
+mdb-855,Trenord,S01485,Triuggio-Ponte Albiate,45.658954,9.266799,bus|treno,2,40,24
+mdb-855,Trenord,S01486,Carate-Calo',45.676423,9.252272,bus|treno,2,40,24
+mdb-855,Trenord,S01487,Villa Raverio,45.690408,9.261751,bus|treno,2,40,24
+mdb-855,Trenord,S01488,Besana,45.70275,9.283048,bus|treno,2,40,24
+mdb-855,Trenord,S01489,Renate-Veduggio,45.72845,9.279858,treno,1,36,22
+mdb-855,Trenord,S01490,Cassago-Nibionno-Bulciago,45.746197,9.279946,treno,1,36,22
+mdb-855,Trenord,S01491,Costa Masnaga,45.763494,9.285119,treno,1,36,22
+mdb-855,Trenord,S01492,Milano Forlanini,45.463089,9.237008,bus|treno,9,267,255
+mdb-855,Trenord,S01500,Macherio Sovico,45.642445,9.266968,bus|treno,2,46,0
+mdb-855,Trenord,S01501,Lesmo,45.644667,9.309304,bus|treno,2,46,0
+mdb-855,Trenord,S01502,Paderno Robbiate,45.678445,9.439335,bus|treno,2,45,36
+mdb-855,Trenord,S01503,Calusco,45.684324,9.47058,bus|treno,2,47,36
+mdb-855,Trenord,S01504,Terno,45.688526,9.536195,bus|treno,2,47,36
+mdb-855,Trenord,S01510,Arcore,45.623772,9.322924,treno,4,117,99
+mdb-855,Trenord,S01511,Carnate Usmate,45.653176,9.374885,bus|treno,6,168,100
+mdb-855,Trenord,S01512,Osnago,45.678734,9.387111,treno,1,74,38
+mdb-855,Trenord,S01513,Cernusco-Merate,45.695045,9.396974,treno,3,77,63
+mdb-855,Trenord,S01514,Olgiate-Calco-Brivio,45.729188,9.403663,treno,1,74,38
+mdb-855,Trenord,S01515,Airuno,45.755491,9.422322,treno,1,74,38
+mdb-855,Trenord,S01520,Lecco,45.856178,9.393326,bus|treno,7,220,157
+mdb-855,Trenord,S01522,Lecco Maggianico,45.831184,9.412011,treno,1,74,38
+mdb-855,Trenord,S01523,Vercurago S.Girolamo,45.812724,9.422563,bus|treno,2,14,13
+mdb-855,Trenord,S01524,Calolziocorte Olginate,45.801818,9.427125,bus|treno,4,120,76
+mdb-855,Trenord,S01525,Cisano Caprino Bergamasco,45.739701,9.474504,bus|treno,2,36,30
+mdb-855,Trenord,S01526,Pontida,45.73008,9.511601,bus|treno,2,36,30
+mdb-855,Trenord,S01527,Ambivere Mapello,45.722093,9.550367,bus|treno,2,37,30
+mdb-855,Trenord,S01528,Ponte S.Pietro,45.698981,9.584512,bus|treno,3,157,132
+mdb-855,Trenord,S01529,Bergamo,45.690403,9.675073,bus|treno,5,239,174
+mdb-855,Trenord,S01530,Bergamo Ospedale,45.688193,9.638445,bus,1,76,66
+mdb-855,Trenord,S01533,Seriate,45.683237,9.724617,bus|treno,3,40,36
+mdb-855,Trenord,S01534,Albano S.Alessandro,45.682871,9.767441,bus|treno,3,40,36
+mdb-855,Trenord,S01535,Montello Gorlago,45.670266,9.808626,bus|treno,3,42,36
+mdb-855,Trenord,S01536,Chiuduno,45.650506,9.847004,bus|treno,3,41,36
+mdb-855,Trenord,S01537,Grumello Del Monte,45.634182,9.862952,bus|treno,3,43,38
+mdb-855,Trenord,S01538,Palazzolo Sull'Oglio,45.602362,9.894912,bus|treno,3,45,38
+mdb-855,Trenord,S01539,Cologne,45.576682,9.935388,bus|treno,3,39,35
+mdb-855,Trenord,S01540,Coccaglio,45.561114,9.977874,bus|treno,3,42,37
+mdb-855,Trenord,S01600,Verdello Dalmine,45.605707,9.619946,bus|treno,3,90,70
+mdb-855,Trenord,S01601,Treviglio Ovest,45.521857,9.580572,bus|treno,3,54,37
+mdb-855,Trenord,S01602,Caravaggio,45.49128,9.637899,treno,1,33,32
+mdb-855,Trenord,S01603,Capralba,45.44405,9.64002,treno,1,33,32
+mdb-855,Trenord,S01604,Casaletto Vaprio,45.408724,9.631507,treno,1,33,32
+mdb-855,Trenord,S01605,Crema,45.366693,9.694088,bus|treno,2,37,32
+mdb-855,Trenord,S01606,Castelleone,45.301767,9.76772,bus|treno,2,37,32
+mdb-855,Trenord,S01607,Soresina,45.283161,9.856689,bus|treno,2,37,32
+mdb-855,Trenord,S01608,Arcene,45.574496,9.605505,bus|treno,2,35,32
+mdb-855,Trenord,S01609,Casalbuttano,45.255431,9.962431,bus|treno,2,37,32
+mdb-855,Trenord,S01610,Madignano,45.343672,9.730268,bus|treno,2,35,31
+mdb-855,Trenord,S01611,Levate,45.625304,9.629549,bus|treno,2,35,32
+mdb-855,Trenord,S01612,Stezzano,45.658684,9.644929,bus|treno,2,35,32
+mdb-855,Trenord,S01624,S.Donato Milanese,45.419184,9.254251,treno,2,134,74
+mdb-855,Trenord,S01630,Milano S.Cristoforo,45.442562,9.130089,bus|treno,4,178,104
+mdb-855,Trenord,S01632,Milano Scalo Romana,45.445782,9.21313,bus|treno,4,177,104
+mdb-855,Trenord,S01633,Milano Porta Vittoria,45.459468,9.223925,treno,6,406,288
+mdb-855,Trenord,S01639,Milano Villapizzone,45.502058,9.150918,treno,5,206,180
+mdb-855,Trenord,S01640,Milano Certosa,45.507337,9.135369,treno,6,186,182
+mdb-855,Trenord,S01642,Milano Bovisa Politecnico,45.502569,9.159253,bus|treno,16,831,617
+mdb-855,Trenord,S01643,Milano Lancetti,45.495387,9.175915,treno,6,406,288
+mdb-855,Trenord,S01645,Milano Porta Garibaldi,45.484167,9.188006,bus|treno,21,429,363
+mdb-855,Trenord,S01647,Milano Porta Garibaldi Passante,45.484304,9.187681,treno,6,406,288
+mdb-855,Trenord,S01648,Milano Repubblica,45.480004,9.198881,treno,6,406,288
+mdb-855,Trenord,S01649,Milano Porta Venezia,45.476221,9.208073,treno,6,406,288
+mdb-855,Trenord,S01650,Milano Dateo,45.468154,9.217041,treno,6,406,288
+mdb-855,Trenord,S01700,Milano Centrale,45.487012,9.20329,bus|treno,14,298,288
+mdb-855,Trenord,S01701,Milano Lambrate,45.484722,9.236799,bus|treno,15,339,287
+mdb-855,Trenord,S01703,Pioltello Limito,45.486115,9.329494,bus|treno,6,264,245
+mdb-855,Trenord,S01704,Vignate,45.494285,9.376343,treno,3,97,75
+mdb-855,Trenord,S01705,Melzo,45.50203,9.418451,bus|treno,4,98,76
+mdb-855,Trenord,S01706,Trecella,45.513063,9.481012,treno,3,97,75
+mdb-855,Trenord,S01707,Cassano D'Adda,45.514463,9.512782,bus|treno,4,98,76
+mdb-855,Trenord,S01708,Treviglio,45.515482,9.5886,bus|treno,9,244,211
+mdb-855,Trenord,S01709,Vidalengo,45.517881,9.640232,bus|treno,2,34,28
+mdb-855,Trenord,S01710,Morengo Bariano,45.521728,9.703139,bus|treno,2,34,28
+mdb-855,Trenord,S01711,Romano,45.523661,9.753488,bus|treno,3,74,67
+mdb-855,Trenord,S01712,Cividate-Calcio,45.532864,9.843341,bus|treno,2,34,28
+mdb-855,Trenord,S01713,Chiari,45.539889,9.926475,bus|treno,3,73,67
+mdb-855,Trenord,S01714,Rovato,45.552413,10.001047,bus|treno,7,116,106
+mdb-855,Trenord,S01715,Segrate,45.480741,9.298598,treno,2,141,141
+mdb-855,Trenord,S01716,Ospitaletto Travagliato,45.546092,10.074331,bus|treno,4,67,60
+mdb-855,Trenord,S01722,Pozzuolo Martesana,45.508576,9.456691,treno,3,97,75
+mdb-855,Trenord,S01724,Gerenzano-Turate,45.645591,9.001416,bus|treno,2,63,37
+mdb-855,Trenord,S01725,Cislago,45.660982,8.977496,bus|treno,2,63,37
+mdb-855,Trenord,S01726,Mozzate,45.677812,8.955058,bus|treno,2,63,37
+mdb-855,Trenord,S01727,Locate Varesino-Carbonate,45.689924,8.935905,bus|treno,2,63,37
+mdb-855,Trenord,S01728,Abbiate Guazzone,45.701879,8.91871,bus|treno,2,63,37
+mdb-855,Trenord,S01729,Tradate,45.710401,8.906964,bus|treno,3,94,62
+mdb-855,Trenord,S01734,Venegono Inferiore,45.736773,8.895208,bus|treno,2,63,37
+mdb-855,Trenord,S01735,Venegono Superiore-Castiglione O.,45.758058,8.890402,bus|treno,2,63,37
+mdb-855,Trenord,S01736,Vedano Olona,45.777289,8.887011,bus|treno,2,63,37
+mdb-855,Trenord,S01737,Malnate,45.795407,8.878385,bus|treno,3,94,62
+mdb-855,Trenord,S01738,Varese Nord,45.818456,8.833304,bus|treno,3,99,65
+mdb-855,Trenord,S01739,Varese Casbeno,45.815049,8.811418,treno,2,43,30
+mdb-855,Trenord,S01740,Morosolo Casciago,45.826583,8.777108,treno,2,40,30
+mdb-855,Trenord,S01741,Barasso-Comerio,45.83534,8.751125,bus|treno,3,43,33
+mdb-855,Trenord,S01742,Gavirate,45.845677,8.71457,bus|treno,3,43,33
+mdb-855,Trenord,S01743,Gavirate Verbano,45.851287,8.706319,treno,2,8,1
+mdb-855,Trenord,S01744,Cocquio Trevisago,45.860292,8.689923,bus|treno,3,43,33
+mdb-855,Trenord,S01745,Gemonio,45.877756,8.673939,bus|treno,3,43,33
+mdb-855,Trenord,S01746,Cittiglio,45.892467,8.667349,bus|treno,3,43,33
+mdb-855,Trenord,S01747,Laveno Mombello Lago,45.908445,8.618646,bus|treno,3,55,33
+mdb-855,Trenord,S01748,Galliate,45.481122,8.691409,bus|treno,2,43,34
+mdb-855,Trenord,S01749,Galliate Parco Del Ticino,45.506308,8.717759,treno,1,0,30
+mdb-855,Trenord,S01751,Turbigo,45.52825,8.738819,bus|treno,2,44,35
+mdb-855,Trenord,S01752,Castano Primo,45.555929,8.772717,bus|treno,2,44,35
+mdb-855,Trenord,S01753,Vanzaghello-Magnago,45.577694,8.787788,bus|treno,2,44,35
+mdb-855,Trenord,S01755,Rovello Porro,45.651603,9.036346,bus|treno,2,69,39
+mdb-855,Trenord,S01756,Rovellasca-Manera,45.665663,9.038226,bus|treno,2,69,39
+mdb-855,Trenord,S01757,Lomazzo,45.698677,9.0363,bus|treno,3,72,41
+mdb-855,Trenord,S01758,Caslino Al Piano,45.711146,9.040005,bus|treno,2,69,39
+mdb-855,Trenord,S01759,Cadorago,45.729837,9.040981,bus|treno,2,69,39
+mdb-855,Trenord,S01760,Fino Mornasco,45.74661,9.047252,bus|treno,2,69,39
+mdb-855,Trenord,S01761,Portichetto-Luisago,45.759282,9.050479,bus|treno,2,69,39
+mdb-855,Trenord,S01762,Grandate-Breccia,45.781461,9.055746,bus|treno,3,72,41
+mdb-855,Trenord,S01764,Como Borghi,45.8049,9.090822,bus|treno,3,72,41
+mdb-855,Trenord,S01765,Como Lago,45.814189,9.0842,bus|treno,3,72,44
+mdb-855,Trenord,S01766,Sonico,46.163355,10.351353,bus|treno,3,15,13
+mdb-855,Trenord,S01767,Malonno,46.118765,10.316672,bus|treno,4,28,27
+mdb-855,Trenord,S01769,Cedegolo,46.072528,10.350096,bus|treno,4,28,27
+mdb-855,Trenord,S01771,Capo Di Ponte,46.031083,10.34631,bus|treno,4,28,27
+mdb-855,Trenord,S01772,Ceto-Cerveno,45.996833,10.338974,bus|treno,3,15,13
+mdb-855,Trenord,S01774,Cividate-Malegno,45.943378,10.268687,bus|treno,3,20,14
+mdb-855,Trenord,S01775,Cogno-Esine,45.92951,10.241067,bus|treno,3,20,14
+mdb-855,Trenord,S01776,Pian Di Borno,45.916072,10.221485,bus|treno,3,20,14
+mdb-855,Trenord,S01778,Boario Terme,45.892036,10.190793,bus|treno,4,33,29
+mdb-855,Trenord,S01780,Pian Camuno-Gratacasolo,45.840023,10.138753,bus|treno,3,20,14
+mdb-855,Trenord,S01781,Toline,45.787461,10.088524,bus|treno,2,19,14
+mdb-855,Trenord,S01782,Vello,45.753466,10.08251,bus|treno,2,19,14
+mdb-855,Trenord,S01783,Marone-Zone,45.738352,10.093303,bus|treno,4,35,35
+mdb-855,Trenord,S01784,Sale Marasino,45.712819,10.111593,bus|treno,3,35,29
+mdb-855,Trenord,S01785,Sulzano,45.689782,10.100783,bus|treno,4,35,35
+mdb-855,Trenord,S01786,Pilzone,45.674322,10.079181,bus|treno,2,21,14
+mdb-855,Trenord,S01787,Provaglio-Timoline,45.634972,10.035311,bus|treno,3,41,33
+mdb-855,Trenord,S01788,Borgonato-Adro,45.622211,10.019971,bus|treno,3,41,33
+mdb-855,Trenord,S01789,Bornato-Calino,45.59035,10.032981,bus|treno,4,42,41
+mdb-855,Trenord,S01790,Cazzago S. Martino,45.576424,10.027566,bus|treno,2,4,9
+mdb-855,Trenord,S01791,Rovato Centro,45.565819,10.005971,bus|treno,2,4,9
+mdb-855,Trenord,S01792,Rovato Fn,45.5528,10.0019,bus|treno,2,4,9
+mdb-855,Trenord,S01793,Passirano,45.590297,10.063614,treno,2,38,32
+mdb-855,Trenord,S01794,Paderno Franciacorta,45.586939,10.086994,treno,2,38,32
+mdb-855,Trenord,S01795,Castegnato,45.566256,10.118224,bus|treno,3,38,32
+mdb-855,Trenord,S01797,Brescia Borgo San Giovanni,45.543305,10.190851,bus|treno,3,38,32
+mdb-855,Trenord,S01801,Locate Triulzi,45.359933,9.221671,bus|treno,2,75,75
+mdb-855,Trenord,S01802,Villamaggiore,45.320377,9.19049,bus|treno,2,75,75
+mdb-855,Trenord,S01803,Certosa Di Pavia,45.256369,9.154218,bus|treno,2,75,75
+mdb-855,Trenord,S01804,S.Martino Cava,45.144927,9.115213,bus|treno,3,45,27
+mdb-855,Trenord,S01805,Bressana Bottarone,45.086218,9.110835,bus|treno,3,48,27
+mdb-855,Trenord,S01806,Lungavilla,45.049744,9.069128,bus|treno,2,40,20
+mdb-855,Trenord,S01807,Voghera,44.997709,9.008576,bus|treno,3,63,37
+mdb-855,Trenord,S01809,Pontecurone,44.961879,8.930052,bus|treno,2,4,1
+mdb-855,Trenord,S01810,Tortona,44.899957,8.862061,bus|treno,2,35,28
+mdb-855,Trenord,S01820,Milano Rogoredo,45.433589,9.238484,bus|treno,14,507,297
+mdb-855,Trenord,S01821,S.Giuliano Milanese,45.391458,9.28636,treno,2,134,74
+mdb-855,Trenord,S01822,Melegnano,45.356575,9.319683,treno,2,134,74
+mdb-855,Trenord,S01823,S.Zenone Al Lambro,45.337909,9.361355,treno,1,74,74
+mdb-855,Trenord,S01824,Tavazzano,45.326413,9.402829,treno,1,74,74
+mdb-855,Trenord,S01825,Lodi,45.308966,9.497585,bus|treno,4,141,129
+mdb-855,Trenord,S01826,Secugnago,45.223289,9.587047,bus|treno,3,43,31
+mdb-855,Trenord,S01827,Casalpusterlengo,45.182477,9.653631,bus|treno,4,76,56
+mdb-855,Trenord,S01828,Codogno,45.155116,9.701649,bus|treno,5,113,90
+mdb-855,Trenord,S01829,S.Stefano Lodigiano,45.122027,9.723919,bus|treno,2,35,29
+mdb-855,Trenord,S01830,Borgolombardo,45.404507,9.270465,treno,2,134,74
+mdb-855,Trenord,S01840,Montirone,45.451291,10.239347,bus|treno,2,34,21
+mdb-855,Trenord,S01841,Ghedi,45.409372,10.280314,bus|treno,2,35,22
+mdb-855,Trenord,S01842,Viadana Bresciana,45.373722,10.331931,bus|treno,2,34,21
+mdb-855,Trenord,S01843,Calvisano,45.34656,10.349176,bus|treno,2,34,21
+mdb-855,Trenord,S01844,Visano,45.315329,10.363342,bus|treno,2,34,21
+mdb-855,Trenord,S01845,Remedello Sopra,45.278329,10.379049,bus|treno,2,35,22
+mdb-855,Trenord,S01846,Remedello Sotto,45.257446,10.388291,bus|treno,2,33,21
+mdb-855,Trenord,S01847,Asola,45.220491,10.402497,bus|treno,2,34,22
+mdb-855,Trenord,S01848,Canneto Sull'Oglio,45.15017,10.371783,bus|treno,2,33,21
+mdb-855,Trenord,S01849,S.Giovanni In Croce,45.075775,10.377401,bus|treno,2,35,24
+mdb-855,Trenord,S01850,Casalmaggiore,44.992939,10.424792,bus|treno,2,35,24
+mdb-855,Trenord,S01851,Mezzani Rondani,44.966833,10.398827,bus|treno,2,34,23
+mdb-855,Trenord,S01852,Colorno,44.927985,10.382871,bus|treno,2,34,23
+mdb-855,Trenord,S01853,Torrile S.Polo,44.885727,10.36268,bus|treno,2,35,24
+mdb-855,Trenord,S01860,Pavia,45.188843,9.144674,bus|treno,7,242,186
+mdb-855,Trenord,S01861,Pavia Porta Garibaldi,45.183991,9.16735,bus|treno,2,31,23
+mdb-855,Trenord,S01862,Motta S.Damiano,45.178212,9.22185,bus|treno,2,31,23
+mdb-855,Trenord,S01863,Albuzzano,45.172521,9.261689,bus|treno,2,31,23
+mdb-855,Trenord,S01864,Belgioioso,45.164444,9.316975,bus|treno,2,32,23
+mdb-855,Trenord,S01865,Corteolona,45.15964,9.375517,bus|treno,2,32,23
+mdb-855,Trenord,S01866,S.Cristina E Bissone,45.16048,9.401121,bus|treno,2,31,23
+mdb-855,Trenord,S01867,Miradolo Terme,45.161988,9.449881,bus|treno,2,31,23
+mdb-855,Trenord,S01868,Chignolo Po,45.1608,9.494103,bus|treno,2,31,23
+mdb-855,Trenord,S01869,Lambrinia,45.164278,9.527346,bus|treno,2,31,23
+mdb-855,Trenord,S01870,Orio Litta,45.166628,9.550747,bus|treno,2,31,23
+mdb-855,Trenord,S01871,Ospedaletto Lodigiano,45.169244,9.575341,bus|treno,2,31,23
+mdb-855,Trenord,S01900,S.Zeno Folzano,45.491487,10.211875,bus|treno,3,68,46
+mdb-855,Trenord,S01901,Bagnolo Mella,45.428391,10.183755,bus|treno,2,34,25
+mdb-855,Trenord,S01902,Manerbio,45.356921,10.132473,bus|treno,2,34,27
+mdb-855,Trenord,S01903,Verolanuova,45.325002,10.083706,bus|treno,2,34,27
+mdb-855,Trenord,S01904,Robecco-Pontevico,45.266218,10.078712,bus|treno,2,34,25
+mdb-855,Trenord,S01905,Olmeneta,45.231386,10.031853,bus|treno,3,70,57
+mdb-855,Trenord,S01910,Maleo,45.170072,9.755339,bus|treno,4,25,16
+mdb-855,Trenord,S01911,Pizzighettone,45.181893,9.777113,bus|treno,4,24,15
+mdb-855,Trenord,S01912,Ponte D'Adda,45.184449,9.791129,bus|treno,4,50,40
+mdb-855,Trenord,S01913,Acquanegra Cremonese,45.171935,9.888573,bus|treno,3,24,15
+mdb-855,Trenord,S01914,Cava Tigozzi,45.156709,9.955729,bus|treno,4,23,14
+mdb-855,Trenord,S01915,Cremona,45.143044,10.017949,bus|treno,7,142,112
+mdb-855,Trenord,S01916,Villetta Malagnino,45.136891,10.112124,bus|treno,3,22,14
+mdb-855,Trenord,S01917,Gazzo Pieve S.Giacomo,45.136952,10.189967,bus|treno,3,21,14
+mdb-855,Trenord,S01918,Torre De' Picenardi,45.137311,10.286894,bus|treno,3,21,14
+mdb-855,Trenord,S01919,Piadena,45.127612,10.370235,bus|treno,4,82,58
+mdb-855,Trenord,S01920,Bozzolo,45.10731,10.473034,bus|treno,3,58,41
+mdb-855,Trenord,S01921,Marcaria,45.124381,10.533727,bus,1,21,11
+mdb-855,Trenord,S01922,Ospitaletto Mantovano,45.129843,10.604669,bus,1,11,2
+mdb-855,Trenord,S01923,Castellucchio,45.144358,10.647595,bus,1,22,12
+mdb-855,Trenord,S01924,S.Michele In Bosco,45.122615,10.573512,bus,1,11,2
+mdb-855,Trenord,S01925,Seveso,45.64831,9.140184,bus|treno,4,195,111
+mdb-855,Trenord,S01927,Ceriano Laghetto Groane,45.629461,9.117766,treno,1,0,12
+mdb-855,Trenord,S01929,Seveso Baruccana,45.638236,9.163253,bus|treno,3,66,66
+mdb-855,Trenord,S01930,Bressana Argine,45.072833,9.137082,bus|treno,2,27,24
+mdb-855,Trenord,S01931,Pinarolo Po,45.073369,9.170277,bus|treno,2,27,24
+mdb-855,Trenord,S01932,Barbianello,45.072261,9.205604,bus|treno,2,27,24
+mdb-855,Trenord,S01933,Saronno,45.625316,9.030748,bus|treno,13,562,465
+mdb-855,Trenord,S01934,Ceriano Laghetto-Solaro,45.624993,9.080098,bus|treno,3,66,66
+mdb-855,Trenord,S01942,Casteggio,45.017237,9.124746,bus|treno,2,10,4
+mdb-855,Trenord,S01943,S.Giuletta,45.035631,9.179353,bus|treno,2,10,4
+mdb-855,Trenord,S01944,Broni,45.06618,9.258914,bus|treno,3,37,28
+mdb-855,Trenord,S01945,Stradella,45.079465,9.300866,bus|treno,3,36,26
+mdb-855,Trenord,S01947,Arena Po,45.082171,9.360319,bus|treno,3,21,10
+mdb-855,Trenord,S01948,Castel S.Giovanni,45.063139,9.436779,bus|treno,3,21,10
+mdb-855,Trenord,S01949,Sarmato,45.06291,9.491083,bus|treno,3,16,6
+mdb-855,Trenord,S01950,Rottofreno,45.060485,9.549094,bus|treno,3,16,6
+mdb-855,Trenord,S01951,S.Nicolo',45.058683,9.60649,bus|treno,3,16,6
+mdb-855,Trenord,S01960,Castelvetro,45.100095,9.982183,treno,1,0,2
+mdb-855,Trenord,S01963,Busseto,44.974686,10.038917,treno,1,0,2
+mdb-855,Trenord,S02026,Bolzano,46.496681,11.358049,bus|treno,2,2,2
+mdb-855,Trenord,S02031,Ora,46.360967,11.297194,bus|treno,2,2,2
+mdb-855,Trenord,S02035,Mezzocorona,46.207404,11.128492,bus|treno,2,2,2
+mdb-855,Trenord,S02038,Trento,46.072177,11.119513,bus|treno,2,2,2
+mdb-855,Trenord,S02044,Rovereto,45.891023,11.034015,bus|treno,2,2,2
+mdb-855,Trenord,S02082,Ponte S.Marco,45.473924,10.409002,bus|treno,2,1,2
+mdb-855,Trenord,S02083,Lonato,45.45733,10.486715,bus|treno,2,5,3
+mdb-855,Trenord,S02084,Desenzano Del Garda-Sirmione,45.462735,10.536426,bus|treno,4,40,50
+mdb-855,Trenord,S02088,Peschiera Del Garda,45.438562,10.702426,bus|treno,4,38,48
+mdb-855,Trenord,S02093,Castelnuovo Del Garda,45.431258,10.758332,bus|treno,2,2,3
+mdb-855,Trenord,S02336,Mantova,45.158657,10.783349,bus,1,30,19
+mdb-855,Trenord,S02430,Verona Porta Nuova,45.429349,10.982209,bus|treno,4,36,46
+mdb-855,Trenord,S04203,Novi Ligure,44.762523,8.786941,bus|treno,2,20,0
+mdb-855,Trenord,S04206,Serravalle Scrivia,44.723889,8.858436,bus|treno,2,1,0
+mdb-855,Trenord,S04207,Arquata Scrivia,44.692235,8.885004,bus|treno,2,1,0
+mdb-855,Trenord,S04330,Pozzolo Formigaro,44.797367,8.782662,bus|treno,2,20,0
+mdb-855,Trenord,S04519,Loano,44.122516,8.254749,treno,1,0,0
+mdb-855,Trenord,S04520,Pietra Ligure,44.145611,8.277157,treno,1,0,0
+mdb-855,Trenord,S04522,Finale Ligure Marina,44.168982,8.34074,treno,1,0,0
+mdb-855,Trenord,S04523,Imperia,43.89694,8.031381,treno,1,0,0
+mdb-855,Trenord,S04524,Diano,43.925001,8.072999,treno,1,0,0
+mdb-855,Trenord,S04525,Andora,43.960914,8.139448,treno,1,0,0
+mdb-855,Trenord,S04526,Spotorno Noli,44.226719,8.411144,treno,1,0,0
+mdb-855,Trenord,S04531,Varazze,44.356801,8.566919,treno,1,0,0
+mdb-855,Trenord,S04533,Arenzano,44.403074,8.67861,treno,1,0,0
+mdb-855,Trenord,S04700,Genova Piazza Principe,44.416873,8.921699,treno,1,0,0
+mdb-855,Trenord,S04702,Genova Brignole,44.406682,8.946792,treno,1,0,0
+mdb-855,Trenord,S04714,Recco,44.361079,9.14649,treno,1,0,0
+mdb-855,Trenord,S04716,Camogli S.Fruttuoso,44.348035,9.156545,treno,1,0,0
+mdb-855,Trenord,S04718,S.Margherita Ligure Portofino,44.336451,9.216672,treno,1,0,0
+mdb-855,Trenord,S04720,Rapallo,44.351103,9.23127,treno,1,0,0
+mdb-855,Trenord,S04722,Chiavari,44.315344,9.322654,treno,1,0,0
+mdb-855,Trenord,S04725,Sestri Levante,44.276111,9.397422,treno,1,0,0
+mdb-855,Trenord,S04731,Levanto,44.17401,9.61575,treno,1,0,0
+mdb-855,Trenord,S04801,Savona,44.307101,8.47128,treno,1,0,0
+mdb-855,Trenord,S05000,Piacenza,45.051954,9.706077,bus|treno,4,58,40
+mdb-855,Trenord,S05009,Fidenza,44.867308,10.063873,treno,1,0,2
+mdb-855,Trenord,S05014,Parma,44.810269,10.328586,bus|treno,2,35,24
+mdb-855,Trenord,S05201,Airolo,46.527601,8.608826,treno,2,5,1
+mdb-855,Trenord,S05204,Faido,46.482996,8.791183,treno,2,5,1
+mdb-855,Trenord,S05209,Biasca,46.352117,8.974118,treno,3,99,101
+mdb-855,Trenord,S05212,Castione,46.225023,9.04174,treno,3,100,102
+mdb-855,Trenord,S05213,Bellinzona,46.195043,9.028973,treno,4,108,106
+mdb-855,Trenord,S05216,Rivera-Bironico,46.124044,8.924995,treno,4,7,6
+mdb-855,Trenord,S05217,Mezzovico,46.094329,8.928544,treno,4,7,6
+mdb-855,Trenord,S05218,Taverne-Torricella,46.056647,8.930393,treno,4,7,6
+mdb-855,Trenord,S05219,Lamone-Cadempino,46.039822,8.93238,treno,4,7,6
+mdb-855,Trenord,S05300,Lugano,46.005018,8.946964,treno,5,141,139
+mdb-855,Trenord,S05301,Lugano Paradiso,45.98884,8.946003,treno,5,141,139
+mdb-855,Trenord,S05302,Melide,45.955723,8.948353,treno,4,107,107
+mdb-855,Trenord,S05303,Maroggia-Melano,45.932386,8.973888,treno,4,107,107
+mdb-855,Trenord,S05306,Balerna,45.846837,9.005028,treno,4,99,70
+mdb-855,Trenord,S05400,Locarno,46.172703,8.801001,treno,1,34,33
+mdb-855,Trenord,S05401,Tenero,46.177433,8.851858,treno,1,34,33
+mdb-855,Trenord,S05402,Gordola,46.179141,8.865771,treno,1,34,33
+mdb-855,Trenord,S05404,Cadenazzo,46.152439,8.941648,bus|treno,3,49,48
+mdb-855,Trenord,S05405,Quartino,46.151297,8.887306,bus|treno,2,15,15
+mdb-855,Trenord,S05406,Magadino-Vira,46.145322,8.85018,bus|treno,2,15,15
+mdb-855,Trenord,S05407,S.Nazzaro,46.135165,8.807053,bus|treno,2,15,15
+mdb-855,Trenord,S05408,Ranzo-S. Abbondio,46.116962,8.77662,bus|treno,2,15,15
+mdb-855,Trenord,S05410,Gerra,46.122079,8.784948,bus|treno,2,14,15
+mdb-855,Trenord,S05412,Riazzino,46.175469,8.886208,treno,1,34,33
+mdb-855,Trenord,S05415,S.Antonino,46.160432,8.973984,treno,2,37,34
+mdb-855,Trenord,S05417,Minusio,46.174016,8.819568,treno,1,34,33
+mdb-855,Trenord,S06000,La Spezia Centrale,44.11153,9.813432,treno,1,0,0
+mdb-855,Trenord,S06005,Carrara Avenza,44.051189,10.062854,treno,1,0,2
+mdb-855,Trenord,S06007,Sarzana,44.109118,9.960424,treno,1,0,2
+mdb-855,Trenord,S06009,Massa Centro,44.023833,10.136181,treno,1,0,2
+mdb-855,Trenord,S06011,Forte Dei Marmi-Seravezza-Querceta,43.977929,10.199424,treno,1,0,2
+mdb-855,Trenord,S06012,Pietrasanta,43.955877,10.22973,treno,1,0,2
+mdb-855,Trenord,S06013,Aulla Lunigiana,44.218832,9.976897,treno,1,0,2
+mdb-855,Trenord,S06040,Viareggio,43.873894,10.252403,treno,1,0,2
+mdb-855,Trenord,S06102,Madesano,44.749359,10.140201,treno,1,0,2
+mdb-855,Trenord,S06153,Fornovo,44.693566,10.10219,treno,1,0,2
+mdb-855,Trenord,S06156,Solignano,44.614156,9.979935,treno,1,0,2
+mdb-855,Trenord,S06158,Berceto,44.555836,9.931981,treno,1,0,2
+mdb-855,Trenord,S06161,Borgo Val Taro,44.486481,9.781113,treno,1,0,2
+mdb-855,Trenord,S06163,Pontremoli,44.372022,9.887441,treno,1,0,2
+mdb-855,Trenord,S06166,Villafranca Bagnone,44.29442,9.948331,treno,1,0,2
+mdb-855,Trenord,S06170,S. Stefano Di Magra,44.156922,9.915508,treno,1,0,2
+mdb-855,Trenord,S06500,Pisa Centrale,43.708475,10.398468,treno,1,0,2
+mdb-855,Trenord,S06501,Pisa S. Rossore,43.723969,10.387936,treno,1,0,2
+mdb-855,Trenord,S09998,Como Camerlata,45.783726,9.080267,bus|treno,9,242,187
+mdb-855,Trenord,S09999,Brescia,45.532522,10.212975,bus|treno,11,258,222
+mdb-855,Trenord,S13143,Mendrisio,45.869121,8.978602,treno,5,172,142
+mdb-855,Trenord,S17451,Brescia Violino,45.54511,10.1685,bus|treno,3,38,32
+mdb-855,Trenord,S19901,Mendrisio S. Martino,45.877426,8.982499,treno,4,107,107
+mdb-855,Trenord,S19919,Stabio,45.84978,8.944491,treno,3,70,40
+mdb-855,Trenord,Z05304,Capolago-Riva S.Vitale,45.90284,8.978875,treno,4,107,107

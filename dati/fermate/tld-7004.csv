@@ -1,0 +1,804 @@
+id_feed,gestore,id_fermata,nome,lat,lon,mezzi,linee,partenze_feriale,partenze_domenica
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,ANG003_602,Campo Alla Fiera,43.538458,12.054552,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,ANG005_602,Via Nova Distributore,43.543596,12.056065,bus,2,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,ANG006_602,Anghiari Centro,43.543706,12.056079,bus,2,3,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,ANG007_602,Santo Stefano,43.543813,12.06163,bus,2,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,ANG008_602,Santo Stefano,43.543745,12.061758,bus,2,3,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,ANG009_602,Tavernelle - Osteria,43.542762,12.027165,bus,2,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,ANG010_602,Tavernelle - Osteria,43.542792,12.027043,bus,1,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,ANG011_602,Ghetto,43.536268,12.094322,bus,1,0,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,ANG012_602,Ghetto,43.536301,12.094477,bus,1,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,ANG018_602,Via Marconi Zi Teresa,43.543673,12.062973,bus,2,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,ANG019_602,Vecchia Stazione,43.543101,12.063633,bus,2,3,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,ANG020_602,Motina Centro,43.571846,12.038317,bus,2,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,ANG021_602,Motina Centro,43.571927,12.038203,bus,2,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,ANG022_602,Ponte Alla Piera,43.585245,11.997124,bus,1,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,ANG023_602,Ponte Alla Piera,43.585486,11.997187,bus,2,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,ANG026_602,San Leo Di Anghiari,43.534076,12.09078,bus,2,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,ANG027_602,San Leo Di Anghiari,43.534019,12.090606,bus,2,3,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,ANG028_602,Tavernelle Centro,43.544105,12.026213,bus,2,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,ANG046_602,Anghiari - La Croce,43.539756,12.052687,bus,2,3,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,ANG047_602,Anghiari - La Croce,43.539861,12.052698,bus,2,3,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,ANG048_602,La Ripa,43.542672,12.054406,bus,2,3,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,ANG049_602,La Ripa,43.542614,12.054536,bus,2,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,ANG050_602,Bv. Motina,43.544269,12.056769,bus,2,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,ANG051_602,Bv. Motina,43.544139,12.056749,bus,2,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,ANG052_602,Carrozzeria Frosina,43.541266,12.066647,bus,2,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,ANG053_602,Rio,43.538668,12.071164,bus,2,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,ANG054_602,Rio,43.538647,12.070997,bus,2,3,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,ANG055_602,Bv. Cantone,43.537911,12.074901,bus,2,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,ANG056_602,Tubbiano,43.537095,12.078137,bus,2,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,ANG057_602,Tubbiano Ritorno,43.537025,12.078269,bus,2,3,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,ANG058_602,Bartuccino,43.535762,12.08604,bus,2,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,ANG059_602,Bartuccino,43.535626,12.086113,bus,2,3,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,ANG065_602,Mezzavia,43.551553,12.082084,bus,1,0,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,ANG067_602,Bv. Palazzo Grande,43.550365,12.078898,bus,1,0,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,ANG069_602,La Maesta',43.54689,12.069839,bus,1,0,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,ANG070_602,Soldini,43.545509,12.066134,bus,1,0,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,ANG078_602,Tavernelle Fornace,43.537586,12.036934,bus,2,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,ANG079_602,Tavernelle Fornace,43.537501,12.036936,bus,1,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,ANG080_602,Bv. Pieve Sovara,43.535887,12.041621,bus,2,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,ANG081_602,Bv. Pieve Sovara,43.535863,12.041721,bus,1,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,ANG082_602,Anghiari Pesa,43.538949,12.047181,bus,2,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,ANG083_602,Anghiari Pesa,43.538912,12.047279,bus,1,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,ANG084_602,Anghiari Stazione Carabinieri,43.540493,12.050513,bus,2,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,ANG085_602,Anghiari Stazione Carabinieri,43.540349,12.051035,bus,1,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,ANG086_602,Ponte Alto,43.546361,12.055474,bus,2,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,ANG087_602,Ponte Alto,43.546345,12.0554,bus,2,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,ANG088_602,Anghiari Fornace,43.552431,12.052109,bus,2,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,ANG089_602,Anghiari Fornace,43.55248,12.052012,bus,2,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,ANG090_602,Bv. Catorcio,43.560258,12.04769,bus,2,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,ANG091_602,Bv. Catorcio,43.560229,12.047628,bus,2,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,ANG092_602,Carrozzeria Frosina,43.541384,12.066179,bus,2,3,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,ANG093_602,Bv. Cantone,43.537904,12.074536,bus,2,3,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,ANG096_602,Bv. Ravagni,43.563286,12.044418,bus,2,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,ANG097_602,Bv. Ravagni,43.563234,12.04437,bus,2,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,ANG098_602,Campalla,43.566203,12.041054,bus,2,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,ANG099_602,Campalla,43.566152,12.040992,bus,2,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,ANG100_602,Bv. Ca' Del Bocca,43.568358,12.039418,bus,2,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,ANG101_602,Bv. Ca' Del Bocca,43.568349,12.039357,bus,2,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,ANG102_602,Bv. Renicci,43.575157,12.03681,bus,2,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,ANG103_602,Bv. Renicci,43.575156,12.03674,bus,2,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,ANG104_602,Bagnolo,43.586292,12.000682,bus,1,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,ANG105_602,Bagnolo,43.58625,12.000718,bus,2,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,ANG109_602,Campo Alla Fiera (Parcheggio),43.538882,12.053273,bus,2,3,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,ANG112_602,Bagnolo,43.556037,12.023779,bus,2,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,ANG113_602,Bagnolo,43.556298,12.023478,bus,1,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,ANG114_602,La Polveriera,43.564774,12.018462,bus,2,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,ANG115_602,La Polveriera,43.564844,12.018409,bus,1,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,ANG117_602,San Leo Bv. Brunelleschi,43.5347,12.087868,bus,2,3,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,ANG137_602,Bv. La Casentina,43.548184,12.073217,bus,1,0,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,ANG142_602,S.P. 47 Magazzino Provincia,43.55789,12.049376,bus,2,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,ANG143_602,S.P. 47 Magazzino Provincia,43.557463,12.049568,bus,2,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,ANG145_602,S.Stefano Nc.47,43.539941,12.068685,bus,2,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,ANG146_602,S.Stefano Nc.47,43.539854,12.068675,bus,2,3,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,ANG148_602,Mezzavia (1) Dir Anghiari,43.553619,12.087499,bus,1,0,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,ANG153_602,Campo Sportivo Santo Stefano,43.544191,12.066867,bus,1,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,ANG154_602,Campo Sportivo Motina,43.567852,12.041847,bus,1,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,ANG198_602,Anghiari Palazzetto,43.542755,12.067093,bus,1,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,BBB001_602,S.R.71 Corsalone Nc.1,43.68451,11.826854,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,BBB002_602,"S.R.71 Corsalone Al Km.177,400",43.686789,11.826063,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,BBB003_602,S.R.71 Bibbiena Al Nc. 32,43.690982,11.817038,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,BBB004_602,S.R.71 Bibbiena Al Nc.10,43.69127,11.814472,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,BBB005_602,S.R.71 Bibbiena Di Fronte Nc.34,43.693656,11.810843,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,BBB006_602,Bibbiena Stazione,43.693536,11.809756,bus,2,12,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,BBB007_602,S.R.71 Bibbiena Di Fronte Nc.16,43.69111,11.814752,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,BBB008_602,S.R.71 Bibbiena Nc.35,43.690957,11.817491,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,BBB009_602,S.R.71 Corsalone Stazione,43.686901,11.825878,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,BBB010_602,Bibbiena Viale Dante Nc.48,43.692807,11.812574,bus,2,3,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,BBB011_602,Bibbiena Viale Dante Nc.46,43.693898,11.813248,bus,2,3,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,BBB012_602,Bibbiena V.Le Dante Nc.59,43.693842,11.813149,bus,1,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,BBB013_602,Bibbiena Viale Dante Nc.24,43.695948,11.814631,bus,2,3,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,BBB014_602,Bibbiena V.Le Michelangelo Nc.4,43.695738,11.81602,bus,2,3,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,BBB015_602,Ss.208 Bibbiena Di Fronte Distributore,43.694524,11.815807,bus,2,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,BBB016_602,"Bibbiena V.Le Michelangelo Al Km.1,300",43.694461,11.815631,bus,2,3,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,BBB017_602,Bibbiena Scuole - Via Turati Nc. 23,43.697333,11.819102,bus,2,3,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,BBB018_602,Ss.208 Bibbiena Nc.18,43.697412,11.818982,bus,2,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,BBB019_602,Ss.208 Bibbiena Ospedale,43.69995,11.820484,bus,2,3,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,BBB020_602,Bibbiena Paese (Poderina),43.70151,11.822238,bus,2,3,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,BBB021_602,"Bibbiena Al Km.2,500",43.702107,11.821379,bus,2,3,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,BBB023_602,"Ss.208 Bibbiena Al Km.2,850",43.705789,11.821204,bus,1,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,BBB027_602,"Ss.208 Catarsena Al Km.6,500",43.716775,11.841091,bus,1,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,BBB030_602,"Bv. Rimbocchi Ss.208 Al Km.9,600",43.716518,11.867071,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,BBB031_602,"Bv. Rimbocchi Ss.208 Al Km.9,500",43.71668,11.86705,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,BBB038_602,"Ss.208 Loc. Treppiede Al Km.9,100",43.715039,11.863941,bus,1,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,BBB039_602,"Ss.208 Loc. Caselle Al Km.8,600",43.713655,11.856113,bus,1,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,BBB040_602,Ss.208 Loc. Lago Di Tripoli,43.721413,11.834876,bus,1,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,BBB041_602,"Ss.208 Bibbiena Al Km.3,500",43.710654,11.823991,bus,1,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,BBB042_602,"Ss.208 Bibbiena Al Km.2,450 Nc.72",43.70223,11.821296,bus,2,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,BBB043_602,Ss.208 Bibbiena Nc.58 Di Fronte Ospedale,43.699714,11.820246,bus,2,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,BBB044_602,Bibbiena V.Le Michelangelo Di Fronte 18,43.696062,11.816238,bus,2,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,BBB045_602,Bibbiena Viale Dante Di Fronte Nc.28,43.695709,11.814313,bus,1,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,BBB046_602,Bibbiena Nc.75 Incrocio Via P.Nenni,43.693129,11.811771,bus,1,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,BBB047_602,Bibbiena Nc.35,43.694611,11.810788,bus,2,4,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,BBB048_602,Bibbiena Nc.79,43.696777,11.81077,bus,2,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,BBB049_602,Bibbiena Nc. 133,43.699249,11.810943,bus,2,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,BBB050_602,Bibbiena Distributore Esso,43.699297,11.81083,bus,2,3,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,BBB051_602,Bibbiena Via Muricini Nc.94,43.700153,11.811508,bus,1,0,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,BBB052_602,Bibbiena Via Muricini Nc.79,43.70023,11.811695,bus,2,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,BBB053_602,Bibbiena Via Muricini Di Fronte Nc.39,43.699699,11.816604,bus,1,0,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,BBB054_602,Bibbiena Via Muricini Ingr.Campo Sportiv,43.699975,11.816729,bus,2,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,BBB055_602,Bibbiena Nc.108,43.696223,11.810602,bus,2,3,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,BBB059_602,S.P.64 Quadrivio Sega Nc.111,43.698871,11.802343,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,BBB060_602,S.P.64 Quadrivio Sega,43.699138,11.802623,bus,1,3,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,BBB072_602,Freggina,43.759592,11.820143,bus,1,0,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,BBB090_602,"S.P.62 Al Km.3,700",43.735981,11.887859,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,BBB091_602,S.P.62 Loc.Valchiusa Nc.47,43.722025,11.874359,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,BBB092_602,S.P.62 Valchiusa Di Fronte Nc.48,43.721832,11.874514,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,BBB093_602,"S.P.62 Al Km.3,700",43.735756,11.888068,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,BBB094_602,"S.P.71 Al Km.180,550",43.705758,11.806196,bus,1,0,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,BBB095_602,"S.P.71 C.Ferrantina Al Km.180,750",43.707677,11.806498,bus,1,0,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,BBB096_602,"S.P.71 Al Km.181,150",43.712039,11.80723,bus,1,0,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,BBB097_602,"S.P.71 Loc. Le Pianacce Al Km.181,600",43.71546,11.807993,bus,1,0,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,BBB098_602,"S.P.71 Loc.Pianacci Al Km.181,600",43.715409,11.807856,bus,1,0,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,BBB099_602,S.P.71 Di Fronte Baraclit,43.719082,11.809182,bus,1,0,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,BBB100_602,S.P.71 Di Fronte Nc.113,43.722467,11.810105,bus,1,0,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,BBB101_602,S.P.71 Nc.113,43.722389,11.80999,bus,1,0,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,BBB102_602,S.P.71 Loc.Candolesi Nc.86,43.725025,11.810616,bus,1,0,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,BBB103_602,S.P.71 Soci Via Nazionale Nc.68,43.727297,11.81102,bus,1,0,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,BBB104_602,S.P.71 Soci Loc. Villa Rossi Nc.26,43.730856,11.811842,bus,1,0,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,BBB105_602,S.P.71 Soci Di Fronte Nc.10,43.733249,11.812433,bus,1,0,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,BBB106_602,Soci Piazza Nc.22,43.736111,11.812867,bus,1,0,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,BBB107_602,S.P.71 Soci Nc.11,43.738828,11.813499,bus,1,0,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,BBB108_602,"S.P.71 Soci La Mausolea Al Km.184,050",43.74208,11.81434,bus,1,0,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,BBB109_602,"S.P.71 Loc. La Pieve Al Km.185,300",43.746787,11.819159,bus,1,0,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,BBB110_602,Partina Piazza Nc.29,43.749617,11.822782,bus,1,0,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,BBB111_602,"S.P.71 Loc. Le Pergole Al Km.186,250",43.753719,11.82627,bus,1,0,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,BBB112_602,"S.P.71 Loc.Ponte Biforco Al Km.188,100",43.766781,11.836147,bus,1,0,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,BBB114_602,S.P.71 Di Fronte Bv.Casa Cacchino,43.768163,11.841236,bus,1,0,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,BBB116_602,S.P.71 Di Fronte Bv.Camaldoli,43.770202,11.844666,bus,1,0,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,BBB118_602,"S.P.71 Di Fronte Casa Cantoniera Km.189,",43.771779,11.849151,bus,1,0,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,BBB123_602,"Pian Del Ponte S.P.71 Al Km.189,650",43.771381,11.86055,bus,1,0,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,BBB125_602,Partina S.P.71 Nc. 64,43.749759,11.822391,bus,1,0,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,BBB126_602,"S.P.71 Loc.La Pieve Al Km.185,325",43.746984,11.819204,bus,1,0,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,BBB127_602,"S.P.71 Loc.La Mausolea Al Km.184,550",43.741846,11.81414,bus,1,0,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,BBB128_602,S.P.71 Soci Nc.40,43.7391,11.81341,bus,1,0,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,BBB129_602,Soci Piazza Nc.5,43.735792,11.812635,bus,1,0,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,BBB131_602,S.P.71 Soci Via Nazionale Nc.1,43.73259,11.81217,bus,1,0,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,BBB132_602,S.P.71 Soci Villa Rossi Nc.19,43.730109,11.811447,bus,1,0,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,BBB133_602,S.P.71 Via Nazionale Nc. 31,43.726865,11.810814,bus,1,0,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,BBB134_602,"S.P.71 Loc.Candolesi Al Km.182,650",43.724706,11.810399,bus,1,0,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,BBB135_602,"S.P.71 Baraclit Al Km.182,000",43.718714,11.808921,bus,1,0,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,BBB136_602,"S.P.71 Al Km.181,200",43.712226,11.807155,bus,1,0,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,BBB137_602,S.P.71 C.Ferrantina Di Fronte Ma.Bo,43.70737,11.806354,bus,1,0,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,BBB138_602,"S.P.71 Al Km.180,500",43.705365,11.806062,bus,1,0,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,BBB146_602,S.S. 208 Della Verna Loc. S.Maria Al Km.,43.713854,11.844524,bus,1,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,BBB155_602,Ss.208 Bibbiena Loc. Casella,43.712802,11.827374,bus,1,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,BBB156_602,Bibbiena Coop Direz. Rotatoria,43.702047,11.804326,bus,1,0,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,BBB157_602,Bibbiena Coop Direz. Soci,43.701768,11.804268,bus,1,0,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,BBB159_602,Partina Via Di Vignarosa Nc. 19,43.751997,11.82267,bus,1,0,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,BDT001_602,Badia Tedalda Centro,43.709164,12.185031,bus,1,3,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,BDT002_602,Badia Tedalda Centro,43.709292,12.185232,bus,1,4,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,BDT005_602,Sant'Andrea,43.706565,12.262089,bus,1,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,BDT017_602,Badia Tedalda Bindi,43.705929,12.185461,bus,1,3,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,BDT018_602,Badia Tedalda Bindi,43.706153,12.185323,bus,1,4,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,BDT020_602,San Cristoforo,43.711226,12.246308,bus,1,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,BDT022_602,La Cupa Bv.,43.70826,12.261328,bus,1,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,BDT023_602,Badia Tedalda Scuole,43.712472,12.182472,bus,1,3,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,BDT023_A_602,Badia Tedalda Scuole (Arrivo),43.712472,12.182472,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,BDT043_602,Caibugatti,43.700857,12.266149,bus,1,0,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CFC004_602,Rassina Stazione,43.649534,11.83615,bus,2,16,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CFC005_602,Rassina Piazza Mazzini Nc.53,43.651852,11.835995,bus,2,6,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CFC006_602,Rassina Paese Piazza Mazzini Nc.28,43.652169,11.834857,bus,2,6,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CFC007_602,S.P.59 Rassina Al Nc.16,43.647684,11.830889,bus,2,6,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CFC008_602,S.P.59 Rassina Di Fronte Nc.16,43.647735,11.831009,bus,2,10,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CFC009_602,"S.P.59 Al Km. 6,250",43.638078,11.832502,bus,1,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CFC010_602,"S.P.59 Al Km.1,750",43.638186,11.832502,bus,1,4,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CFC011_602,S.P.59 Loc.Casa Chioccioli,43.630821,11.83307,bus,1,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CFC012_602,"S.P.59 Al Km.5,00 Di Fronte Nc.29/C",43.629115,11.831591,bus,1,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CFC013_602,"S.P.59 Bv.Catenaia Al Km.4,050",43.624533,11.822834,bus,1,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CFC014_602,S.P.59 Di Fronte Bv. Catenaia,43.624451,11.822852,bus,1,4,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CFC015_602,S.P.59 Nc.11 Bv.Ornina,43.6234,11.820575,bus,1,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CFC016_602,S.P.59 Salutio Di Fronte Bv.Ornina,43.623293,11.82056,bus,1,4,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CFC017_602,S.P.59 Salutio Nc.2,43.621212,11.816939,bus,1,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CFC018_602,S.P.59 Salutio Fondaccio Nc.26,43.618384,11.81332,bus,1,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CFC019_602,S.P.59 Salutio Nc.15/A,43.618376,11.813472,bus,1,4,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CFC020_602,S.P.59 Loc.Molino Al Nc.60,43.615775,11.809936,bus,1,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CFC021_602,S.P.59 Loc. Il Molino Nc.59,43.615729,11.810008,bus,1,4,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CFC022_602,"S.P.59 Al Nc.69/B Al Km.2,350",43.615113,11.806651,bus,1,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CFC023_602,"S.P.59 Al Km. 5,700",43.615037,11.806633,bus,1,4,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CFC024_602,"S.P.59 Al Km.1,850",43.614198,11.80139,bus,1,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CFC025_602,"S.P.59 Loc.Molino Del Bonano Al Km.1,550",43.613707,11.797728,bus,1,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CFC026_602,S.P.59 Loc.Molino Del Bonano Al Nc.67,43.613647,11.797962,bus,1,4,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CFC027_602,"S.P.59 Al Km. 6,050",43.614171,11.801932,bus,1,4,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CFC028_602,S.P.59 Salutio Di Fronte Nc.3,43.621264,11.817214,bus,1,4,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CFC029_602,S.P.59 Al Nc.29/C,43.629276,11.831837,bus,1,4,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CFC030_602,S.P.59 Casa Chioccioli Nc.29/A,43.631427,11.833481,bus,1,4,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CFC031_602,Rassina Paese Piazza Nc.5,43.651764,11.835213,bus,2,10,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CFC032_602,Pieve A Socana Di Fronte Nc.43,43.646871,11.82573,bus,1,5,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CFC033_602,Pieve A Socana Di Fronte Nc. 53,43.646375,11.823413,bus,1,5,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CFC034_602,Pieve A Socana Nc. 53,43.646286,11.823527,bus,1,6,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CFC035_602,S.P.61 Loc. Casaragno,43.646255,11.817509,bus,1,5,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CFC036_602,"S.P.61 Al Km. 2,550",43.646807,11.813361,bus,1,5,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CFC037_602,S.P.61 Bv. Lastraia,43.646781,11.813519,bus,1,6,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CFC038_602,S.P.61 Loc. Querce Grossa Nc.33,43.647406,11.808598,bus,1,5,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CFC039_602,S.P.61 Bv. Le Fontacce,43.64763,11.806276,bus,1,5,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CFC040_602,S.P.61 Loc. Balestro Di Sotto Nc.23/A,43.648845,11.800803,bus,1,5,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CFC041_602,S.P.61 Loc. Rapille,43.649433,11.798825,bus,1,5,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CFC042_602,S.P.61 Loc. Rapille Nc.8,43.649368,11.79873,bus,1,6,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CFC043_602,S.P.61 Loc.Poderino 4/A,43.652068,11.79601,bus,1,5,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CFC044_602,S.P.61 Podere Faeta,43.65281,11.791263,bus,1,5,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CFC045_602,"S.P.61 Podere Faeta Al Km. 3,650",43.652713,11.791379,bus,1,6,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CFC046_602,S.P.61 Castel Focognano Nc. 9/P,43.652895,11.78482,bus,1,5,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CFC056_602,S.P.61 Bv. Pretella,43.651001,11.786259,bus,1,5,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CFC057_602,S.P.61 Incrocio Pretella,43.651131,11.786262,bus,1,6,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CFC058_602,S.P.61 Casa Tiberiani Al Nc.41,43.650504,11.78503,bus,1,5,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CFC059_602,S.P.61 Casatiberiani Di Fronte Nc. 41/A,43.650429,11.784988,bus,1,6,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CFC060_602,"S.P.61 Bv. Cinano Al Km.4,450",43.646816,11.784159,bus,1,5,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CFC061_602,"S.P.61 Bv. Cinano Al Km.1,550",43.646768,11.7843,bus,1,6,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CFC063_602,"S.P.61 Km. 1,700 Di Fronte Bv.Campoccol",43.644284,11.767739,bus,1,5,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CFC064_602,S.P.61 Carda Bv. Nudde,43.643495,11.75346,bus,1,5,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CFC065_602,S.P.61 Bv. Nudde,43.643326,11.753382,bus,1,6,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CFC066_602,S.P.61 Carda Bv. Calleta,43.643493,11.748504,bus,1,5,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CFC067_602,S.P.61 Bv Calleta,43.643399,11.748459,bus,1,6,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CFC068_602,"S.P.61 Calleta Al Km. 0,200",43.646817,11.72929,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CFC069_602,"S.P.61 Calleta Al Km.0,250",43.646649,11.729326,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CFC070_602,Calleta,43.647931,11.727272,bus,1,4,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CFC071_602,S.C. Loc. Molino Di Carda,43.641486,11.741705,bus,1,5,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CFC072_602,S.C. Carda Molino Di Carda,43.641389,11.741628,bus,1,6,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CFC073_602,Carda Nc. 77,43.640658,11.739247,bus,1,5,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CFC074_602,Carda Nc.81,43.640695,11.7394,bus,1,6,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CFC075_602,Carda Paese,43.640759,11.737585,bus,1,9,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CFC076_602,"S.P.61 Al Km. 4,250 Bv. Campoccoli",43.644218,11.768042,bus,1,6,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CFC078_602,S.P.61 Castel Focognano Di Fronte 10/A,43.652662,11.785169,bus,1,6,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CFC079_602,S.P.61 Castel Focognano Opp. Nc. 9/F,43.652943,11.787416,bus,1,6,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CFC080_602,S.P.61 Loc. Poderino Di Fronte Nc.4/A,43.651731,11.79636,bus,1,6,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CFC081_602,S.P.61 Loc. Balestro Di Sotto,43.64869,11.801062,bus,1,6,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CFC082_602,S.P.61 Bv. Le Fontacce Nc.33/C,43.647565,11.806521,bus,1,6,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CFC083_602,S.P.61 Querce Grossa Di Fronte 32/A,43.647303,11.809133,bus,1,6,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CFC084_602,S.P.61 Loc. Casaragno,43.646073,11.817751,bus,1,6,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CFC085_602,S.C. Pieve A Socana Nc. 27,43.646749,11.825948,bus,1,6,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CFC091_602,Rassina Scuole Medie,43.646352,11.833481,bus,1,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CFC096_602,S.P. 59 Loc. Case Nuove Di Soliggine,43.64118,11.830507,bus,1,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CFC097_602,S.P. 59 Loc. Case Nuove Di Soliggine,43.641119,11.83061,bus,1,4,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CFC098_602,S.P.61 Castel Focognano P.Zza M.Liberta,43.653355,11.788098,bus,1,5,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CFC100_602,S.P.59 Rassina Prima Incr. Via A.Moro,43.649512,11.831753,bus,2,10,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CHV005_602,Corsalone Di Fr. Nc.18,43.681766,11.829655,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CHV006_602,Corsalone Deposito,43.68292,11.828124,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CHV066_602,S.P.63 Val Della Meta Nc.24,43.783933,11.901349,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CHV067_602,S.C.Podere La Motta Nc.48,43.777645,11.897258,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CHV068_602,S.C. Bivio Di Fronte Bivio Sala Nuova,43.7751,11.896949,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CHV069_602,S.C. Bivio Sala Nuova,43.775203,11.896968,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CHV070_602,S.C. Loc. Frassineta,43.765919,11.903234,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CHV071_602,S.C.Loc.Podere La Motta Di Fronte Nc.48,43.777691,11.897568,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CHV072_602,S.P.63 Val Della Meta Nc.6,43.782899,11.901308,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CHV073_602,S.P.63 Val Della Meta Nc.19,43.782945,11.901082,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CHV074_602,S.P.63 Corezzo Di Fronte Nc.8,43.769695,11.918653,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CHV075_602,S.P.63 Corezzo Nc.9,43.769669,11.918778,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CHV076_602,S.P.63 Molino Di Corezzo Nc.91,43.762321,11.919706,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CHV077_602,S.P.63 Rimbocchi Nc.44,43.746794,11.923971,bus,1,4,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CHV078_602,S.P.63 Rimbocchi Di Fronte Nc.6,43.746931,11.924079,bus,1,4,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CHV079_602,S.C. Loc. Biforco Nc.39,43.749632,11.93389,bus,1,4,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CHV080_602,S.C. Loc. Biforco Nc.9,43.750057,11.934363,bus,1,4,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CHV081_602,S.C. Loc. Biforco Di Fronte Nc.46,43.749176,11.934649,bus,1,4,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CHV082_602,S.P.62 Loc.Butteroni Al Km.,43.743548,11.912515,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CHV083_602,"S.P.62 Bivio Pezza Al Km.6,000",43.742811,11.907352,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CHV084_602,"S.P.62 Bivio La Casina Al Km.1,800",43.742725,11.9072,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CHV085_602,"S.P.62 Loc. Butteroni Al Km.1,100",43.743317,11.913302,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CHV086_602,"S.P.63 Loc.Molino Di Corezzo Al Km.1,800",43.762615,11.91964,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CHV087_602,S.P.63 Val Della Meta Di Fronte Nc.34,43.783739,11.901385,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CHV095_602,Loc. Montefatucchio (Cimitero),43.739057,11.937686,bus,1,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CPR001_602,Bv. Papiano,43.595655,12.028334,bus,2,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CPR002_602,Bv. Papiano Ritorno,43.595618,12.02828,bus,2,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CPR003_602,Caprese Michelangelo,43.643242,11.985668,bus,2,3,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CPR003_A_602,Caprese Michelangelo (Arrivo),43.643242,11.985668,bus,1,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CPR004_602,Caprese Michelangelo Centro,43.643198,11.985344,bus,2,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CPR005_602,Caprese Michelangelo Scuole,43.64128,11.985643,bus,2,12,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CPR005_A_602,Caprese Michelangelo Scuole (Arrivo),43.64128,11.985643,bus,2,5,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CPR006_602,Borgonuovo,43.624222,11.995828,bus,2,7,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CPR007_602,Localita' Borgonuovo,43.624332,11.995956,bus,1,3,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CPR008_602,Caprese M. Bv. Stadio Direz. Paese,43.638436,11.987531,bus,2,9,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CPR009_602,Caprese Michelangelo Bv. Stadio,43.638447,11.987455,bus,2,9,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CPR010_602,Caroni Di Sopra Direz. Caprese M.,43.617325,11.993008,bus,2,7,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CPR011_602,Caroni Di Sopra,43.61724,11.992998,bus,2,11,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CPR012_602,Fragaiolo,43.650188,11.956045,bus,2,3,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CPR013_602,Gamboli,43.603978,12.01131,bus,2,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CPR014_602,Gamboli,43.603964,12.011231,bus,2,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CPR015_602,Ca' Di Corsino,43.623854,11.991008,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CPR016_602,Caprese Lama,43.646492,11.974352,bus,2,3,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CPR017_602,Caprese Lama,43.646749,11.974344,bus,2,3,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CPR018_602,Manzi,43.60956,12.001377,bus,2,11,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CPR019_602,Manzi,43.609465,12.001344,bus,2,10,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CPR020_602,Centina,43.597967,12.025059,bus,1,3,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CPR021_602,Mazzole,43.661827,11.96907,bus,2,3,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CPR022_602,Mazzole,43.661807,11.969131,bus,2,3,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CPR023_602,Papiano,43.597554,12.013845,bus,1,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CPR024_602,Papiano_V,43.597607,12.013613,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CPR025_602,Ponte Singerna,43.644217,11.997688,bus,2,3,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CPR026_602,Ponte Singerna,43.643878,11.997706,bus,1,3,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CPR027_602,San Cristoforo,43.616345,11.996572,bus,2,7,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CPR028_602,San Cristoforo,43.616352,11.99647,bus,1,3,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CPR029_602,Colle San Polo,43.624746,11.989322,bus,2,7,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CPR030_602,Colle San Polo,43.624718,11.989253,bus,2,11,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CPR031_602,Pantano,43.625755,11.986788,bus,2,6,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CPR032_602,Pantano,43.62571,11.986771,bus,2,10,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CPR033_602,San Casciano,43.653609,12.011162,bus,1,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CPR035_602,Strapolino,43.635115,12.001432,bus,2,3,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CPR036_602,Strapolino,43.635122,12.001365,bus,1,3,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CPR037_602,San Polo,43.621283,11.990828,bus,2,7,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CPR038_602,San Polo,43.621237,11.990748,bus,2,11,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CPR039_602,San Prucino,43.601257,12.005698,bus,2,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CPR040_602,San Prucino,43.601178,12.005796,bus,2,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CPR041_602,Bv. Caroni,43.613387,11.995904,bus,2,12,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CPR042_602,Bv. Caroni,43.61331,11.995878,bus,2,12,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CPR043_602,Bv. Rancoli,43.629209,11.995157,bus,2,7,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CPR044_602,Bv. Rancoli,43.629193,11.994987,bus,1,3,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CPR045_602,Bv. Tifi,43.644855,11.998986,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CPR046_602,Bv. Tifi,43.644977,11.998942,bus,2,3,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CPR047_602,Bv. Marcena,43.660347,12.013426,bus,1,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CPR049_602,S.Giovanni,43.645187,11.979827,bus,2,3,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CPR050_602,S.Giovanni,43.645111,11.979835,bus,2,3,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CPR051_602,Ospedaletto,43.645831,11.976835,bus,2,3,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CPR052_602,Ospedaletto,43.645773,11.976801,bus,2,3,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CPR053_602,Bv. Baccanella,43.648796,11.974196,bus,2,3,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CPR054_602,Bv. Baccanella,43.648819,11.97412,bus,2,3,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CPR055_602,Bv. Poiano,43.65561,11.974098,bus,2,3,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CPR056_602,Bv. Poiano,43.655555,11.974109,bus,2,3,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CPR057_602,Bv. Simonicchi,43.660134,11.964168,bus,2,3,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CPR058_602,Sovaggio,43.667785,11.96859,bus,2,4,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CPR059_602,Bv. Ca' Del Tasso,43.645403,11.96965,bus,2,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CPR060_602,Bv. Ca' Del Tasso,43.645518,11.969607,bus,2,3,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CPR061_602,Ciappi,43.649492,11.965772,bus,2,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CPR062_602,Ciappi,43.64946,11.965828,bus,2,3,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CPR063_602,Fragaiolo,43.651276,11.957238,bus,2,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CPR064_602,Caprese Michelangelo - Il Cerro,43.641425,11.987241,bus,2,3,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CPR065_602,Caprese Michelangelo - Il Cerro,43.641423,11.987156,bus,2,5,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CPR066_602,Zenzano,43.634664,11.986921,bus,2,10,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CPR067_602,Scuola Alberghiera,43.636623,11.987614,bus,2,16,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CPR068_602,Cooperativa,43.629146,11.984192,bus,2,6,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CPR069_602,Cooperativa,43.629145,11.984099,bus,2,10,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CPR070_602,Bv. Simonicchi,43.66026,11.963725,bus,2,3,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CPR071_602,Caprese Lama,43.646672,11.974237,bus,2,4,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CPR072_602,Fragaiolo,43.651268,11.957366,bus,2,3,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CPR073_602,Fonte Moro,43.643638,11.991446,bus,2,3,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CPR074_602,Fonte Moro,43.643812,11.990943,bus,2,3,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CPR075_602,Bv. Covivole,43.646188,12.009746,bus,2,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CPR076_602,Bv. Covivole,43.645783,12.010071,bus,1,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CPR077_602,Bv. Casalino,43.664009,12.017577,bus,1,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CPR079_602,Tozzetto Basso,43.638631,12.000848,bus,1,3,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CPR080_602,Tozzetto Basso,43.638739,12.000929,bus,2,3,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CPR081_602,Mazzole Salutio,43.657055,11.971322,bus,2,3,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CPR082_602,Mazzole Salutio,43.656996,11.971724,bus,2,3,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CPR083_602,Ca' Del Topo,43.653646,11.97466,bus,2,3,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CPR084_602,Ca' Del Topo,43.653561,11.974816,bus,2,3,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CPR085_602,Caprese Lama,43.646526,11.97413,bus,2,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CPR086_602,Manzi (Falegnameria),43.606886,12.005499,bus,2,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CPR087_602,Manzi (Falegnameria),43.606718,12.005489,bus,2,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CPR088_602,Manzi Di Sotto,43.610229,12.001025,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CPR089_602,Zenzano,43.634428,11.986972,bus,2,6,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CPR091_602,Ca' Frascone,43.614078,12.007828,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CPR092_602,Loc. Gruffoli Direz. Chiusi Della Verna,43.660238,11.972519,bus,2,3,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CPR093_602,Loc. Gruffoli Direz. Lama Di Caprese,43.659936,11.971577,bus,2,3,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CPR094_602,Bivio Bigiarino,43.621395,11.994887,bus,2,7,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CPR095_602,Strapolino Alto,43.63367,11.997953,bus,2,4,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CPR096_602,Villette,43.651315,11.951731,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CPR097_602,Casalino,43.659314,12.018002,bus,2,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CPR098_602,Zucchetto,43.607638,12.00256,bus,2,4,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CPR099_602,Talozzi,43.611078,11.999022,bus,1,3,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CPR100_602,Macchione,43.618971,11.989261,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CPR101_602,Strapolino Alto,43.633628,11.99798,bus,1,0,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CPR102_602,Trecciano,43.634471,11.974704,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CSN001_602,"Ss.70 Della Consuma River Piper Km.31,55",43.742423,11.737819,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CSN002_602,"Ss.70 Al Km.31,050",43.744661,11.73196,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CSN003_602,"Ss.70 Borgo Alla Collina Al Km.30,650",43.746242,11.728331,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CSN004_602,Ss.70 Borgo Alla Collina Nc.32,43.750082,11.724582,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CSN005_602,Ss.70 Borgo Alla Collina Nc. 40,43.752327,11.722938,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CSN006_602,S.P.70 Officina Brezzi,43.751908,11.718597,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CSN007_602,S.P.70 Di Fronte Officina Brezzi,43.751751,11.718773,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CSN008_602,S.P.70 Bv.Strada In Casentino,43.748701,11.71868,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CSN009_602,S.P.70 Bv. Borgo Collina Nc.41,43.74859,11.718616,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CSN010_602,"S.P.70 Strada In Casentino Al Km. 0,900",43.747616,11.713574,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CSN011_602,S.P.70 Strada In Casent. Di Fronte Nc.4,43.745275,11.710137,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CSN012_602,S.P.70 Strada In Casentino Nc.4,43.745156,11.710217,bus,1,3,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CSN013_602,Strada In Casentino Piazza Piave,43.741896,11.704898,bus,1,11,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CSN014_602,S.P.70 Strada In Casentino Nc.42,43.747565,11.713814,bus,1,3,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CSN015_602,"S.P.70 Bv. Consuma Al Km.0,100",43.752348,11.722035,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CSN016_602,Borgo Alla Collina Nc.33/A,43.752469,11.721692,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CSN017_602,S.S.70 Borgo Alla Coll Di Fronte Nc.50,43.749975,11.724503,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CSN018_602,Ss.70 Borgo Alla Collina Nc.18,43.746031,11.72848,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CSN019_602,"Ss.70 Della Consuma Al Km. 31,100",43.744319,11.732505,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CSN020_602,"Ss.70 Di Fronte River Piper Al Km.31,600",43.742081,11.737998,bus,1,3,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CSN021_602,"S.P.70 Strada In Casentino Al Km.8,500",43.73928,11.70003,bus,1,5,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CSN022_602,S.P.70 Loc. Colombaia Nc.4,43.735833,11.688699,bus,1,5,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CSN023_602,"S.P.70 Loc. Colombaia Al Km.1,550",43.735759,11.68878,bus,1,4,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CSN024_602,"S.P.70 Rifiglio Al Km.6,900",43.735659,11.68345,bus,1,5,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CSN027_602,S.P.70 Loc. Gualchiere Nc.4,43.734792,11.678604,bus,1,5,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CSN028_602,S.P.70 Loc.Gualchiere Nc.3,43.734667,11.678551,bus,1,4,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CSN029_602,S.P.70 Pagliericcio Di Fronte Nc.8,43.733632,11.675278,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CSN030_602,S.P.70 Pagliericcio Nc.9,43.733846,11.674964,bus,1,3,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CSN031_602,S.P.70 Pagliericcio Bv.Vertelli,43.738635,11.665763,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CSN033_602,S.P.70 Di Fronte Bv. Barbiano,43.739598,11.662706,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CSN034_602,"S.P.70 Bv. Barbiano Al Km 4,200",43.739496,11.662811,bus,1,3,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CSN037_602,S.P.70 Pagliericcio Di Front Bv.Vertelli,43.738326,11.66588,bus,1,3,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CSN038_602,S.P.70 Rifiglio Di Fronte Bv.Caiano,43.735572,11.681242,bus,1,4,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CSN039_602,Bv. Caiano,43.735618,11.681107,bus,1,5,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CSN040_602,"S.P.70 Rifiglio Al Km.2,050",43.735556,11.68383,bus,1,4,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CSN041_602,S.P.70 Prato Di Strada Chiesa,43.735422,11.693727,bus,1,5,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CSN043_602,"S.P.70 Prato Di Strada Al Km.1,100",43.736517,11.695583,bus,1,4,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CSN044_602,S.P.70 Via Xx Settembre Di Fronte Nc.59,43.739381,11.700334,bus,1,4,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CSN060_602,Pagliericcio Nc.21,43.732168,11.675303,bus,1,3,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CSN061_602,"Pagliericcio Al Km.0,250",43.73009,11.673902,bus,1,3,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CSN062_602,"Loc.Rocchetta Al Km.1,000",43.724297,11.66925,bus,1,3,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CSN063_602,"Loc. Rocchetta Al Km.8,500",43.724281,11.669346,bus,1,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CSN064_602,"Pratalutoli Al Km.1,550",43.721012,11.667272,bus,1,3,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CSN065_602,"Pratalutoli Al Km.8,000",43.721031,11.667395,bus,1,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CSN066_602,"Pratalutoli Al Km.1,800",43.718325,11.665486,bus,1,3,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CSN067_602,"Pratalutoli Al Km.7,650",43.718187,11.665444,bus,1,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CSN068_602,"Loc.Castagneto Bv. La Valle Al Km.2,800",43.712369,11.660704,bus,1,3,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CSN069_602,"Cetica Loc.Casandoni Al Km.3,300",43.709296,11.660023,bus,1,3,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CSN070_602,"Cetica Loc.Casandoni Al Km.6,200",43.709454,11.66003,bus,1,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CSN071_602,Cetica Loc. Susanto Nc.142/C,43.711262,11.658725,bus,1,3,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CSN072_602,"Cetica Loc.Poggiolo Al Km.3,900",43.712035,11.65724,bus,1,3,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CSN073_602,"Cetica Loc.Poggiolo Al Km.5,600",43.712055,11.657359,bus,1,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CSN074_602,Cetica Di Fronte Nc.135,43.710827,11.656924,bus,1,6,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CSN075_602,Cetica Nc.135,43.710834,11.657025,bus,1,3,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CSN076_602,Cetica Borgopiano Di Fronte Nc.133,43.710787,11.655914,bus,1,3,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CSN077_602,Cetica Bv.Pratomagno,43.71199,11.654324,bus,1,3,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CSN078_602,"Cetica Bv.Pratomagno Al Km.5,150",43.71211,11.654191,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CSN079_602,Loc. Masseto,43.719067,11.6545,bus,1,3,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CSN080_602,"Trebbio Al Km.5,950",43.721549,11.658724,bus,1,3,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CSN081_602,"Trebbio Al Km.3,550",43.721608,11.658689,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CSN082_602,"San Pancrazio Al Km.6,300",43.724284,11.659563,bus,1,3,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CSN083_602,Le Lastre Nc.162/B,43.727575,11.662277,bus,1,3,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CSN084_602,Le Lastre Nc.150,43.727599,11.662198,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CSN085_602,Bv. Valgianni,43.732749,11.662196,bus,1,3,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CSN086_602,Bv. Valgianni,43.732715,11.662103,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CSN087_602,"Barbianuzzo Al Km.8,400",43.735484,11.663638,bus,1,3,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CSN088_602,"Barbianuzzo Al Km.1,000",43.735341,11.663607,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CSN089_602,Barbiano Centro Nc. 95,43.736774,11.665279,bus,1,3,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CSN090_602,Barbiano Centro Di Fronte Nc.93,43.736587,11.665356,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CSN091_602,Valgianni Nc.130,43.733588,11.656072,bus,1,4,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CSN092_602,San Pancrazio,43.724156,11.65926,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CSN093_602,Loc. Masseto Di Fronte Nc.10,43.719315,11.654674,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CSN094_602,Cetica Loc.Borgopiano Nc.133,43.710615,11.655979,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CSN095_602,Cetica Loc.Susanto,43.711425,11.658513,bus,1,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CSN096_602,"Castagneto Al Km.6,800",43.712744,11.660831,bus,1,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CSN097_602,"Pagliericcio Al Km.9,300",43.730206,11.674118,bus,1,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CSN098_602,Pagliericcio Di Fr. Nc.21 (Dopo Chiesa),43.732212,11.675386,bus,1,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CSN110_602,Borgo Alla Collina 1,43.752239,11.722828,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CSN119_602,Casaccia,43.787962,11.637843,bus,1,0,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CSN121_602,Fonte Allo Spino,43.784592,11.650147,bus,1,0,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CSN122_602,Fonte Allo Spino,43.7846,11.650238,bus,1,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CSN125_602,Strada Di Barbiano Bv. Per Montemignaio,43.739428,11.662848,bus,1,3,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CSN140_602,S.P.70 Loc.Il Mulino,43.744828,11.724565,bus,1,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CSN141_602,S.P.70 Ceramiche Tapinassi,43.744083,11.72824,bus,1,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,CSN142_602,S.P.70 Bv.Borgo Alla Collina Nc.10,43.743064,11.734547,bus,1,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,ORT001_602,"S.P.64 Ponte Toppoli Al Km. 3,700",43.694337,11.790399,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,ORT002_602,"S.P.64 Torrente Monte Al Km. 3,200",43.694027,11.784847,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,ORT003_602,S.P.64 Bv. Poppi,43.694533,11.779047,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,ORT004_602,"S.P.64 Casa Pelle Al Km. 1,950",43.692445,11.771424,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,ORT005_602,"S.P.64 Loc. Pretale Al Km. 1,500",43.690842,11.765476,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,ORT006_602,"S.P.64 Loc.Pretale Al Km.3,500",43.690785,11.765583,bus,1,3,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,ORT007_602,S.Piero In Frassino P.Zza Cavour Nc.2,43.688975,11.764718,bus,1,5,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,ORT008_602,S.Piero In Frassino Nc.30,43.686728,11.762493,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,ORT009_602,S.P.64 S.P.In Frassino Nc.21,43.686645,11.762561,bus,1,3,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,ORT010_602,S.P.64 Ortignano Nc.4,43.682313,11.755703,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,ORT011_602,S.P.64 Nc.8 Di Fronte Mini Conf,43.681716,11.753765,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,ORT012_602,Ortignano Comune (Circolo Arci),43.681395,11.752158,bus,1,3,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,ORT013_602,"S.P.64 Loc. Scasso Al Km. 4,000",43.681541,11.746478,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,ORT014_602,S.P.64 Loc. Ponte Delle Lame,43.681432,11.741058,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,ORT015_602,"S.P.64 Loc. Fonte Mozzi Al Km.2,400",43.679004,11.730243,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,ORT016_602,S.P.64 Raggiolo Incr.Via A.Moro,43.677686,11.712053,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,ORT017_602,S.P.64 Ragg. V.Matteotti Di Fronte Nc.1,43.678395,11.70988,bus,1,0,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,ORT019_602,Raggiolo (Bv. Pratomagno),43.678092,11.710134,bus,1,5,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,ORT020_602,S.P.64 Raggiolo Incr.Via A.Moro,43.677468,11.712722,bus,1,3,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,ORT021_602,S.P.64 Loc. Fonte Mozzi,43.678742,11.729704,bus,1,3,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,ORT022_602,S.P.64 Loc. Ponte Delle Lame,43.681029,11.740234,bus,1,3,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,ORT023_602,"S.P.64 Loc. Scasso Al Km.0,900",43.681429,11.746991,bus,1,3,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,ORT024_602,Via C.Marx Nc.18,43.678933,11.750831,bus,1,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,ORT025_602,Via C.Marx Di Fronte Nc.20,43.679082,11.750827,bus,1,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,ORT026_602,Via C.Marx,43.679043,11.749999,bus,1,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,ORT027_602,Via C.Marx Di Fronte Chiesa,43.677049,11.748878,bus,1,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,ORT028_602,Via C.Marx Chiesa,43.67693,11.748951,bus,1,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,ORT029_602,Ortignano Alto,43.679532,11.746937,bus,1,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,ORT030_602,Via C.Marx,43.67867,11.750335,bus,1,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,ORT031_602,Ortignano Com. Bv. Ortignano Alto,43.680373,11.751213,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,ORT032_602,Ortignano Com. Di Fr. Bv. Ortignano Alto,43.680549,11.751213,bus,1,3,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,ORT033_602,La Villa Di Fronte Nc.5,43.673634,11.750122,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,ORT034_602,Loc. La Villa Di Fronte Nc. 11,43.672631,11.749318,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,ORT035_602,Loc. La Villa Nc. 17,43.672709,11.749427,bus,1,3,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,ORT036_602,Loc. La Villa Via Turati Nc. 52,43.671159,11.749524,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,ORT037_602,Loc. Grossetino,43.669647,11.750606,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,ORT038_602,Loc. Grossetino,43.669762,11.750674,bus,1,3,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,ORT039_602,Badia Tega Nc.10,43.662688,11.744021,bus,1,3,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,ORT040_602,Loc. La Villa Via Turati Nc.21,43.671298,11.749701,bus,1,3,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,ORT041_602,Loc. La Villa Casina Di Sotto,43.673283,11.749926,bus,1,3,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,ORT042_602,Ortignano Comune (Di Fr. Circolo Arci),43.681435,11.752749,bus,1,3,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,ORT043_602,Ortignano Comune Mini Conf,43.681692,11.75402,bus,1,3,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,ORT044_602,Ortignano Comune Bv.S.Martino,43.68241,11.756011,bus,1,3,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,ORT045_602,S.P.64 Loc. Casa Pelle Al Km 3+100,43.691762,11.770311,bus,1,3,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,ORT046_602,"S.P.64 Di Fronte Bv.Poppi Al Km.2,150",43.694509,11.779295,bus,1,3,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,ORT047_602,"S.P.64 Torrente Monte Al Km.1,700",43.693992,11.785372,bus,1,3,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,ORT048_602,"S.P.64 Ponte Toppoli Al Km.1,300",43.694326,11.790867,bus,1,3,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,ORT051_602,Raggiolo (Via Campi),43.676935,11.708138,bus,1,0,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,ORT052_602,S.P.64 Loc. Casa Pelle Al Km 3+182,43.691708,11.769748,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PPP003_602,S.P.64 Loc.Casafiume,43.680127,11.735431,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PPP004_602,S.P.64 Loc. Casa Fiume Nc.140,43.67993,11.735205,bus,1,3,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PPP005_602,Porrena Via Erbosa,43.741209,11.742977,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PPP006_602,Porrena Via Erbosa Dir. Strada In Cas.,43.740993,11.742598,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PPP007_602,Quota,43.685269,11.725958,bus,1,0,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PPP008_602,Loc. San Martino Bv. Quota,43.692319,11.744941,bus,1,0,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PPP009_602,"S.C. Loc Palazzo Al Km.2,400",43.70429,11.762812,bus,1,0,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PPP010_602,S.C.Loc. Il Palazzo,43.704224,11.762568,bus,1,0,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PPP011_602,Loc. San Martino Bv. Quota,43.691876,11.744811,bus,1,0,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PPP012_602,Poppi Stazione,43.730351,11.767817,bus,3,9,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PPP013_602,Ss.70 Poppi Via Roma Di Fronte Nc.48,43.730178,11.767696,bus,2,4,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PPP015_602,Poppi Bv.Quorle,43.724604,11.761967,bus,1,0,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PPP016_602,Poppi Loc. La Crocina Nc.15,43.71972,11.76589,bus,1,0,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PPP017_602,Poppi Paese (Via C.Ascensione),43.721528,11.766678,bus,1,0,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PPP018_602,Poppi Piazza Garibaldi (Di Fr. Edicola),43.728133,11.76833,bus,2,0,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PPP028_602,Ss.70 Poppi Via Fiorentina Di Fr. Nc.15,43.732404,11.764709,bus,1,4,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PPP029_602,Poppi Via Xxv Aprile Nc.24,43.735538,11.764991,bus,1,4,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PPP030_602,Poppi Via Panoramica Nc.43,43.734413,11.767013,bus,1,4,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PPP031_602,Poppi Via Panoramica Di Fronte Nc.11,43.731566,11.769695,bus,1,4,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PPP032_602,Poppi Via Panoramica Nc.9 (Casa La Querc,43.731715,11.769654,bus,1,4,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PPP033_602,"S.P.67 Al Km.8,000",43.735986,11.772889,bus,1,4,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PPP034_602,"S.P.67 Loc. C.Poggio Bandiera Al Km.7,05",43.742267,11.778393,bus,1,4,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PPP035_602,"S.P.67 Loc.Casa Poggio Bandiera Km.2,200",43.74223,11.778228,bus,1,4,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PPP036_602,"S.P.67 Camping La Pineta Al Km.6,750",43.744639,11.781154,bus,1,4,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PPP037_602,S.P.67 Avena Di Fronte Nc.22,43.751414,11.784125,bus,1,4,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PPP038_602,"S.P.67 Avena Cimitero Al Km.5,200",43.755076,11.778292,bus,1,4,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PPP039_602,"S.P.57 Loc.La Casina Al Km.4,400",43.759717,11.779991,bus,1,4,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PPP040_602,"S.P.67 Loc La Casina Al Km.5,00",43.759797,11.779837,bus,1,4,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PPP041_602,S.P.67 Casa Zancagli,43.762954,11.779605,bus,1,4,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PPP042_602,"S.P.67 Loc. Casa Zancagli Al Km.5,700",43.762945,11.779405,bus,1,4,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PPP043_602,"S.P.67 Loc. Orsario Al Km. 2,900",43.769726,11.778081,bus,1,4,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PPP044_602,"S.P.67 Moggiona Al Km.0,300",43.7812,11.788429,bus,1,4,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PPP045_602,"S.P.67 Moggiona Al Km.9,100",43.78114,11.788296,bus,1,4,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PPP046_602,Moggiona Paese,43.782986,11.791641,bus,1,8,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PPP047_602,"S.P.67 Loc. Orsario Al Km.6,600",43.769521,11.777975,bus,1,4,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PPP048_602,"S.P.67 Avena Cimitero Al Km.4,100",43.754878,11.778287,bus,1,4,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PPP049_602,S.P.67 Avena Nc.39,43.750954,11.783973,bus,1,4,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PPP050_602,"S.P.67 Di Fronte Camp.La Pineta Km.2,800",43.744564,11.780916,bus,1,4,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PPP051_602,"S.P.67 Al Km.1,250",43.735417,11.772941,bus,1,4,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PPP052_602,Poppi Via Panoramica Nc.24,43.733904,11.767393,bus,1,4,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PPP053_602,Poppi Via Xxv Aprile Nc.33,43.735276,11.764456,bus,1,4,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PPP054_602,Ss.70 Poppi Via Fiorentina Nc.13,43.732239,11.76497,bus,2,5,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PPP055_602,Ss.70 Poppi P.Zza Risorgimento,43.730401,11.76741,bus,2,5,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PPP056_602,Lierna,43.761098,11.790737,bus,1,4,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PPP057_602,Molino Di Lierna,43.760342,11.785556,bus,1,4,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PPP059_602,Ss.310 Loc. Due Strade Bv. Per Poppi,43.738866,11.751325,bus,1,0,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PPP061_602,Porrena Via Erbosa Di Fronte Nc.1,43.743791,11.745341,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PPP062_602,Ss.310 Porrena Di Fronte Nc.46,43.743795,11.745925,bus,1,0,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PPP064_602,Ss.70 Poppi Via Fiorentina Nc.57,43.732991,11.76198,bus,1,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PPP065_602,Porrena Stazione,43.744479,11.746277,bus,1,4,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PPP066_602,S.P.67 Loc. Moggiona Ponte,43.782929,11.793023,bus,1,4,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PPP084_602,S.P.63 Loc. Storca Di Fronte Nc.115,43.791334,11.889801,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PPP085_602,S.P.63 Di Fronte Bv.Rist.La Quercia,43.791106,11.898816,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PPP086_602,S.P.63 Rist.La Quercia,43.791014,11.898518,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PPP087_602,S.P.63 Loc.Storca Nc.17,43.791408,11.890095,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PPP088_602,S.P.71 Loc.Acquafredda Nc.1,43.78697,11.870267,bus,1,0,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PPP089_602,"S.P.71 Di Fronte Cimitero Al Km.193,500",43.788761,11.87405,bus,1,0,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PPP091_602,S.P.71 Badia Prataglia Nc.2,43.790697,11.877597,bus,1,0,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PPP092_602,S.P.71 Badia Prataglia C.F.S.Arboreto,43.792658,11.876595,bus,1,0,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PPP093_602,S.P.71 Badia Prataglia Nc.32,43.794277,11.87828,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PPP100_602,S.P.71 Badia Prataglia Di Fronte Nc.30,43.7946,11.878172,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PPP112_602,Badia Prataglia P.Zza Del Mercato,43.794879,11.87686,bus,1,4,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PPP113_602,Poppi Paese (P.Zza Amerighi),43.721877,11.766036,bus,1,0,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PPP114_602,Poppi Loc. La Crocina Di Fronte Nc.15,43.720227,11.765899,bus,1,0,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PPP116_602,Poppi Via Nazario Sauro,43.72839,11.767597,bus,1,0,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PPP117_602,Porrena Via Erbosa Nc.1,43.743817,11.745557,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PPP118_602,Ss.70 Loc. Due Strade Dir. Poppi,43.737271,11.75366,bus,1,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PPP120_602,S.P.63 Badia Prataglia Via Andria Dir. C,43.793172,11.885221,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PPP121_602,"S.P.67 Al Km 6,320 Dir. Moggiona",43.74791,11.783633,bus,1,4,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PPP122_602,"S.P.67 Al Km 2,320 Dir. Poppi",43.747607,11.783568,bus,1,4,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PPP125_602,S.P.63 Badia Prataglia Via Andria Dir. P,43.793484,11.88558,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PPP126_602,Lierna Di Fr. Nc.82,43.755668,11.79362,bus,1,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PRS001_602,Stia Stazione,43.794863,11.714805,bus,1,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PRS002_602,Stia Di Fr. Stazione,43.795271,11.713864,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PRS003_602,Pratovecchio P.Zza P.Uccello Di Fr.55a,43.787812,11.720904,bus,1,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PRS004_602,Stia Via D.Liberta' Incr.Via Dell'Artigi,43.806327,11.711829,bus,1,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PRS005_602,Via D.Liber.Di Fronte Incr.Via I Maggio,43.80515,11.709458,bus,1,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PRS006_602,Ss.310 Papiano Di Fronte Nc.28,43.811853,11.711547,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PRS007_602,S.P.72 Pratovecchio Via Monte Nc.8,43.788338,11.725077,bus,1,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PRS008_602,Papiano Di Fronte Bv.Renaccio Di Sopra,43.816162,11.711882,bus,1,3,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PRS009_602,Papiano Bv.Renaccio Di Sopra,43.816256,11.711899,bus,1,4,3
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PRS010_602,Papiano Alto Di Fronte Nc.5,43.817598,11.71143,bus,1,3,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PRS011_602,Papiano Alto Loc. Il Colle,43.819363,11.714528,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PRS012_602,Papiano Alto Loc. Il Colle,43.819373,11.714669,bus,1,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PRS013_602,Papiano Alto Loc. Castello,43.820587,11.711346,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PRS014_602,Papiano Alto Loc. Castello,43.820482,11.71141,bus,1,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PRS015_602,Papiano Loc. Casato,43.820577,11.714412,bus,1,3,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PRS016_602,Papiano Loc. La Piana (Bar),43.81817,11.711323,bus,1,5,3
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PRS017_602,Ss.310 Papiano Loc.Cartiera,43.811685,11.711218,bus,1,3,3
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PRS018_602,Loc. Casalino Chiesa Nc.1/A,43.795846,11.758542,bus,1,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PRS019_602,Stia Via D.Liberta' Incr.Via I Maggio,43.805604,11.70967,bus,1,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PRS020_602,Stia Via D.Liberta' Nc.16,43.805794,11.711522,bus,1,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PRS021_602,Stia V.17 Partigiani Nc.23 Incr.M.Falter,43.80032,11.713817,bus,1,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PRS022_602,Papiano Cartiera,43.814634,11.714629,bus,1,3,3
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PRS023_602,Papiano Cartiera,43.814589,11.715017,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PRS024_602,S.P.72 Loc. Lonnano Nc.76/D,43.799962,11.747231,bus,1,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PRS025_602,S.P.72 Loc. Lonnano Nc.74,43.799998,11.747053,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PRS026_602,S.P.72 Loc. Lonnano 65/A,43.800559,11.74768,bus,1,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PRS027_602,S.P.72 Loc. Lonnano Nc.76/B,43.800528,11.747863,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PRS028_602,Stia Cornici,43.804576,11.70869,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PRS029_602,Stia Cornici,43.8054,11.708389,bus,1,3,3
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PRS030_602,Stia Bv. Ospedale,43.800266,11.709839,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PRS031_602,Stia Bv. Ospedale,43.800308,11.709721,bus,1,3,3
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PRS032_602,"S.P.72 Loc. C.Beco Al Km.2,300",43.794341,11.74513,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PRS033_602,S.P.72 Loc.Molino Del Balzo Bv.Favilli,43.793153,11.740414,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PRS034_602,S.P.72 Loc. Fornaci Nc.51,43.791965,11.738326,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PRS035_602,S.P.72 Pratovecchio Dep.Provincia,43.789934,11.730461,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PRS036_602,S.P.72 Pratovecchio Nc.11,43.788517,11.724956,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PRS037_602,Ponticelli,43.788238,11.62236,bus,1,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PRS038_602,Scarpaccia,43.775984,11.693288,bus,1,0,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PRS039_602,Scarpaccia,43.776424,11.692581,bus,1,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PRS040_602,Palaie,43.787331,11.711238,bus,1,0,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PRS041_602,Bv. Coffia,43.784014,11.705157,bus,1,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PRS042_602,Renaccio,43.780503,11.692475,bus,1,0,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PRS043_602,Renaccio,43.780592,11.692525,bus,1,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PRS044_602,Bv. Camporesi,43.783747,11.699193,bus,1,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PRS045_602,Bv. Camporesi,43.783786,11.699871,bus,1,0,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PRS046_602,Ciano,43.784826,11.708722,bus,1,0,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PRS047_602,Ciano,43.785059,11.708699,bus,1,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PRS048_602,Vaiano,43.778073,11.681694,bus,1,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PRS049_602,Vaiano,43.778021,11.681701,bus,1,0,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PRS053_602,Palaie,43.787245,11.710872,bus,1,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PRS054_602,Bv. Coffia,43.783774,11.704606,bus,1,0,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PRS058_602,Pratovecchio Di Fr. Ferramenta Alberti,43.787995,11.722146,bus,1,0,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PRS059_602,Pratovecchio Ferramenta Alberti,43.788024,11.721994,bus,1,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PRS060_602,Pratovecchio Via Uffenheim Direz. Firenz,43.786601,11.721125,bus,1,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PRS061_602,Pratovecchio Via Uffenheim Direz. Stia,43.786396,11.720937,bus,1,0,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PRS062_602,Pratovecchio Via Rovezzano,43.786423,11.721947,bus,1,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PRS120_602,Casaccia Ritorno,43.788023,11.637869,bus,1,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PRS123_602,Pod. Omomorto,43.781453,11.661144,bus,1,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PRS124_602,Pod. Omomorto,43.781391,11.661157,bus,1,0,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PRS201_602,Stia Paese Via Roma Nc. 26 (Farmacia),43.798293,11.709523,bus,1,3,3
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PRS202_602,Stia Paese Via Roma Nc. 37,43.798347,11.709716,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PRS203_602,Stia Zona Peep (V.Le Partigiani),43.800816,11.714171,bus,1,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PRS204_602,Stia Via D.Liberta' Incr.Via Dell'Artigi,43.806327,11.711829,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PRS205_602,Pratovecchio Via Tramontani Nc.28,43.788171,11.722484,bus,1,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PRS206_602,Pratovecchio P.Zza Stazione Nc.5,43.788037,11.722638,bus,1,3,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PRS208_602,S.P.72 Pratovecchio Via Appenn.Nc.33,43.789749,11.731031,bus,1,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PRS209_602,"S.P.72 Loc.Sedina Al Km.3,600",43.790359,11.73603,bus,1,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PRS210_602,"S.P.72 Loc.Sedina Al Km.1,350",43.790453,11.736032,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PRS211_602,S.P.72 Loc. Fornaci Di Fronte Nc.,43.79081,11.736937,bus,1,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PRS212_602,"S.P.72 Loc. Fornaci Al Km.1,500",43.790853,11.736826,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PRS213_602,"S.P.72 Loc.Fornaci Al Km.3,200",43.792125,11.738967,bus,1,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PRS214_602,"S.P.72 Bv. Favalli Al Km.3,000",43.793076,11.740804,bus,1,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PRS215_602,"S.P.72 Loc.Casa Beco Al Km.2,700",43.794348,11.745573,bus,1,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PRS216_602,"S.C. Loc. Valiana Al Km.0,300",43.794463,11.74995,bus,1,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PRS217_602,"S.C.Loc.Valiana Al Km.2,00",43.79453,11.749813,bus,1,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PRS218_602,Porciano P.Zza George A.Specht,43.809271,11.699862,bus,1,4,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PRS219_602,"S.P.72 Loc. Valiana Al Km.2,050",43.79601,11.74572,bus,1,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PRS220_602,"S.P.72 Al Km.2,900",43.796065,11.745505,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PRS221_602,S.P.72 Loc. Valiana Nc.,43.796866,11.749052,bus,1,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PRS222_602,"S.P.72 Al Nc.31 Km. 0,800",43.799183,11.749859,bus,1,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PRS223_602,S.P.72 Di Fronte Nc.31,43.79932,11.749966,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PRS228_602,S.P.72 Loc. Lonnano Di Fronte Nc.44/B,43.80185,11.746412,bus,1,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PRS229_602,S.P.72 Loc. Lonnano Nc.44/B,43.801789,11.746346,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PRS230_602,Lonnano,43.803448,11.746042,bus,1,3,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PRS231_602,"S.P.72 Al Km.3,300",43.796985,11.74936,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PRS259_602,Pratovecchio Ferramenta Alberti,43.788024,11.721994,bus,1,0,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PRS401_602,Stia Stazione,43.794863,11.714805,bus,1,3,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PRS402_602,Stia Di Fr. Stazione,43.795271,11.713864,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PRS403_602,Pratovecchio P.Zza P.Uccello Di Fr.55a,43.787812,11.720904,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PRS501_602,Stia Paese Via Roma Nc.26 (Farmacia),43.798293,11.709523,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PRS502_602,Stia Paese Via Roma Nc.37,43.798347,11.709716,bus,1,3,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PRS503_602,Stia Zona Peep (V.Le Partigiani),43.800816,11.714171,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PRS505_602,Via D.Liber.Di Fronte Incr.Via I Maggio,43.80515,11.709458,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PRS506_602,Ss.310 Papiano Di Fronte Nc.28,43.811853,11.711547,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PRS508_602,Papiano Di Fronte Bv.Renaccio Di Sopra,43.816162,11.711882,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PRS509_602,Papiano Bv.Renaccio Di Sopra,43.816256,11.711899,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PRS510_602,Papiano Alto Di Fronte Nc.5,43.817598,11.71143,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PRS511_602,Papiano Alto Loc. Il Colle,43.819363,11.714528,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PRS512_602,Papiano Alto Loc. Il Colle,43.819373,11.714669,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PRS513_602,Papiano Alto Loc. Castello,43.820587,11.711346,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PRS514_602,Papiano Alto Loc. Castello,43.820482,11.71141,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PRS515_602,Papiano Loc. Casato,43.820577,11.714412,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PRS516_602,Papiano Loc. La Piana (Bar),43.81817,11.711323,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PRS517_602,Ss.310 Papiano Loc.Cartiera,43.811685,11.711218,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PRS519_602,Stia Via D.Liberta' Incr.Via I Maggio,43.805604,11.70967,bus,1,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PRS520_602,Stia Via D.Liberta' Nc.16,43.805794,11.711522,bus,1,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PRS521_602,Stia V.17 Partigiani Nc.23 Incr.M.Falter,43.80032,11.713817,bus,1,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PRS522_602,Papiano Cartiera,43.814634,11.714629,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PRS523_602,Papiano Cartiera,43.814589,11.715017,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PRS528_602,Stia Cornici,43.804578,11.708734,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PRS529_602,Stia Cornici,43.8054,11.708389,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PRS530_602,Stia Bv. Ospedale,43.800266,11.709839,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PRS531_602,Stia Bv. Ospedale,43.800308,11.709721,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PSS044_602,Bv. Caprese Michelangelo Fontanelle,43.667467,12.014336,bus,1,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PSS107_602,Pieve S.Stefano Carabinieri,43.668552,12.041324,bus,1,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PSS109_602,Ss.208 P.Ve S.Stefano Di Fronte Nc.40,43.670277,12.0394,bus,1,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,PSS137_602,Castellare,43.671344,12.030746,bus,1,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,SSP009_602,Via Marconi (Autostazione),43.5731,12.138816,bus,1,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,SSP011_602,Bar Tiberino,43.560582,12.105929,bus,1,0,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,SSP013_602,Bar Santioni,43.569862,12.126677,bus,1,0,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,SSP014_602,Bar Santioni,43.56967,12.126479,bus,1,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,SSP015_602,Commissariato P.S.,43.572432,12.132599,bus,1,0,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,SSP016_602,Commissariato P.S.,43.572415,12.132824,bus,1,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,SSP019_602,Corpo Del Sole,43.541,12.099256,bus,1,0,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,SSP020_602,Corpo Del Sole,43.540836,12.099274,bus,1,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,SSP021_602,Torricella,43.555068,12.091405,bus,1,0,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,SSP039_602,Calabresi,43.562183,12.116826,bus,1,0,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,SSP058_602,Santa Fiora Zona Ind.Le,43.559353,12.111293,bus,1,0,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,SSP059_602,Casa Bianca,43.548268,12.103164,bus,1,0,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,SSP060_602,Ca' Di Fico,43.557138,12.11057,bus,1,0,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,SSP061_602,Ca' Di Fico,43.5572,12.110781,bus,1,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,SSP062_602,Edil Giorni,43.563946,12.119409,bus,1,0,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,SSP063_602,Edil Giorni,43.563932,12.119632,bus,1,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,SSP064_602,Cose Di Lana,43.561199,12.109982,bus,1,0,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,SSP066_602,Via Dei Tarlati G Shop,43.561416,12.108169,bus,1,0,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,SSP068_602,Via Tarlati Libbia,43.559073,12.101962,bus,1,0,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,SSP172_602,Calabresi,43.562254,12.117077,bus,1,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,SSP173_602,Casa Bianca,43.548458,12.103434,bus,1,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,SST001_602,Sestino,43.708467,12.297098,bus,2,5,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,SST002_602,Colcellalto Bivio,43.720075,12.222897,bus,1,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,SST003_602,Colcellalto Bivio,43.720095,12.222772,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,SST004_602,Casale,43.721988,12.330583,bus,1,0,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,SST005_602,Acquaiola,43.7196,12.295953,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,SST008_602,Motolano,43.71982,12.234005,bus,1,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,SST009_602,Motolano,43.719821,12.23409,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,SST010_602,Monteromano,43.710913,12.321606,bus,1,0,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,SST011_602,Monteromano Bv.,43.710959,12.321627,bus,1,0,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,SST012_602,Petrella,43.744137,12.267901,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,SST013_602,Petrella Massana,43.744156,12.267831,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,SST014_602,Ponte Presale,43.712526,12.200161,bus,1,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,SST015_602,Ponte Presale,43.71307,12.20005,bus,1,4,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,SST016_602,San Donato,43.714416,12.275141,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,SST017_602,San Donato,43.714385,12.275072,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,SST018_602,Valenzano,43.695604,12.277173,bus,1,3,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,SST019_602,Valdiceci,43.749674,12.254011,bus,1,4,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,SST020_602,Ca' Luchina,43.733178,12.299607,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,SST021_602,Ponte Presale Scuole,43.712874,12.201883,bus,1,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,SST022_602,Ponte Presale Scuole,43.712903,12.201819,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,SST023_602,Palazzi,43.709155,12.208346,bus,1,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,SST024_602,Palazzi,43.709161,12.208441,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,SST025_602,Bv. Poderino,43.705149,12.271472,bus,2,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,SST026_602,Bv. Poderino,43.705179,12.271422,bus,2,3,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,SST027_602,Bv. Casale,43.710384,12.340207,bus,1,0,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,SST030_602,Sestino,43.708547,12.297321,bus,2,6,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,SST031_602,Sestino Poste,43.708908,12.299767,bus,2,4,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,SST032_602,Sestino Poste,43.70887,12.299923,bus,2,4,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,SST033_602,Sestino Scuole,43.7095,12.298663,bus,2,8,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,SST033_A_602,Sestino Scuole (Arrivo),43.7095,12.298663,bus,2,4,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,SST034_602,Casale,43.721765,12.33082,bus,1,0,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,SST035_602,Ponte Presale Bv. Marecchiese,43.716462,12.196428,bus,1,4,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,SST036_602,Ponte Presale Bv. Marecchiese,43.716308,12.196504,bus,1,3,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,SST037_602,Calbuffa,43.720694,12.211985,bus,1,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,SST038_602,Calbuffa,43.720818,12.212091,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,SST039_602,Colcellalto Falegnameria,43.720898,12.221374,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,SST040_602,Colcellalto Falegnameria,43.720746,12.221328,bus,1,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,SST041_602,La Villa,43.702375,12.298741,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,SST042_602,Poderino,43.703606,12.272693,bus,2,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,SST045_602,Casa Barboni,43.748967,12.274335,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,SST046_602,La Palazzina,43.711921,12.21193,bus,1,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,SST047_602,Motolano Il Monte,43.717642,12.231466,bus,1,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,SST049_602,Ponte Presale Pesa Dir. Badia,43.714792,12.197697,bus,1,4,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,SST050_602,Ponte Presale Pesa Dir. Sestino,43.715019,12.19739,bus,1,3,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,SST051_602,Ponte Presale Pian Di Rogna,43.717999,12.197254,bus,1,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,SST052_602,Ponte Presale Zona Industriale,43.719474,12.195307,bus,1,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,SST053_602,Acquaiola,43.719567,12.295875,bus,1,2,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,TLL001_602,"S.P.59 Loc.Molino Del Bonano Km.1,250",43.612883,11.795162,bus,1,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,TLL002_602,"S.P.59 Loc.L'Omone Al Km.0,550",43.606004,11.791493,bus,1,5,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,TLL003_602,Talla Piazza Nencetti,43.60184,11.788552,bus,1,5,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,TLL004_602,"S.P.59 Loc.L'Omone Al Km.7,550",43.606356,11.791833,bus,1,5,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,TLL005_602,"S.C. Bv.La Bianca Al Km.0,550",43.611233,11.793442,bus,1,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,TLL006_602,S.C.Loc.Casal Guardia Nc.7,43.617343,11.788214,bus,1,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,TLL007_602,"S.C. Loc. Casa Zinzero Al Km.2,150",43.620016,11.782709,bus,1,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,TLL008_602,"Loc.Casa Zinzero Al Km. 4,100",43.61988,11.782754,bus,1,4,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,TLL009_602,S.C. Loc. Pratucci Nc.40,43.626531,11.77436,bus,1,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,TLL010_602,S.C.Bv Il Borgo Al Nc.56,43.62623,11.772312,bus,1,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,TLL011_602,S.C.Bv.Il Borgo Di Fronte Nc.56,43.62627,11.77251,bus,1,4,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,TLL012_602,"S.C. Loc. Pratucci Al Km.4,600",43.624477,11.770312,bus,1,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,TLL013_602,"S.C.Di Faltona Al Km.4,850",43.623855,11.768867,bus,1,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,TLL014_602,Faltona Nc.7,43.622413,11.767816,bus,1,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,TLL015_602,Faltona Nc.1,43.622331,11.767848,bus,1,4,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,TLL016_602,Faltona Piazza,43.623551,11.765999,bus,1,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,TLL017_602,Faltona Nc.3,43.623451,11.765848,bus,1,4,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,TLL018_602,Faltona Cimitero,43.625715,11.765137,bus,1,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,TLL019_602,Castelnuovo Di Faltona,43.63125,11.763734,bus,1,5,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,TLL020_602,Faltona Cimitero,43.625296,11.765128,bus,1,4,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,TLL021_602,"S.C.Di Faltona Al Km.1,450",43.623981,11.769068,bus,1,4,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,TLL022_602,S.C. Loc.Pratucci Nc.16,43.624369,11.770508,bus,1,4,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,TLL023_602,"S.C. Bv. La Villa Al Km.2,700",43.626211,11.774389,bus,1,4,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,TLL024_602,"S.C.Loc. Casl Guardia Al Km.4,700",43.617518,11.787861,bus,1,4,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,TLL025_602,"S.C.Bv.La Bianca Al Km.5,700",43.611057,11.793242,bus,1,4,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,TLL026_602,S.P.59 Molino Del Bonano Nc.20/A,43.613171,11.795163,bus,1,4,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,TLL027_602,Sp. 59 Bv. Podere Casellini Dir. Rassina,43.609247,11.794726,bus,1,4,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,TLL028_602,Sp. 59 Bv. Podere Casellini Dir. Talla,43.609144,11.794562,bus,1,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,TLL030_602,S.P.59 Talla Di Fronte Nc.5,43.602604,11.789059,bus,1,5,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,TLL031_602,S.C. Faltona Via Chiesaccia Dir. Paese,43.624362,11.77168,bus,1,1,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,TLL032_602,S.C. Faltona Via Chiesaccia Dir. Talla,43.624303,11.771782,bus,1,4,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,TLL062_602,"S.P.61 Al Km. 2,600",43.642832,11.778604,bus,1,5,0
+tld-7004,Autolinee Toscane - Emg Extraurbano Uninone Comuni del Casentino,TLL077_602,"S.P.61 Al Km. 3,250",43.642663,11.7789,bus,1,6,0

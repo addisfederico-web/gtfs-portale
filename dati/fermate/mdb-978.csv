@@ -1,0 +1,1117 @@
+id_feed,gestore,id_fermata,nome,lat,lon,mezzi,linee,partenze_feriale,partenze_domenica
+mdb-978,Trentino Trasporti SpA (TT),1,Baselga Del Bondone,46.078354,11.047183,bus,1,34,17
+mdb-978,Trentino Trasporti SpA (TT),10,Cadine Strada Gardesana,46.088578,11.065061,bus,1,34,17
+mdb-978,Trentino Trasporti SpA (TT),100,"Ss 12 ""Le Caverne""",46.030059,11.132908,bus,3,71,17
+mdb-978,Trentino Trasporti SpA (TT),101,Martignano Formigheta,46.089145,11.133132,bus,3,58,17
+mdb-978,Trentino Trasporti SpA (TT),102,Martignano Formigheta,46.088977,11.133177,bus,3,63,17
+mdb-978,Trentino Trasporti SpA (TT),103,"Martignano ""Chiesa""",46.088719,11.130593,bus,2,59,17
+mdb-978,Trentino Trasporti SpA (TT),104,"Sp 131 ""Maso Pradiscola""",46.083248,11.135662,bus,3,58,17
+mdb-978,Trentino Trasporti SpA (TT),105,"Sp 131 ""Maso Pradiscola""",46.083257,11.135788,bus,3,63,17
+mdb-978,Trentino Trasporti SpA (TT),106,Martignano P.Zza Menghin,46.090133,11.131586,bus,2,52,17
+mdb-978,Trentino Trasporti SpA (TT),107,Martignano P.Zza Menghin,46.090206,11.131471,bus,2,56,17
+mdb-978,Trentino Trasporti SpA (TT),108,Martignano Piazza Canopi,46.089258,11.130976,bus,3,64,17
+mdb-978,Trentino Trasporti SpA (TT),109,"Sp 131 ""Res. Silvana""",46.09764,11.126986,bus,2,21,14
+mdb-978,Trentino Trasporti SpA (TT),11,Cadine Strada Gardesana,46.088767,11.064526,bus,3,38,16
+mdb-978,Trentino Trasporti SpA (TT),110,"Sp 131 ""Res. Silvana""",46.097687,11.12683,bus,3,21,15
+mdb-978,Trentino Trasporti SpA (TT),111,Martignano Ai Bolleri,46.094528,11.130103,bus,2,6,0
+mdb-978,Trentino Trasporti SpA (TT),112,Martignano Ai Bolleri,46.094843,11.129425,bus,3,5,0
+mdb-978,Trentino Trasporti SpA (TT),113,"Sopramonte ""Maso Banal""",46.069001,11.063551,bus,3,58,17
+mdb-978,Trentino Trasporti SpA (TT),115,Sp 131 Al Maso Specchio,46.10449,11.123519,bus,2,21,14
+mdb-978,Trentino Trasporti SpA (TT),116,Sp 131 Al Maso Specchio,46.104411,11.123396,bus,3,21,15
+mdb-978,Trentino Trasporti SpA (TT),117,"Ravina ""Maso Stella""",46.032327,11.112713,bus,1,44,14
+mdb-978,Trentino Trasporti SpA (TT),118,"Ravina ""Maso Stella""",46.032559,11.112917,bus,1,46,15
+mdb-978,Trentino Trasporti SpA (TT),119,Mattarello Piazza Perini,46.00691,11.128386,bus,2,72,0
+mdb-978,Trentino Trasporti SpA (TT),12,Canova Paludi,46.099273,11.109269,bus,2,101,17
+mdb-978,Trentino Trasporti SpA (TT),120,Mattarello Via Nazionale,46.012398,11.1306,bus,1,30,17
+mdb-978,Trentino Trasporti SpA (TT),121,Mattarello Via Nazionale,46.011656,11.130383,bus,3,35,17
+mdb-978,Trentino Trasporti SpA (TT),122,Mattarello Pomeranos,46.013587,11.131547,bus,3,71,17
+mdb-978,Trentino Trasporti SpA (TT),123,"Mattarello ""Ronchi""",46.017229,11.132453,bus,1,67,17
+mdb-978,Trentino Trasporti SpA (TT),124,"Mattarello ""Ronchi""",46.017316,11.132591,bus,3,71,17
+mdb-978,Trentino Trasporti SpA (TT),125,Mattarello S.Leonardo,46.006539,11.127593,bus,3,35,17
+mdb-978,Trentino Trasporti SpA (TT),127,Mattarello Catoni,46.009422,11.128968,bus,3,35,17
+mdb-978,Trentino Trasporti SpA (TT),1278,Corso Bettini Liceo,45.896301,11.043306,bus,8,139,9
+mdb-978,Trentino Trasporti SpA (TT),1279,Corso Bettini Liceo,45.895162,11.043361,bus,8,145,9
+mdb-978,Trentino Trasporti SpA (TT),128,Mattarello Rio Stolzano,46.002959,11.126782,bus,3,35,17
+mdb-978,Trentino Trasporti SpA (TT),1280,"Corso Bettini ""Mart""",45.892943,11.043667,bus,9,142,9
+mdb-978,Trentino Trasporti SpA (TT),1281,"Corso Bettini ""Mart""",45.893097,11.043771,bus,8,139,9
+mdb-978,Trentino Trasporti SpA (TT),1282,Corso Rosmini Via Savioli,45.890979,11.038463,bus,9,180,18
+mdb-978,Trentino Trasporti SpA (TT),1283,Corso Rosmini Monumento,45.890893,11.042737,bus,11,224,24
+mdb-978,Trentino Trasporti SpA (TT),1284,Corso Rosmini Posta,45.890968,11.040933,bus,12,234,28
+mdb-978,Trentino Trasporti SpA (TT),1285,Corso Rosmini Via Savioli,45.890912,11.038264,bus,11,225,24
+mdb-978,Trentino Trasporti SpA (TT),1286,Corso Verona Ospedale,45.882264,11.040343,bus,6,76,9
+mdb-978,Trentino Trasporti SpA (TT),1287,Lizzanella Corso Verona,45.875615,11.034204,bus,2,27,9
+mdb-978,Trentino Trasporti SpA (TT),1289,Corso Verona Ospedale,45.881038,11.039613,bus,3,41,9
+mdb-978,Trentino Trasporti SpA (TT),129,Meano Bivio S.Lazzaro,46.128153,11.1152,bus,1,36,18
+mdb-978,Trentino Trasporti SpA (TT),1290,Via Vicenza Via Cartiera,45.887177,11.05054,bus,1,7,0
+mdb-978,Trentino Trasporti SpA (TT),1291,Via Vicenza Via Cartiera,45.887171,11.050971,bus,1,7,0
+mdb-978,Trentino Trasporti SpA (TT),1292,Chiusole,45.925517,11.05304,bus,3,35,7
+mdb-978,Trentino Trasporti SpA (TT),1293,Chiusole,45.925428,11.05349,bus,2,38,7
+mdb-978,Trentino Trasporti SpA (TT),1295,Costa Capolinea,45.884164,11.072955,bus,2,63,12
+mdb-978,Trentino Trasporti SpA (TT),1296,Sp.2 Loc. Beccache',45.882022,11.071445,bus,2,36,6
+mdb-978,Trentino Trasporti SpA (TT),1297,Marco Via Pinera,45.847951,11.011766,bus,2,35,5
+mdb-978,Trentino Trasporti SpA (TT),1298,Marco Centro,45.843919,11.008619,bus,2,35,5
+mdb-978,Trentino Trasporti SpA (TT),1299,Marco Chiesa,45.841814,11.007836,bus,2,48,7
+mdb-978,Trentino Trasporti SpA (TT),13,"Gardolo ""Materna Paludi""",46.103917,11.108166,bus,2,54,17
+mdb-978,Trentino Trasporti SpA (TT),130,Meano Bivio S.Lazzaro,46.127618,11.115305,bus,1,42,18
+mdb-978,Trentino Trasporti SpA (TT),1300,Marco Via Alla Ghiffa,45.840134,11.009486,bus,2,48,7
+mdb-978,Trentino Trasporti SpA (TT),1301,Marco,45.83687,11.011181,bus,2,99,9
+mdb-978,Trentino Trasporti SpA (TT),1302,Marco Via Alla Ghiffa,45.8402,11.00955,bus,2,51,7
+mdb-978,Trentino Trasporti SpA (TT),1303,Marco Chiesa,45.841461,11.008369,bus,2,51,7
+mdb-978,Trentino Trasporti SpA (TT),1304,Marco Centro,45.843821,11.008624,bus,2,37,4
+mdb-978,Trentino Trasporti SpA (TT),1305,Marco Via Pinera,45.847456,11.011517,bus,2,37,4
+mdb-978,Trentino Trasporti SpA (TT),1307,Nogaredo Via Zuccate,45.912242,11.025615,bus,3,32,9
+mdb-978,Trentino Trasporti SpA (TT),1308,Nogaredo Via Zuccate,45.912297,11.025602,bus,4,29,9
+mdb-978,Trentino Trasporti SpA (TT),1309,"Nomi ""Casa di Riposo""",45.928012,11.076136,bus,2,38,7
+mdb-978,Trentino Trasporti SpA (TT),131,"Sp 76 ""Piac""",46.126807,11.114628,bus,1,66,18
+mdb-978,Trentino Trasporti SpA (TT),1310,Nomi Piazza Springa,45.928796,11.072447,bus,3,83,14
+mdb-978,Trentino Trasporti SpA (TT),1311,Piazzale Orsi Stazione Fs,45.890257,11.034246,bus,12,241,27
+mdb-978,Trentino Trasporti SpA (TT),1312,Stazione Fs,45.890549,11.033982,bus,8,171,19
+mdb-978,Trentino Trasporti SpA (TT),1313,Piazzale S.Giorgio Est,45.895494,11.029596,bus,4,49,0
+mdb-978,Trentino Trasporti SpA (TT),1314,Piazzale S.Giorgio Ovest,45.895553,11.028781,bus,3,26,9
+mdb-978,Trentino Trasporti SpA (TT),1315,Piazzale S.Maria Ospedale,45.883528,11.040645,bus,2,92,8
+mdb-978,Trentino Trasporti SpA (TT),1316,Piazzale S.Maria Ospedale,45.883611,11.04094,bus,9,162,17
+mdb-978,Trentino Trasporti SpA (TT),1318,Piazza Manifattura,45.883841,11.021149,bus,6,44,0
+mdb-978,Trentino Trasporti SpA (TT),1319,Piazza Manifattura,45.883941,11.0211,bus,4,55,9
+mdb-978,Trentino Trasporti SpA (TT),1322,Piazza Podestà,45.886579,11.045563,bus,2,27,0
+mdb-978,Trentino Trasporti SpA (TT),1324,Piazzo,45.92196,11.033338,bus,3,35,9
+mdb-978,Trentino Trasporti SpA (TT),1325,Piazzo,45.922086,11.033671,bus,1,34,9
+mdb-978,Trentino Trasporti SpA (TT),1326,Pomarolo Chiesa,45.926381,11.045389,bus,5,47,9
+mdb-978,Trentino Trasporti SpA (TT),1327,Pomarolo Chiesa,45.926411,11.045788,bus,3,48,7
+mdb-978,Trentino Trasporti SpA (TT),1328,Pomarolo Piazza Degasperi,45.926336,11.042267,bus,5,44,11
+mdb-978,Trentino Trasporti SpA (TT),1329,Pomarolo Piazza Degasperi,45.926273,11.04252,bus,3,42,7
+mdb-978,Trentino Trasporti SpA (TT),133,"Sp 76 ""Maregioli""",46.130566,11.121651,bus,1,66,18
+mdb-978,Trentino Trasporti SpA (TT),1331,S.Ilario Sav,45.908267,11.040545,bus,6,102,9
+mdb-978,Trentino Trasporti SpA (TT),1332,S.Ilario Via Monti,45.910928,11.041107,bus,4,41,0
+mdb-978,Trentino Trasporti SpA (TT),1333,S.Ilario Sav,45.9079,11.040546,bus,6,88,4
+mdb-978,Trentino Trasporti SpA (TT),1334,Sp.2 Loc. Beccache',45.882294,11.072418,bus,2,35,6
+mdb-978,Trentino Trasporti SpA (TT),1335,"Viale Dei Colli ""Distributore""",45.88741,11.059524,bus,2,29,6
+mdb-978,Trentino Trasporti SpA (TT),1337,"Viale Dei Colli ""Distributore""",45.887476,11.059522,bus,1,30,6
+mdb-978,Trentino Trasporti SpA (TT),1338,Sp.2 Fr. Campolongo,45.886965,11.063864,bus,1,30,6
+mdb-978,Trentino Trasporti SpA (TT),1339,Sp.2 Noriglio,45.884288,11.070321,bus,2,38,6
+mdb-978,Trentino Trasporti SpA (TT),134,"Sp 76 ""Maregioli""",46.130305,11.121329,bus,1,70,18
+mdb-978,Trentino Trasporti SpA (TT),1340,Sp.2 Noriglio,45.884322,11.07008,bus,1,1,0
+mdb-978,Trentino Trasporti SpA (TT),1341,Sp.2 Fr. Campolongo,45.886934,11.063942,bus,2,29,6
+mdb-978,Trentino Trasporti SpA (TT),1342,Noriglio Via Dei Cimbri,45.884634,11.069729,bus,2,9,0
+mdb-978,Trentino Trasporti SpA (TT),1343,Lizzana Cristo,45.8669,11.030821,bus,2,53,4
+mdb-978,Trentino Trasporti SpA (TT),1347,Lizzana Cristo,45.867194,11.030778,bus,2,49,5
+mdb-978,Trentino Trasporti SpA (TT),1348,Lizzana Scuole Medie,45.870122,11.031121,bus,4,75,14
+mdb-978,Trentino Trasporti SpA (TT),1349,Lizzana Scuole Medie,45.870153,11.031031,bus,2,53,4
+mdb-978,Trentino Trasporti SpA (TT),135,"Meano ""Campo Sportivo""",46.128287,11.120321,bus,1,66,18
+mdb-978,Trentino Trasporti SpA (TT),1350,Lizzanella Ss.12,45.875541,11.031728,bus,4,121,17
+mdb-978,Trentino Trasporti SpA (TT),1351,Lizzanella Ss.12,45.876134,11.032003,bus,2,97,8
+mdb-978,Trentino Trasporti SpA (TT),1357,Via Benacense Via Fiume,45.881902,11.038149,bus,5,132,17
+mdb-978,Trentino Trasporti SpA (TT),1358,Via Benacense Via Fiume,45.881987,11.038449,bus,2,96,8
+mdb-978,Trentino Trasporti SpA (TT),1359,Via Benacense Parco Ferrari,45.877968,11.033225,bus,4,118,17
+mdb-978,Trentino Trasporti SpA (TT),136,"Meano ""Campo Sportivo""",46.128357,11.119865,bus,1,70,18
+mdb-978,Trentino Trasporti SpA (TT),1360,Via Benacense Scuole Dante,45.879524,11.034866,bus,4,118,17
+mdb-978,Trentino Trasporti SpA (TT),1361,Via Benacense Scuole Dante,45.879687,11.035197,bus,2,96,8
+mdb-978,Trentino Trasporti SpA (TT),1362,Via Benacense Parco Ferrari,45.877967,11.033346,bus,2,96,8
+mdb-978,Trentino Trasporti SpA (TT),1363,Via Cavour Via Riva,45.88728,11.034509,bus,4,46,9
+mdb-978,Trentino Trasporti SpA (TT),1364,Via Cavour,45.887193,11.038491,bus,10,175,17
+mdb-978,Trentino Trasporti SpA (TT),1365,Via Cavour Via Riva,45.88726,11.034203,bus,8,73,17
+mdb-978,Trentino Trasporti SpA (TT),1366,Via Cavour,45.887107,11.038239,bus,8,136,8
+mdb-978,Trentino Trasporti SpA (TT),1367,Via Cesari Stazione Fs,45.89033,11.03564,bus,5,65,9
+mdb-978,Trentino Trasporti SpA (TT),1369,Via Dante Borgo S.Caterina,45.889667,11.040463,bus,3,33,9
+mdb-978,Trentino Trasporti SpA (TT),137,"Meano ""Cimitero""",46.125734,11.118399,bus,1,36,18
+mdb-978,Trentino Trasporti SpA (TT),1370,Via Dante Mon. All'alpino,45.886799,11.040419,bus,8,148,17
+mdb-978,Trentino Trasporti SpA (TT),1371,Via Dante Mon. All'alpino,45.886264,11.040284,bus,9,169,17
+mdb-978,Trentino Trasporti SpA (TT),1372,Viale Dei Colli Sc. Alberghiera,45.891061,11.047352,bus,2,32,6
+mdb-978,Trentino Trasporti SpA (TT),1373,Viale Dei Colli Sc. Alberghiera,45.890999,11.047589,bus,2,32,6
+mdb-978,Trentino Trasporti SpA (TT),1374,Viale Dei Colli S.Biagio,45.890117,11.050075,bus,2,29,6
+mdb-978,Trentino Trasporti SpA (TT),1375,Viale Dei Colli S.Biagio,45.890249,11.050137,bus,1,30,6
+mdb-978,Trentino Trasporti SpA (TT),1376,Via Driopozzo Bivio Solatrix,45.899636,11.044399,bus,6,41,6
+mdb-978,Trentino Trasporti SpA (TT),138,"Meano ""Cimitero""",46.125503,11.118357,bus,1,42,18
+mdb-978,Trentino Trasporti SpA (TT),1380,Via Giovannini,45.906976,11.043227,bus,2,14,0
+mdb-978,Trentino Trasporti SpA (TT),1381,Via Magazol Via Cimarosa,45.89984,11.039956,bus,1,1,0
+mdb-978,Trentino Trasporti SpA (TT),1383,"Via Manzoni ""Dolomiti En.""",45.893302,11.036155,bus,5,23,0
+mdb-978,Trentino Trasporti SpA (TT),1384,"Via Manzoni ""Dolomiti En.""",45.893257,11.036473,bus,5,53,8
+mdb-978,Trentino Trasporti SpA (TT),1385,Via Balista,45.894807,11.032744,bus,3,21,0
+mdb-978,Trentino Trasporti SpA (TT),1386,Via Balista,45.895135,11.032558,bus,4,26,8
+mdb-978,Trentino Trasporti SpA (TT),1388,Via Manzoni Via Paoli,45.892158,11.0394,bus,6,52,8
+mdb-978,Trentino Trasporti SpA (TT),1389,Via Paoli Piazza 25 Aprile,45.893125,11.040071,bus,2,13,8
+mdb-978,Trentino Trasporti SpA (TT),139,"Sp 76 ""Via Rossa""",46.119793,11.111463,bus,1,66,18
+mdb-978,Trentino Trasporti SpA (TT),1391,Via Paoli,45.891405,11.040044,bus,2,3,0
+mdb-978,Trentino Trasporti SpA (TT),1392,Via Pasubio Via Unione,45.887436,11.024869,bus,2,17,0
+mdb-978,Trentino Trasporti SpA (TT),1393,Via Pasubio Viale Vittoria,45.887203,11.030676,bus,2,17,0
+mdb-978,Trentino Trasporti SpA (TT),1394,Via Pasubio Viale Vittoria,45.887291,11.030752,bus,2,4,0
+mdb-978,Trentino Trasporti SpA (TT),1395,Via Pasubio Via Unione,45.887527,11.024528,bus,2,4,0
+mdb-978,Trentino Trasporti SpA (TT),1397,Via A Prato,45.893472,11.03071,bus,3,8,9
+mdb-978,Trentino Trasporti SpA (TT),1398,Via Puccini Via Perosi,45.903744,11.04498,bus,6,41,6
+mdb-978,Trentino Trasporti SpA (TT),1399,Via Puccini Via Donizetti,45.90126,11.046191,bus,6,41,6
+mdb-978,Trentino Trasporti SpA (TT),140,"Sp 76 ""Via Rossa""",46.11965,11.111323,bus,1,70,18
+mdb-978,Trentino Trasporti SpA (TT),1400,Via Pellico Brione,45.904405,11.042574,bus,2,14,0
+mdb-978,Trentino Trasporti SpA (TT),1401,Via Saibanti,45.888197,11.036753,bus,11,207,25
+mdb-978,Trentino Trasporti SpA (TT),1402,Via Saibanti,45.887981,11.036659,bus,4,32,0
+mdb-978,Trentino Trasporti SpA (TT),1404,Piazzale Orsi Ist. Veronesi,45.891409,11.03452,bus,2,19,0
+mdb-978,Trentino Trasporti SpA (TT),1405,Via Tiella,45.907639,11.043746,bus,4,30,5
+mdb-978,Trentino Trasporti SpA (TT),1408,Via Unione Scuole Degasperi,45.885193,11.023238,bus,2,24,0
+mdb-978,Trentino Trasporti SpA (TT),1409,Via Unione Scuole Degasperi,45.885611,11.023154,bus,1,9,0
+mdb-978,Trentino Trasporti SpA (TT),141,Meano Piazza Dell'assunta,46.122693,11.116859,bus,1,36,18
+mdb-978,Trentino Trasporti SpA (TT),1410,"Via Zeni ""Meccatronica""",45.890456,11.032678,bus,1,2,0
+mdb-978,Trentino Trasporti SpA (TT),1411,"Via Zeni ""Meccatronica""",45.89097,11.03262,bus,4,9,9
+mdb-978,Trentino Trasporti SpA (TT),1412,Viale Trento Via Magazol,45.899565,11.042103,bus,5,74,3
+mdb-978,Trentino Trasporti SpA (TT),1413,Viale Trento Via Magazol,45.899753,11.04217,bus,6,77,4
+mdb-978,Trentino Trasporti SpA (TT),1414,Viale Trento Via Brione,45.901664,11.041509,bus,5,74,3
+mdb-978,Trentino Trasporti SpA (TT),1415,Viale Trento Via Brione,45.901469,11.041672,bus,6,77,4
+mdb-978,Trentino Trasporti SpA (TT),1416,Viale Trento Via Salvetti,45.906562,11.040032,bus,6,101,9
+mdb-978,Trentino Trasporti SpA (TT),1417,Viale Trento Via Salvetti,45.906461,11.040139,bus,6,88,4
+mdb-978,Trentino Trasporti SpA (TT),1418,Viale Vittoria Via Zotti,45.88536,11.025501,bus,4,47,9
+mdb-978,Trentino Trasporti SpA (TT),1419,Viale Vittoria Fucine,45.886322,11.028863,bus,4,47,9
+mdb-978,Trentino Trasporti SpA (TT),142,Meano Portoni,46.123508,11.116937,bus,1,42,18
+mdb-978,Trentino Trasporti SpA (TT),1420,Viale Vittoria Via Zotti,45.885258,11.025452,bus,6,20,0
+mdb-978,Trentino Trasporti SpA (TT),1421,Viale Vittoria Fucine,45.886323,11.029127,bus,7,59,8
+mdb-978,Trentino Trasporti SpA (TT),1422,"Ss.12 ""Rovercenter""",45.864467,11.029238,bus,2,50,5
+mdb-978,Trentino Trasporti SpA (TT),1426,Villa Lagarina Via Solari,45.917095,11.028849,bus,3,30,9
+mdb-978,Trentino Trasporti SpA (TT),1427,Villa Lagarina Via Solari,45.916967,11.028762,bus,4,29,9
+mdb-978,Trentino Trasporti SpA (TT),143,Sp 76 Dos di Lamar,46.124991,11.113511,bus,1,66,18
+mdb-978,Trentino Trasporti SpA (TT),1431,Via Craffonara,45.88661,11.034168,bus,7,149,17
+mdb-978,Trentino Trasporti SpA (TT),1433,Via Parteli,45.896415,11.037051,bus,2,14,8
+mdb-978,Trentino Trasporti SpA (TT),1434,Via Pasqui,45.899131,11.037382,bus,2,14,8
+mdb-978,Trentino Trasporti SpA (TT),1437,"Viale Caproni ""Sony""",45.865416,11.01079,bus,1,8,0
+mdb-978,Trentino Trasporti SpA (TT),144,Sp 76 Dos di Lamar,46.124688,11.112827,bus,1,70,18
+mdb-978,Trentino Trasporti SpA (TT),1440,Viale Dell'industria,45.871673,11.020696,bus,2,13,0
+mdb-978,Trentino Trasporti SpA (TT),1442,"Viale Del Lavoro ""Aticarta""",45.866651,11.02347,bus,2,10,0
+mdb-978,Trentino Trasporti SpA (TT),1443,"Viale Del Lavoro ""Rovercenter""",45.863651,11.027037,bus,2,16,0
+mdb-978,Trentino Trasporti SpA (TT),1444,Via S.Maria,45.884706,11.04309,bus,2,26,0
+mdb-978,Trentino Trasporti SpA (TT),1446,Via Zotti Via Cevedale,45.885735,11.025638,bus,3,39,8
+mdb-978,Trentino Trasporti SpA (TT),1447,Via Zotti,45.886244,11.020845,bus,2,13,8
+mdb-978,Trentino Trasporti SpA (TT),145,"Mesiano ""Fac. Ingegneria""",46.067111,11.139552,bus,3,94,17
+mdb-978,Trentino Trasporti SpA (TT),146,"Mesiano ""Fac. Ingegneria""",46.067201,11.139594,bus,3,83,17
+mdb-978,Trentino Trasporti SpA (TT),147,"Mesiano ""Stazione Fs""",46.064922,11.141795,bus,3,94,17
+mdb-978,Trentino Trasporti SpA (TT),148,"Mesiano ""Stazione Fs""",46.065054,11.141743,bus,3,83,17
+mdb-978,Trentino Trasporti SpA (TT),149,Povo Valoni,46.065426,11.146084,bus,3,94,17
+mdb-978,Trentino Trasporti SpA (TT),15,Asiago S.Bartolameo,46.047706,11.137591,bus,1,54,16
+mdb-978,Trentino Trasporti SpA (TT),150,Povo Valoni,46.065751,11.146343,bus,3,83,17
+mdb-978,Trentino Trasporti SpA (TT),1504,"Via Fornaci ""Texbond""",45.859884,11.005372,bus,1,3,0
+mdb-978,Trentino Trasporti SpA (TT),151,Montevaccino,46.108248,11.14267,bus,3,42,29
+mdb-978,Trentino Trasporti SpA (TT),152,Montevaccino di Sotto,46.109413,11.140128,bus,2,21,14
+mdb-978,Trentino Trasporti SpA (TT),153,Montevaccino di Sotto,46.109498,11.140077,bus,3,21,15
+mdb-978,Trentino Trasporti SpA (TT),154,"Sp 131 ""Paganin""",46.106369,11.137467,bus,2,21,14
+mdb-978,Trentino Trasporti SpA (TT),155,"Sp 131 ""Paganin""",46.106393,11.137553,bus,3,21,15
+mdb-978,Trentino Trasporti SpA (TT),156,"M.Vaccino ""Maso Librar""",46.11041,11.138496,bus,2,21,14
+mdb-978,Trentino Trasporti SpA (TT),157,"M.Vaccino ""Maso Librar""",46.110514,11.138462,bus,3,21,15
+mdb-978,Trentino Trasporti SpA (TT),158,"Ss 45 ""Montevideo""",46.080315,11.098555,bus,1,66,17
+mdb-978,Trentino Trasporti SpA (TT),159,Villazzano Valnigra,46.052083,11.146588,bus,2,27,0
+mdb-978,Trentino Trasporti SpA (TT),160,Villazzano Valnigra,46.052091,11.146369,bus,3,27,0
+mdb-978,Trentino Trasporti SpA (TT),161,Oltrecastello,46.072734,11.161992,bus,1,94,34
+mdb-978,Trentino Trasporti SpA (TT),162,F.Lli Fontana Gen. Cantore,46.076884,11.118989,bus,4,130,32
+mdb-978,Trentino Trasporti SpA (TT),163,"Piazza Dante ""Palazzo Pat""",46.072301,11.120437,bus,7,144,33
+mdb-978,Trentino Trasporti SpA (TT),165,Piazza di Fiera,46.065117,11.123289,bus,8,352,83
+mdb-978,Trentino Trasporti SpA (TT),166,S.Francesco Porta Nuova,46.06689,11.126409,bus,9,402,83
+mdb-978,Trentino Trasporti SpA (TT),167,Piazza Vicenza,46.062096,11.132883,bus,2,98,16
+mdb-978,Trentino Trasporti SpA (TT),168,Piazza Vicenza,46.062261,11.132819,bus,2,97,16
+mdb-978,Trentino Trasporti SpA (TT),1685,Via Macello,45.894294,11.032821,bus,4,5,0
+mdb-978,Trentino Trasporti SpA (TT),17,"Cognola ""Toresela""",46.07889,11.153522,bus,2,51,17
+mdb-978,Trentino Trasporti SpA (TT),171,"Brescia ""Piedicastello""",46.070815,11.113433,bus,3,145,32
+mdb-978,Trentino Trasporti SpA (TT),172,"Brescia ""Piedicastello""",46.070531,11.111447,bus,4,150,31
+mdb-978,Trentino Trasporti SpA (TT),173,Tangenziale Ovest Pezcoller,46.047882,11.11346,bus,3,78,15
+mdb-978,Trentino Trasporti SpA (TT),174,Ponte Lodovico,46.069376,11.138945,bus,4,131,17
+mdb-978,Trentino Trasporti SpA (TT),175,Ponte Lodovico,46.069514,11.140184,bus,3,83,17
+mdb-978,Trentino Trasporti SpA (TT),176,"Venezia ""Port'aquila""",46.069863,11.12824,bus,3,122,17
+mdb-978,Trentino Trasporti SpA (TT),177,"Cervara ""Port'aquila""",46.070192,11.128072,bus,2,72,31
+mdb-978,Trentino Trasporti SpA (TT),178,"Cervara ""Port'aquila""",46.070054,11.12791,bus,3,84,32
+mdb-978,Trentino Trasporti SpA (TT),179,Spré Pinara,46.06749,11.161268,bus,2,56,17
+mdb-978,Trentino Trasporti SpA (TT),18,"Cognola ""Toresela""",46.078916,11.154062,bus,2,49,17
+mdb-978,Trentino Trasporti SpA (TT),180,Spré Pinara,46.067189,11.160763,bus,2,56,17
+mdb-978,Trentino Trasporti SpA (TT),181,"Povo ""Casa di Riposo""",46.065739,11.159706,bus,2,56,17
+mdb-978,Trentino Trasporti SpA (TT),182,"Povo ""Casa di Riposo""",46.065543,11.159557,bus,2,56,17
+mdb-978,Trentino Trasporti SpA (TT),183,"Povo ""Centro Civico""",46.06411,11.151992,bus,3,72,17
+mdb-978,Trentino Trasporti SpA (TT),184,"Povo ""Centro Civico""",46.06387,11.151952,bus,5,74,17
+mdb-978,Trentino Trasporti SpA (TT),185,Povo S.Agata,46.066341,11.156734,bus,5,107,17
+mdb-978,Trentino Trasporti SpA (TT),186,Povo Piazza Manci,46.065879,11.154677,bus,5,107,17
+mdb-978,Trentino Trasporti SpA (TT),187,Povo Piazza Manci,46.065939,11.154528,bus,7,110,17
+mdb-978,Trentino Trasporti SpA (TT),188,"Povo ""Fac. Scienze""",46.063156,11.150091,bus,1,50,17
+mdb-978,Trentino Trasporti SpA (TT),189,"Povo ""Fac. Scienze""",46.063282,11.150174,bus,3,51,17
+mdb-978,Trentino Trasporti SpA (TT),19,Cognola Bivio Civezzano,46.080507,11.158307,bus,2,51,17
+mdb-978,Trentino Trasporti SpA (TT),190,"Povo ""Polo Sociale""",46.06546,11.158013,bus,2,56,17
+mdb-978,Trentino Trasporti SpA (TT),191,"Povo ""Polo Sociale""",46.065689,11.157889,bus,2,56,17
+mdb-978,Trentino Trasporti SpA (TT),192,Ravina Masere,46.039007,11.111595,bus,1,90,29
+mdb-978,Trentino Trasporti SpA (TT),193,Ravina Masere,46.039311,11.112405,bus,3,107,29
+mdb-978,Trentino Trasporti SpA (TT),194,"Ravina ""Case Itea""",46.037329,11.114055,bus,3,60,14
+mdb-978,Trentino Trasporti SpA (TT),195,"Ravina ""Case Itea""",46.037956,11.114081,bus,2,105,29
+mdb-978,Trentino Trasporti SpA (TT),196,Ravina Chiesa,46.03773,11.107763,bus,2,20,29
+mdb-978,Trentino Trasporti SpA (TT),197,Ravina Piazza,46.038007,11.108836,bus,3,108,29
+mdb-978,Trentino Trasporti SpA (TT),198,Ravina Per Belvedere,46.04147,11.106068,bus,2,20,29
+mdb-978,Trentino Trasporti SpA (TT),199,Ravina Per Belvedere,46.040947,11.106338,bus,3,20,29
+mdb-978,Trentino Trasporti SpA (TT),2,Baselga Del Bondone,46.078528,11.047586,bus,3,38,16
+mdb-978,Trentino Trasporti SpA (TT),20,Cognola Bivio Civezzano,46.080506,11.158409,bus,2,49,17
+mdb-978,Trentino Trasporti SpA (TT),200,Ravina Del Ponte,46.041069,11.113113,bus,1,1,0
+mdb-978,Trentino Trasporti SpA (TT),201,Ravina Del Ponte,46.041193,11.113139,bus,1,17,0
+mdb-978,Trentino Trasporti SpA (TT),202,"Piazza Dante ""Pal. Regione""",46.071751,11.1214,bus,10,313,101
+mdb-978,Trentino Trasporti SpA (TT),203,Romagnano Nord,46.020118,11.110866,bus,1,44,14
+mdb-978,Trentino Trasporti SpA (TT),204,Romagnano Nord,46.020034,11.110896,bus,1,46,15
+mdb-978,Trentino Trasporti SpA (TT),205,Romagnano Fontanelle,46.015241,11.107137,bus,1,44,14
+mdb-978,Trentino Trasporti SpA (TT),206,Romagnano Fontanelle,46.014549,11.106708,bus,1,46,15
+mdb-978,Trentino Trasporti SpA (TT),207,Romagnano 7 Fontane,46.014708,11.105053,bus,1,44,14
+mdb-978,Trentino Trasporti SpA (TT),208,Romagnano Piazza Condini,46.017727,11.10587,bus,1,90,29
+mdb-978,Trentino Trasporti SpA (TT),209,Romagnano Sud,46.013013,11.105542,bus,1,44,14
+mdb-978,Trentino Trasporti SpA (TT),21,"Cognola ""Centro Civico""",46.07644,11.141608,bus,3,105,17
+mdb-978,Trentino Trasporti SpA (TT),210,Romagnano Sud,46.01213,11.104968,bus,1,46,15
+mdb-978,Trentino Trasporti SpA (TT),211,Romagnano Rimoni,46.016805,11.108328,bus,1,44,14
+mdb-978,Trentino Trasporti SpA (TT),212,Romagnano Rimoni,46.016465,11.108234,bus,1,46,15
+mdb-978,Trentino Trasporti SpA (TT),2120,"Zambra ""Top Center""",46.091131,11.117806,bus,1,14,0
+mdb-978,Trentino Trasporti SpA (TT),213,Roncafort,46.101226,11.101583,bus,2,83,17
+mdb-978,Trentino Trasporti SpA (TT),214,"Ss 12 ""Zona Ind.Le Ftm""",46.120375,11.105848,bus,3,51,33
+mdb-978,Trentino Trasporti SpA (TT),215,Povo Salé,46.062025,11.151318,bus,3,72,17
+mdb-978,Trentino Trasporti SpA (TT),216,Povo Salé,46.062005,11.150887,bus,5,74,17
+mdb-978,Trentino Trasporti SpA (TT),217,"Verona ""S.Bartolameo""",46.050654,11.130531,bus,5,219,62
+mdb-978,Trentino Trasporti SpA (TT),218,"Verona ""S.Bartolameo""",46.051053,11.130406,bus,5,166,35
+mdb-978,Trentino Trasporti SpA (TT),2189,"Piazza Dante ""Dogana""",46.072531,11.119934,bus,9,208,66
+mdb-978,Trentino Trasporti SpA (TT),219,San Donà,46.07157,11.138357,bus,3,61,17
+mdb-978,Trentino Trasporti SpA (TT),22,Cognola Grezoni,46.075937,11.146884,bus,2,49,17
+mdb-978,Trentino Trasporti SpA (TT),220,"San Donà ""Chiesa""",46.072151,11.138386,bus,4,62,17
+mdb-978,Trentino Trasporti SpA (TT),2213,Bivio Per Senter,45.881227,11.077484,bus,1,7,0
+mdb-978,Trentino Trasporti SpA (TT),2214,Bivio Per Senter,45.881368,11.077601,bus,2,8,0
+mdb-978,Trentino Trasporti SpA (TT),2215,Brancolino,45.902202,11.020328,bus,2,15,0
+mdb-978,Trentino Trasporti SpA (TT),2216,Brancolino,45.902262,11.020302,bus,2,17,0
+mdb-978,Trentino Trasporti SpA (TT),2217,Brancolino Sp.90,45.900676,11.02045,bus,2,17,0
+mdb-978,Trentino Trasporti SpA (TT),2218,Brancolino Sp.90,45.900782,11.020738,bus,2,16,0
+mdb-978,Trentino Trasporti SpA (TT),2219,Casa Del Falegname,45.885863,11.076374,bus,1,7,0
+mdb-978,Trentino Trasporti SpA (TT),222,San Donà,46.070882,11.139489,bus,4,62,17
+mdb-978,Trentino Trasporti SpA (TT),2220,Casa Del Falegname,45.885592,11.076418,bus,2,8,0
+mdb-978,Trentino Trasporti SpA (TT),2221,Casa Nel Bosco,45.882463,11.076427,bus,1,7,0
+mdb-978,Trentino Trasporti SpA (TT),2222,Casa Nel Bosco,45.882368,11.076445,bus,2,8,0
+mdb-978,Trentino Trasporti SpA (TT),2223,Castellano Centro,45.923336,11.0078,bus,2,10,0
+mdb-978,Trentino Trasporti SpA (TT),2224,Cisterna,45.883095,11.086366,bus,1,7,0
+mdb-978,Trentino Trasporti SpA (TT),2225,Cisterna,45.88321,11.086375,bus,2,8,0
+mdb-978,Trentino Trasporti SpA (TT),2226,Cornale',45.881595,11.010857,bus,4,45,8
+mdb-978,Trentino Trasporti SpA (TT),2227,Cornale',45.8815,11.010617,bus,4,46,9
+mdb-978,Trentino Trasporti SpA (TT),2229,Folaso,45.887106,11.001157,bus,2,14,0
+mdb-978,Trentino Trasporti SpA (TT),223,Lamar Sponda Trentina,46.134482,11.111548,bus,3,51,33
+mdb-978,Trentino Trasporti SpA (TT),2230,Folaso,45.887198,11.001276,bus,2,15,0
+mdb-978,Trentino Trasporti SpA (TT),2231,Isera Via Rosina,45.887495,11.010432,bus,3,31,0
+mdb-978,Trentino Trasporti SpA (TT),2232,Isera Via Rosina,45.887748,11.010732,bus,4,32,9
+mdb-978,Trentino Trasporti SpA (TT),2233,Isera Cimitero,45.888649,11.011896,bus,3,31,0
+mdb-978,Trentino Trasporti SpA (TT),2234,Isera Cimitero,45.888525,11.011727,bus,4,32,9
+mdb-978,Trentino Trasporti SpA (TT),2237,Lenzima,45.878365,10.992341,bus,2,29,0
+mdb-978,Trentino Trasporti SpA (TT),2238,Marano,45.89591,11.01556,bus,2,17,0
+mdb-978,Trentino Trasporti SpA (TT),2239,Marano,45.895781,11.015525,bus,2,15,0
+mdb-978,Trentino Trasporti SpA (TT),224,San Lazzaro Ponte Avisio,46.137891,11.118434,bus,3,51,33
+mdb-978,Trentino Trasporti SpA (TT),2240,Maso Mortal,45.882697,11.079603,bus,1,7,0
+mdb-978,Trentino Trasporti SpA (TT),2241,Maso Mortal,45.882929,11.079489,bus,2,8,0
+mdb-978,Trentino Trasporti SpA (TT),2242,Moietto,45.894924,11.085843,bus,2,9,0
+mdb-978,Trentino Trasporti SpA (TT),2244,Molina,45.85531,10.986379,bus,1,45,6
+mdb-978,Trentino Trasporti SpA (TT),2245,Mori Bar Centrale,45.851635,10.978754,bus,1,48,6
+mdb-978,Trentino Trasporti SpA (TT),2248,Mori Piazzale Kennedy,45.851649,10.979132,bus,1,48,6
+mdb-978,Trentino Trasporti SpA (TT),2249,Mori Via Don Sturzo,45.853242,10.970128,bus,1,90,12
+mdb-978,Trentino Trasporti SpA (TT),2253,Noarna,45.911054,11.012437,bus,1,15,0
+mdb-978,Trentino Trasporti SpA (TT),2254,Noarna,45.910819,11.012392,bus,1,15,0
+mdb-978,Trentino Trasporti SpA (TT),2255,Nogaredo Municipio,45.912024,11.022972,bus,1,15,0
+mdb-978,Trentino Trasporti SpA (TT),2256,Nogaredo Municipio,45.911972,11.02303,bus,1,15,0
+mdb-978,Trentino Trasporti SpA (TT),2257,Nogaredo Vignai,45.910757,11.019974,bus,1,15,0
+mdb-978,Trentino Trasporti SpA (TT),2259,Nogaredo Scuole Elementari,45.909122,11.022514,bus,2,15,0
+mdb-978,Trentino Trasporti SpA (TT),226,San Rocco Torricelle,46.038494,11.145576,bus,4,78,32
+mdb-978,Trentino Trasporti SpA (TT),2260,Nogaredo Scuole Elementari,45.909039,11.022329,bus,2,15,0
+mdb-978,Trentino Trasporti SpA (TT),2261,Villa Lagarina Via Marconi,45.915541,11.027716,bus,4,29,9
+mdb-978,Trentino Trasporti SpA (TT),2262,Villa Lagarina Via Marconi,45.914882,11.027749,bus,3,31,9
+mdb-978,Trentino Trasporti SpA (TT),2265,Noriglio Cassa Rurale,45.883624,11.06918,bus,1,7,0
+mdb-978,Trentino Trasporti SpA (TT),2266,Noriglio Mon. Ai Caduti,45.88366,11.070394,bus,2,7,0
+mdb-978,Trentino Trasporti SpA (TT),2267,Patone,45.902576,11.000318,bus,2,15,0
+mdb-978,Trentino Trasporti SpA (TT),2268,Pedersano Capolinea,45.922601,11.020511,bus,2,34,0
+mdb-978,Trentino Trasporti SpA (TT),227,San Rocco Piazza,46.03626,11.146204,bus,4,81,32
+mdb-978,Trentino Trasporti SpA (TT),2271,Pedersano Centro,45.918031,11.019739,bus,2,21,0
+mdb-978,Trentino Trasporti SpA (TT),2272,Pedersano Centro,45.917944,11.019758,bus,2,22,0
+mdb-978,Trentino Trasporti SpA (TT),2273,Piazza Filzi Via Del Porto,45.884129,11.017931,bus,6,52,8
+mdb-978,Trentino Trasporti SpA (TT),2274,Ravazzone,45.85999,10.991196,bus,1,46,6
+mdb-978,Trentino Trasporti SpA (TT),2275,Mori Stazione Via Stazione,45.861992,11.000492,bus,1,46,6
+mdb-978,Trentino Trasporti SpA (TT),2276,Mori Stazione Via Stazione,45.861915,11.000478,bus,1,46,6
+mdb-978,Trentino Trasporti SpA (TT),2277,Reviano,45.891134,11.007297,bus,2,14,0
+mdb-978,Trentino Trasporti SpA (TT),2278,Reviano,45.891551,11.007123,bus,2,15,0
+mdb-978,Trentino Trasporti SpA (TT),228,Piazza Madonna Delle Laste,46.074105,11.135279,bus,1,18,0
+mdb-978,Trentino Trasporti SpA (TT),2281,S.Ilario Iti,45.910898,11.041947,bus,2,18,0
+mdb-978,Trentino Trasporti SpA (TT),2282,S.Ilario Iti,45.909862,11.041587,bus,2,20,0
+mdb-978,Trentino Trasporti SpA (TT),2283,S.Ilario Via Stroperi,45.912522,11.043825,bus,2,18,0
+mdb-978,Trentino Trasporti SpA (TT),2284,S.Ilario Via Stroperi,45.912602,11.044046,bus,2,20,0
+mdb-978,Trentino Trasporti SpA (TT),2285,Sp.20 S.Sisinio,45.925111,11.021159,bus,2,10,0
+mdb-978,Trentino Trasporti SpA (TT),2288,Sp.20 S.Sisinio,45.925088,11.021076,bus,2,11,0
+mdb-978,Trentino Trasporti SpA (TT),2289,"Ss.240 ""Millennium Sud""",45.868636,11.014105,bus,2,59,4
+mdb-978,Trentino Trasporti SpA (TT),229,Sopramonte Piazza Oveno,46.071342,11.059187,bus,1,54,17
+mdb-978,Trentino Trasporti SpA (TT),2291,"Ss.240 ""Millennium Sud""",45.868695,11.014031,bus,2,53,3
+mdb-978,Trentino Trasporti SpA (TT),2292,Ravazzone,45.858898,10.990652,bus,1,46,6
+mdb-978,Trentino Trasporti SpA (TT),2293,"Ss.240 ""Millennium Nord""",45.870196,11.016625,bus,2,53,3
+mdb-978,Trentino Trasporti SpA (TT),2294,"Ss.240 ""Millennium Nord""",45.870509,11.017269,bus,2,59,4
+mdb-978,Trentino Trasporti SpA (TT),2295,Saltaria,45.895289,11.067315,bus,2,9,0
+mdb-978,Trentino Trasporti SpA (TT),2296,Saltaria,45.895198,11.06739,bus,2,10,0
+mdb-978,Trentino Trasporti SpA (TT),2297,Sano,45.846311,10.95152,bus,1,7,0
+mdb-978,Trentino Trasporti SpA (TT),2298,Sasso,45.904083,11.013562,bus,1,15,0
+mdb-978,Trentino Trasporti SpA (TT),2299,Sasso,45.903968,11.013639,bus,1,15,0
+mdb-978,Trentino Trasporti SpA (TT),23,Cognola Grezoni,46.075967,11.14658,bus,2,51,17
+mdb-978,Trentino Trasporti SpA (TT),230,Sopramonte Bivio Baselga,46.07555,11.058451,bus,1,66,17
+mdb-978,Trentino Trasporti SpA (TT),2300,Senter,45.877521,11.089343,bus,2,8,0
+mdb-978,Trentino Trasporti SpA (TT),2301,Tierno Via Cooperazione,45.84608,10.979238,bus,1,48,6
+mdb-978,Trentino Trasporti SpA (TT),2302,Tierno Via Battisti,45.84809,10.97817,bus,1,48,6
+mdb-978,Trentino Trasporti SpA (TT),2303,Tierno Via Terra Nera,45.848582,10.982899,bus,1,48,6
+mdb-978,Trentino Trasporti SpA (TT),2304,Toldi,45.897936,11.061771,bus,2,9,0
+mdb-978,Trentino Trasporti SpA (TT),231,Sopramonte Bivio Baselga,46.075587,11.058645,bus,3,70,16
+mdb-978,Trentino Trasporti SpA (TT),2310,Via Driopozzo Bivio Solatrix,45.898904,11.044437,bus,5,50,5
+mdb-978,Trentino Trasporti SpA (TT),2311,Via Fedrigotti Chiesa,45.884252,11.020443,bus,2,13,8
+mdb-978,Trentino Trasporti SpA (TT),2312,Noriglio Via Fontani,45.884407,11.06867,bus,1,2,0
+mdb-978,Trentino Trasporti SpA (TT),2318,Via Lagarina,45.910333,11.039896,bus,5,67,9
+mdb-978,Trentino Trasporti SpA (TT),2319,Via Magazol Viale Trento,45.89903,11.041963,bus,1,13,0
+mdb-978,Trentino Trasporti SpA (TT),232,"Sopramonte ""Valle""",46.075888,11.055913,bus,1,34,17
+mdb-978,Trentino Trasporti SpA (TT),2321,Via Lagarina,45.910851,11.03975,bus,3,65,9
+mdb-978,Trentino Trasporti SpA (TT),2322,Via Puccini Via Donizetti,45.901456,11.046258,bus,4,41,5
+mdb-978,Trentino Trasporti SpA (TT),2323,Via Puccini Via Perosi,45.904419,11.044624,bus,3,29,5
+mdb-978,Trentino Trasporti SpA (TT),2325,Noriglio Via Valteri,45.886164,11.065291,bus,1,2,0
+mdb-978,Trentino Trasporti SpA (TT),2329,Via Vicenza Via Asiago,45.885554,11.059487,bus,1,7,0
+mdb-978,Trentino Trasporti SpA (TT),233,"Sopramonte ""Valle""",46.075948,11.05575,bus,3,38,16
+mdb-978,Trentino Trasporti SpA (TT),2330,"Viale Caproni ""Chizzola""",45.868392,11.022253,bus,1,15,0
+mdb-978,Trentino Trasporti SpA (TT),2331,"Viale Del Lavoro ""Aticarta""",45.86612,11.024025,bus,1,15,0
+mdb-978,Trentino Trasporti SpA (TT),2332,Viale Dell'industria,45.871421,11.020859,bus,1,7,0
+mdb-978,Trentino Trasporti SpA (TT),2333,Villa Lagarina Via Magrè,45.917725,11.033251,bus,5,82,0
+mdb-978,Trentino Trasporti SpA (TT),2334,Villa Lagarina Via Magrè,45.917561,11.033477,bus,6,87,0
+mdb-978,Trentino Trasporti SpA (TT),2335,Villa Lagarina V.Segantini,45.916364,11.03423,bus,5,68,9
+mdb-978,Trentino Trasporti SpA (TT),2336,Villa Lagarina V.Segantini,45.916278,11.034103,bus,6,75,9
+mdb-978,Trentino Trasporti SpA (TT),2337,Volano Ss.12,45.917745,11.06344,bus,2,19,0
+mdb-978,Trentino Trasporti SpA (TT),2338,Volano Ss.12,45.917925,11.063894,bus,2,18,0
+mdb-978,Trentino Trasporti SpA (TT),2339,Volano Via Roma,45.917094,11.069844,bus,2,42,0
+mdb-978,Trentino Trasporti SpA (TT),234,"Sopramonte ""Novai""",46.067712,11.061514,bus,3,58,17
+mdb-978,Trentino Trasporti SpA (TT),2340,Volano Des Tor,45.917458,11.057496,bus,2,18,0
+mdb-978,Trentino Trasporti SpA (TT),2341,Volano Via Europa,45.91652,11.057146,bus,2,19,0
+mdb-978,Trentino Trasporti SpA (TT),2342,Zaffoni,45.89131,11.065349,bus,2,9,0
+mdb-978,Trentino Trasporti SpA (TT),2343,Zaffoni,45.891331,11.06585,bus,2,10,0
+mdb-978,Trentino Trasporti SpA (TT),235,Sopramonte Piazza Oveno,46.071176,11.059527,bus,3,133,33
+mdb-978,Trentino Trasporti SpA (TT),2354,Via All'adige,45.888316,11.019061,bus,2,5,0
+mdb-978,Trentino Trasporti SpA (TT),2355,Pomarolo Via Rossaro,45.925699,11.047857,bus,2,38,7
+mdb-978,Trentino Trasporti SpA (TT),2356,Pomarolo Via Del Pionte,45.925151,11.048075,bus,3,34,9
+mdb-978,Trentino Trasporti SpA (TT),2359,Molini,45.91394,11.021209,bus,2,8,0
+mdb-978,Trentino Trasporti SpA (TT),236,"Sopramonte ""Bunaga""",46.069285,11.05707,bus,3,61,17
+mdb-978,Trentino Trasporti SpA (TT),2360,Lago di Cei Bellaria,45.957557,11.0323,bus,2,5,0
+mdb-978,Trentino Trasporti SpA (TT),2361,Lago di Cei,45.951116,11.02308,bus,2,3,0
+mdb-978,Trentino Trasporti SpA (TT),2362,Lago di Cei Albergo,45.948216,11.015907,bus,2,3,0
+mdb-978,Trentino Trasporti SpA (TT),2363,Sp.20 Maso Tiaf,45.936417,11.008581,bus,2,3,0
+mdb-978,Trentino Trasporti SpA (TT),2364,Sp.20 Bivio Per Bordala,45.930966,11.007169,bus,2,3,0
+mdb-978,Trentino Trasporti SpA (TT),2365,Castellano Centro,45.923288,11.007728,bus,2,19,0
+mdb-978,Trentino Trasporti SpA (TT),2367,Sp.20 Bivio Per Bordala,45.93097,11.007246,bus,2,2,0
+mdb-978,Trentino Trasporti SpA (TT),2368,Sp.20 Maso Tiaf,45.93586,11.008605,bus,2,2,0
+mdb-978,Trentino Trasporti SpA (TT),2369,Lago di Cei Capitello,45.947507,11.01499,bus,2,2,0
+mdb-978,Trentino Trasporti SpA (TT),237,"Sopramonte ""Bunaga""",46.069969,11.057969,bus,3,58,17
+mdb-978,Trentino Trasporti SpA (TT),2370,Lago di Cei,45.951215,11.023429,bus,2,2,0
+mdb-978,Trentino Trasporti SpA (TT),2372,Molini,45.914296,11.021311,bus,2,6,0
+mdb-978,Trentino Trasporti SpA (TT),2377,Sp 76 Bivio S.Lazzaro,46.129,11.115532,bus,1,28,0
+mdb-978,Trentino Trasporti SpA (TT),238,Spini di Gardolo,46.121625,11.090102,bus,5,52,34
+mdb-978,Trentino Trasporti SpA (TT),2380,"Trener ""3 Torri Pat""",46.095078,11.116914,bus,2,73,0
+mdb-978,Trentino Trasporti SpA (TT),2383,"Guardini ""Centochiavi""",46.092602,11.118549,bus,2,138,0
+mdb-978,Trentino Trasporti SpA (TT),2384,"Zambra ""Top Center""",46.091021,11.117999,bus,1,11,0
+mdb-978,Trentino Trasporti SpA (TT),2385,"Zambra ""Ist. D'arte Vittoria""",46.09251,11.116229,bus,1,11,0
+mdb-978,Trentino Trasporti SpA (TT),2386,"Meano ""Centro Civico""",46.12745,11.11658,bus,1,28,0
+mdb-978,Trentino Trasporti SpA (TT),2389,Centochiavi Lunelli,46.092571,11.120604,bus,3,57,18
+mdb-978,Trentino Trasporti SpA (TT),239,Spini Linz,46.118514,11.096121,bus,4,43,17
+mdb-978,Trentino Trasporti SpA (TT),2391,Via Rovigo,45.880506,11.03807,bus,1,14,0
+mdb-978,Trentino Trasporti SpA (TT),2394,Piazza Guella,45.867289,11.03188,bus,2,26,9
+mdb-978,Trentino Trasporti SpA (TT),2395,Largo S.Floriano,45.866427,11.032708,bus,2,26,9
+mdb-978,Trentino Trasporti SpA (TT),2397,Via Cornacalda,45.866829,11.035088,bus,2,26,9
+mdb-978,Trentino Trasporti SpA (TT),2398,Via Della Cisterna,45.867868,11.034807,bus,2,28,18
+mdb-978,Trentino Trasporti SpA (TT),24,San Vito,46.075378,11.139504,bus,4,62,17
+mdb-978,Trentino Trasporti SpA (TT),240,Spini Linz,46.118533,11.096514,bus,6,52,17
+mdb-978,Trentino Trasporti SpA (TT),2404,Romagnano 7 Fontane,46.014251,11.104356,bus,1,46,15
+mdb-978,Trentino Trasporti SpA (TT),2405,Travai Piazza Fiera,46.064755,11.122318,bus,2,148,35
+mdb-978,Trentino Trasporti SpA (TT),2406,"Ghiaie ""Giardinerie""",46.052905,11.11704,bus,1,47,15
+mdb-978,Trentino Trasporti SpA (TT),2407,Ghiaie Monte Baldo,46.05639,11.116193,bus,1,47,15
+mdb-978,Trentino Trasporti SpA (TT),2408,Parcheggio Zuffo,46.074958,11.109709,bus,1,118,54
+mdb-978,Trentino Trasporti SpA (TT),2409,Cavalcavia S.Lorenzo,46.070362,11.119089,bus,4,176,43
+mdb-978,Trentino Trasporti SpA (TT),241,Spini Monaco,46.11874,11.092667,bus,3,28,17
+mdb-978,Trentino Trasporti SpA (TT),2410,Parcheggio Monte Baldo,46.057099,11.113649,bus,1,47,27
+mdb-978,Trentino Trasporti SpA (TT),2412,Piazzale A22,46.077321,11.111076,bus,1,5,0
+mdb-978,Trentino Trasporti SpA (TT),2418,"Ss 12 ""Pioppeto""",46.108607,11.108745,bus,1,46,33
+mdb-978,Trentino Trasporti SpA (TT),2419,Ss 12 S.Anna,46.112375,11.107453,bus,1,46,33
+mdb-978,Trentino Trasporti SpA (TT),242,Spini Monaco,46.118457,11.092762,bus,5,35,17
+mdb-978,Trentino Trasporti SpA (TT),2421,Via A Prato,45.893517,11.03078,bus,2,30,0
+mdb-978,Trentino Trasporti SpA (TT),2422,"Roncafort ""Asilo""",46.100975,11.101782,bus,2,55,17
+mdb-978,Trentino Trasporti SpA (TT),2423,Maso Rossi Aichner,46.105349,11.100544,bus,2,30,0
+mdb-978,Trentino Trasporti SpA (TT),2424,"S.Lorenzo ""Funivia""",46.070164,11.11674,bus,4,176,43
+mdb-978,Trentino Trasporti SpA (TT),2426,"S.Lorenzo ""Funivia""",46.070285,11.117276,bus,3,172,44
+mdb-978,Trentino Trasporti SpA (TT),243,Spré S.Lucia,46.06941,11.161625,bus,2,56,17
+mdb-978,Trentino Trasporti SpA (TT),2430,Sanseverino Monte Baldo,46.057726,11.112549,bus,1,47,27
+mdb-978,Trentino Trasporti SpA (TT),2435,"Brescia ""Ca Dei Gai""",46.07348,11.105332,bus,1,66,17
+mdb-978,Trentino Trasporti SpA (TT),2437,Ravina Della Croce,46.040932,11.110995,bus,2,18,0
+mdb-978,Trentino Trasporti SpA (TT),2438,Ss 12 Talvera,46.103414,11.110516,bus,2,65,33
+mdb-978,Trentino Trasporti SpA (TT),244,Spré S.Lucia,46.069213,11.161184,bus,2,56,17
+mdb-978,Trentino Trasporti SpA (TT),2446,"Ghiaie ""Zona Ind.Le Ftm""",46.119112,11.105325,bus,1,2,0
+mdb-978,Trentino Trasporti SpA (TT),2447,Ghiaie Salisburgo,46.123098,11.103287,bus,1,2,0
+mdb-978,Trentino Trasporti SpA (TT),2448,"Ghiaie ""Sc. Materna""",46.124688,11.099827,bus,1,2,0
+mdb-978,Trentino Trasporti SpA (TT),2449,Spini Praga,46.123637,11.097414,bus,2,17,0
+mdb-978,Trentino Trasporti SpA (TT),245,"Sp 85 ""Soraval""",46.083412,11.064273,bus,1,32,0
+mdb-978,Trentino Trasporti SpA (TT),2453,Palazzine Maso S.Antonio,46.11507,11.101847,bus,1,2,0
+mdb-978,Trentino Trasporti SpA (TT),2454,Crosare Officina,46.110073,11.105462,bus,1,2,0
+mdb-978,Trentino Trasporti SpA (TT),2455,Crosare Parcheggio,46.107957,11.10538,bus,1,2,0
+mdb-978,Trentino Trasporti SpA (TT),2457,Gardolo Castel di Gardolo,46.113949,11.110526,bus,1,8,0
+mdb-978,Trentino Trasporti SpA (TT),2458,Gardolo Castel di Gardolo,46.113874,11.11117,bus,1,9,0
+mdb-978,Trentino Trasporti SpA (TT),246,"Sp 85 ""Soraval""",46.083174,11.064109,bus,1,32,0
+mdb-978,Trentino Trasporti SpA (TT),247,"Piazza Dante ""Stazione Fs""",46.071756,11.119511,bus,17,795,227
+mdb-978,Trentino Trasporti SpA (TT),2470,Jedin Sanseverino,46.051205,11.114779,bus,1,47,15
+mdb-978,Trentino Trasporti SpA (TT),2471,Jedin Sanseverino,46.051314,11.11448,bus,1,44,14
+mdb-978,Trentino Trasporti SpA (TT),2472,"Lamar ""Via Rossa""",46.121478,11.106445,bus,1,49,33
+mdb-978,Trentino Trasporti SpA (TT),2474,Via Vallunga Bivio M. Pipel,45.895183,11.0521,bus,1,1,0
+mdb-978,Trentino Trasporti SpA (TT),2475,Maso Valduga,45.899728,11.054359,bus,1,1,0
+mdb-978,Trentino Trasporti SpA (TT),2476,Bosco Della Citta',45.901507,11.055439,bus,1,1,0
+mdb-978,Trentino Trasporti SpA (TT),2477,Maso Valduga,45.899654,11.054251,bus,1,1,0
+mdb-978,Trentino Trasporti SpA (TT),2478,Via Vallunga Bivio M. Pipel,45.895148,11.051957,bus,2,2,0
+mdb-978,Trentino Trasporti SpA (TT),248,Tavernaro Centro,46.081409,11.154945,bus,2,49,17
+mdb-978,Trentino Trasporti SpA (TT),2481,Viale Dei Colli Via Vallunga,45.891102,11.049809,bus,2,29,6
+mdb-978,Trentino Trasporti SpA (TT),2482,Viale Dei Colli Via Vallunga,45.891319,11.049805,bus,1,30,6
+mdb-978,Trentino Trasporti SpA (TT),2483,"Sopramonte ""Campra""",46.078588,11.058123,bus,1,32,0
+mdb-978,Trentino Trasporti SpA (TT),2484,"Sopramonte ""Campra""",46.078747,11.058186,bus,1,32,0
+mdb-978,Trentino Trasporti SpA (TT),2485,"Brescia ""Ca Dei Gai""",46.073335,11.105624,bus,3,70,16
+mdb-978,Trentino Trasporti SpA (TT),2488,"Pranzelores ""Top Center""",46.089831,11.118603,bus,2,61,0
+mdb-978,Trentino Trasporti SpA (TT),2489,"Pranzelores ""Tridente""",46.086577,11.12013,bus,2,60,0
+mdb-978,Trentino Trasporti SpA (TT),249,Tavernaro Centro,46.081506,11.155013,bus,2,51,17
+mdb-978,Trentino Trasporti SpA (TT),2490,Povo Pantè,46.063986,11.150894,bus,2,26,0
+mdb-978,Trentino Trasporti SpA (TT),2491,Roncafort Caproni,46.100072,11.099813,bus,2,68,17
+mdb-978,Trentino Trasporti SpA (TT),2492,Roncafort Bettine,46.097604,11.102184,bus,2,68,17
+mdb-978,Trentino Trasporti SpA (TT),2494,Corso Verona Via Cainelli,45.877258,11.035978,bus,2,27,9
+mdb-978,Trentino Trasporti SpA (TT),2499,"Villazzano ""Chiesa""",46.049327,11.14384,bus,3,74,16
+mdb-978,Trentino Trasporti SpA (TT),25,Cognola S.Vito,46.075681,11.14077,bus,3,58,17
+mdb-978,Trentino Trasporti SpA (TT),250,"Tavernaro ""Salet""",46.081825,11.157904,bus,2,49,17
+mdb-978,Trentino Trasporti SpA (TT),2500,"Ss 45 ""Scala""",46.077263,11.099858,bus,1,66,17
+mdb-978,Trentino Trasporti SpA (TT),2501,"Sopramonte ""M.Petoci""",46.066982,11.059531,bus,3,58,17
+mdb-978,Trentino Trasporti SpA (TT),2502,Vigo Meano Don Perugini,46.132978,11.133928,bus,1,65,18
+mdb-978,Trentino Trasporti SpA (TT),2504,Mori Via Del Garda,45.851501,10.972743,bus,1,50,6
+mdb-978,Trentino Trasporti SpA (TT),2505,"Cognola ""Chiesa""",46.076338,11.141634,bus,3,16,17
+mdb-978,Trentino Trasporti SpA (TT),2506,Muralta Valsugana,46.076532,11.130338,bus,1,9,0
+mdb-978,Trentino Trasporti SpA (TT),2508,Toldi,45.897853,11.061812,bus,2,10,0
+mdb-978,Trentino Trasporti SpA (TT),2509,Costa,45.884566,11.072775,bus,2,8,0
+mdb-978,Trentino Trasporti SpA (TT),251,"Tavernaro ""Salet""",46.081977,11.158399,bus,2,51,17
+mdb-978,Trentino Trasporti SpA (TT),2510,Sp.2 Bivio Per Cisterna,45.881195,11.075461,bus,1,7,0
+mdb-978,Trentino Trasporti SpA (TT),2511,Isera P.Zza S.Vincenzo,45.885392,11.00909,bus,4,33,17
+mdb-978,Trentino Trasporti SpA (TT),2514,Ss.240 Ponte Sull'adige,45.86312,10.997363,bus,1,46,6
+mdb-978,Trentino Trasporti SpA (TT),2515,Ss.240 Ponte Sull'adige,45.863104,10.997583,bus,1,46,6
+mdb-978,Trentino Trasporti SpA (TT),2518,"Piave ""Parco S.Chiara""",46.063936,11.127641,bus,2,101,27
+mdb-978,Trentino Trasporti SpA (TT),252,"Tavernaro ""Villa Clementi""",46.080892,11.157486,bus,2,49,17
+mdb-978,Trentino Trasporti SpA (TT),2520,Verdi Inama,46.066534,11.117868,bus,1,59,27
+mdb-978,Trentino Trasporti SpA (TT),2521,Gazzadina Le Case Nòve,46.134055,11.128326,bus,1,17,0
+mdb-978,Trentino Trasporti SpA (TT),2522,Gazzadina Del Porfido,46.130527,11.126294,bus,1,9,0
+mdb-978,Trentino Trasporti SpA (TT),2524,Cimirlo,46.067728,11.18477,bus,1,32,0
+mdb-978,Trentino Trasporti SpA (TT),2525,Eremo,46.068285,11.17864,bus,1,9,0
+mdb-978,Trentino Trasporti SpA (TT),2526,Celva,46.071795,11.176795,bus,1,18,0
+mdb-978,Trentino Trasporti SpA (TT),2527,Via Eremo,46.06784,11.175508,bus,1,9,0
+mdb-978,Trentino Trasporti SpA (TT),2528,Maso di Brenz,46.065735,11.172325,bus,1,9,0
+mdb-978,Trentino Trasporti SpA (TT),2529,Borino Civ.69,46.066021,11.168748,bus,1,9,0
+mdb-978,Trentino Trasporti SpA (TT),253,"Tavernaro ""Villa Clementi""",46.081286,11.156045,bus,2,51,17
+mdb-978,Trentino Trasporti SpA (TT),2530,Borino,46.067029,11.165565,bus,1,9,0
+mdb-978,Trentino Trasporti SpA (TT),2532,Borino Civ.69,46.066016,11.168863,bus,1,9,0
+mdb-978,Trentino Trasporti SpA (TT),2533,Maso di Brenz,46.065461,11.172052,bus,1,9,0
+mdb-978,Trentino Trasporti SpA (TT),2534,Via Eremo,46.067848,11.175603,bus,1,9,0
+mdb-978,Trentino Trasporti SpA (TT),2535,Eremo,46.068223,11.1787,bus,1,9,0
+mdb-978,Trentino Trasporti SpA (TT),2537,"Verona ""Big Center""",46.045701,11.130926,bus,4,172,35
+mdb-978,Trentino Trasporti SpA (TT),2538,"Verona ""Big Center""",46.045723,11.131083,bus,4,164,35
+mdb-978,Trentino Trasporti SpA (TT),2540,"Viale Caproni ""Luxottica""",45.864872,11.017777,bus,1,11,0
+mdb-978,Trentino Trasporti SpA (TT),2542,Via di Vittorio,45.863063,11.02088,bus,2,6,0
+mdb-978,Trentino Trasporti SpA (TT),2549,"Povo ""Polo Sociale"" Cap.",46.065718,11.15801,bus,6,105,0
+mdb-978,Trentino Trasporti SpA (TT),255,Vela Alla Scala,46.078838,11.103643,bus,2,48,15
+mdb-978,Trentino Trasporti SpA (TT),256,Vela Alla Scala,46.079042,11.10342,bus,2,49,15
+mdb-978,Trentino Trasporti SpA (TT),257,Gardolo 4 Nov. Canova,46.098824,11.112888,bus,2,77,0
+mdb-978,Trentino Trasporti SpA (TT),258,"Gardolo 4 Nov. ""Piscina""",46.104302,11.112908,bus,2,77,0
+mdb-978,Trentino Trasporti SpA (TT),259,Gardolo 4 Nov. Soprasasso,46.106596,11.112223,bus,2,77,0
+mdb-978,Trentino Trasporti SpA (TT),26,Cognola S.Vito,46.075653,11.141776,bus,4,62,17
+mdb-978,Trentino Trasporti SpA (TT),260,Adamello Gorizia,46.059886,11.132267,bus,3,132,42
+mdb-978,Trentino Trasporti SpA (TT),261,"Gardolo ""Stazione Ftm""",46.107233,11.103845,bus,2,81,17
+mdb-978,Trentino Trasporti SpA (TT),262,"M. Rossi ""Stella D.Mattino""",46.107391,11.101207,bus,2,84,17
+mdb-978,Trentino Trasporti SpA (TT),263,"M. Rossi ""Stella D.Mattino""",46.107354,11.100457,bus,2,30,0
+mdb-978,Trentino Trasporti SpA (TT),265,Al Desert Muredei,46.050958,11.117076,bus,1,15,0
+mdb-978,Trentino Trasporti SpA (TT),2660,Patone Gera,45.897931,11.002032,bus,2,15,0
+mdb-978,Trentino Trasporti SpA (TT),2662,Patone Gera,45.898129,11.002109,bus,2,15,0
+mdb-978,Trentino Trasporti SpA (TT),2663,Gardolo 4 Nov. 2 Giugno,46.101135,11.112927,bus,2,77,0
+mdb-978,Trentino Trasporti SpA (TT),2664,Spini Loghét,46.120397,11.091212,bus,5,35,17
+mdb-978,Trentino Trasporti SpA (TT),2665,Spini Loghét,46.120478,11.091282,bus,3,28,17
+mdb-978,Trentino Trasporti SpA (TT),2670,Piazza Cappuccini,46.073035,11.1284,bus,1,18,0
+mdb-978,Trentino Trasporti SpA (TT),2671,Avancini Laste,46.071437,11.130726,bus,1,9,0
+mdb-978,Trentino Trasporti SpA (TT),2672,Rsa Angeli Custodi,46.069698,11.130962,bus,1,9,0
+mdb-978,Trentino Trasporti SpA (TT),2673,Giardini Collina,46.068199,11.129707,bus,1,9,0
+mdb-978,Trentino Trasporti SpA (TT),2676,Via Cittadella Via Mozart,45.901296,11.040141,bus,2,14,8
+mdb-978,Trentino Trasporti SpA (TT),2680,Gazzoletti Piazza Dante,46.071849,11.122012,bus,7,242,49
+mdb-978,Trentino Trasporti SpA (TT),2682,Povo Sommarive,46.065493,11.150401,bus,3,30,0
+mdb-978,Trentino Trasporti SpA (TT),2683,"Povo ""Polo Scientifico"" Est",46.067131,11.15051,bus,2,19,0
+mdb-978,Trentino Trasporti SpA (TT),2686,Isera P.Zza S.Vincenzo,45.885395,11.009226,bus,3,31,0
+mdb-978,Trentino Trasporti SpA (TT),2688,"Villazzano ""Stazione Fs""",46.044677,11.139674,bus,2,53,16
+mdb-978,Trentino Trasporti SpA (TT),2689,"Villazzano ""Stazione Fs""",46.044632,11.139478,bus,1,54,16
+mdb-978,Trentino Trasporti SpA (TT),269,"Apuleio ""Case Degasperi""",46.073543,11.115546,bus,1,32,15
+mdb-978,Trentino Trasporti SpA (TT),2699,"Ss.12 ""Rovercenter""",45.864129,11.029039,bus,2,53,4
+mdb-978,Trentino Trasporti SpA (TT),27,San Vito,46.075399,11.13889,bus,3,58,17
+mdb-978,Trentino Trasporti SpA (TT),270,"Apuleio ""Ponte S.Giorgio""",46.076349,11.114967,bus,1,32,15
+mdb-978,Trentino Trasporti SpA (TT),2706,Via Pedroni,45.892054,11.032947,bus,1,29,0
+mdb-978,Trentino Trasporti SpA (TT),2707,"Via Unione ""Residenza Eos""",45.893575,11.027471,bus,2,31,0
+mdb-978,Trentino Trasporti SpA (TT),271,"Asiago ""Cernidor""",46.050295,11.13724,bus,1,54,16
+mdb-978,Trentino Trasporti SpA (TT),2710,Via Unione Scuole Filzi,45.888851,11.024409,bus,2,31,0
+mdb-978,Trentino Trasporti SpA (TT),2713,Dos Trento Mariano,46.073642,11.114545,bus,1,59,27
+mdb-978,Trentino Trasporti SpA (TT),272,"Asiago ""Bellevue""",46.053211,11.136383,bus,1,54,16
+mdb-978,Trentino Trasporti SpA (TT),273,"Asiago ""Bellevue""",46.053087,11.136438,bus,2,53,16
+mdb-978,Trentino Trasporti SpA (TT),274,"Asiago ""Cernidor""",46.049614,11.137304,bus,2,53,16
+mdb-978,Trentino Trasporti SpA (TT),2746,Lenzima Via Della Vittoria,45.877341,10.991795,bus,2,15,0
+mdb-978,Trentino Trasporti SpA (TT),2747,Lenzima Via Della Vittoria,45.877393,10.991516,bus,2,14,0
+mdb-978,Trentino Trasporti SpA (TT),275,Castello Buonconsiglio,46.070388,11.126826,bus,5,212,43
+mdb-978,Trentino Trasporti SpA (TT),2755,Via Baratieri,45.894959,11.040345,bus,2,14,8
+mdb-978,Trentino Trasporti SpA (TT),2757,Noriglio Mon. Ai Caduti,45.883883,11.07027,bus,2,34,6
+mdb-978,Trentino Trasporti SpA (TT),2758,Viale Vittoria Scuole Degasperi,45.884953,11.023994,bus,4,47,9
+mdb-978,Trentino Trasporti SpA (TT),2759,Via Delle Laste,46.072479,11.129844,bus,1,18,0
+mdb-978,Trentino Trasporti SpA (TT),276,"Sanzio ""Castello""",46.071903,11.126008,bus,12,552,127
+mdb-978,Trentino Trasporti SpA (TT),2760,Savignano,45.938052,11.055978,bus,1,21,0
+mdb-978,Trentino Trasporti SpA (TT),2763,Gard.D.Mezzo Dos D.La Luna,46.11529,11.117253,bus,1,17,0
+mdb-978,Trentino Trasporti SpA (TT),2764,Gard.D.Mezzo Maso Garbini,46.114547,11.116633,bus,1,9,0
+mdb-978,Trentino Trasporti SpA (TT),2767,"Vigo Meano ""S.Pietro""",46.128254,11.134672,bus,1,65,18
+mdb-978,Trentino Trasporti SpA (TT),2768,Via Unione Scuole Filzi,45.888922,11.024484,bus,3,8,0
+mdb-978,Trentino Trasporti SpA (TT),277,"Barbacovi ""Itg Pozzo""",46.064413,11.12985,bus,3,152,43
+mdb-978,Trentino Trasporti SpA (TT),2770,Via Comel,45.903978,11.042051,bus,5,28,6
+mdb-978,Trentino Trasporti SpA (TT),2775,Via Zigherane,45.879419,11.023347,bus,1,6,0
+mdb-978,Trentino Trasporti SpA (TT),2776,Via Zigherane,45.879872,11.022909,bus,1,5,0
+mdb-978,Trentino Trasporti SpA (TT),2777,Baldresca,45.880234,11.028386,bus,1,10,0
+mdb-978,Trentino Trasporti SpA (TT),278,Ss 47 Muralta,46.077053,11.131799,bus,1,9,0
+mdb-978,Trentino Trasporti SpA (TT),2780,Ss 45 S.Giorgio,46.078559,11.099223,bus,1,66,17
+mdb-978,Trentino Trasporti SpA (TT),2782,"Spini ""Pal. Giano""",46.12167,11.095136,bus,2,18,0
+mdb-978,Trentino Trasporti SpA (TT),2783,"Spini ""Pal. Giano""",46.121606,11.095087,bus,1,15,0
+mdb-978,Trentino Trasporti SpA (TT),2784,Spini Varsavia,46.125528,11.098368,bus,1,15,0
+mdb-978,Trentino Trasporti SpA (TT),2785,Spini Varsavia,46.125825,11.098119,bus,1,15,0
+mdb-978,Trentino Trasporti SpA (TT),2786,Spini Masadori,46.119932,11.096486,bus,2,18,0
+mdb-978,Trentino Trasporti SpA (TT),2787,Spini Masadori,46.120106,11.096254,bus,1,15,0
+mdb-978,Trentino Trasporti SpA (TT),2788,Spini Bregenz,46.117063,11.092401,bus,1,15,0
+mdb-978,Trentino Trasporti SpA (TT),2789,Spini Bregenz,46.117025,11.092475,bus,1,17,0
+mdb-978,Trentino Trasporti SpA (TT),279,Martignano Capitel,46.082249,11.127221,bus,2,59,17
+mdb-978,Trentino Trasporti SpA (TT),2790,"Spini ""Casa Circondariale""",46.127053,11.096713,bus,3,58,0
+mdb-978,Trentino Trasporti SpA (TT),2791,"Interporto ""Interbrennero""",46.111248,11.090882,bus,1,17,0
+mdb-978,Trentino Trasporti SpA (TT),2792,"Interporto ""Interbrennero""",46.111195,11.090792,bus,1,20,0
+mdb-978,Trentino Trasporti SpA (TT),2793,"Innsbruck ""Trentino Trasporti""",46.101861,11.094798,bus,1,20,0
+mdb-978,Trentino Trasporti SpA (TT),2794,"Innsbruck ""Trentino Trasporti""",46.102289,11.094582,bus,1,17,0
+mdb-978,Trentino Trasporti SpA (TT),2795,"Interporto ""Logistica 2""",46.106315,11.092329,bus,1,17,0
+mdb-978,Trentino Trasporti SpA (TT),2796,"Interporto ""Logistica 2""",46.106112,11.092271,bus,1,20,0
+mdb-978,Trentino Trasporti SpA (TT),2797,"Interporto ""Fercam""",46.108338,11.091621,bus,1,20,0
+mdb-978,Trentino Trasporti SpA (TT),2798,"Interporto ""Fercam""",46.108429,11.0917,bus,1,17,0
+mdb-978,Trentino Trasporti SpA (TT),2799,Spini Praga,46.123565,11.097434,bus,1,15,0
+mdb-978,Trentino Trasporti SpA (TT),28,"Cognola ""Scuole""",46.075713,11.144004,bus,2,49,17
+mdb-978,Trentino Trasporti SpA (TT),280,Martignano Capitel,46.08168,11.126846,bus,3,64,17
+mdb-978,Trentino Trasporti SpA (TT),2800,Pedersano,45.922485,11.020169,bus,2,9,0
+mdb-978,Trentino Trasporti SpA (TT),2801,"Vela ""Scuole S.Vigilio""",46.081347,11.102631,bus,2,48,15
+mdb-978,Trentino Trasporti SpA (TT),2802,"Villa Lagar. ""Bocciodromo""",45.920494,11.031916,bus,3,35,9
+mdb-978,Trentino Trasporti SpA (TT),2803,"Villa Lagar. ""Bocciodromo""",45.920164,11.031839,bus,1,34,9
+mdb-978,Trentino Trasporti SpA (TT),2804,"Villa Lagarina ""Al Ponte""",45.913403,11.036873,bus,3,65,9
+mdb-978,Trentino Trasporti SpA (TT),2805,"Villa Lagarina ""Al Ponte""",45.913209,11.037197,bus,5,67,9
+mdb-978,Trentino Trasporti SpA (TT),2806,"Ss.240 ""Alla Staffa""",45.872747,11.024718,bus,2,46,4
+mdb-978,Trentino Trasporti SpA (TT),281,"Bettini ""Nido Mad. Bianca""",46.040445,11.135356,bus,2,65,17
+mdb-978,Trentino Trasporti SpA (TT),2811,Fermi Volta,46.047137,11.127008,bus,1,54,27
+mdb-978,Trentino Trasporti SpA (TT),2812,Castellano Don Zanolli,45.926204,11.00607,bus,2,3,0
+mdb-978,Trentino Trasporti SpA (TT),2814,Mattarello Gotarda,46.009948,11.128593,bus,1,30,17
+mdb-978,Trentino Trasporti SpA (TT),2815,Mattarello Fratte,46.005384,11.126518,bus,1,30,17
+mdb-978,Trentino Trasporti SpA (TT),2816,Via Zandonai,45.886686,11.020064,bus,2,5,0
+mdb-978,Trentino Trasporti SpA (TT),2817,Roncafort Nord,46.10353,11.100099,bus,1,55,0
+mdb-978,Trentino Trasporti SpA (TT),282,"Bettini ""Nido Mad. Bianca""",46.040111,11.135449,bus,2,67,17
+mdb-978,Trentino Trasporti SpA (TT),2820,Povo Pantè,46.06394,11.150611,bus,2,27,0
+mdb-978,Trentino Trasporti SpA (TT),2822,Mori Via Filzi,45.854297,10.972201,bus,1,47,6
+mdb-978,Trentino Trasporti SpA (TT),2824,Mori Via Terra Nera,45.850042,10.98095,bus,1,46,6
+mdb-978,Trentino Trasporti SpA (TT),2825,Via All'adige,45.888292,11.018708,bus,1,1,0
+mdb-978,Trentino Trasporti SpA (TT),2826,Mori Via Del Garda,45.85186,10.972114,bus,1,3,0
+mdb-978,Trentino Trasporti SpA (TT),2827,Via Monte Pipel,45.895169,11.05715,bus,1,1,0
+mdb-978,Trentino Trasporti SpA (TT),2828,"Interporto ""Sait""",46.113255,11.090192,bus,1,20,0
+mdb-978,Trentino Trasporti SpA (TT),2829,"Interporto ""Sait""",46.113317,11.090281,bus,1,17,0
+mdb-978,Trentino Trasporti SpA (TT),283,Bezzi Filzi,46.058483,11.119231,bus,7,169,47
+mdb-978,Trentino Trasporti SpA (TT),2831,Via Balista Ist. Veronesi,45.896006,11.030938,bus,2,4,0
+mdb-978,Trentino Trasporti SpA (TT),2832,Viale Vittoria Scuole Degasperi,45.88489,11.024081,bus,6,20,0
+mdb-978,Trentino Trasporti SpA (TT),2833,"Povo ""Polo Scientifico"" Ovest",46.067072,11.150437,bus,1,17,0
+mdb-978,Trentino Trasporti SpA (TT),2835,Calliano Via Marcolini,45.931762,11.092358,bus,1,11,0
+mdb-978,Trentino Trasporti SpA (TT),2836,Calliano Via Marcolini,45.931768,11.092675,bus,1,9,0
+mdb-978,Trentino Trasporti SpA (TT),2837,Volano Via Delle Ancone,45.917852,11.076416,bus,2,13,0
+mdb-978,Trentino Trasporti SpA (TT),2838,Ss.12 Fornaci,45.919361,11.085082,bus,2,13,0
+mdb-978,Trentino Trasporti SpA (TT),2839,Volano Via Roma,45.917223,11.069948,bus,2,13,0
+mdb-978,Trentino Trasporti SpA (TT),284,"Bolghera ""S.Antonio""",46.058168,11.1312,bus,4,224,42
+mdb-978,Trentino Trasporti SpA (TT),2840,Nomi Cantina Sociale,45.928305,11.074605,bus,2,16,7
+mdb-978,Trentino Trasporti SpA (TT),2841,Nogaredo Via Verdi,45.911561,11.024449,bus,1,1,0
+mdb-978,Trentino Trasporti SpA (TT),2843,Sp.20 Bivio Noarna,45.915888,11.016724,bus,2,22,0
+mdb-978,Trentino Trasporti SpA (TT),2844,Sp.20 Bivio Noarna,45.915912,11.016946,bus,2,21,0
+mdb-978,Trentino Trasporti SpA (TT),2845,Via 13 Settembre,45.908319,11.04167,bus,4,43,5
+mdb-978,Trentino Trasporti SpA (TT),2848,Campana Dei Caduti,45.874479,11.0409,bus,1,10,0
+mdb-978,Trentino Trasporti SpA (TT),2849,Marco Parco Ex De Bellat,45.843739,11.007041,bus,2,14,3
+mdb-978,Trentino Trasporti SpA (TT),285,"Lamar ""Sottostazione Enel""",46.131117,11.110231,bus,3,51,33
+mdb-978,Trentino Trasporti SpA (TT),2850,Marco Parco Ex De Bellat,45.84362,11.007289,bus,2,13,2
+mdb-978,Trentino Trasporti SpA (TT),2851,Marco Via S.Romedio,45.845993,11.004454,bus,2,14,3
+mdb-978,Trentino Trasporti SpA (TT),2852,Marco Via S.Romedio,45.847454,11.003501,bus,2,13,2
+mdb-978,Trentino Trasporti SpA (TT),2853,Mori Stazione,45.860779,11.001749,bus,2,11,3
+mdb-978,Trentino Trasporti SpA (TT),2854,Mori Stazione,45.860866,11.001649,bus,2,9,2
+mdb-978,Trentino Trasporti SpA (TT),2855,Via Salvetti,45.905917,11.042877,bus,2,14,0
+mdb-978,Trentino Trasporti SpA (TT),2856,Ss.12 Castel Pietra,45.921743,11.091347,bus,2,13,0
+mdb-978,Trentino Trasporti SpA (TT),2857,Ss.12 Castel Pietra,45.923644,11.092531,bus,2,14,0
+mdb-978,Trentino Trasporti SpA (TT),2858,Ss.12 Campagnole,45.928774,11.092995,bus,2,14,0
+mdb-978,Trentino Trasporti SpA (TT),2859,Ss.12 Campagnole,45.9289,11.093196,bus,2,13,0
+mdb-978,Trentino Trasporti SpA (TT),286,"Ss 12 ""Pioppeto""",46.108373,11.108551,bus,6,81,33
+mdb-978,Trentino Trasporti SpA (TT),2861,Porte di Trambileno,45.883428,11.051695,bus,1,5,0
+mdb-978,Trentino Trasporti SpA (TT),2862,Porte di Trambileno,45.883552,11.051972,bus,1,6,0
+mdb-978,Trentino Trasporti SpA (TT),2863,Viale Schio,45.883663,11.043848,bus,1,5,0
+mdb-978,Trentino Trasporti SpA (TT),2864,Viale Schio,45.883793,11.043948,bus,1,6,0
+mdb-978,Trentino Trasporti SpA (TT),2865,Viale Zugna 13,45.884202,11.046711,bus,1,5,0
+mdb-978,Trentino Trasporti SpA (TT),2866,Viale Zugna 13,45.884292,11.046929,bus,1,6,0
+mdb-978,Trentino Trasporti SpA (TT),2867,Viale Zugna 48,45.884115,11.049105,bus,1,5,0
+mdb-978,Trentino Trasporti SpA (TT),2868,Viale Zugna 48,45.884311,11.049407,bus,1,6,0
+mdb-978,Trentino Trasporti SpA (TT),2869,Via Magazol Viale Trento,45.899211,11.041958,bus,2,14,16
+mdb-978,Trentino Trasporti SpA (TT),287,Ss 12 Bivio Meano,46.115871,11.10624,bus,6,81,50
+mdb-978,Trentino Trasporti SpA (TT),2870,"Ss.240 ""Alla Staffa""",45.872806,11.024445,bus,1,46,3
+mdb-978,Trentino Trasporti SpA (TT),2872,Rsa S.Bartolomeo,46.048622,11.134081,bus,1,16,0
+mdb-978,Trentino Trasporti SpA (TT),2873,Casette,45.880731,11.017788,bus,2,2,0
+mdb-978,Trentino Trasporti SpA (TT),2874,"Via Fornaci ""Texbond""",45.859154,11.00506,bus,1,4,0
+mdb-978,Trentino Trasporti SpA (TT),2875,"Via Fornaci ""Dana""",45.85458,11.004318,bus,1,3,0
+mdb-978,Trentino Trasporti SpA (TT),2876,"Via Fornaci ""Dana""",45.854392,11.004105,bus,1,4,0
+mdb-978,Trentino Trasporti SpA (TT),2878,Ossario Castel Dante,45.871812,11.035579,bus,1,51,0
+mdb-978,Trentino Trasporti SpA (TT),288,Ss 12 Canova,46.098968,11.111801,bus,5,144,33
+mdb-978,Trentino Trasporti SpA (TT),2884,Via Bellini,45.899196,11.044612,bus,2,34,0
+mdb-978,Trentino Trasporti SpA (TT),2886,Via Vicenza Via Asiago,45.885264,11.060081,bus,1,7,0
+mdb-978,Trentino Trasporti SpA (TT),2887,Genovesa,45.882824,11.062596,bus,1,7,0
+mdb-978,Trentino Trasporti SpA (TT),2888,Genovesa,45.882447,11.062558,bus,1,7,0
+mdb-978,Trentino Trasporti SpA (TT),2889,Noriglio Via Jacob,45.88383,11.067469,bus,1,7,0
+mdb-978,Trentino Trasporti SpA (TT),289,"Ss 12 ""Paludi""",46.102642,11.110517,bus,5,144,33
+mdb-978,Trentino Trasporti SpA (TT),2890,Noriglio Via Jacob,45.883735,11.067717,bus,1,7,0
+mdb-978,Trentino Trasporti SpA (TT),2891,Noriglio Parco Alle Pozze,45.88432,11.065751,bus,1,7,0
+mdb-978,Trentino Trasporti SpA (TT),2892,Nogaredo Vignai,45.910248,11.019374,bus,1,15,0
+mdb-978,Trentino Trasporti SpA (TT),2895,Cisterna Capolinea,45.883067,11.087295,bus,1,5,0
+mdb-978,Trentino Trasporti SpA (TT),2896,Noriglio Scuole Elementari,45.881841,11.068764,bus,2,5,0
+mdb-978,Trentino Trasporti SpA (TT),2897,"Sp.23 ""Nero Cubo""",45.855485,11.002055,bus,2,11,3
+mdb-978,Trentino Trasporti SpA (TT),2898,Viale Schio S.Maria,45.884669,11.043457,bus,1,6,0
+mdb-978,Trentino Trasporti SpA (TT),2899,"Via Unione ""Residenza Eos""",45.893596,11.027583,bus,3,8,0
+mdb-978,Trentino Trasporti SpA (TT),29,"Cognola ""Scuole""",46.075819,11.144105,bus,2,51,17
+mdb-978,Trentino Trasporti SpA (TT),290,Ss 12 Canova,46.100402,11.111543,bus,2,65,33
+mdb-978,Trentino Trasporti SpA (TT),2900,Monte Ghello,45.887321,11.066213,bus,2,10,0
+mdb-978,Trentino Trasporti SpA (TT),2901,Monte Ghello,45.886975,11.066337,bus,2,9,0
+mdb-978,Trentino Trasporti SpA (TT),2902,"Viale Caproni ""Chizzola""",45.868327,11.021973,bus,2,10,0
+mdb-978,Trentino Trasporti SpA (TT),2905,Castellano Don Zanolli,45.926214,11.005916,bus,2,2,0
+mdb-978,Trentino Trasporti SpA (TT),2906,Calliano Ss.12,45.934319,11.096026,bus,2,20,0
+mdb-978,Trentino Trasporti SpA (TT),2907,Calliano Ss.12,45.934261,11.095767,bus,2,19,0
+mdb-978,Trentino Trasporti SpA (TT),2908,Calliano Cimitero,45.936919,11.098758,bus,2,13,0
+mdb-978,Trentino Trasporti SpA (TT),2909,Besenello,45.94178,11.109958,bus,2,13,0
+mdb-978,Trentino Trasporti SpA (TT),291,"Brennero ""Bren Center""",46.091515,11.115307,bus,5,144,33
+mdb-978,Trentino Trasporti SpA (TT),2910,Besenello Nord,45.945755,11.106117,bus,2,17,0
+mdb-978,Trentino Trasporti SpA (TT),2911,Besenello Sud,45.937458,11.11091,bus,2,13,0
+mdb-978,Trentino Trasporti SpA (TT),2914,Noriglio Parco Alle Pozze,45.884269,11.065384,bus,1,7,0
+mdb-978,Trentino Trasporti SpA (TT),2915,Via Dell'artigiano,45.864346,11.017916,bus,2,6,0
+mdb-978,Trentino Trasporti SpA (TT),2918,Gabbiolo Capolinea,46.055543,11.149154,bus,1,4,0
+mdb-978,Trentino Trasporti SpA (TT),2919,Volano Via Spiazze,45.91568,11.051294,bus,2,19,0
+mdb-978,Trentino Trasporti SpA (TT),292,"Brennero ""Bren Center""",46.091499,11.115601,bus,5,209,33
+mdb-978,Trentino Trasporti SpA (TT),2922,Viale Dei Colli Bertolda,45.888472,11.051778,bus,2,29,6
+mdb-978,Trentino Trasporti SpA (TT),2923,Cadine Della Fornas,46.087128,11.068883,bus,3,38,16
+mdb-978,Trentino Trasporti SpA (TT),2924,Cadine Della Fornas,46.086991,11.069357,bus,1,34,17
+mdb-978,Trentino Trasporti SpA (TT),2925,Spini Palazzine,46.116615,11.100013,bus,1,2,0
+mdb-978,Trentino Trasporti SpA (TT),2926,Borgo S.Caterina,45.889827,11.039426,bus,3,33,9
+mdb-978,Trentino Trasporti SpA (TT),2927,"Venezia ""Port'aquila""",46.069509,11.127874,bus,5,140,17
+mdb-978,Trentino Trasporti SpA (TT),2928,Porte Chiesa,45.883426,11.053292,bus,1,6,0
+mdb-978,Trentino Trasporti SpA (TT),2929,Porte Via Al Brentegam,45.880779,11.052624,bus,1,6,0
+mdb-978,Trentino Trasporti SpA (TT),293,Brennero Marconi,46.08323,11.120204,bus,7,242,51
+mdb-978,Trentino Trasporti SpA (TT),2930,Porte Via Miravalle,45.87997,11.047061,bus,1,5,0
+mdb-978,Trentino Trasporti SpA (TT),2931,Dosso,45.881347,11.054833,bus,1,6,0
+mdb-978,Trentino Trasporti SpA (TT),2932,Porte Chiesa,45.883247,11.053675,bus,1,5,0
+mdb-978,Trentino Trasporti SpA (TT),2933,Porte Via Al Brentegam,45.880888,11.052701,bus,1,5,0
+mdb-978,Trentino Trasporti SpA (TT),2934,Porte Via Miravalle,45.879896,11.046851,bus,1,5,0
+mdb-978,Trentino Trasporti SpA (TT),2935,Dosso,45.881423,11.054627,bus,1,5,0
+mdb-978,Trentino Trasporti SpA (TT),2936,Sp.89 Maso Brentegam,45.880398,11.050848,bus,1,5,0
+mdb-978,Trentino Trasporti SpA (TT),2937,Via Fornaci Via Pineta,45.864929,11.006105,bus,1,3,0
+mdb-978,Trentino Trasporti SpA (TT),2938,Via Fornaci Via Pineta,45.864743,11.005587,bus,1,4,0
+mdb-978,Trentino Trasporti SpA (TT),2939,Funivia-Staz. di Valle-Trento,46.069594,11.115698,tram a fune,1,98,98
+mdb-978,Trentino Trasporti SpA (TT),294,Brennero Malvasia,46.077968,11.123274,bus,7,242,51
+mdb-978,Trentino Trasporti SpA (TT),2940,Funivia-Staz. di Monte-Sardagna,46.065986,11.102699,tram a fune,1,98,98
+mdb-978,Trentino Trasporti SpA (TT),2945,Mattarello Rozola,46.012721,11.13216,bus,2,35,0
+mdb-978,Trentino Trasporti SpA (TT),2946,Mattarello Rozola,46.01274,11.132017,bus,1,37,0
+mdb-978,Trentino Trasporti SpA (TT),2947,Mattarello Regole,46.010984,11.13167,bus,2,35,0
+mdb-978,Trentino Trasporti SpA (TT),2948,Mattarello Regole,46.011238,11.131717,bus,1,37,0
+mdb-978,Trentino Trasporti SpA (TT),2949,"Mattarello ""Parco""",46.008686,11.131522,bus,2,35,0
+mdb-978,Trentino Trasporti SpA (TT),295,Brennero Marconi,46.083704,11.119817,bus,7,247,51
+mdb-978,Trentino Trasporti SpA (TT),2950,"Mattarello ""Parco""",46.007896,11.131472,bus,1,37,0
+mdb-978,Trentino Trasporti SpA (TT),2951,"Mattarello ""Torre Franca""",46.006528,11.131035,bus,2,35,0
+mdb-978,Trentino Trasporti SpA (TT),2952,"Mattarello ""Torre Franca""",46.005877,11.129908,bus,1,37,0
+mdb-978,Trentino Trasporti SpA (TT),2953,Mattarello Ex Stazione,46.007801,11.126954,bus,1,30,17
+mdb-978,Trentino Trasporti SpA (TT),2954,Mattarello Sud,46.002725,11.12631,bus,3,65,34
+mdb-978,Trentino Trasporti SpA (TT),2957,Piazza Centa,46.076198,11.123674,bus,3,133,32
+mdb-978,Trentino Trasporti SpA (TT),296,"Brennero ""Magnete""",46.089309,11.116571,bus,5,144,33
+mdb-978,Trentino Trasporti SpA (TT),2960,Cadine Voltei,46.086415,11.068176,bus,1,34,17
+mdb-978,Trentino Trasporti SpA (TT),2961,Centa Brennero,46.075624,11.123987,bus,4,158,18
+mdb-978,Trentino Trasporti SpA (TT),2962,Via Brigata Mantova,45.868249,11.036135,bus,1,26,0
+mdb-978,Trentino Trasporti SpA (TT),2963,Via Brigata Mantova,45.868273,11.036219,bus,1,25,0
+mdb-978,Trentino Trasporti SpA (TT),2964,Via Cipressi,45.870152,11.032799,bus,2,27,9
+mdb-978,Trentino Trasporti SpA (TT),2965,Stadio Quercia,45.901153,11.036354,bus,2,14,8
+mdb-978,Trentino Trasporti SpA (TT),2966,Via Tonetti,45.90278,11.037626,bus,2,14,8
+mdb-978,Trentino Trasporti SpA (TT),2968,Pomarolo S.Antonio,45.93395,11.047924,bus,1,10,0
+mdb-978,Trentino Trasporti SpA (TT),2969,Pomarolo S.Antonio,45.933737,11.047952,bus,1,11,0
+mdb-978,Trentino Trasporti SpA (TT),297,"Brennero ""Ex Scalo Filzi""",46.080071,11.122109,bus,7,242,51
+mdb-978,Trentino Trasporti SpA (TT),2970,Vigo Meano Don Perugini,46.133146,11.133777,bus,1,68,18
+mdb-978,Trentino Trasporti SpA (TT),2971,"Melta ""Case Itea""",46.10231,11.118229,bus,3,52,18
+mdb-978,Trentino Trasporti SpA (TT),2973,Piazzale Divisioni Alpine,46.071095,11.109908,bus,1,62,0
+mdb-978,Trentino Trasporti SpA (TT),2979,Via Magazol Via Cimarosa,45.899853,11.039703,bus,2,13,8
+mdb-978,Trentino Trasporti SpA (TT),298,"Brennero ""Ex Scalo Filzi""",46.078474,11.122797,bus,7,247,51
+mdb-978,Trentino Trasporti SpA (TT),2981,Isera Scuole Elementari,45.882633,11.00833,bus,2,2,0
+mdb-978,Trentino Trasporti SpA (TT),2982,"Viale Del Lavoro ""Rovercenter""",45.863793,11.026965,bus,1,12,0
+mdb-978,Trentino Trasporti SpA (TT),2983,Via Pasqui,45.899327,11.037319,bus,2,13,8
+mdb-978,Trentino Trasporti SpA (TT),2984,Via Parteli,45.895739,11.038201,bus,2,13,8
+mdb-978,Trentino Trasporti SpA (TT),2986,Via Circonvallazione,45.883833,11.038545,bus,1,14,0
+mdb-978,Trentino Trasporti SpA (TT),2987,Stadio Quercia,45.90094,11.036197,bus,1,1,0
+mdb-978,Trentino Trasporti SpA (TT),2988,Marco Nord,45.849555,11.012767,bus,2,37,4
+mdb-978,Trentino Trasporti SpA (TT),2989,Marco Nord,45.849354,11.01256,bus,2,35,5
+mdb-978,Trentino Trasporti SpA (TT),2990,Parcheggio Via Lidorno,46.033521,11.125927,bus,1,108,54
+mdb-978,Trentino Trasporti SpA (TT),2992,Via Del Garda Via Porte Rosse,45.872791,11.028362,bus,2,45,4
+mdb-978,Trentino Trasporti SpA (TT),2993,Via Del Garda Via Porte Rosse,45.872854,11.0282,bus,1,45,3
+mdb-978,Trentino Trasporti SpA (TT),2994,Clinica Solatrix,45.897743,11.04542,bus,2,43,0
+mdb-978,Trentino Trasporti SpA (TT),2996,Via Unione Via Zotti,45.886411,11.023182,bus,2,35,0
+mdb-978,Trentino Trasporti SpA (TT),2998,Via Campagnole,45.889321,11.037107,bus,3,33,9
+mdb-978,Trentino Trasporti SpA (TT),2999,Piazza Filzi Via Del Porto,45.884014,11.018082,bus,4,41,9
+mdb-978,Trentino Trasporti SpA (TT),3,Belvedere,46.044409,11.105369,bus,3,35,29
+mdb-978,Trentino Trasporti SpA (TT),30,"Cognola Alla Veduta ""Roza""",46.077643,11.151166,bus,2,49,17
+mdb-978,Trentino Trasporti SpA (TT),300,"Brennero ""Tridente""",46.08648,11.11843,bus,5,209,33
+mdb-978,Trentino Trasporti SpA (TT),3000,Isera Asilo,45.884211,11.008257,bus,2,15,0
+mdb-978,Trentino Trasporti SpA (TT),3001,Via Perosi,45.904188,11.044079,bus,2,12,0
+mdb-978,Trentino Trasporti SpA (TT),3002,Villa Lagarina Sc.Medie,45.91794,11.03165,bus,1,2,0
+mdb-978,Trentino Trasporti SpA (TT),3003,Strada Degli Artiglieri,45.869867,11.036383,bus,1,26,0
+mdb-978,Trentino Trasporti SpA (TT),3004,Castellano Don Zan. Park,45.926251,11.00718,bus,2,9,0
+mdb-978,Trentino Trasporti SpA (TT),3005,Stazione Fs,45.89171,11.034206,bus,1,1,0
+mdb-978,Trentino Trasporti SpA (TT),3006,Via Benacense Scuole Ex Edili,45.880003,11.035388,bus,1,1,0
+mdb-978,Trentino Trasporti SpA (TT),3007,Isera Asilo,45.884644,11.00779,bus,2,14,0
+mdb-978,Trentino Trasporti SpA (TT),3008,Via Setaioli,45.887242,11.041458,bus,2,27,0
+mdb-978,Trentino Trasporti SpA (TT),3009,Volano Casa di Riposo,45.920404,11.067034,bus,1,14,0
+mdb-978,Trentino Trasporti SpA (TT),301,"Brigata Acqui ""Ite Tambosi""",46.065447,11.128453,bus,4,56,0
+mdb-978,Trentino Trasporti SpA (TT),3010,Nogaredo Via S.Biagio,45.911889,11.025795,bus,4,3,9
+mdb-978,Trentino Trasporti SpA (TT),3011,Viale Dei Colli Campolongo,45.887912,11.057153,bus,2,29,6
+mdb-978,Trentino Trasporti SpA (TT),3012,Viale Dei Colli Campolongo,45.887952,11.057521,bus,1,30,6
+mdb-978,Trentino Trasporti SpA (TT),3014,Lavis Via Nazionale,46.138664,11.108985,bus,4,40,0
+mdb-978,Trentino Trasporti SpA (TT),3016,Lavis Piazza Grazioli,46.139472,11.111335,bus,1,9,0
+mdb-978,Trentino Trasporti SpA (TT),3017,Lavis Via Dei Colli,46.14184,11.11238,bus,1,9,0
+mdb-978,Trentino Trasporti SpA (TT),3018,Lavis Via Cembra,46.144048,11.112649,bus,1,9,0
+mdb-978,Trentino Trasporti SpA (TT),3019,Lavis Bivio Fratte,46.146836,11.111036,bus,1,9,0
+mdb-978,Trentino Trasporti SpA (TT),3020,Lavis Bivio Fratte,46.146734,11.111007,bus,2,12,0
+mdb-978,Trentino Trasporti SpA (TT),3021,Lavis Strada Fonda,46.145627,11.105818,bus,1,1,0
+mdb-978,Trentino Trasporti SpA (TT),3022,Lavis Strada Fonda,46.145301,11.106307,bus,1,2,0
+mdb-978,Trentino Trasporti SpA (TT),3023,Lavis Via Rosmini,46.142197,11.108504,bus,2,13,0
+mdb-978,Trentino Trasporti SpA (TT),3024,"Lavis ""Municipio""",46.139305,11.112131,bus,3,17,0
+mdb-978,Trentino Trasporti SpA (TT),3027,"Lavis ""Stazione Fs""",46.147934,11.097347,bus,1,8,0
+mdb-978,Trentino Trasporti SpA (TT),3028,Lavis Via Filos,46.145584,11.09729,bus,1,4,0
+mdb-978,Trentino Trasporti SpA (TT),3029,Lavis Via Filos,46.145665,11.097523,bus,1,4,0
+mdb-978,Trentino Trasporti SpA (TT),303,Roncafort Bettine,46.097554,11.102563,bus,2,68,17
+mdb-978,Trentino Trasporti SpA (TT),3030,Lavis Via di Vittorio 78/84,46.136413,11.086541,bus,1,4,0
+mdb-978,Trentino Trasporti SpA (TT),3031,Lavis Via di Vittorio 64,46.133537,11.087634,bus,1,4,0
+mdb-978,Trentino Trasporti SpA (TT),3032,Lavis Via di Vittorio 26,46.134301,11.093436,bus,1,4,0
+mdb-978,Trentino Trasporti SpA (TT),3033,Lavis Via Fermi,46.136341,11.093358,bus,1,4,0
+mdb-978,Trentino Trasporti SpA (TT),3034,Lavis Via di Vittorio 6,46.134621,11.097322,bus,1,4,0
+mdb-978,Trentino Trasporti SpA (TT),3035,Lavis Via Zandonai,46.138874,11.101196,bus,1,4,0
+mdb-978,Trentino Trasporti SpA (TT),3036,Pressano Piazza,46.153557,11.106927,bus,2,22,0
+mdb-978,Trentino Trasporti SpA (TT),3037,"Pressano ""Oratorio""",46.152127,11.106138,bus,2,19,0
+mdb-978,Trentino Trasporti SpA (TT),3038,Pressano Via Cl. Augusta,46.157309,11.107777,bus,1,2,0
+mdb-978,Trentino Trasporti SpA (TT),3039,Pressano Via Cl. Augusta,46.157338,11.107839,bus,1,7,0
+mdb-978,Trentino Trasporti SpA (TT),304,Caneppele Goio,46.094442,11.105189,bus,2,68,17
+mdb-978,Trentino Trasporti SpA (TT),3040,Pressano Via Sant'antonio,46.154093,11.109902,bus,2,13,0
+mdb-978,Trentino Trasporti SpA (TT),3041,Pressano Via Pilati,46.15003,11.104334,bus,1,1,0
+mdb-978,Trentino Trasporti SpA (TT),3043,Nave S.Felice Maso Rover,46.161439,11.109306,bus,1,2,0
+mdb-978,Trentino Trasporti SpA (TT),3044,Nave S.Felice Maso Rover,46.161333,11.109326,bus,1,7,0
+mdb-978,Trentino Trasporti SpA (TT),3045,Nave S.Felice Zona Stuadri,46.170412,11.118105,bus,1,7,0
+mdb-978,Trentino Trasporti SpA (TT),3046,Nave S.Felice Case Tenaia,46.162483,11.110392,bus,1,2,0
+mdb-978,Trentino Trasporti SpA (TT),3047,Sorni,46.172283,11.125893,bus,2,18,0
+mdb-978,Trentino Trasporti SpA (TT),3048,Sorni Bivio,46.174864,11.122294,bus,1,2,0
+mdb-978,Trentino Trasporti SpA (TT),3049,Sorni Bivio,46.174341,11.122074,bus,1,7,0
+mdb-978,Trentino Trasporti SpA (TT),305,Caneppele Goio,46.094446,11.10508,bus,2,68,17
+mdb-978,Trentino Trasporti SpA (TT),3050,Sorni Bivio Via Toresela,46.174616,11.123075,bus,1,7,0
+mdb-978,Trentino Trasporti SpA (TT),3051,Sorni Via Dalmaso,46.174676,11.124554,bus,1,2,0
+mdb-978,Trentino Trasporti SpA (TT),3052,Sorni Via Dalmaso,46.174737,11.124493,bus,1,7,0
+mdb-978,Trentino Trasporti SpA (TT),3053,Sorni Bivio Maso Zatelli,46.175439,11.125608,bus,2,10,0
+mdb-978,Trentino Trasporti SpA (TT),3054,Sorni Bivio Maso Zatelli,46.175315,11.125547,bus,2,8,0
+mdb-978,Trentino Trasporti SpA (TT),3055,Sorni Ss.12,46.174042,11.12067,bus,1,2,0
+mdb-978,Trentino Trasporti SpA (TT),3056,Maso Zatelli,46.176495,11.125399,bus,1,8,0
+mdb-978,Trentino Trasporti SpA (TT),3057,Maso Zatelli,46.176515,11.125336,bus,1,1,0
+mdb-978,Trentino Trasporti SpA (TT),3058,Maso Del Narciso,46.177635,11.12747,bus,1,8,0
+mdb-978,Trentino Trasporti SpA (TT),3059,Maso Del Narciso,46.177651,11.127542,bus,1,1,0
+mdb-978,Trentino Trasporti SpA (TT),306,Cervara Cereria,46.074217,11.128394,bus,3,81,31
+mdb-978,Trentino Trasporti SpA (TT),3060,Maso Rosabel,46.175362,11.131343,bus,1,8,0
+mdb-978,Trentino Trasporti SpA (TT),3061,Maso Rosabel,46.1754,11.131366,bus,1,1,0
+mdb-978,Trentino Trasporti SpA (TT),3062,Sp.131 Bivio Laste,46.172498,11.128994,bus,1,8,0
+mdb-978,Trentino Trasporti SpA (TT),3063,Maso Panizza di Sopra,46.168742,11.125581,bus,1,8,0
+mdb-978,Trentino Trasporti SpA (TT),3064,Maso Panizza di Sopra,46.168616,11.125299,bus,1,1,0
+mdb-978,Trentino Trasporti SpA (TT),3065,Maso Zancanar,46.165226,11.121665,bus,1,8,0
+mdb-978,Trentino Trasporti SpA (TT),3066,Maso Zancanar,46.164958,11.121624,bus,1,1,0
+mdb-978,Trentino Trasporti SpA (TT),3067,Maso Poli,46.16302,11.118873,bus,1,8,0
+mdb-978,Trentino Trasporti SpA (TT),3068,Maso Poli,46.163013,11.119002,bus,1,1,0
+mdb-978,Trentino Trasporti SpA (TT),3069,Maso Luchin,46.160608,11.116311,bus,1,8,0
+mdb-978,Trentino Trasporti SpA (TT),307,Cervara Cereria,46.074148,11.128427,bus,2,75,32
+mdb-978,Trentino Trasporti SpA (TT),3070,Maso Luchin,46.160585,11.116362,bus,1,1,0
+mdb-978,Trentino Trasporti SpA (TT),3071,Maso Tratta,46.159249,11.115103,bus,1,8,0
+mdb-978,Trentino Trasporti SpA (TT),3072,Maso Spon,46.159065,11.119271,bus,1,1,0
+mdb-978,Trentino Trasporti SpA (TT),3073,Maso Clinga Via Clinga,46.153691,11.110336,bus,2,19,0
+mdb-978,Trentino Trasporti SpA (TT),3074,Maso Clinga,46.152243,11.11173,bus,2,19,0
+mdb-978,Trentino Trasporti SpA (TT),3077,Maso Clinga Via Furli,46.15055,11.108069,bus,2,12,0
+mdb-978,Trentino Trasporti SpA (TT),3078,Lavis Maso Furli,46.148786,11.109659,bus,2,12,0
+mdb-978,Trentino Trasporti SpA (TT),3079,Lavis Maso Furli,46.148825,11.109738,bus,1,9,0
+mdb-978,Trentino Trasporti SpA (TT),308,Martignano Cesarini,46.086329,11.129247,bus,2,59,17
+mdb-978,Trentino Trasporti SpA (TT),3080,Nave S.Felice,46.164561,11.112234,bus,1,7,0
+mdb-978,Trentino Trasporti SpA (TT),3081,Maso Tratta,46.158507,11.114959,bus,1,1,0
+mdb-978,Trentino Trasporti SpA (TT),3082,Nave S.Felice,46.164589,11.112097,bus,1,2,0
+mdb-978,Trentino Trasporti SpA (TT),3083,Pressano Piazza,46.153631,11.107061,bus,1,2,0
+mdb-978,Trentino Trasporti SpA (TT),3084,Nave S.Felice Stazione Ftm,46.166718,11.113208,bus,1,2,0
+mdb-978,Trentino Trasporti SpA (TT),3085,Nave S.Felice Case Tenaia,46.162105,11.110088,bus,1,7,0
+mdb-978,Trentino Trasporti SpA (TT),3086,Sp.131 Bivio Laste,46.1731,11.129881,bus,1,1,0
+mdb-978,Trentino Trasporti SpA (TT),3087,Sorni Bivio Via Toresela,46.174356,11.122754,bus,1,2,0
+mdb-978,Trentino Trasporti SpA (TT),3088,Pedersano S.Rocco,45.919576,11.019213,bus,2,21,0
+mdb-978,Trentino Trasporti SpA (TT),3089,Pedersano S.Rocco,45.919588,11.019124,bus,2,22,0
+mdb-978,Trentino Trasporti SpA (TT),309,Martignano Cesarini,46.087089,11.129618,bus,3,64,17
+mdb-978,Trentino Trasporti SpA (TT),3092,"Cervara ""Scalinata""",46.072081,11.128289,bus,1,9,0
+mdb-978,Trentino Trasporti SpA (TT),3094,Lavis Cimitero,46.141564,11.105781,bus,3,10,0
+mdb-978,Trentino Trasporti SpA (TT),3095,Asiago S. Bartolameo,46.047682,11.137738,bus,2,53,16
+mdb-978,Trentino Trasporti SpA (TT),3096,Vela Centro,46.082085,11.102043,bus,2,97,30
+mdb-978,Trentino Trasporti SpA (TT),3098,Molina Via Roma,45.856799,10.988958,bus,1,46,6
+mdb-978,Trentino Trasporti SpA (TT),3099,Molina Ss.240,45.853729,10.981578,bus,1,46,6
+mdb-978,Trentino Trasporti SpA (TT),31,"Cognola Alla Veduta ""Roza""",46.078022,11.151578,bus,2,51,17
+mdb-978,Trentino Trasporti SpA (TT),310,Conci De Riccabona,46.039514,11.140832,bus,2,96,18
+mdb-978,Trentino Trasporti SpA (TT),3100,"Lavoro E Scienza ""Buc""",46.058772,11.115079,bus,1,47,27
+mdb-978,Trentino Trasporti SpA (TT),3104,"Sanseverino ""Funivia""",46.067711,11.115188,bus,1,59,27
+mdb-978,Trentino Trasporti SpA (TT),3105,"Montegrappa ""Funivia""",46.069134,11.115398,bus,1,59,27
+mdb-978,Trentino Trasporti SpA (TT),3107,Mori Via Benedetti,45.852902,10.973215,bus,1,46,6
+mdb-978,Trentino Trasporti SpA (TT),3108,"Mori ""Cimitero""",45.850804,10.976969,bus,1,50,6
+mdb-978,Trentino Trasporti SpA (TT),3109,"Albere ""Muse""",46.06269,11.113605,bus,1,47,27
+mdb-978,Trentino Trasporti SpA (TT),311,Conci De Riccabona,46.039362,11.140403,bus,3,96,18
+mdb-978,Trentino Trasporti SpA (TT),3110,San Lazzaro Ponte Avisio,46.136804,11.116591,bus,1,49,33
+mdb-978,Trentino Trasporti SpA (TT),3111,Lamar Sponda Trentina,46.134686,11.111923,bus,1,49,33
+mdb-978,Trentino Trasporti SpA (TT),3112,Lavis Piazza Caduti,46.138012,11.114866,bus,1,49,33
+mdb-978,Trentino Trasporti SpA (TT),3113,"Lavis ""Municipio""",46.139535,11.11194,bus,1,49,33
+mdb-978,Trentino Trasporti SpA (TT),3114,Lavis Rosmini Segantini,46.142856,11.107967,bus,1,49,33
+mdb-978,Trentino Trasporti SpA (TT),3115,Lavis Cembra,46.143221,11.106588,bus,3,51,33
+mdb-978,Trentino Trasporti SpA (TT),3116,Lavis Cembra,46.142828,11.10509,bus,1,49,33
+mdb-978,Trentino Trasporti SpA (TT),3117,"Lavis ""Cimitero""",46.141545,11.105815,bus,3,51,33
+mdb-978,Trentino Trasporti SpA (TT),3118,Lavis Stazione Ftm,46.140178,11.106532,bus,1,96,66
+mdb-978,Trentino Trasporti SpA (TT),3119,"Cimirlo ""Cabina Elettrica""",46.068314,11.183582,bus,1,14,0
+mdb-978,Trentino Trasporti SpA (TT),312,Conci Ferrovia,46.039317,11.137726,bus,2,96,18
+mdb-978,Trentino Trasporti SpA (TT),3120,"Cimirlo ""Parco""",46.070155,11.183772,bus,1,14,0
+mdb-978,Trentino Trasporti SpA (TT),3121,"Cimirlo ""B&B""",46.070148,11.182007,bus,1,14,0
+mdb-978,Trentino Trasporti SpA (TT),3128,"Dogana ""Stazione Ftm""",46.073852,11.120692,bus,3,173,66
+mdb-978,Trentino Trasporti SpA (TT),3129,Sp.20 Navert,45.930042,11.022507,bus,2,11,0
+mdb-978,Trentino Trasporti SpA (TT),313,Conci Ferrovia,46.039824,11.137235,bus,3,96,18
+mdb-978,Trentino Trasporti SpA (TT),3130,Castellano Peer,45.924791,11.009407,bus,2,11,0
+mdb-978,Trentino Trasporti SpA (TT),3131,Sp.20 Navert,45.930057,11.022375,bus,2,10,0
+mdb-978,Trentino Trasporti SpA (TT),3132,Castellano Peer,45.925047,11.009975,bus,2,10,0
+mdb-978,Trentino Trasporti SpA (TT),3133,Galassa De Riccabona,46.041497,11.142601,bus,4,78,32
+mdb-978,Trentino Trasporti SpA (TT),3134,Galassa De Riccabona,46.041289,11.142599,bus,4,77,32
+mdb-978,Trentino Trasporti SpA (TT),3137,Ss 12 Bivio Meano,46.115745,11.106448,bus,1,46,33
+mdb-978,Trentino Trasporti SpA (TT),3138,Viale Zugna Via Della Pinera,45.882875,11.04816,bus,1,6,0
+mdb-978,Trentino Trasporti SpA (TT),3139,Viale Zugna Via Della Pinera,45.883027,11.049077,bus,1,5,0
+mdb-978,Trentino Trasporti SpA (TT),314,Degasperi Anna Frank,46.050201,11.124067,bus,3,74,17
+mdb-978,Trentino Trasporti SpA (TT),3140,"Ss.240 ""La Favorita""",45.866585,11.009171,bus,2,53,3
+mdb-978,Trentino Trasporti SpA (TT),3141,"Ss.240 ""La Favorita""",45.866523,11.009293,bus,2,59,4
+mdb-978,Trentino Trasporti SpA (TT),3144,"Orsi ""Ospedale S.Chiara""",46.057568,11.132316,bus,3,105,42
+mdb-978,Trentino Trasporti SpA (TT),3145,Fermi Volta,46.046989,11.126274,bus,1,54,27
+mdb-978,Trentino Trasporti SpA (TT),3146,"Fersina ""Campi Da Tennis""",46.044632,11.12169,bus,1,54,27
+mdb-978,Trentino Trasporti SpA (TT),3147,"Fersina ""Campi Da Tennis""",46.044827,11.122294,bus,1,54,27
+mdb-978,Trentino Trasporti SpA (TT),3149,"Fersina ""Zona Sportiva""",46.041683,11.123708,bus,1,54,27
+mdb-978,Trentino Trasporti SpA (TT),315,Degasperi Anna Frank,46.051157,11.122932,bus,5,82,17
+mdb-978,Trentino Trasporti SpA (TT),3150,Parcheggio Ghiaie,46.038643,11.124383,bus,1,54,27
+mdb-978,Trentino Trasporti SpA (TT),3151,Parcheggio Ghiaie,46.038208,11.124586,bus,1,54,27
+mdb-978,Trentino Trasporti SpA (TT),3152,Parcheggio Area Camper,46.03426,11.127221,bus,1,54,27
+mdb-978,Trentino Trasporti SpA (TT),3153,Calliano Stazione Fs,45.936728,11.095282,bus,1,9,0
+mdb-978,Trentino Trasporti SpA (TT),3154,Parcheggio Ex Italcementi,46.068688,11.113119,bus,1,118,54
+mdb-978,Trentino Trasporti SpA (TT),3155,Gocciadoro,46.056371,11.135201,bus,2,98,15
+mdb-978,Trentino Trasporti SpA (TT),3156,"Centochiavi ""Aci""",46.093919,11.120723,bus,3,57,18
+mdb-978,Trentino Trasporti SpA (TT),3158,"Villa Lagarina ""Poste""",45.91436,11.033091,bus,5,130,18
+mdb-978,Trentino Trasporti SpA (TT),3159,Servis,45.938008,11.056053,bus,1,6,0
+mdb-978,Trentino Trasporti SpA (TT),316,"Degasperi ""Palazzo Stella""",46.0431,11.129397,bus,2,65,17
+mdb-978,Trentino Trasporti SpA (TT),3160,Mart. Sc.Zand.-Solo Discesa,46.091208,11.131668,bus,1,16,15
+mdb-978,Trentino Trasporti SpA (TT),3161,Mart. Sc.Zand.-Solo Salita,46.09082,11.131752,bus,1,15,14
+mdb-978,Trentino Trasporti SpA (TT),317,"Degasperi ""Palazzo Stella""",46.0429,11.129774,bus,2,72,17
+mdb-978,Trentino Trasporti SpA (TT),318,"Degasperi ""Big Center""",46.044844,11.128022,bus,2,65,17
+mdb-978,Trentino Trasporti SpA (TT),319,"Degasperi ""Big Center""",46.045018,11.128138,bus,2,72,17
+mdb-978,Trentino Trasporti SpA (TT),32,"Brescia ""Villa Salvotti""",46.076115,11.101057,bus,1,66,17
+mdb-978,Trentino Trasporti SpA (TT),320,Degasperi La Clarina,46.048007,11.126793,bus,3,74,17
+mdb-978,Trentino Trasporti SpA (TT),321,Degasperi La Clarina,46.04867,11.126205,bus,6,136,44
+mdb-978,Trentino Trasporti SpA (TT),322,"Dei Mille ""Villa Igea""",46.062502,11.127822,bus,2,105,27
+mdb-978,Trentino Trasporti SpA (TT),323,"Dei Mille ""Villa Igea""",46.062524,11.127957,bus,2,101,27
+mdb-978,Trentino Trasporti SpA (TT),324,"Villazzano ""Villa De Mersi""",46.048201,11.143371,bus,2,76,16
+mdb-978,Trentino Trasporti SpA (TT),325,Martignano Costiole,46.092338,11.132591,bus,1,46,17
+mdb-978,Trentino Trasporti SpA (TT),326,Martignano Costiole,46.092456,11.1325,bus,2,49,17
+mdb-978,Trentino Trasporti SpA (TT),327,Martignano Castori,46.083464,11.127864,bus,2,59,17
+mdb-978,Trentino Trasporti SpA (TT),328,Martignano Castori,46.083438,11.127722,bus,3,64,17
+mdb-978,Trentino Trasporti SpA (TT),329,Dos Trento Mariano,46.074583,11.11342,bus,3,92,42
+mdb-978,Trentino Trasporti SpA (TT),330,Dos Trento Apuleio,46.073035,11.114821,bus,3,92,42
+mdb-978,Trentino Trasporti SpA (TT),331,Ponte S.Giorgio,46.077012,11.114109,bus,2,33,15
+mdb-978,Trentino Trasporti SpA (TT),333,F.Lli Fontana Gen. Cantore,46.077014,11.118701,bus,3,133,32
+mdb-978,Trentino Trasporti SpA (TT),334,F.Lli Fontana Oberziner,46.077447,11.11678,bus,1,32,15
+mdb-978,Trentino Trasporti SpA (TT),335,Fermi La Clarina,46.048694,11.129102,bus,3,63,27
+mdb-978,Trentino Trasporti SpA (TT),338,"Fogazzaro ""Piscina""",46.056256,11.130446,bus,1,54,27
+mdb-978,Trentino Trasporti SpA (TT),339,"Fogazzaro ""Piscina""",46.055999,11.129676,bus,1,54,27
+mdb-978,Trentino Trasporti SpA (TT),340,Ss 349 Pozzata,46.03951,11.144092,bus,4,80,32
+mdb-978,Trentino Trasporti SpA (TT),342,"Gandhi ""Parco Anna Frank""",46.051768,11.124369,bus,1,54,27
+mdb-978,Trentino Trasporti SpA (TT),344,"Gerola ""Ospedale S.Chiara""",46.058333,11.133082,bus,4,176,42
+mdb-978,Trentino Trasporti SpA (TT),345,Ghiaie Monte Baldo,46.056236,11.11612,bus,1,43,14
+mdb-978,Trentino Trasporti SpA (TT),346,"Ghiaie ""Giardinerie""",46.05317,11.116794,bus,1,43,14
+mdb-978,Trentino Trasporti SpA (TT),347,"Giovanelli ""Osp. S.Camillo""",46.0655,11.131873,bus,3,151,43
+mdb-978,Trentino Trasporti SpA (TT),348,Giusti Pascoli,46.060282,11.118954,bus,7,226,73
+mdb-978,Trentino Trasporti SpA (TT),349,"Giusti ""Arcivescovile""",46.061521,11.119038,bus,10,238,74
+mdb-978,Trentino Trasporti SpA (TT),351,"Gocciadoro ""Poliambulatori""",46.055632,11.132219,bus,2,51,15
+mdb-978,Trentino Trasporti SpA (TT),352,Gorizia Adamello,46.059878,11.131346,bus,4,180,42
+mdb-978,Trentino Trasporti SpA (TT),353,"Gramsci ""Materna La Clarina""",46.053331,11.125535,bus,1,54,27
+mdb-978,Trentino Trasporti SpA (TT),354,Gramsci Einaudi,46.052639,11.128171,bus,1,54,27
+mdb-978,Trentino Trasporti SpA (TT),355,Grazioli Brigata Acqui,46.067114,11.128745,bus,3,151,43
+mdb-978,Trentino Trasporti SpA (TT),356,Guardini Gilli,46.091908,11.119067,bus,3,52,18
+mdb-978,Trentino Trasporti SpA (TT),357,Guardini Gilli,46.091364,11.119265,bus,2,68,0
+mdb-978,Trentino Trasporti SpA (TT),358,"Lunelli ""Aci""",46.092684,11.119846,bus,3,52,18
+mdb-978,Trentino Trasporti SpA (TT),360,"Maccani ""Rotatoria""",46.082769,11.114889,bus,2,97,17
+mdb-978,Trentino Trasporti SpA (TT),361,Maccani Commercio,46.091766,11.10749,bus,2,68,17
+mdb-978,Trentino Trasporti SpA (TT),363,Maccani Campotrentino,46.085714,11.112535,bus,1,67,17
+mdb-978,Trentino Trasporti SpA (TT),364,Maccani Campotrentino,46.085455,11.112658,bus,2,68,17
+mdb-978,Trentino Trasporti SpA (TT),365,Maccani Abondi,46.080884,11.116571,bus,2,101,17
+mdb-978,Trentino Trasporti SpA (TT),366,Maccani Abondi,46.080857,11.116496,bus,2,97,17
+mdb-978,Trentino Trasporti SpA (TT),368,"Maccani ""Polizia Locale""",46.089845,11.109059,bus,1,67,17
+mdb-978,Trentino Trasporti SpA (TT),369,"Maccani ""Polizia Locale""",46.090707,11.10823,bus,2,68,17
+mdb-978,Trentino Trasporti SpA (TT),37,Degli Alpini Oberziner,46.079109,11.118075,bus,2,101,17
+mdb-978,Trentino Trasporti SpA (TT),370,"Maccani ""Rotatoria""",46.082986,11.114802,bus,2,101,17
+mdb-978,Trentino Trasporti SpA (TT),371,"Maccani ""Ex Sloi""",46.087967,11.110639,bus,1,67,17
+mdb-978,Trentino Trasporti SpA (TT),372,"Maccani ""Ex Sloi""",46.087889,11.110606,bus,2,68,17
+mdb-978,Trentino Trasporti SpA (TT),374,Marconi Solteri,46.084415,11.121228,bus,3,51,18
+mdb-978,Trentino Trasporti SpA (TT),375,Marconi Solteri,46.084529,11.121727,bus,3,57,18
+mdb-978,Trentino Trasporti SpA (TT),376,Villazzano Marzola,46.046735,11.148768,bus,1,49,16
+mdb-978,Trentino Trasporti SpA (TT),377,Villazzano Marzola,46.046644,11.14899,bus,2,46,16
+mdb-978,Trentino Trasporti SpA (TT),378,Villazzano Giordano,46.050762,11.148486,bus,1,49,16
+mdb-978,Trentino Trasporti SpA (TT),379,Villazzano Giordano,46.050756,11.148399,bus,2,46,16
+mdb-978,Trentino Trasporti SpA (TT),38,Cortesano,46.124661,11.133726,bus,1,133,36
+mdb-978,Trentino Trasporti SpA (TT),380,Mattioli Vittorio Veneto,46.058788,11.122615,bus,1,31,15
+mdb-978,Trentino Trasporti SpA (TT),382,Menguzzato Al Casteller,46.038132,11.134411,bus,3,155,35
+mdb-978,Trentino Trasporti SpA (TT),383,"Menguzzato ""Centro Civico""",46.040399,11.131724,bus,3,155,35
+mdb-978,Trentino Trasporti SpA (TT),384,"Menguzzato ""Centro Civico""",46.04019,11.132068,bus,3,157,35
+mdb-978,Trentino Trasporti SpA (TT),385,Menguzzato Al Casteller,46.03806,11.134171,bus,3,157,35
+mdb-978,Trentino Trasporti SpA (TT),386,Milano A Prato,46.060778,11.127597,bus,1,31,15
+mdb-978,Trentino Trasporti SpA (TT),387,Milano A Prato,46.060738,11.127737,bus,1,31,15
+mdb-978,Trentino Trasporti SpA (TT),388,Missioni Africane,46.076647,11.128205,bus,2,72,31
+mdb-978,Trentino Trasporti SpA (TT),389,Quattro Strade,46.075498,11.128156,bus,3,81,31
+mdb-978,Trentino Trasporti SpA (TT),39,Vigo Meano Alle Gorghe,46.129695,11.134602,bus,1,65,18
+mdb-978,Trentino Trasporti SpA (TT),390,Quattro Strade,46.07627,11.128154,bus,2,75,32
+mdb-978,Trentino Trasporti SpA (TT),391,Missioni Africane,46.078522,11.12722,bus,2,75,32
+mdb-978,Trentino Trasporti SpA (TT),392,Monte Baldo Ghiaie,46.057187,11.115167,bus,2,16,0
+mdb-978,Trentino Trasporti SpA (TT),393,Muredei Prati,46.056933,11.118149,bus,1,15,0
+mdb-978,Trentino Trasporti SpA (TT),395,Muredei Benevoli,46.053262,11.118539,bus,1,15,0
+mdb-978,Trentino Trasporti SpA (TT),397,Oberziner Alpini,46.078725,11.11762,bus,2,97,17
+mdb-978,Trentino Trasporti SpA (TT),4,Lamar Ponte Avisio,46.134568,11.111001,bus,1,4,0
+mdb-978,Trentino Trasporti SpA (TT),40,Vigo Meano Alle Gorghe,46.129572,11.134665,bus,1,68,18
+mdb-978,Trentino Trasporti SpA (TT),400,Pasubio Adamello,46.060039,11.133347,bus,1,44,0
+mdb-978,Trentino Trasporti SpA (TT),401,F.Lli Perini 3 Novembre,46.060865,11.124266,bus,4,58,15
+mdb-978,Trentino Trasporti SpA (TT),402,"Piave ""Parco S.Chiara""",46.064131,11.12761,bus,3,106,27
+mdb-978,Trentino Trasporti SpA (TT),403,Romagnosi Vannetti,46.072966,11.122675,bus,12,552,127
+mdb-978,Trentino Trasporti SpA (TT),404,"Rosmini ""Cimitero"" / Muse",46.064014,11.119486,bus,7,226,73
+mdb-978,Trentino Trasporti SpA (TT),405,"Rosmini ""Cimitero"" / Muse",46.063777,11.119653,bus,10,238,74
+mdb-978,Trentino Trasporti SpA (TT),406,Rosmini S.Maria Maggiore,46.067878,11.118839,bus,11,297,101
+mdb-978,Trentino Trasporti SpA (TT),407,Rosmini S.Maria Maggiore,46.068034,11.118702,bus,15,633,183
+mdb-978,Trentino Trasporti SpA (TT),408,"3 Nov. ""Centro S.Chiara""",46.062192,11.123797,bus,2,147,35
+mdb-978,Trentino Trasporti SpA (TT),409,"3 Nov. ""Centro S.Chiara""",46.062244,11.123946,bus,3,150,35
+mdb-978,Trentino Trasporti SpA (TT),410,S.Francesco Porta Nuova,46.066987,11.12623,bus,8,210,43
+mdb-978,Trentino Trasporti SpA (TT),412,S.Pio X Matteotti,46.056448,11.119846,bus,4,81,17
+mdb-978,Trentino Trasporti SpA (TT),413,S.Pio X Largo Prati,46.056778,11.119278,bus,3,74,17
+mdb-978,Trentino Trasporti SpA (TT),414,S.Pio X Benevoli,46.053943,11.120571,bus,3,74,17
+mdb-978,Trentino Trasporti SpA (TT),415,S.Pio X Benevoli,46.053836,11.120696,bus,4,81,17
+mdb-978,Trentino Trasporti SpA (TT),416,Sanseverino S.Nicolò,46.05237,11.112007,bus,2,16,0
+mdb-978,Trentino Trasporti SpA (TT),417,Sanseverino S.Nicolò,46.050945,11.111681,bus,2,59,14
+mdb-978,Trentino Trasporti SpA (TT),420,Segantini Centa,46.075533,11.122391,bus,9,377,83
+mdb-978,Trentino Trasporti SpA (TT),421,Segantini Dogana,46.073716,11.121165,bus,6,293,50
+mdb-978,Trentino Trasporti SpA (TT),422,"Solteri ""Piazzina""",46.085501,11.12256,bus,3,52,18
+mdb-978,Trentino Trasporti SpA (TT),423,"Solteri ""Piazzina""",46.085496,11.122474,bus,3,57,18
+mdb-978,Trentino Trasporti SpA (TT),424,Solteri Largaiolli,46.089979,11.120936,bus,3,52,18
+mdb-978,Trentino Trasporti SpA (TT),425,Solteri Largaiolli,46.090042,11.12082,bus,3,57,18
+mdb-978,Trentino Trasporti SpA (TT),426,"Solteri ""Nido La Trottola""",46.087949,11.121282,bus,3,52,18
+mdb-978,Trentino Trasporti SpA (TT),427,"Solteri ""Nido La Trottola""",46.087572,11.121396,bus,3,57,18
+mdb-978,Trentino Trasporti SpA (TT),428,Gardolo Soprasasso,46.105625,11.107433,bus,2,80,17
+mdb-978,Trentino Trasporti SpA (TT),429,Gardolo Soprasasso,46.105498,11.10728,bus,3,80,17
+mdb-978,Trentino Trasporti SpA (TT),43,Forte Bus De Vela,46.085345,11.069798,bus,3,70,16
+mdb-978,Trentino Trasporti SpA (TT),430,"Gardolo ""Cimitero""",46.106424,11.105638,bus,3,32,0
+mdb-978,Trentino Trasporti SpA (TT),431,Parco Del Dos Trent,46.073335,11.107385,bus,2,48,15
+mdb-978,Trentino Trasporti SpA (TT),432,Parco Del Dos Trent,46.073141,11.107375,bus,2,49,15
+mdb-978,Trentino Trasporti SpA (TT),433,Brescia Divisioni Alpine,46.071043,11.109667,bus,3,114,32
+mdb-978,Trentino Trasporti SpA (TT),434,Brescia Divisioni Alpine,46.07096,11.109664,bus,4,119,31
+mdb-978,Trentino Trasporti SpA (TT),435,Vela S.Giorgio,46.07629,11.104958,bus,2,48,15
+mdb-978,Trentino Trasporti SpA (TT),436,Vela S.Giorgio,46.076104,11.105151,bus,2,49,15
+mdb-978,Trentino Trasporti SpA (TT),437,"Dos Trento ""Centro Sportivo""",46.075623,11.107078,bus,2,48,15
+mdb-978,Trentino Trasporti SpA (TT),438,"Dos Trento ""Centro Sportivo""",46.075279,11.107483,bus,2,49,15
+mdb-978,Trentino Trasporti SpA (TT),439,"Sp 90 ""Maso Prudenza""",46.028929,11.111593,bus,1,44,14
+mdb-978,Trentino Trasporti SpA (TT),440,"Sp 90 ""Maso Prudenza""",46.029257,11.111746,bus,1,46,15
+mdb-978,Trentino Trasporti SpA (TT),441,Maso Rossi Aichner,46.105192,11.100545,bus,2,84,17
+mdb-978,Trentino Trasporti SpA (TT),443,Torre Verde Galasso,46.070654,11.122776,bus,1,54,27
+mdb-978,Trentino Trasporti SpA (TT),444,Travai Al Nuoto / Muse,46.06455,11.120922,bus,8,348,83
+mdb-978,Trentino Trasporti SpA (TT),446,"Vittorio Veneto ""S.Giuseppe""",46.057759,11.119314,bus,4,59,15
+mdb-978,Trentino Trasporti SpA (TT),447,Vittorio Veneto Lorenzoni,46.058637,11.123793,bus,4,59,15
+mdb-978,Trentino Trasporti SpA (TT),448,Largo Prati,46.057498,11.117145,bus,1,43,14
+mdb-978,Trentino Trasporti SpA (TT),449,Largo Prati,46.057502,11.117642,bus,3,63,15
+mdb-978,Trentino Trasporti SpA (TT),450,Venezia Cave,46.06664,11.13153,bus,4,131,17
+mdb-978,Trentino Trasporti SpA (TT),451,Venezia Cave,46.066443,11.132573,bus,3,122,17
+mdb-978,Trentino Trasporti SpA (TT),452,"Venezia ""Corallo""",46.068584,11.136364,bus,4,131,17
+mdb-978,Trentino Trasporti SpA (TT),453,"Venezia ""Corallo""",46.069215,11.136423,bus,3,122,17
+mdb-978,Trentino Trasporti SpA (TT),454,Vicenza Montello,46.061688,11.135919,bus,1,54,16
+mdb-978,Trentino Trasporti SpA (TT),455,Vicenza Montello,46.061756,11.135814,bus,2,53,16
+mdb-978,Trentino Trasporti SpA (TT),456,"Zambra ""Ist. D'arte Vittoria""",46.092327,11.116446,bus,1,15,0
+mdb-978,Trentino Trasporti SpA (TT),457,Verona Fogazzaro,46.056393,11.128495,bus,4,164,35
+mdb-978,Trentino Trasporti SpA (TT),458,Verona Fogazzaro,46.05648,11.128573,bus,5,165,35
+mdb-978,Trentino Trasporti SpA (TT),459,"Verona ""Palazzo Stella""",46.043087,11.131261,bus,4,172,35
+mdb-978,Trentino Trasporti SpA (TT),46,"Gabbiolo ""Campo Sportivo""",46.055301,11.14899,bus,2,23,0
+mdb-978,Trentino Trasporti SpA (TT),460,Verona Menguzzato,46.042627,11.131436,bus,4,78,17
+mdb-978,Trentino Trasporti SpA (TT),461,"Verona ""Questura""",46.047729,11.131077,bus,4,172,35
+mdb-978,Trentino Trasporti SpA (TT),462,Verona Einaudi,46.052957,11.129723,bus,5,219,62
+mdb-978,Trentino Trasporti SpA (TT),463,Verona Einaudi,46.052827,11.129887,bus,5,165,35
+mdb-978,Trentino Trasporti SpA (TT),464,"Verona ""Questura""",46.047963,11.131182,bus,5,172,35
+mdb-978,Trentino Trasporti SpA (TT),466,"3 Nov. ""Ponte Cavalleggeri""",46.05926,11.126666,bus,5,165,35
+mdb-978,Trentino Trasporti SpA (TT),467,Vigo Meano Rio Papa,46.133407,11.132546,bus,1,65,18
+mdb-978,Trentino Trasporti SpA (TT),468,Vigo Meano Rio Papa,46.133614,11.13241,bus,1,68,18
+mdb-978,Trentino Trasporti SpA (TT),469,Vigo Meano Piazza Stainer,46.131433,11.134609,bus,1,65,18
+mdb-978,Trentino Trasporti SpA (TT),47,"Gabbiolo ""Campo Sportivo""",46.055279,11.148843,bus,3,27,0
+mdb-978,Trentino Trasporti SpA (TT),470,Vigo Meano Piazza Stainer,46.131968,11.134013,bus,1,68,18
+mdb-978,Trentino Trasporti SpA (TT),471,Gazzadina Al Molar,46.130815,11.130843,bus,1,65,18
+mdb-978,Trentino Trasporti SpA (TT),472,Gazzadina Al Molar,46.130937,11.13075,bus,1,68,18
+mdb-978,Trentino Trasporti SpA (TT),473,Villazzano Villa Belfonte,46.043566,11.149677,bus,1,49,16
+mdb-978,Trentino Trasporti SpA (TT),474,Villazzano Villa Belfonte,46.043555,11.149783,bus,2,46,16
+mdb-978,Trentino Trasporti SpA (TT),475,"Villazzano ""Villa Tambosi""",46.043932,11.140651,bus,2,76,16
+mdb-978,Trentino Trasporti SpA (TT),476,"Villazzano ""Villa Tambosi""",46.043827,11.140139,bus,3,74,16
+mdb-978,Trentino Trasporti SpA (TT),477,Villamontagna P.Predaroi,46.086121,11.160453,bus,2,100,34
+mdb-978,Trentino Trasporti SpA (TT),478,"Villamontagna ""Michei""",46.084235,11.16288,bus,2,49,17
+mdb-978,Trentino Trasporti SpA (TT),479,"Villamontagna ""Michei""",46.08452,11.163106,bus,2,51,17
+mdb-978,Trentino Trasporti SpA (TT),48,Sp 76 Carpenedi,46.117667,11.110047,bus,1,66,18
+mdb-978,Trentino Trasporti SpA (TT),481,"Villazzano ""Chiesa""",46.049358,11.143947,bus,2,76,16
+mdb-978,Trentino Trasporti SpA (TT),484,Villazzano Piazza Nicolini,46.048996,11.14602,bus,1,49,16
+mdb-978,Trentino Trasporti SpA (TT),485,Villazzano Piazza Nicolini,46.049107,11.146087,bus,2,47,16
+mdb-978,Trentino Trasporti SpA (TT),486,Villazzano Banala,46.047437,11.142286,bus,3,74,16
+mdb-978,Trentino Trasporti SpA (TT),488,"Conci ""Villazzano 3""",46.041035,11.14068,bus,2,149,36
+mdb-978,Trentino Trasporti SpA (TT),49,Sp 76 Carpenedi,46.117278,11.108621,bus,1,70,18
+mdb-978,Trentino Trasporti SpA (TT),490,Zell Marnighe,46.080233,11.138364,bus,3,58,17
+mdb-978,Trentino Trasporti SpA (TT),491,Zell Marnighe,46.080041,11.138755,bus,3,63,17
+mdb-978,Trentino Trasporti SpA (TT),492,"Spini ""Officine""",46.11841,11.100034,bus,4,31,17
+mdb-978,Trentino Trasporti SpA (TT),493,"Spini ""Officine""",46.118234,11.100622,bus,6,35,17
+mdb-978,Trentino Trasporti SpA (TT),494,"Spini ""Zona Ind.Le Ftm""",46.118168,11.103939,bus,4,31,17
+mdb-978,Trentino Trasporti SpA (TT),495,"Spini ""Zona Ind.Le Ftm""",46.118038,11.10365,bus,6,35,17
+mdb-978,Trentino Trasporti SpA (TT),496,Spini Klagenfurt,46.117775,11.094238,bus,4,43,17
+mdb-978,Trentino Trasporti SpA (TT),497,Spini Klagenfurt,46.117756,11.094421,bus,6,52,17
+mdb-978,Trentino Trasporti SpA (TT),5,Sp 85 Bivio Sopramonte,46.085069,11.069564,bus,1,32,0
+mdb-978,Trentino Trasporti SpA (TT),50,Gardolo S.Anna,46.111157,11.109534,bus,5,113,35
+mdb-978,Trentino Trasporti SpA (TT),51,Gardolo S.Anna,46.111087,11.109494,bus,3,85,35
+mdb-978,Trentino Trasporti SpA (TT),52,Gardolo P.Le Neufahrn Sud,46.106607,11.111622,bus,5,128,17
+mdb-978,Trentino Trasporti SpA (TT),524,"3 Nov. ""Ponte Cavalleggeri""",46.059396,11.126384,bus,4,164,35
+mdb-978,Trentino Trasporti SpA (TT),527,"Meano ""Centro Civico""",46.126579,11.11676,bus,1,30,0
+mdb-978,Trentino Trasporti SpA (TT),53,Gardolo P.Le Neufahrn Nord,46.106673,11.11158,bus,4,165,17
+mdb-978,Trentino Trasporti SpA (TT),54,Gardolo Piazza,46.108364,11.111681,bus,5,118,35
+mdb-978,Trentino Trasporti SpA (TT),55,Gardolo Piazza,46.108465,11.111514,bus,3,85,35
+mdb-978,Trentino Trasporti SpA (TT),56,Canova Aichner,46.101923,11.103255,bus,2,54,17
+mdb-978,Trentino Trasporti SpA (TT),57,Canova Via Della Canova,46.100323,11.106659,bus,2,54,17
+mdb-978,Trentino Trasporti SpA (TT),58,Gardolo Don Milani 8 Marzo,46.103947,11.117561,bus,3,52,18
+mdb-978,Trentino Trasporti SpA (TT),59,"Gardolo D.Milani ""Piscina""",46.10671,11.114353,bus,3,57,18
+mdb-978,Trentino Trasporti SpA (TT),60,"Gardolo D.Milani ""Piscina""",46.106764,11.114361,bus,3,52,18
+mdb-978,Trentino Trasporti SpA (TT),61,Gardolo Don Milani 8 Marzo,46.104154,11.117338,bus,3,57,18
+mdb-978,Trentino Trasporti SpA (TT),62,Gardolo S.Anna Carpenedi,46.113334,11.107735,bus,5,113,35
+mdb-978,Trentino Trasporti SpA (TT),63,Gardolo S.Anna Carpenedi,46.113375,11.107612,bus,3,85,35
+mdb-978,Trentino Trasporti SpA (TT),64,Gardolo Svincolo Ss.12,46.106196,11.109014,bus,1,76,0
+mdb-978,Trentino Trasporti SpA (TT),65,Gazzadina Strada Vecchia,46.13011,11.126402,bus,1,65,18
+mdb-978,Trentino Trasporti SpA (TT),66,Gazzadina Al Pontat,46.128896,11.128728,bus,1,65,18
+mdb-978,Trentino Trasporti SpA (TT),67,Gazzadina Al Pontat,46.128751,11.129085,bus,1,68,18
+mdb-978,Trentino Trasporti SpA (TT),68,Gazzadina Strada Vecchia,46.130171,11.126098,bus,1,68,18
+mdb-978,Trentino Trasporti SpA (TT),69,Grotta Piazza,46.045775,11.151173,bus,2,95,32
+mdb-978,Trentino Trasporti SpA (TT),7,Maso Bolleri,46.102457,11.124144,bus,2,21,14
+mdb-978,Trentino Trasporti SpA (TT),70,Grotta Bindesi,46.043306,11.151756,bus,1,49,16
+mdb-978,Trentino Trasporti SpA (TT),71,Grotta Bindesi,46.043679,11.151494,bus,2,46,16
+mdb-978,Trentino Trasporti SpA (TT),72,"Ss 12 ""Zona Ind.Le Ftm""",46.119198,11.106145,bus,1,49,33
+mdb-978,Trentino Trasporti SpA (TT),73,"Lamar ""Ftm""",46.125847,11.107861,bus,1,53,33
+mdb-978,Trentino Trasporti SpA (TT),74,"Lamar ""Ftm""",46.125967,11.107596,bus,3,51,33
+mdb-978,Trentino Trasporti SpA (TT),75,"Lamar ""Sottostazione Enel""",46.129144,11.109752,bus,1,53,33
+mdb-978,Trentino Trasporti SpA (TT),76,Largo Sauro,46.074753,11.125004,bus,3,84,33
+mdb-978,Trentino Trasporti SpA (TT),77,Lavis Nazionale,46.13858,11.109069,bus,3,55,33
+mdb-978,Trentino Trasporti SpA (TT),78,Lavis Piazza Caduti,46.138061,11.115898,bus,3,51,33
+mdb-978,Trentino Trasporti SpA (TT),79,"Lavis ""Municipio""",46.139289,11.112161,bus,3,51,33
+mdb-978,Trentino Trasporti SpA (TT),8,Maso Bolleri,46.102269,11.123991,bus,3,21,15
+mdb-978,Trentino Trasporti SpA (TT),80,Lavis Rosmini Segantini,46.142225,11.108496,bus,3,51,33
+mdb-978,Trentino Trasporti SpA (TT),85,Centochiavi Dalla Fior,46.094565,11.120643,bus,3,52,18
+mdb-978,Trentino Trasporti SpA (TT),87,"Melta ""Case Itea""",46.102356,11.118127,bus,3,57,18
+mdb-978,Trentino Trasporti SpA (TT),88,Parco di Melta,46.097301,11.119758,bus,3,57,18
+mdb-978,Trentino Trasporti SpA (TT),89,Melta Centro,46.099084,11.119185,bus,3,52,18
+mdb-978,Trentino Trasporti SpA (TT),9,Borino,46.067127,11.165537,bus,2,56,17
+mdb-978,Trentino Trasporti SpA (TT),90,Melta Centro,46.100097,11.118761,bus,3,57,18
+mdb-978,Trentino Trasporti SpA (TT),91,Parco di Melta,46.097222,11.119861,bus,3,52,18
+mdb-978,Trentino Trasporti SpA (TT),92,"Bettini ""Madonna Bianca""",46.04238,11.132874,bus,2,132,34
+mdb-978,Trentino Trasporti SpA (TT),93,"Stella ""S.Gaetano""",46.036419,11.13043,bus,1,67,17
+mdb-978,Trentino Trasporti SpA (TT),94,"Ss 12 ""Casteller""",46.025382,11.132726,bus,1,67,17
+mdb-978,Trentino Trasporti SpA (TT),95,"Ss 12 ""Casteller""",46.025655,11.132788,bus,3,71,17
+mdb-978,Trentino Trasporti SpA (TT),96,"Madonna Bianca ""S.Gaetano""",46.037978,11.13066,bus,3,71,17
+mdb-978,Trentino Trasporti SpA (TT),97,Stella Marighetto,46.03424,11.131449,bus,3,71,17
+mdb-978,Trentino Trasporti SpA (TT),98,"Madonna Bianca ""Man""",46.040233,11.13044,bus,1,67,17
+mdb-978,Trentino Trasporti SpA (TT),99,"Ss 12 ""Le Caverne""",46.031037,11.132709,bus,1,67,17

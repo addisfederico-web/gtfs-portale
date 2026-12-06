@@ -1,0 +1,223 @@
+id_feed,gestore,id_fermata,nome,lat,lon,mezzi,linee,partenze_feriale,partenze_domenica
+tld-6975,Autolinee Toscane - Urbano Piombino,CMA634_600,Podere Acquaviva S,43.007384,10.642225,bus,1,1,0
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO009_600,"Populonia, Viale Etruria",42.996264,10.538659,bus,2,2,0
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO010_600,Campo Sportivo Calamoresca,42.936134,10.501933,bus,3,16,14
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO011_600,Località Asca 22,42.959823,10.526119,bus,1,2,0
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO013_600,Tolla Via Rosano,42.925302,10.538969,bus,1,13,13
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO014_600,Bocca Di Cornia 2,42.970346,10.556554,bus,1,2,0
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO018_600,Via L. Da Vinci Ext,42.92355,10.526035,bus,5,15,0
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO018_A_600,Via L. Da Vinci Ext (Arrivo),42.92355,10.526035,bus,2,5,0
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO028_600,Porto Biglietterie Sud,42.928084,10.545029,bus,1,15,14
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO028_A_600,Porto Biglietterie Sud (Arrivo),42.928084,10.545029,bus,1,13,13
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO029_600,Fiorentina E,42.961954,10.537552,bus,2,3,0
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO030_600,Colmata Sud,42.967392,10.549754,bus,1,1,0
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO044_600,Villaggio Scolastico Sud,42.937701,10.522218,bus,5,33,28
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO045_600,Bivio Populonia Fs,42.995224,10.534226,bus,1,1,0
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO046_600,Populonia Fs,42.996347,10.539583,bus,2,4,0
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO046_A_600,Populonia Fs (Arrivo),42.996347,10.539583,bus,1,1,0
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO055_600,Fiorentina Posta,42.964346,10.536323,bus,2,3,0
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO063_600,Fabbricciane 1 E,42.977815,10.531461,bus,1,1,0
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO076_600,Viale Michelangelo Sud,42.930451,10.51565,bus,1,2,0
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO089_600,Sdriscia S,42.984412,10.589172,bus,3,5,0
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO090_600,Poderi Nuovi S,42.966782,10.613079,bus,1,2,0
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO105_600,Montegemoli Via Brenta,42.968861,10.546192,bus,1,1,0
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO106_600,Sdriscia Strada Ponte Di Ferro 1,42.984704,10.581153,bus,1,1,0
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO114_600,Stradone Franciana,42.981831,10.620771,bus,1,2,0
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO127_600,Terre Rosse Alto,42.961953,10.548456,bus,1,7,7
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO128_600,Colmata Nord,42.967434,10.549481,bus,2,15,14
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO129_600,Montegemoli 398,42.969539,10.554796,bus,1,7,7
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO130_600,Fiorentina Nord,42.964289,10.537403,bus,1,14,14
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO147_600,Nanfi Ovest,42.928075,10.525439,bus,5,18,15
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO148_600,Nanfi Est,42.928177,10.525535,bus,3,16,14
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO149_600,Via Lerario Centro,42.929985,10.519559,bus,3,17,14
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO150_600,Via De Sanctis Farmacia,42.929855,10.51831,bus,5,20,14
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO152_600,Villaggio Scolastico Nord,42.937839,10.522222,bus,7,34,29
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO155_600,Poggetto Centro Est,42.940395,10.537598,bus,3,17,15
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO156_600,Deposito At Piombino Est,42.942275,10.536163,bus,2,1,0
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO157_600,Deposito At Piombino Ovest,42.942918,10.536615,bus,6,22,15
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO158_600,Poggetto Centro Ovest,42.940413,10.53749,bus,5,17,14
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO160_600,Asca,42.957698,10.537712,bus,4,17,14
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO168_600,Circolo Acciaierie Nord,42.929152,10.526897,bus,8,35,28
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO174_600,Pinetina Casa Rossa,42.992931,10.671467,bus,1,1,0
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO175_600,Via Cavallotti Nord,42.928173,10.530121,bus,8,34,28
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO177_600,Sol Est,42.93635,10.529394,bus,2,14,14
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO178_600,Sol Ovest,42.93607,10.529099,bus,1,15,15
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO185_600,Piombino Stazione Sud,42.924537,10.531021,bus,1,1,0
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO193_600,Sdriscia N,42.984461,10.589218,bus,2,2,0
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO199_600,Vignarca 1,42.975087,10.605185,bus,1,1,0
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO202_600,Macelli,42.921444,10.537329,bus,3,13,13
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO206_600,Ghiaccioni Capolinea,42.946147,10.503902,bus,3,27,27
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO208_600,Calamoresca Sud,42.935491,10.502543,bus,2,16,15
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO209_600,Ospedale Villamarina Nord,42.939639,10.512399,bus,3,30,29
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO211_600,Via Della Repubblica Est,42.926066,10.525926,bus,6,45,42
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO212_600,Via Della Repubblica Ovest,42.926104,10.5258,bus,8,61,57
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO213_600,Via Fiume,42.928022,10.524033,bus,1,15,15
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO214_600,Via Barontini 1,42.929845,10.523717,bus,1,15,15
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO216_600,Piazza Aldo Moro,42.930014,10.521953,bus,3,6,0
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO220_600,Via Pertini Basso Est,42.933355,10.523036,bus,2,16,15
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO221_600,Via Pertini Basso Ovest,42.933339,10.522848,bus,3,16,14
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO222_600,Via Pertini Centro Est,42.935805,10.522756,bus,2,16,15
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO223_600,Via Pertini Centro Ovest,42.935473,10.522494,bus,3,16,14
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO224_600,Campo Atletica Nord,42.93747,10.518686,bus,5,31,29
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO225_600,Campo Atletica Sud,42.937352,10.518718,bus,4,32,28
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO226_600,Montemazzano Centro Est,42.938795,10.517123,bus,1,15,15
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO227_600,Montemazzano Centro Ovest,42.93902,10.516863,bus,2,15,14
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO228_600,Montemazzano Alto Est,42.939805,10.516897,bus,2,17,15
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO229_600,Montemazzano Alto Ovest,42.939937,10.51685,bus,2,15,14
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO230_600,Via Bachelet Nord,42.941481,10.515895,bus,3,30,29
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO231_600,Via Bachelet Sud,42.941427,10.515971,bus,4,29,28
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO232_600,Ospedale Villamarina Sud,42.938699,10.511589,bus,4,29,28
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO235_600,Via Forlanini Alto Nord,42.938989,10.510133,bus,3,30,29
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO236_600,Via Forlanini Alto Sud,42.938947,10.510156,bus,4,29,28
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO237_600,Via Forlanini Basso,42.937724,10.506941,bus,6,34,28
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO238_600,Bar Falcone Est,42.937916,10.506305,bus,9,64,56
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO239_600,Bar Falcone Ovest,42.937456,10.506634,bus,2,14,13
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO240_600,Via Cavalleggeri Nord,42.937749,10.504494,bus,5,46,43
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO241_600,Via Cavalleggeri Sud,42.937779,10.504654,bus,3,29,28
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO242_600,Via Nenni Est,42.937859,10.503463,bus,4,16,14
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO243_600,Via Nenni Ovest,42.938116,10.5033,bus,3,18,14
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO244_600,Via Togliatti Nord,42.939096,10.501694,bus,4,16,14
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO245_600,Via Togliatti Sud,42.939067,10.501667,bus,2,16,14
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO246_600,Via De Nicola,42.940506,10.501219,bus,4,17,14
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO247_600,Ghiaccioni Basso Nord,42.941019,10.502102,bus,1,13,13
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO248_600,Ghiaccioni Basso Sud,42.941284,10.50089,bus,3,27,27
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO249_600,Ghiaccioni Centro Est,42.944259,10.501708,bus,3,27,27
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO250_600,Ghiaccioni Centro Ovest,42.944293,10.50163,bus,3,27,27
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO251_600,Via San Quirico Ovest,42.938907,10.505194,bus,3,16,13
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO252_600,Lungomare Marconi Via Cecioni Ovest,42.936041,10.507818,bus,2,16,13
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO253_600,Lungomare Marconi Via Cecioni Est,42.936058,10.50793,bus,6,32,27
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO254_600,Lungomare Marconi Piazza Lega Ovest,42.93379,10.509941,bus,2,15,13
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO255_600,Lungomare Marconi Piazza Lega Est,42.933964,10.50978,bus,5,31,27
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO256_600,Lungomare Marconi Salivoli Est,42.932849,10.511933,bus,5,30,27
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO257_600,Lungomare Marconi Salivoli Ovest,42.932777,10.511849,bus,3,29,28
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO258_600,Lungomare Marconi Largo Fattori Est,42.931264,10.513622,bus,5,30,27
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO259_600,Lungomare Marconi Largo Fattori Ovest,42.93119,10.513562,bus,2,28,28
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO260_600,Villa Fortunati Nord,42.928914,10.518563,bus,4,16,14
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO264_600,Via Salivoli Ovest,42.934511,10.505164,bus,2,16,15
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO266_600,Via Salivoli Porto Sud,42.933074,10.508113,bus,2,16,15
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO267_600,Viale Amendola Ovest,42.927332,10.518436,bus,3,29,28
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO268_600,Viale Amendola Est,42.927372,10.518513,bus,2,14,13
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO269_600,Piazza Costituzione Sud,42.926306,10.521239,bus,4,30,28
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO270_600,Montegemoli Via Isonzo 2,42.969896,10.549391,bus,1,7,7
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO271_600,Piazza Costituzione Est,42.926867,10.521123,bus,4,16,13
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO272_600,Largo Calamandrei Nord,42.928911,10.52045,bus,2,15,14
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO273_600,Largo Calamandrei Sud,42.928715,10.520719,bus,3,15,14
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO274_600,Via Pertini Vill. Scolastico,42.937197,10.52287,bus,1,1,0
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO275_600,Viale Matteotti,42.928679,10.522948,bus,4,29,28
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO277_600,Via Vittorio Veneto Alto,42.927754,10.522648,bus,6,31,28
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO280_600,Via Petrarca Sud,42.926614,10.523444,bus,7,48,42
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO281_600,Via Petrarca Nord,42.926683,10.523483,bus,4,16,13
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO282_600,Via Vittorio Veneto Basso,42.925795,10.522994,bus,2,14,14
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO283_600,Via Leonardo Da Vinci Alto,42.923562,10.523088,bus,2,14,14
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO285_600,Via Giordano Bruno Centro,42.922357,10.530316,bus,7,31,27
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO287_600,Cimitero Nord,42.921843,10.536321,bus,3,13,13
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO288_600,Piazza Saragat,42.922755,10.532331,bus,3,4,0
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO289_600,Via Salgari,42.923918,10.533095,bus,7,21,14
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO291_600,Tolla Bassa Sud,42.924474,10.535709,bus,1,1,0
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO292_600,Tolla Bassa Nord,42.924572,10.53517,bus,2,16,14
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO293_600,Viale Regina Margherita Biglietterie,42.926051,10.540472,bus,2,16,13
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO295_600,Via Pisacane Basso,42.925252,10.529247,bus,8,36,28
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO296_600,Via Pisacane Alto,42.927066,10.531283,bus,8,36,28
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO297_600,Via Lerario Alto,42.931944,10.520128,bus,4,18,14
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO298_600,Via De Sanctis Alto,42.932129,10.518117,bus,2,15,14
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO299_600,Via De Sanctis Centro,42.931762,10.518062,bus,5,18,14
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO300_600,Perticale Est,42.933245,10.519704,bus,2,16,14
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO301_600,Perticale Ovest,42.932691,10.519827,bus,4,17,14
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO302_600,Perticale Scuola Est,42.934414,10.519705,bus,2,15,14
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO303_600,Perticale Scuola Ovest,42.93442,10.519678,bus,3,15,14
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO305_600,Viale Dei Lecci Est,42.940081,10.523749,bus,2,15,14
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO306_600,Viale Dei Lecci Ovest,42.939915,10.523479,bus,2,14,14
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO307_600,Località  San Rocco Nord,42.942467,10.520683,bus,2,15,14
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO308_600,Località  San Rocco Sud,42.942255,10.521336,bus,2,14,14
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO309_600,Capezzuolo Est,42.943877,10.539598,bus,2,16,15
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO310_600,Capezzuolo Ovest,42.943894,10.539517,bus,4,16,14
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO311_600,Poggetto Alto Ovest,42.938204,10.5362,bus,5,17,14
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO313_600,Poggetto Alto Est,42.938146,10.536314,bus,4,19,15
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO315_600,Podere Perelli,42.966869,10.623817,bus,1,1,0
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO316_600,Cotone,42.936438,10.533941,bus,5,17,14
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO318_600,Gagno Incrocio Terre Rosse,42.951172,10.539432,bus,4,17,14
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO319_600,Gagno Est,42.946969,10.540885,bus,3,17,14
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO320_600,Gagno Ovest,42.94752,10.540506,bus,4,17,14
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO321_600,Bivio Terre Rosse,42.953186,10.540103,bus,1,14,14
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO322_600,Terre Rosse Basso,42.95529,10.545811,bus,1,14,14
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO323_600,Terre Rosse Centro,42.959486,10.547508,bus,1,14,14
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO324_600,Colmata 1,42.963855,10.549278,bus,1,14,14
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO325_600,Colmata 2,42.966602,10.550384,bus,1,14,14
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO326_600,Fiorentina Cavalcaferrovia Nord,42.966718,10.544046,bus,1,14,14
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO328_600,Cimitero Sud,42.921834,10.53619,bus,3,13,13
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO360_600,Comparto 56,42.937272,10.510582,bus,2,3,0
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO363_600,Montegemoli Via Adige 1 Nord,42.967766,10.546924,bus,1,7,7
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO364_600,Montegemoli Via Adige 2 Nord,42.967535,10.544995,bus,1,7,7
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO365_600,Montegemoli Via Isonzo 1 Sud,42.96916,10.5446,bus,1,7,7
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO369_600,Sant'Emma E,42.978695,10.664057,bus,1,1,0
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO370_600,Sant'Emma W,42.978449,10.663723,bus,1,1,0
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO404_600,Via Leonardo Da Vinci,42.923665,10.526028,bus,2,29,29
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO404_A_600,Via Leonardo Da Vinci (Arrivo),42.923665,10.526028,bus,2,29,29
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO405_600,Via Leonardo Da Vinci,42.923534,10.526249,bus,5,42,41
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO405_A_600,Via Leonardo Da Vinci (Arrivo),42.923534,10.526249,bus,2,28,28
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO406_600,Via Giordano Bruno Basso,42.923436,10.52789,bus,5,29,27
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO409_600,Cimitero Via Gori,42.922038,10.534369,bus,1,14,14
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO410_600,Piombino Stazione Nord,42.924699,10.530167,bus,6,33,28
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO411_600,Villaggio La Sughera Nord,42.942433,10.517166,bus,2,15,14
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO412_600,Villaggio La Sughera Sud,42.942418,10.517292,bus,3,15,14
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO413_600,Cimitero Porta Vecchia,42.921212,10.533869,bus,4,27,27
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO416_600,Viale Regina Margherita,42.926385,10.54098,bus,1,14,14
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO418_600,Via Del Risorgimento,42.932279,10.521406,bus,4,18,14
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO419_600,Via Xxv Aprile S,42.929906,10.520736,bus,2,1,0
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO420_600,Viale Unità  D'Italia,42.934386,10.528008,bus,2,15,15
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO424_600,Santini E,42.973592,10.557203,bus,1,1,0
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO435_600,Mortelliccio Str. Carbonifera 3 N,42.957222,10.679388,bus,1,2,0
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO436_600,Mortelliccio Str. Carbonifera 3 S,42.956944,10.679154,bus,1,1,0
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO439_600,Franciana,42.985486,10.631381,bus,1,1,0
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO456_600,Scuola Elementare Riotorto,42.97942,10.687664,bus,1,3,0
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO464_600,Via San Quirico Est,42.939092,10.505191,bus,1,13,13
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO469_600,Fabbricciane 2 W,42.98232,10.5321,bus,1,1,0
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO470_600,Val Del Melo W,42.967428,10.534565,bus,1,1,0
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO471_600,Tolla Via Silvio Mina,42.923949,10.537822,bus,1,13,13
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO475_600,Localita Pescinone 1 E,42.997748,10.640152,bus,1,1,0
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO477_600,Localita Pescinone 1 W,42.997619,10.640178,bus,1,2,0
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO478_600,Località  Le Pinete W,42.987561,10.679248,bus,1,1,0
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO479_600,Località  Le Pinete E,42.987593,10.679533,bus,1,2,0
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO484_600,Via Don Minzoni,42.930537,10.520985,bus,2,15,14
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO487_600,Mortelliccio Str. Carbonifera 1 N,42.958848,10.666979,bus,1,2,0
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO488_600,Mortelliccio Str. Carbonifera 1 S,42.958481,10.668307,bus,1,1,0
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO491_600,Via Ottone Rosai 6,42.933918,10.511447,bus,1,2,0
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO507_600,Località  Guinzane 29 S,42.983223,10.593389,bus,1,2,0
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO509_600,Località  Paduletto 10 S,42.981921,10.647854,bus,1,1,0
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO510_600,Cotone Sud,42.93564,10.533073,bus,4,19,15
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO511_600,Cotone Est,42.936728,10.535454,bus,4,19,15
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO521_600,Localita Le Capanne 1 W,43.004902,10.659125,bus,1,1,0
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO522_600,Localita Le Capanne 1 E,43.005359,10.65917,bus,1,2,0
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO526_600,Strada Del Mortelliccio 3 W,42.960622,10.667296,bus,1,2,0
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO527_600,Strada Del Mortelliccio 3 E,42.960841,10.666791,bus,1,1,0
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO622_600,Località  Pescinone 12 E,42.994171,10.644765,bus,1,1,0
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO624_600,Pescinone E,42.996982,10.641106,bus,1,1,0
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO626_600,Casa Ricci E,42.991194,10.648238,bus,1,1,0
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO632_600,Riotorto Giardini,42.981034,10.681498,bus,1,2,0
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO644_600,Spagnolo S,42.978424,10.615112,bus,1,1,0
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO646_600,Guinzane S,42.980578,10.605888,bus,1,2,0
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO648_600,Cabina Enel S,42.981396,10.600131,bus,1,2,0
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO650_600,Ponte Di Ferro E,42.988759,10.563537,bus,1,1,0
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO662_600,Campo Al Fico N,42.967145,10.655697,bus,1,2,0
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO663_600,Campo Al Fico S,42.967084,10.655687,bus,1,1,0
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO668_600,Campo Ai Fagiuoli,42.95144,10.696696,bus,1,4,0
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO907_600,Via Barontini 2,42.93133,10.523459,bus,3,17,15
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO912_600,Scuola Elementare Perticale,42.934795,10.520517,bus,3,10,0
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO940_600,Viale Michelangelo Nord,42.930462,10.516083,bus,1,1,0
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO943_600,Scuola Media Via Togliatti,42.938887,10.503588,bus,2,5,0
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO944_600,Scuola Elementare Ghiaccioni,42.940846,10.502513,bus,1,6,0
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO947_600,Località  Paduletto,42.980799,10.651546,bus,1,1,0
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO950_600,Località  Le Capanne,43.007145,10.655864,bus,1,1,0
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO951_600,Località  Casalvolpi,42.995505,10.661685,bus,1,2,0
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO954_600,Scuole Media E Materna Riotorto,42.982945,10.680999,bus,1,6,0
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO954_A_600,Scuole Media E Materna Riotorto (Arrivo),42.982945,10.680999,bus,1,1,0
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO960_600,Strada Del Mortelliccio 1,42.967127,10.666394,bus,1,1,0
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO967_600,Scuola Materna Rodari,42.933188,10.523103,bus,1,4,0
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO968_600,Scuola Materna Ghiaccioni,42.943915,10.503422,bus,1,4,0
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO969_600,Scuola Materna Calamoresca,42.935901,10.501638,bus,1,4,0
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO970_600,Scuola Materna Ponte Di Ferro,42.985909,10.565225,bus,2,4,0
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO971_600,Santini Zona Industriale N,42.977274,10.557636,bus,1,1,0
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO972_600,Mortelliccio Str. Carbonifera 2,42.957718,10.673778,bus,1,1,0
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO973_600,Vignarca 2,42.973046,10.61185,bus,1,2,0
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO975_600,La Sdriscia Sotto Cornia,42.989061,10.579958,bus,1,1,0
+tld-6975,Autolinee Toscane - Urbano Piombino,PIO978_600,Località  Prunicci,43.010474,10.663106,bus,1,2,0

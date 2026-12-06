@@ -1,0 +1,4 @@
+id_feed,gestore,id_fermata,nome,lat,lon,mezzi,linee,partenze_feriale,partenze_domenica
+mdb-3041,Trasporto Passeggeri Emilia-Romagna,BFS,Bologna Centrale FS,44.507203,11.342895,monorotaia,1,261,261
+mdb-3041,Trasporto Passeggeri Emilia-Romagna,BLQ,Bologna Aeroporto,44.52876,11.2944,monorotaia,1,261,261
+mdb-3041,Trasporto Passeggeri Emilia-Romagna,LAZ,Lazzaretto,44.51792,11.31785,monorotaia,1,261,261

@@ -1,0 +1,119 @@
+id_feed,gestore,id_fermata,nome,lat,lon,mezzi,linee,partenze_feriale,partenze_domenica
+tld-6982,Autolinee Toscane - Urbano Certaldo,CER011_600,Piazza Liberta',43.546118,11.042022,bus,2,18,0
+tld-6982,Autolinee Toscane - Urbano Certaldo,CER011_A_600,Piazza Liberta' (Arrivo),43.546118,11.042022,bus,1,1,0
+tld-6982,Autolinee Toscane - Urbano Certaldo,CER030_600,Via Agnoletti (Rotatoria),43.560083,11.032335,bus,1,12,0
+tld-6982,Autolinee Toscane - Urbano Certaldo,CER046_600,S.P.N 79 Lucardese N.184,43.551207,11.061926,bus,1,2,0
+tld-6982,Autolinee Toscane - Urbano Certaldo,CER047_600,S.P.N 79 Lucardese N.261,43.557002,11.072098,bus,1,2,0
+tld-6982,Autolinee Toscane - Urbano Certaldo,CER048_600,S.P. N 79    Petriccio,43.55753,11.07323,bus,1,2,0
+tld-6982,Autolinee Toscane - Urbano Certaldo,CER049_600,Omec,43.559161,11.077823,bus,1,2,0
+tld-6982,Autolinee Toscane - Urbano Certaldo,CER050_600,Xx Settembre,43.547487,11.041368,bus,2,14,0
+tld-6982,Autolinee Toscane - Urbano Certaldo,CER054_600,Via Ruffilli,43.554534,11.037259,bus,1,11,0
+tld-6982,Autolinee Toscane - Urbano Certaldo,CER055_600,Via Canonica,43.559071,11.035274,bus,1,11,0
+tld-6982,Autolinee Toscane - Urbano Certaldo,CER056_600,Via Canonica (Cantiere Comunale),43.556715,11.037198,bus,2,15,0
+tld-6982,Autolinee Toscane - Urbano Certaldo,CER056_A_600,Via Canonica (Cantiere Comun.) (Arrivo),43.556715,11.037198,bus,1,0,0
+tld-6982,Autolinee Toscane - Urbano Certaldo,CER057_600,Via Agnoletti N.35,43.560877,11.03501,bus,1,12,0
+tld-6982,Autolinee Toscane - Urbano Certaldo,CER059_600,Via Matteotti (Piscina),43.558381,11.032481,bus,1,1,0
+tld-6982,Autolinee Toscane - Urbano Certaldo,CER060_600,Via Matteotti N.183,43.553607,11.034414,bus,1,0,0
+tld-6982,Autolinee Toscane - Urbano Certaldo,CER061_600,Via Matteotti (Bar Cavallino),43.551721,11.035673,bus,2,17,0
+tld-6982,Autolinee Toscane - Urbano Certaldo,CER062_600,Via Matteotti N.89a,43.550394,11.036506,bus,2,15,0
+tld-6982,Autolinee Toscane - Urbano Certaldo,CER063_600,Via Matteotti (Palestra Boccaccio),43.549027,11.037344,bus,2,15,0
+tld-6982,Autolinee Toscane - Urbano Certaldo,CER064_600,Stazione,43.547677,11.038223,bus,2,19,0
+tld-6982,Autolinee Toscane - Urbano Certaldo,CER064_A_600,Stazione (Arrivo),43.547677,11.038223,bus,1,6,0
+tld-6982,Autolinee Toscane - Urbano Certaldo,CER065_600,Via Agnoletti (Cantina Sociale),43.562292,11.035865,bus,1,12,0
+tld-6982,Autolinee Toscane - Urbano Certaldo,CER067_600,Viale Matteotti (Suore),43.545938,11.039469,bus,2,17,0
+tld-6982,Autolinee Toscane - Urbano Certaldo,CER068_600,Via Don Minzoni N.18,43.544536,11.037855,bus,1,8,0
+tld-6982,Autolinee Toscane - Urbano Certaldo,CER069_600,Via Don Minzoni 54,43.542908,11.038513,bus,1,8,0
+tld-6982,Autolinee Toscane - Urbano Certaldo,CER072_600,Via Don Minzoni N.153/157,43.53951,11.040004,bus,1,8,0
+tld-6982,Autolinee Toscane - Urbano Certaldo,CER077_600,Via Roma,43.546828,11.043771,bus,2,13,0
+tld-6982,Autolinee Toscane - Urbano Certaldo,CER078_600,Via Fiorentina    Bivio,43.546845,11.054081,bus,1,4,0
+tld-6982,Autolinee Toscane - Urbano Certaldo,CER079_600,Via Fiorentina Angolo Via,43.545409,11.051829,bus,1,4,0
+tld-6982,Autolinee Toscane - Urbano Certaldo,CER080_600,Via Gozzoli (Bar Diana),43.544408,11.048504,bus,2,13,0
+tld-6982,Autolinee Toscane - Urbano Certaldo,CER081_600,Via Fiorentina Sebach,43.548255,11.055872,bus,1,4,0
+tld-6982,Autolinee Toscane - Urbano Certaldo,CER082_600,Via Togliatti,43.555621,11.034041,bus,1,1,0
+tld-6982,Autolinee Toscane - Urbano Certaldo,CER083_600,Via Bellini,43.552625,11.035645,bus,2,17,0
+tld-6982,Autolinee Toscane - Urbano Certaldo,CER084_600,Via Fiorentina Opp. Bivio,43.546853,11.053908,bus,1,6,0
+tld-6982,Autolinee Toscane - Urbano Certaldo,CER085_600,Francesco Ciampi,43.539419,11.045907,bus,1,0,0
+tld-6982,Autolinee Toscane - Urbano Certaldo,CER093_600,V.P.Togliatti Opp.Polispo,43.555837,11.034216,bus,2,11,0
+tld-6982,Autolinee Toscane - Urbano Certaldo,CER096_600,Centro Commerciale,43.556881,11.032305,bus,1,1,0
+tld-6982,Autolinee Toscane - Urbano Certaldo,CER097_600,Via Matteotti (Mensa),43.554749,11.033637,bus,1,0,0
+tld-6982,Autolinee Toscane - Urbano Certaldo,CER099_600,Via Fiorentina N.49,43.545277,11.051202,bus,1,6,0
+tld-6982,Autolinee Toscane - Urbano Certaldo,CER101_600,Cimitero Comunale,43.539346,11.048179,bus,1,0,0
+tld-6982,Autolinee Toscane - Urbano Certaldo,CER105_600,Via R.Sanzio 40,43.544129,11.045498,bus,2,14,0
+tld-6982,Autolinee Toscane - Urbano Certaldo,CER106_600,Via Fiorentina Cimitero,43.545229,11.046583,bus,2,15,0
+tld-6982,Autolinee Toscane - Urbano Certaldo,CER108_600,Via Romana N.105,43.54343,11.044639,bus,2,16,0
+tld-6982,Autolinee Toscane - Urbano Certaldo,CER110_600,Via Terracini,43.55611,11.035449,bus,2,2,0
+tld-6982,Autolinee Toscane - Urbano Certaldo,CER111_600,V. De Amicis,43.549339,11.040009,bus,2,13,0
+tld-6982,Autolinee Toscane - Urbano Certaldo,CER112_600,Via Cavallotti N.36,43.550484,11.038458,bus,2,13,0
+tld-6982,Autolinee Toscane - Urbano Certaldo,CER113_600,V.Cavallotti  N.80,43.552142,11.037023,bus,2,15,0
+tld-6982,Autolinee Toscane - Urbano Certaldo,CER114_600,Via B.Giulia 5a,43.541288,11.045235,bus,1,0,0
+tld-6982,Autolinee Toscane - Urbano Certaldo,CER115_600,Via B.Giulia,43.541326,11.045059,bus,1,0,0
+tld-6982,Autolinee Toscane - Urbano Certaldo,CER116_600,S.P.N 79 Montaccio N.333,43.56233,11.081765,bus,1,2,0
+tld-6982,Autolinee Toscane - Urbano Certaldo,CER117_600,S.P.N 79 Bivio Gorgognano,43.570822,11.089642,bus,1,2,0
+tld-6982,Autolinee Toscane - Urbano Certaldo,CER118_600,S.P.N 79 Il Pino,43.572667,11.09295,bus,1,2,0
+tld-6982,Autolinee Toscane - Urbano Certaldo,CER119_600,S.P.N 79 Il Pozzo,43.576297,11.102201,bus,1,2,0
+tld-6982,Autolinee Toscane - Urbano Certaldo,CER120_600,S.P.N 79  Betto,43.579818,11.105683,bus,1,2,0
+tld-6982,Autolinee Toscane - Urbano Certaldo,CER121_600,S.P.N 79 Bivio Luia,43.580794,11.10779,bus,1,2,0
+tld-6982,Autolinee Toscane - Urbano Certaldo,CER122_600,Poggio Ai Monti,43.582384,11.111835,bus,1,2,0
+tld-6982,Autolinee Toscane - Urbano Certaldo,CER127_600,Via Degli Olivi 6,43.587996,11.118844,bus,1,6,0
+tld-6982,Autolinee Toscane - Urbano Certaldo,CER128_600,Via Degli Olivi,43.589231,11.118349,bus,1,4,0
+tld-6982,Autolinee Toscane - Urbano Certaldo,CER131_600,Via Firenze,43.589626,11.117652,bus,1,4,0
+tld-6982,Autolinee Toscane - Urbano Certaldo,CER132_600,Fiano Piazza,43.587519,11.117479,bus,1,4,0
+tld-6982,Autolinee Toscane - Urbano Certaldo,CER133_600,Poggio Ai Monti,43.582375,11.111695,bus,1,4,0
+tld-6982,Autolinee Toscane - Urbano Certaldo,CER134_600,S.P.N 79 Bivio Luia,43.581007,11.108362,bus,1,4,0
+tld-6982,Autolinee Toscane - Urbano Certaldo,CER135_600,S.P.N 79 Betto,43.579955,11.105721,bus,1,4,0
+tld-6982,Autolinee Toscane - Urbano Certaldo,CER136_600,S.P.N 79 Il Pozzo,43.576323,11.102047,bus,1,4,0
+tld-6982,Autolinee Toscane - Urbano Certaldo,CER137_600,S.P.N 79 Il Pino,43.572705,11.092845,bus,1,4,0
+tld-6982,Autolinee Toscane - Urbano Certaldo,CER138_600,Tugiano,43.569462,11.084075,bus,1,4,0
+tld-6982,Autolinee Toscane - Urbano Certaldo,CER139_600,S.P.N 79 Montaccio Opp.,43.562343,11.081659,bus,1,4,0
+tld-6982,Autolinee Toscane - Urbano Certaldo,CER140_600,Omec,43.559223,11.077718,bus,1,4,0
+tld-6982,Autolinee Toscane - Urbano Certaldo,CER141_600,S.P.N 79 Petriccio  Opp.,43.55758,11.073092,bus,1,4,0
+tld-6982,Autolinee Toscane - Urbano Certaldo,CER142_600,S.P.N 79 Lucardese  Opp.,43.557029,11.071943,bus,1,4,0
+tld-6982,Autolinee Toscane - Urbano Certaldo,CER143_600,S.P.N 79 Lucardese  Opp.,43.551174,11.061769,bus,1,4,0
+tld-6982,Autolinee Toscane - Urbano Certaldo,CER144_600,Via Fiorentina Sebach,43.548158,11.055959,bus,1,2,0
+tld-6982,Autolinee Toscane - Urbano Certaldo,CER145_600,S.P.N 50 Calcinaia,43.545652,11.05821,bus,1,5,0
+tld-6982,Autolinee Toscane - Urbano Certaldo,CER146_600,S.P.N 50 Aia Murata,43.546086,11.062521,bus,1,5,0
+tld-6982,Autolinee Toscane - Urbano Certaldo,CER147_600,S.P.N 50 Salumificio,43.546876,11.065614,bus,1,5,0
+tld-6982,Autolinee Toscane - Urbano Certaldo,CER148_600,S.P.N 50 Bosco  N.87,43.547307,11.070734,bus,1,5,0
+tld-6982,Autolinee Toscane - Urbano Certaldo,CER149_600,Sp.N 50 Sciano N.121,43.546443,11.073079,bus,1,5,0
+tld-6982,Autolinee Toscane - Urbano Certaldo,CER150_600,Sp.N 50 Sciano Circolo,43.547417,11.075208,bus,1,5,0
+tld-6982,Autolinee Toscane - Urbano Certaldo,CER186_600,Sp.N 50 Sciano Circolo,43.547452,11.074987,bus,1,5,0
+tld-6982,Autolinee Toscane - Urbano Certaldo,CER187_600,Sp.N 50 Sciano,43.546504,11.072999,bus,1,5,0
+tld-6982,Autolinee Toscane - Urbano Certaldo,CER188_600,Sp.N 50 Bosco,43.547416,11.070703,bus,1,5,0
+tld-6982,Autolinee Toscane - Urbano Certaldo,CER189_600,Sp.N 50 Salumificio,43.547021,11.065517,bus,1,5,0
+tld-6982,Autolinee Toscane - Urbano Certaldo,CER190_600,Sp.N 50 Aia Murata,43.5461,11.06239,bus,1,5,0
+tld-6982,Autolinee Toscane - Urbano Certaldo,CER191_600,Sp.N 50 Calcinaia,43.545906,11.058095,bus,1,5,0
+tld-6982,Autolinee Toscane - Urbano Certaldo,CER200_600,Sp.N 79 Podere Chiostro,43.565271,11.082439,bus,1,2,0
+tld-6982,Autolinee Toscane - Urbano Certaldo,CER201_600,Sp.N 79 Podere Chiostro,43.565285,11.082317,bus,1,4,0
+tld-6982,Autolinee Toscane - Urbano Certaldo,CER216_600,Via Ruffilli,43.554592,11.037229,bus,1,1,0
+tld-6982,Autolinee Toscane - Urbano Certaldo,CER217_600,Certaldo Canonica Scuole,43.559833,11.035015,bus,2,5,0
+tld-6982,Autolinee Toscane - Urbano Certaldo,CER219_600,Via Gozzoli N.9,43.543216,11.045239,bus,1,1,0
+tld-6982,Autolinee Toscane - Urbano Certaldo,CER220_600,V.Romana 96,43.540942,11.044798,bus,2,6,0
+tld-6982,Autolinee Toscane - Urbano Certaldo,CER221_600,Incr. V.S.Michele,43.539668,11.044881,bus,2,6,0
+tld-6982,Autolinee Toscane - Urbano Certaldo,CER222_600,Viale Fabiani,43.540586,11.0425,bus,2,6,0
+tld-6982,Autolinee Toscane - Urbano Certaldo,CER223_600,Via Fiorentina (Angolo P.Zza Macelli),43.545518,11.045503,bus,2,15,0
+tld-6982,Autolinee Toscane - Urbano Certaldo,CER224_600,Via Aldo Moro,43.542321,11.042095,bus,2,3,0
+tld-6982,Autolinee Toscane - Urbano Certaldo,CER225_600,Via Canonica,43.556931,11.036861,bus,1,2,0
+tld-6982,Autolinee Toscane - Urbano Certaldo,CER226_600,Via Cavallotti Bar Cacciatore,43.553905,11.03653,bus,2,14,0
+tld-6982,Autolinee Toscane - Urbano Certaldo,CER227_600,Via Cavallotti,43.553899,11.036321,bus,2,5,0
+tld-6982,Autolinee Toscane - Urbano Certaldo,CER231_600,Via Iv Novembre,43.547055,11.041353,bus,2,6,0
+tld-6982,Autolinee Toscane - Urbano Certaldo,CER234_600,Via Cesare Battisti,43.550128,11.037658,bus,2,2,0
+tld-6982,Autolinee Toscane - Urbano Certaldo,CER238_600,Via Carlo Marx,43.553291,11.03545,bus,2,10,0
+tld-6982,Autolinee Toscane - Urbano Certaldo,CER239_600,Via Pertici,43.54194,11.044151,bus,2,12,0
+tld-6982,Autolinee Toscane - Urbano Certaldo,CER242_600,Via Cavallotti N.192,43.555661,11.035488,bus,2,4,0
+tld-6982,Autolinee Toscane - Urbano Certaldo,CER247_600,Via Della Canonica,43.557767,11.036392,bus,2,13,0
+tld-6982,Autolinee Toscane - Urbano Certaldo,CER249_600,Cimitero Comunale_,43.539554,11.049264,bus,1,0,0
+tld-6982,Autolinee Toscane - Urbano Certaldo,CER301_600,Via   Volta,43.545337,11.051047,bus,1,9,0
+tld-6982,Autolinee Toscane - Urbano Certaldo,CER302_600,Via Pacinotti,43.545937,11.049443,bus,1,9,0
+tld-6982,Autolinee Toscane - Urbano Certaldo,CER353_600,Via Aldo Moro (Edicola),43.542247,11.042217,bus,2,20,0
+tld-6982,Autolinee Toscane - Urbano Certaldo,CER401_600,Certaldo - P.Za Masini,43.546513,11.038956,bus,1,1,0
+tld-6982,Autolinee Toscane - Urbano Certaldo,CER701_600,Via Aldo Moro,43.542603,11.043441,bus,2,11,0
+tld-6982,Autolinee Toscane - Urbano Certaldo,CER985_600,Certaldo Via Del Molino Civ.17,43.545113,11.037465,bus,1,8,0
+tld-6982,Autolinee Toscane - Urbano Certaldo,SGM724_600,Via Dei Platani - Badia A Elmi,43.541486,11.033106,bus,1,5,0
+tld-6982,Autolinee Toscane - Urbano Certaldo,SGM725_600,Via Dei Platani - Loc. Steccaia,43.544279,11.033737,bus,1,5,0
+tld-6982,Autolinee Toscane - Urbano Certaldo,SGM728_600,Via Dei Platani - Loc. Steccaia,43.544327,11.033607,bus,1,5,0
+tld-6982,Autolinee Toscane - Urbano Certaldo,SGM759_600,Via Della Steccaia-Consorzio (B.Elmi),43.542571,11.031958,bus,1,5,0
+tld-6982,Autolinee Toscane - Urbano Certaldo,SGM760_600,Via Della Casetta Quabo (B.Elmi),43.541553,11.03042,bus,1,5,0
+tld-6982,Autolinee Toscane - Urbano Certaldo,SGM761_600,Via Della Casetta (B.Elmi),43.540037,11.031487,bus,1,5,0
+tld-6982,Autolinee Toscane - Urbano Certaldo,SGM762_600,Via Del Pescaiolo 10 (B.Elmi),43.538806,11.031977,bus,1,5,0
+tld-6982,Autolinee Toscane - Urbano Certaldo,SGM763_600,Via Del Pescaiolo 22,43.537957,11.032577,bus,1,5,0
+tld-6982,Autolinee Toscane - Urbano Certaldo,SGM764_600,Via Del Pescaiolo 64 (B.Elmi),43.538365,11.03315,bus,1,5,0

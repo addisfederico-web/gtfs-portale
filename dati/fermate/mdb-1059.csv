@@ -1,0 +1,1759 @@
+id_feed,gestore,id_fermata,nome,lat,lon,mezzi,linee,partenze_feriale,partenze_domenica
+mdb-1059,Autolinee Varesine,20001,"Agra, Pasquinelli,monumento",46.033736,8.772977,bus,1,12,0
+mdb-1059,Autolinee Varesine,20002,"Agra, Pasquinelli,deposito bus",46.033689,8.77305,bus,1,12,0
+mdb-1059,Autolinee Varesine,20003,"Agra, Roma 21",46.028114,8.776992,bus,1,12,0
+mdb-1059,Autolinee Varesine,20004,"Agra, Roma fr. 21",46.028097,8.776925,bus,1,10,0
+mdb-1059,Autolinee Varesine,20005,"Angera, Mazzini 28",45.773513,8.580008,bus,2,52,6
+mdb-1059,Autolinee Varesine,20006,"Angera, Mazzini fr. 28",45.773572,8.580061,bus,1,34,5
+mdb-1059,Autolinee Varesine,20007,"Angera, Verdi fr. cimitero",45.77358,8.59224,bus,1,14,5
+mdb-1059,Autolinee Varesine,20008,"Angera, Verdi,cimitero",45.773569,8.592425,bus,1,11,5
+mdb-1059,Autolinee Varesine,20009,"Angera, Della Vittoria,Imbarcadero",45.770637,8.569429,bus,2,89,19
+mdb-1059,Autolinee Varesine,20010,"Angera, Garibaldi 31",45.771684,8.574308,bus,1,34,5
+mdb-1059,Autolinee Varesine,20011,"Angera, Garibaldi fr. 31,lago",45.771607,8.574322,bus,2,52,6
+mdb-1059,Autolinee Varesine,20012,"Taino, Marconi,pass. a livello,Bernocchi",45.770336,8.605906,bus,1,14,5
+mdb-1059,Autolinee Varesine,20013,"Taino, Marconi/Matteotti,Bernocchi",45.770543,8.604938,bus,1,11,5
+mdb-1059,Autolinee Varesine,20014,"Angera, Varesina 43,Carabinieri",45.781389,8.589197,bus,1,20,0
+mdb-1059,Autolinee Varesine,20015,"Angera, Varesina/Sirio,supermercato",45.782602,8.591175,bus,1,36,1
+mdb-1059,Autolinee Varesine,20016,"Angera, Varesina 28/Rossini,Soara",45.778605,8.5856,bus,2,39,6
+mdb-1059,Autolinee Varesine,20017,"Angera, Varesina/Valcastellana,Soara",45.778531,8.585498,bus,1,19,5
+mdb-1059,Autolinee Varesine,20018,"Angera, Verdi fr. Galilei,Bernocchi",45.771356,8.599223,bus,1,11,5
+mdb-1059,Autolinee Varesine,20019,"Angera, Verdi/Galilei,Bernocchi",45.771294,8.599193,bus,1,14,5
+mdb-1059,Autolinee Varesine,20020,"Ranco, Varesina 1/Uponne,Uponne",45.786722,8.594214,bus,1,29,7
+mdb-1059,Autolinee Varesine,20021,"Ranco, Varesina fr. Uponne,Uponne",45.78552,8.59403,bus,2,37,1
+mdb-1059,Autolinee Varesine,20022,"Ranco, Uponne,chiesa Uponne",45.788633,8.591362,bus,1,21,7
+mdb-1059,Autolinee Varesine,20023,"Ranco, Uponne fr. chiesa,Uponne",45.788571,8.591339,bus,1,1,6
+mdb-1059,Autolinee Varesine,20024,"Arcisate, Matteotti 20,ASL",45.859423,8.857357,bus,2,40,6
+mdb-1059,Autolinee Varesine,20025,"Arcisate, Matteotti/Ottaviano",45.858703,8.855336,bus,2,40,6
+mdb-1059,Autolinee Varesine,20026,"Arcisate, Matteotti fr. Trento",45.860906,8.860427,bus,2,31,6
+mdb-1059,Autolinee Varesine,20027,"Arcisate, Matteotti 60",45.860749,8.860273,bus,2,30,6
+mdb-1059,Autolinee Varesine,20028,"Arcisate, Roma 2,Municipio",45.860118,8.86013,bus,1,10,0
+mdb-1059,Autolinee Varesine,20029,"Arcisate, Roma fr. Municipio",45.859931,8.860538,bus,1,9,0
+mdb-1059,Autolinee Varesine,20030,"Arcisate, Roma,Stazione FS",45.858863,8.862169,bus,1,10,0
+mdb-1059,Autolinee Varesine,20031,"Arcisate, Roma/Volta fr. Stazione FS",45.858867,8.862451,bus,1,9,0
+mdb-1059,Autolinee Varesine,20032,"Arcisate, Giacomini fr. campo sportivo",45.860758,8.869612,bus,1,9,0
+mdb-1059,Autolinee Varesine,20033,"Arcisate, Giacomini,campo sportivo",45.860403,8.867296,bus,1,10,0
+mdb-1059,Autolinee Varesine,20034,"Arcisate, Giacomini/Machiavelli,Brenno U",45.860521,8.877894,bus,1,9,0
+mdb-1059,Autolinee Varesine,20035,"Arcisate, Giacomini/Beccaria,Brenno U.",45.860481,8.877881,bus,1,10,0
+mdb-1059,Autolinee Varesine,20036,"Arcisate, Monte Grappa fr. 13,Brenno U.",45.859132,8.879872,bus,1,11,0
+mdb-1059,Autolinee Varesine,20037,"Arcisate, Monte Grappa 9,Brenno Useria",45.85911,8.879904,bus,1,10,0
+mdb-1059,Autolinee Varesine,20038,"Arcisate, Vittoria,Brenno Useria",45.861093,8.882596,bus,1,19,0
+mdb-1059,Autolinee Varesine,20039,"Arona, Milano 57",45.752775,8.559501,bus,1,6,0
+mdb-1059,Autolinee Varesine,20040,"Arona, Duca d'Aosta,Stazione FS",45.75587,8.559788,bus,1,21,0
+mdb-1059,Autolinee Varesine,20041,"Arona, Baracca fr. 55 fr. Europa",45.748579,8.564683,bus,1,9,0
+mdb-1059,Autolinee Varesine,20042,"Arona, Baracca 55/Europa",45.7486,8.564745,bus,1,8,0
+mdb-1059,Autolinee Varesine,20043,"Arona, Baracca fr. Carabinieri",45.751824,8.563164,bus,1,9,0
+mdb-1059,Autolinee Varesine,20044,"Arona, Baracca 35,Carabinieri",45.751975,8.563146,bus,1,8,0
+mdb-1059,Autolinee Varesine,20045,"Azzate, Piave 126",45.777662,8.799911,bus,3,48,4
+mdb-1059,Autolinee Varesine,20046,"Azzate, Piave 91,banca",45.777628,8.798295,bus,3,47,4
+mdb-1059,Autolinee Varesine,20047,"Azzate, Piave 47/Puccini",45.777,8.79501,bus,3,47,4
+mdb-1059,Autolinee Varesine,20048,"Azzate, Piave fr. Puccini",45.77679,8.79478,bus,3,49,4
+mdb-1059,Autolinee Varesine,20049,"Azzate, XXV Aprile,capolinea",45.773444,8.790212,bus,3,67,8
+mdb-1059,Autolinee Varesine,20050,"Azzate, Madonnina del Lago fr. Mascagni",45.78872,8.78491,bus,1,13,0
+mdb-1059,Autolinee Varesine,20051,"Azzate, Madonnina del Lago/Mascagni",45.78858,8.78503,bus,1,11,0
+mdb-1059,Autolinee Varesine,20052,"Azzate, Piave 156/Cadore",45.77816,8.80356,bus,3,48,4
+mdb-1059,Autolinee Varesine,20053,"Azzate, Piave fr. 156 fr. Cadore",45.77826,8.80342,bus,3,47,4
+mdb-1059,Autolinee Varesine,20054,"Azzate, Piave/I Maggio",45.77373,8.78646,bus,2,31,0
+mdb-1059,Autolinee Varesine,20055,"Azzate, Piave/Fontanone fr. I Maggio",45.773813,8.786456,bus,2,29,0
+mdb-1059,Autolinee Varesine,20056,"Azzio, IV Novembre/Roma",45.88519,8.70895,bus,2,16,0
+mdb-1059,Autolinee Varesine,20057,"Azzio, IV Novembre/Marconi",45.88518,8.7089,bus,2,17,0
+mdb-1059,Autolinee Varesine,20058,"Azzio, Cadorna/Vittorio Veneto",45.886893,8.707478,bus,2,16,0
+mdb-1059,Autolinee Varesine,20059,"Azzio, Vittorio Veneto 25 fr. Cadorna",45.88688,8.70717,bus,2,17,0
+mdb-1059,Autolinee Varesine,20060,"Barasso, Roma,Municipio",45.840163,8.758291,bus,1,26,6
+mdb-1059,Autolinee Varesine,20061,"Barasso, Roma fr. Municipio",45.840054,8.758213,bus,1,25,6
+mdb-1059,Autolinee Varesine,20062,"Bardello, Quaglia 9/Marconi,Ponte",45.836594,8.701218,bus,1,27,3
+mdb-1059,Autolinee Varesine,20063,"Bardello, Quaglia fr. 9/Marconi,Ponte",45.836597,8.701419,bus,2,25,3
+mdb-1059,Autolinee Varesine,20064,"Bardello, Marconi fr. deposito bus",45.84134,8.6963,bus,1,32,7
+mdb-1059,Autolinee Varesine,20065,"Bardello, Marconi 26,deposito bus",45.841189,8.696679,bus,3,65,9
+mdb-1059,Autolinee Varesine,20066,"Bardello, Marconi fr. Quaglia,Ponte",45.836861,8.702045,bus,1,25,6
+mdb-1059,Autolinee Varesine,20067,"Bardello, Marconi fr. 6,Ponte",45.837382,8.700597,bus,1,25,6
+mdb-1059,Autolinee Varesine,20068,"Bardello, Roma/Piave",45.834971,8.698104,bus,1,27,3
+mdb-1059,Autolinee Varesine,20069,"Bardello, Roma fr. Piave",45.83489,8.698161,bus,2,25,3
+mdb-1059,Autolinee Varesine,20070,"Bedero Valcuvia, Zamaroni/Milano",45.91157,8.79318,bus,1,12,0
+mdb-1059,Autolinee Varesine,20071,"Bedero Valcuvia, Milano/Masciago Primo",45.908237,8.791422,bus,1,4,0
+mdb-1059,Autolinee Varesine,20072,"Besano, Restelli/Gastaldi",45.88733,8.88568,bus,1,13,0
+mdb-1059,Autolinee Varesine,20073,"Besano, Gastaldi/Restelli",45.887125,8.885526,bus,1,12,0
+mdb-1059,Autolinee Varesine,20074,"Besano, Girola 5",45.88866,8.88924,bus,1,13,0
+mdb-1059,Autolinee Varesine,20075,"Besano, Girola fr. 5",45.888629,8.889331,bus,1,12,0
+mdb-1059,Autolinee Varesine,20076,"Besano, XXIV Maggio fr. Albertini",45.89171,8.89189,bus,1,13,0
+mdb-1059,Autolinee Varesine,20077,"Besano, XXIV Maggio/Albertini",45.891666,8.89203,bus,1,12,0
+mdb-1059,Autolinee Varesine,20078,"Besano, XXIV Maggio 46/Gastaldi",45.895965,8.895436,bus,1,12,0
+mdb-1059,Autolinee Varesine,20079,"Besozzo, Rebuschini fr. 32,Olginasio",45.843423,8.684037,bus,1,34,7
+mdb-1059,Autolinee Varesine,20080,"Besozzo, Rebuschini/Case Basse,Olginasio",45.843782,8.687368,bus,1,30,7
+mdb-1059,Autolinee Varesine,20081,"Besozzo, Cadorna/Premunera",45.843164,8.671451,bus,1,34,7
+mdb-1059,Autolinee Varesine,20082,"Besozzo, Cadorna 2",45.843175,8.671241,bus,2,34,7
+mdb-1059,Autolinee Varesine,20083,"Besozzo, Roncari fr. 10-12,Ponte",45.845593,8.66699,bus,1,33,7
+mdb-1059,Autolinee Varesine,20084,"Besozzo, Roncari 22,Ponte",45.845346,8.667293,bus,1,29,7
+mdb-1059,Autolinee Varesine,20085,"Besozzo,  XXV Aprile 41/Duse",45.844701,8.66442,bus,1,33,7
+mdb-1059,Autolinee Varesine,20086,"Besozzo, XXV Aprile 28 fr. Duse",45.844629,8.664591,bus,1,29,7
+mdb-1059,Autolinee Varesine,20087,"Besozzo, Marconi,campo sportivo Beverina",45.848721,8.673627,bus,1,2,0
+mdb-1059,Autolinee Varesine,20088,"Besozzo, Marconi fr. c.sportivo Beverina",45.848695,8.673713,bus,1,1,0
+mdb-1059,Autolinee Varesine,20090,"Besozzo, Adamoli fr. De Bernardi",45.84653,8.67135,bus,1,2,0
+mdb-1059,Autolinee Varesine,20091,"Besozzo, Adamoli/De Bernardi",45.84646,8.67138,bus,1,1,0
+mdb-1059,Autolinee Varesine,20092,"Besozzo, Garibaldi 1/Indipendenza",45.84823,8.66787,bus,1,2,0
+mdb-1059,Autolinee Varesine,20093,"Besozzo, Garibaldi fr. Indipendenza",45.84819,8.66788,bus,1,1,0
+mdb-1059,Autolinee Varesine,20094,"Besozzo, Pasubio/Monte Bianco",45.85016,8.66311,bus,1,2,0
+mdb-1059,Autolinee Varesine,20095,"Besozzo, Pasubio fr. Monte Bianco",45.85015,8.66306,bus,1,1,0
+mdb-1059,Autolinee Varesine,20096,"Besozzo, Pasubio/Moroni",45.853452,8.656524,bus,1,2,0
+mdb-1059,Autolinee Varesine,20097,"Besozzo, Pasubio fr. Moroni",45.853398,8.656443,bus,1,1,0
+mdb-1059,Autolinee Varesine,20098,"Brebbia, SPVA69,Bozza Lago,distributore",45.83941,8.62873,bus,1,8,0
+mdb-1059,Autolinee Varesine,20099,"Brebbia, SPVA69,Bozza Lago fr.benzinaio",45.839416,8.628777,bus,1,8,0
+mdb-1059,Autolinee Varesine,20100,"Besozzo, Beolchi/Brugnoni,Cardana",45.86018,8.64741,bus,1,2,0
+mdb-1059,Autolinee Varesine,20101,"Besozzo, Beolchi fr. Brugnoni,Cardana",45.860146,8.647456,bus,1,1,0
+mdb-1059,Autolinee Varesine,20102,"Besozzo, Beolchi/San Carlo,Cardana",45.8598,8.6507,bus,1,2,0
+mdb-1059,Autolinee Varesine,20103,"Besozzo, Beolchi fr. San Carlo,Cardana",45.85978,8.65066,bus,1,1,0
+mdb-1059,Autolinee Varesine,20104,"Biandronno, Cavour fr. Municipio",45.821302,8.71337,bus,1,22,3
+mdb-1059,Autolinee Varesine,20105,"Biandronno, Cavour,Municipio",45.821401,8.713351,bus,1,27,3
+mdb-1059,Autolinee Varesine,20106,"Biandronno, Rimembranze 41",45.827863,8.711258,bus,1,27,3
+mdb-1059,Autolinee Varesine,20107,"Biandronno, Rimembranze fr. 41",45.828094,8.711014,bus,1,22,3
+mdb-1059,Autolinee Varesine,20108,"Biandronno, Roma 34,farmacia",45.816017,8.710957,bus,1,27,3
+mdb-1059,Autolinee Varesine,20109,"Biandronno, Roma fr. farmacia",45.81609,8.711182,bus,1,22,3
+mdb-1059,Autolinee Varesine,20110,"Biandronno, Selvini,scuole",45.80674,8.70873,bus,1,22,3
+mdb-1059,Autolinee Varesine,20111,"Biandronno, Selvini fr. scuole",45.80672,8.70865,bus,1,27,3
+mdb-1059,Autolinee Varesine,20112,"Biandronno, Borghi,chiesa Cassinetta",45.800341,8.704553,bus,1,22,3
+mdb-1059,Autolinee Varesine,20113,"Biandronno, Borghi fr. chiesa Cassinetta",45.80042,8.704442,bus,1,27,3
+mdb-1059,Autolinee Varesine,20114,"Biandronno, Borghi fr. Corvi,Cassinetta",45.798612,8.703157,bus,3,33,3
+mdb-1059,Autolinee Varesine,20115,"Biandronno, Borghi/Corvi,Cassinetta",45.798417,8.703095,bus,3,33,3
+mdb-1059,Autolinee Varesine,20116,"Biandronno, Bixio/Nenni,Cassinetta",45.79879,8.7055,bus,2,11,0
+mdb-1059,Autolinee Varesine,20117,"Biandronno, Bixio fr. Nenni,Cassinetta",45.79881,8.70555,bus,2,8,0
+mdb-1059,Autolinee Varesine,20118,"Bisuschio, Mazzini 99,Ponte",45.866357,8.865339,bus,2,30,6
+mdb-1059,Autolinee Varesine,20119,"Bisuschio, Mazzini/Pellico,Ponte",45.866249,8.865143,bus,2,31,6
+mdb-1059,Autolinee Varesine,20120,"Bisuschio, Mazzini 67/Tasso",45.868284,8.866959,bus,2,30,6
+mdb-1059,Autolinee Varesine,20121,"Bisuschio, Mazzini 62/Boccaccio",45.86828,8.866838,bus,2,31,6
+mdb-1059,Autolinee Varesine,20122,"Bisuschio, Mazzini fr. farmacia",45.872212,8.869932,bus,2,33,6
+mdb-1059,Autolinee Varesine,20123,"Bisuschio, Mazzini 29,farmacia",45.872187,8.870006,bus,2,30,6
+mdb-1059,Autolinee Varesine,20124,"Bisuschio, Roma,scuole superiori",45.874413,8.883439,bus,3,112,18
+mdb-1059,Autolinee Varesine,20125,"Bisuschio, Repubblica,chiesa",45.874855,8.871905,bus,1,26,3
+mdb-1059,Autolinee Varesine,20126,"Bisuschio, Repubblica fr. chiesa",45.874827,8.871768,bus,1,26,3
+mdb-1059,Autolinee Varesine,20127,"Bisuschio, Repubblica fr. 48",45.877699,8.873217,bus,1,13,0
+mdb-1059,Autolinee Varesine,20128,"Bisuschio, Repubblica 48",45.87786,8.87335,bus,1,12,0
+mdb-1059,Autolinee Varesine,20129,"Bisuschio, Repubblica fr. c. psichiatria",45.88333,8.87945,bus,1,13,0
+mdb-1059,Autolinee Varesine,20130,"Bisuschio, Repubblica,centro psichiatria",45.88327,8.87965,bus,1,12,0
+mdb-1059,Autolinee Varesine,20131,"Bisuschio, Martinelli/Virgilio,Pogliana",45.879104,8.869705,bus,1,14,3
+mdb-1059,Autolinee Varesine,20132,"Bisuschio, Martinelli/Matteotti,Pogliana",45.879095,8.869621,bus,1,14,3
+mdb-1059,Autolinee Varesine,20133,"Bisuschio, Martinelli fr. Fogazzaro",45.882042,8.869628,bus,1,14,3
+mdb-1059,Autolinee Varesine,20134,"Bisuschio, Martinelli/Fogazzaro,Pogliana",45.88204,8.869555,bus,1,14,3
+mdb-1059,Autolinee Varesine,20135,"Bisuschio, Martinelli fr. D'Annunzio",45.88617,8.870207,bus,1,14,3
+mdb-1059,Autolinee Varesine,20136,"Bisuschio,Martinelli/D'Annunzio,Pogliana",45.886066,8.870057,bus,1,14,3
+mdb-1059,Autolinee Varesine,20137,"Bisuschio, Martinelli 120,Rossaga",45.889302,8.871563,bus,1,14,3
+mdb-1059,Autolinee Varesine,20138,"Bisuschio, Martinelli 115,Rossaga",45.88933,8.871447,bus,1,14,3
+mdb-1059,Autolinee Varesine,20139,"Bisuschio, Gioberti,Stazione FS,Piamo",45.870608,8.888059,bus,1,8,0
+mdb-1059,Autolinee Varesine,20140,"Bisuschio, Gioberti fr.Stazione FS,Piamo",45.870617,8.888121,bus,1,4,0
+mdb-1059,Autolinee Varesine,20141,"Bodio L., Risorgimento/Matteotti",45.79048,8.75932,bus,1,11,0
+mdb-1059,Autolinee Varesine,20142,"Bodio L., Risorgimento fr. Matteotti",45.79054,8.75934,bus,1,13,0
+mdb-1059,Autolinee Varesine,20147,"Bodio L., Risorgimento/Beltrami",45.790638,8.747305,bus,3,15,0
+mdb-1059,Autolinee Varesine,20148,"Bodio L., Risorgimento 8 fr. Piave",45.79065,8.75341,bus,3,15,0
+mdb-1059,Autolinee Varesine,20149,"Bodio Lomnago, Risorgimento/Piave,Bodio",45.79061,8.75341,bus,3,15,0
+mdb-1059,Autolinee Varesine,20150,"Bodio Lomnago, Schubert/Ossola,Bodio",45.789351,8.750563,bus,1,8,0
+mdb-1059,Autolinee Varesine,20151,"B. Lomnago, Baj 18 fr. Pombione,Lomnago",45.784151,8.758873,bus,2,14,0
+mdb-1059,Autolinee Varesine,20152,"Bodio Lomnago, Baj 15/Pombione,Lomnago",45.784113,8.758513,bus,2,11,0
+mdb-1059,Autolinee Varesine,20153,"Bodio Lomnago, Baj 12,Lomnago",45.78388,8.75642,bus,2,14,0
+mdb-1059,Autolinee Varesine,20154,"Bodio Lomnago, Baj fr. 12,Lomnago",45.783957,8.756419,bus,2,11,0
+mdb-1059,Autolinee Varesine,20155,"B. Lomnago, Baj/Boffalora,biblioteca",45.783607,8.753379,bus,2,14,0
+mdb-1059,Autolinee Varesine,20156,"B. Lomnago, Baj fr. Boffalora,chiesa",45.783642,8.753415,bus,2,11,0
+mdb-1059,Autolinee Varesine,20157,"B. Lomnago, Frassini/Rogorella,Lomnago",45.77915,8.74704,bus,2,12,0
+mdb-1059,Autolinee Varesine,20158,"B. Lomnago, Frassini fr. Rogorella",45.779174,8.747038,bus,2,11,0
+mdb-1059,Autolinee Varesine,20159,"B. Lomnago, Frassini fr. Castagni",45.77725,8.74293,bus,2,11,0
+mdb-1059,Autolinee Varesine,20160,"Bodio Lomnago, Frassini/Castagni,Lomnago",45.77725,8.74299,bus,2,12,0
+mdb-1059,Autolinee Varesine,20161,"Brebbia, IV Novembre/Piona,Ronche'",45.838266,8.658843,bus,1,33,7
+mdb-1059,Autolinee Varesine,20162,"Brebbia, IV Novembre/Petrarca,Ronche'",45.837478,8.65829,bus,1,27,7
+mdb-1059,Autolinee Varesine,20163,"Brebbia, Matteotti fr. chiesa",45.828792,8.650653,bus,1,33,7
+mdb-1059,Autolinee Varesine,20164,"Brebbia, Matteotti,chiesa",45.828703,8.650757,bus,2,28,7
+mdb-1059,Autolinee Varesine,20165,"Brebbia, Piave 13",45.832543,8.652473,bus,1,33,7
+mdb-1059,Autolinee Varesine,20166,"Brebbia, Piave fr. 15",45.832503,8.652587,bus,1,27,7
+mdb-1059,Autolinee Varesine,20167,"Brebbia, Roma 50-52 fr. Case Nuove",45.825084,8.642771,bus,2,38,7
+mdb-1059,Autolinee Varesine,20168,"Brebbia, Roma 61/Case Nuove",45.825058,8.642825,bus,2,32,7
+mdb-1059,Autolinee Varesine,20169,"Brebbia, Mazzini fr. Dante",45.82979,8.647883,bus,1,8,0
+mdb-1059,Autolinee Varesine,20170,"Brebbia, Mazzini/Dante",45.82982,8.64798,bus,1,8,0
+mdb-1059,Autolinee Varesine,20171,"Bregano, Mazzini/Fermi",45.825451,8.69015,bus,1,6,0
+mdb-1059,Autolinee Varesine,20172,"Bregano, Mazzini/Santuario",45.824337,8.686727,bus,1,6,0
+mdb-1059,Autolinee Varesine,20173,"Brenta, Valcuvia fr. 102",45.894739,8.6958,bus,1,14,0
+mdb-1059,Autolinee Varesine,20174,"Brenta, Valcuvia 102",45.89465,8.69578,bus,1,14,0
+mdb-1059,Autolinee Varesine,20175,"Brenta, Valcuvia/Cuvignone",45.893706,8.690491,bus,1,14,0
+mdb-1059,Autolinee Varesine,20176,"Brenta, Valcuvia/Risorgimento",45.893581,8.690308,bus,1,14,0
+mdb-1059,Autolinee Varesine,20177,"Brenta, Valcuvia 89 fr. Torino",45.893767,8.677757,bus,1,14,0
+mdb-1059,Autolinee Varesine,20178,"Brenta, Valcuvia/Torino",45.893761,8.677346,bus,1,14,0
+mdb-1059,Autolinee Varesine,20179,"Brenta, Valcuvia/Marconi",45.893513,8.682437,bus,1,14,0
+mdb-1059,Autolinee Varesine,20180,"Brenta, Valcuvia/XXIV Maggio",45.893447,8.682919,bus,1,14,0
+mdb-1059,Autolinee Varesine,20181,"Brezzo di B, P.Valtravaglia fr. Belmonte",45.976357,8.706279,bus,1,8,0
+mdb-1059,Autolinee Varesine,20182,"Brezzo di B., P.Valtravaglia/Belmonte",45.976351,8.706429,bus,1,7,0
+mdb-1059,Autolinee Varesine,20185,"Brezzo di Bedero, Milano/Giardini",45.976762,8.718932,bus,1,9,0
+mdb-1059,Autolinee Varesine,20186,"Brezzo di Bedero, Milano fr. Varesella",45.976607,8.719026,bus,1,9,0
+mdb-1059,Autolinee Varesine,20187,"Brezzo di Bedero, Dante,farmacia",45.97235,8.7148,bus,1,8,0
+mdb-1059,Autolinee Varesine,20188,"Brezzo di Bedero, Dante fr. farmacia",45.97241,8.71472,bus,1,8,0
+mdb-1059,Autolinee Varesine,20189,"Brezzo di Bedero, XX Settembre/Trieste",45.96751,8.71088,bus,1,8,0
+mdb-1059,Autolinee Varesine,20190,"Brezzo di B., XX Settembre fr. Trieste",45.96752,8.71085,bus,1,8,0
+mdb-1059,Autolinee Varesine,20191,"Brissago V, Albostro,Roggiano Educandato",45.963619,8.747454,bus,3,8,0
+mdb-1059,Autolinee Varesine,20192,"Brissago V., Provinciale/Riviera,Piano",45.962523,8.754912,bus,3,36,7
+mdb-1059,Autolinee Varesine,20193,"Brissago V, Provinciale fr.Riviera,Piano",45.962365,8.754784,bus,3,40,7
+mdb-1059,Autolinee Varesine,20194,"Brissago V., Albostro fr. 15,Piano",45.961751,8.75365,bus,2,2,0
+mdb-1059,Autolinee Varesine,20195,"Brissago V., Albostro 15,Piano",45.96175,8.753464,bus,1,1,0
+mdb-1059,Autolinee Varesine,20196,"Brissago, Provinciale55 fr.Martiri,Piano",45.968128,8.75,bus,2,37,7
+mdb-1059,Autolinee Varesine,20197,"Brissago V., Provinciale/Martiri,Piano",45.968128,8.750228,bus,3,36,7
+mdb-1059,Autolinee Varesine,20198,"Brissago-Valtravaglia, Mesenzana,fontana",45.949639,8.748816,bus,1,4,0
+mdb-1059,Autolinee Varesine,20199,"Brissago-V., Luini fr. cimitero",45.952479,8.744446,bus,1,2,0
+mdb-1059,Autolinee Varesine,20200,"Brissago-V., Dante 8,Roggiano",45.959964,8.741124,bus,1,4,0
+mdb-1059,Autolinee Varesine,20201,"Brinzio, Indipendenza 5,Municipio",45.888037,8.790421,bus,1,24,5
+mdb-1059,Autolinee Varesine,20202,"Brinzio, Indipendenza fr. 5,fr.Municipio",45.888081,8.790664,bus,1,23,5
+mdb-1059,Autolinee Varesine,20203,"Brinzio, Marconi 22",45.8906,8.78501,bus,1,7,0
+mdb-1059,Autolinee Varesine,20204,"Brinzio, Marconi fr. 22",45.89058,8.785,bus,1,6,0
+mdb-1059,Autolinee Varesine,20205,"Brinzio, Monte Rosa fr. 19",45.889248,8.782957,bus,1,10,0
+mdb-1059,Autolinee Varesine,20206,"Brinzio, Monte Rosa 19",45.88921,8.78295,bus,1,11,0
+mdb-1059,Autolinee Varesine,20207,"Brusimpiano, Thomas/Martinelli",45.94351,8.89205,bus,1,12,0
+mdb-1059,Autolinee Varesine,20208,"Brusimpiano, Thomas fr. Martinelli",45.94349,8.89212,bus,1,12,0
+mdb-1059,Autolinee Varesine,20209,"Brusimpiano, Thomas/Battaglia",45.94744,8.89092,bus,1,12,0
+mdb-1059,Autolinee Varesine,20210,"Brusimpiano, Repubblica fr. Battaglia",45.948,8.89054,bus,1,12,0
+mdb-1059,Autolinee Varesine,20211,"Brusimpiano, Varese 10",45.93351,8.88764,bus,1,12,0
+mdb-1059,Autolinee Varesine,20212,"Brusimpiano, Varese fr. 10,lato lago",45.93351,8.88773,bus,1,12,0
+mdb-1059,Autolinee Varesine,20213,"Brusimpiano, Varese/Villaggio Montelago",45.927827,8.889364,bus,1,12,0
+mdb-1059,Autolinee Varesine,20214,"Brusimpiano, Varese fr. V. Montelago",45.927816,8.889402,bus,1,12,0
+mdb-1059,Autolinee Varesine,20215,"Buguggiate, XXV Aprile/Garibaldi",45.781651,8.813095,bus,3,45,4
+mdb-1059,Autolinee Varesine,20216,"Buguggiate, XXV Aprile/Indipendenza",45.781874,8.814136,bus,3,48,4
+mdb-1059,Autolinee Varesine,20217,"Buguggiate, XXV Aprile/Peschiera,ponte",45.779937,8.808833,bus,3,49,4
+mdb-1059,Autolinee Varesine,20218,"Buguggiate, XXV Aprile fr. Peschiera",45.77999,8.808793,bus,3,47,4
+mdb-1059,Autolinee Varesine,20219,"Buguggiate, Verdi 20,pista ciclabile",45.790932,8.796522,bus,1,13,0
+mdb-1059,Autolinee Varesine,20220,"Buguggiate, Verdi fr. 20 fr. ciclabile",45.790865,8.796844,bus,1,11,0
+mdb-1059,Autolinee Varesine,20221,"Cadegliano V., Viconago,chiesa Arbizzo",45.95647,8.837638,bus,2,18,4
+mdb-1059,Autolinee Varesine,20222,"Cadegliano, Viconago fr. chiesa Arbizzo",45.956614,8.837562,bus,2,22,4
+mdb-1059,Autolinee Varesine,20223,"Cadegliano V., Provinciale fr. Argentera",45.95896,8.84813,bus,1,13,4
+mdb-1059,Autolinee Varesine,20224,"Cadegliano V., Provinciale,Argentera",45.95898,8.84819,bus,1,13,4
+mdb-1059,Autolinee Varesine,20225,"Cadegliano V., Provinciale fr. Pellini",45.960686,8.845881,bus,1,13,4
+mdb-1059,Autolinee Varesine,20226,"Cadegliano Viconago, Provinciale/Pellini",45.96073,8.84591,bus,1,13,4
+mdb-1059,Autolinee Varesine,20227,"Cadegliano V., Provinciale,Municipio",45.95891,8.84421,bus,2,16,4
+mdb-1059,Autolinee Varesine,20228,"Cadegliano V., Provinciale fr. Municipio",45.95896,8.84421,bus,1,14,4
+mdb-1059,Autolinee Varesine,20229,"Cadegliano Viconago, Provinciale/Piacco",45.959464,8.850976,bus,1,25,7
+mdb-1059,Autolinee Varesine,20230,"Cadegliano Viconago, Piacco/Provinciale",45.959434,8.851324,bus,1,25,7
+mdb-1059,Autolinee Varesine,20231,"Cadegliano V., Statale,Monaco discesa",45.953638,8.846727,bus,1,12,3
+mdb-1059,Autolinee Varesine,20232,"Cadegliano V., Statale,Monaco salita",45.953755,8.846954,bus,1,12,3
+mdb-1059,Autolinee Varesine,20233,"Cadegliano Viconago, Viconago 46",45.963984,8.837665,bus,2,9,0
+mdb-1059,Autolinee Varesine,20234,"Cadegliano Viconago, Gosce'/Roma",45.966717,8.839955,bus,2,9,0
+mdb-1059,Autolinee Varesine,20235,"Cadegliano Viconago, Gosce' fr. chiesa",45.965119,8.838358,bus,2,10,0
+mdb-1059,Autolinee Varesine,20236,"Cadrezzate, Vallerini 706",45.799285,8.634095,bus,1,2,0
+mdb-1059,Autolinee Varesine,20237,"Cadrezzate, Vallerini/Guanella",45.799205,8.634071,bus,1,1,0
+mdb-1059,Autolinee Varesine,20238,"Cadrezzate, Mogno 455",45.803161,8.649745,bus,1,19,3
+mdb-1059,Autolinee Varesine,20239,"Cadrezzate, Mogno fr. 441",45.802718,8.649421,bus,1,20,3
+mdb-1059,Autolinee Varesine,20240,"Cadrezzate, Davi/Marconi",45.798031,8.644456,bus,2,27,3
+mdb-1059,Autolinee Varesine,20241,"Cadrezzate, Mazzini/Davi",45.797763,8.644448,bus,2,21,3
+mdb-1059,Autolinee Varesine,20242,"Cadrezzate, Solferino fr. 557",45.792493,8.645981,bus,1,15,3
+mdb-1059,Autolinee Varesine,20243,"Cadrezzate, Solferino 557",45.792334,8.646122,bus,1,15,3
+mdb-1059,Autolinee Varesine,20244,"Cairate, S.Martino fr. c. sportivo",45.690194,8.866444,bus,1,2,0
+mdb-1059,Autolinee Varesine,20245,"Cairate, S.Martino,c. sportivo",45.690083,8.866361,bus,1,2,0
+mdb-1059,Autolinee Varesine,20246,"Cairate, Milano 6,Peveranza",45.69502,8.85287,bus,1,2,0
+mdb-1059,Autolinee Varesine,20247,"Cairate, Milano 7,Peveranza",45.69503,8.852942,bus,1,2,0
+mdb-1059,Autolinee Varesine,20248,"Cantello, Lugano fr. Elvezia,Ligurno",45.82443,8.90185,bus,1,21,3
+mdb-1059,Autolinee Varesine,20249,"Cantello, Lugano/Elvezia,Ligurno",45.824454,8.901836,bus,2,23,3
+mdb-1059,Autolinee Varesine,20250,"Cantello, Generoso fr. Elvezia,Gaggiolo",45.839426,8.910367,bus,1,21,3
+mdb-1059,Autolinee Varesine,20251,"Cantello, Generoso/Elvezia,Gaggiolo",45.839162,8.910168,bus,2,23,3
+mdb-1059,Autolinee Varesine,20252,"Cantello, Baj 3",45.82063,8.893639,bus,2,23,3
+mdb-1059,Autolinee Varesine,20253,"Cantello, Monte Grappa fr. Municipio",45.821266,8.896618,bus,1,21,3
+mdb-1059,Autolinee Varesine,20254,"Cantello, Europa/Giordano",45.820168,8.893909,bus,1,21,3
+mdb-1059,Autolinee Varesine,20255,"Cantello, Lugano fr. Bucaneve,Gaggiolo",45.832859,8.909101,bus,1,21,3
+mdb-1059,Autolinee Varesine,20256,"Cantello, Lugano 10,Gaggiolo",45.836378,8.90972,bus,2,22,3
+mdb-1059,Autolinee Varesine,20257,"Cantello, Lugano 43/Bucaneve,Gaggiolo",45.833189,8.909159,bus,2,22,3
+mdb-1059,Autolinee Varesine,20258,"Cantello, Lugano 11,Gaggiolo",45.835162,8.909684,bus,1,21,3
+mdb-1059,Autolinee Varesine,20259,"Cantello, Turconi 25",45.818193,8.886871,bus,1,21,3
+mdb-1059,Autolinee Varesine,20260,"Cantello, Turconi 38",45.812434,8.880626,bus,1,20,3
+mdb-1059,Autolinee Varesine,20261,"Cantello, Turconi 28",45.81823,8.88687,bus,2,23,3
+mdb-1059,Autolinee Varesine,20262,"Cantello, Turconi 39",45.812134,8.880591,bus,1,19,3
+mdb-1059,Autolinee Varesine,20263,"Caravate, XXV Aprile/Piave",45.874769,8.64288,bus,2,6,0
+mdb-1059,Autolinee Varesine,20264,"Caravate, XXV Aprile/Mascagni",45.874714,8.641082,bus,2,7,0
+mdb-1059,Autolinee Varesine,20265,"Caravate, XX Settembre/Migliavacca",45.88042,8.659895,bus,2,6,0
+mdb-1059,Autolinee Varesine,20266,"Caravate, XX Settembre 64 fr.Migliavacca",45.880304,8.659639,bus,2,7,0
+mdb-1059,Autolinee Varesine,20267,"Caravate, XXV Aprile fr. 53",45.874729,8.646141,bus,2,6,0
+mdb-1059,Autolinee Varesine,20268,"Caravate, XXV Aprile 53",45.874639,8.646159,bus,2,7,0
+mdb-1059,Autolinee Varesine,20269,"Caravate, Garibaldi fr. 3",45.877817,8.652647,bus,2,6,0
+mdb-1059,Autolinee Varesine,20270,"Caravate, Garibaldi 3",45.877673,8.652536,bus,2,7,0
+mdb-1059,Autolinee Varesine,20271,"Carnago, Monte Grappa fr. Adua",45.72663,8.83485,bus,1,23,0
+mdb-1059,Autolinee Varesine,20272,"Carnago, Monte Grappa/Adua",45.72659,8.834816,bus,1,20,0
+mdb-1059,Autolinee Varesine,20273,"Carnago, Postcastello 9",45.72481,8.837275,bus,1,16,0
+mdb-1059,Autolinee Varesine,20274,"Carnago, Postcastello 10",45.724819,8.837418,bus,1,22,0
+mdb-1059,Autolinee Varesine,20275,"Carnago, Pio XII 7",45.721887,8.839463,bus,1,5,0
+mdb-1059,Autolinee Varesine,20276,"Carnago, Pio XII fr. 7",45.721853,8.839405,bus,1,6,0
+mdb-1059,Autolinee Varesine,20277,"Carnago, Castiglioni/Mercato",45.72161,8.83611,bus,1,5,0
+mdb-1059,Autolinee Varesine,20278,"Carnago, Castiglioni fr. Mercato",45.72176,8.83611,bus,1,6,0
+mdb-1059,Autolinee Varesine,20279,"Carnago, Pertini fr. 3",45.722447,8.830076,bus,1,5,0
+mdb-1059,Autolinee Varesine,20280,"Carnago, Pertini 3",45.722507,8.830111,bus,1,6,0
+mdb-1059,Autolinee Varesine,20281,"Carnago, Roma 23",45.722862,8.838205,bus,1,7,0
+mdb-1059,Autolinee Varesine,20282,"Carnago, Roma fr. cimitero",45.720615,8.842661,bus,2,22,0
+mdb-1059,Autolinee Varesine,20283,"Carnago, Roma,cimitero",45.720859,8.842539,bus,2,22,0
+mdb-1059,Autolinee Varesine,20284,"Carnago, Cantaluppi 14-36,Rovate",45.71217,8.84544,bus,1,2,0
+mdb-1059,Autolinee Varesine,20285,"Carnago, Cantaluppi 3,Rovate",45.712837,8.845271,bus,1,2,0
+mdb-1059,Autolinee Varesine,20286,"Carnago, Carducci fr. 9",45.7197,8.83249,bus,1,6,0
+mdb-1059,Autolinee Varesine,20287,"Carnago, Carducci 9",45.719652,8.832441,bus,1,5,0
+mdb-1059,Autolinee Varesine,20288,"Caronno Varesino, Piave 56",45.747694,8.833615,bus,1,23,0
+mdb-1059,Autolinee Varesine,20289,"Caronno Varesino, Piave 51",45.746937,8.833166,bus,1,19,0
+mdb-1059,Autolinee Varesine,20290,"Caronno Varesino, Piave 15-17",45.743323,8.831391,bus,1,19,0
+mdb-1059,Autolinee Varesine,20291,"Caronno Varesino, Piave fr. 15-17",45.743342,8.831524,bus,1,23,0
+mdb-1059,Autolinee Varesine,20292,"Caronno Varesino, Mazzini,Municipio",45.738748,8.831137,bus,1,19,0
+mdb-1059,Autolinee Varesine,20293,"Caronno Varesino, Mazzini fr. Municipio",45.738784,8.831307,bus,1,23,0
+mdb-1059,Autolinee Varesine,20294,"Caronno Varesino, Bardelli/Santa Croce",45.73645,8.827651,bus,1,19,0
+mdb-1059,Autolinee Varesine,20297,"Caronno V., Liberta',chiesa Travaino",45.737616,8.822385,bus,1,1,0
+mdb-1059,Autolinee Varesine,20298,"Caronno Varesino, Rimembranze,cimitero",45.733544,8.831051,bus,1,20,0
+mdb-1059,Autolinee Varesine,20299,"Caronno Varesino, Rimembranze/Rosselli",45.735323,8.830958,bus,1,23,0
+mdb-1059,Autolinee Varesine,20300,"Caronno Varesino, Palani 19,Palani",45.7303,8.832392,bus,1,23,0
+mdb-1059,Autolinee Varesine,20301,"Caronno Varesino, Palani 32,Palani",45.73026,8.832313,bus,1,20,0
+mdb-1059,Autolinee Varesine,20302,"Casale Litta, Varese/Roma,pensilina",45.768795,8.738084,bus,2,12,0
+mdb-1059,Autolinee Varesine,20303,"Casale Litta, Varese/Roma fr. pensilina",45.768799,8.738025,bus,2,11,0
+mdb-1059,Autolinee Varesine,20304,"Casale L., Roma 28/Tordera Inf.,Tordera",45.767756,8.731924,bus,1,11,0
+mdb-1059,Autolinee Varesine,20305,"Casale Litta, Tordera Inf. 50,Tordera",45.762748,8.732351,bus,2,12,0
+mdb-1059,Autolinee Varesine,20306,"Casale L, Tordera Inf. fr. Cervi,Tordera",45.757311,8.731903,bus,2,12,0
+mdb-1059,Autolinee Varesine,20307,"Casale L, Galliani fr. Cervi, Villadosia",45.755796,8.735934,bus,2,12,0
+mdb-1059,Autolinee Varesine,20308,"Casale Litta, Marcobi 31",45.756052,8.743322,bus,1,12,0
+mdb-1059,Autolinee Varesine,20309,"Casale Litta, XXV Aprile/Castello",45.767122,8.740878,bus,1,11,0
+mdb-1059,Autolinee Varesine,20310,"Casale L., Vanoni 3/Repubblica,Bernate",45.777702,8.731162,bus,1,2,0
+mdb-1059,Autolinee Varesine,20311,"Casale L, Vanoni fr.3/Repubblica,Bernate",45.7777,8.73113,bus,1,5,0
+mdb-1059,Autolinee Varesine,20312,"Casale Litta, Vanoni fr. Cava,Fabrik",45.774363,8.722952,bus,1,5,0
+mdb-1059,Autolinee Varesine,20313,"Casale Litta, Vanoni/Cava,Fabrik",45.77434,8.72298,bus,1,2,0
+mdb-1059,Autolinee Varesine,20314,"Casale Litta, Vanoni SPVA53 km 4,Fabrik",45.7687,8.71772,bus,1,5,0
+mdb-1059,Autolinee Varesine,20315,"Casale L., Vanoni SPVA53 fr. km 4,Fabrik",45.76868,8.71775,bus,1,2,0
+mdb-1059,Autolinee Varesine,20316,"Casale Litta, Gramsci 12,Villadosia",45.752634,8.728822,bus,2,13,0
+mdb-1059,Autolinee Varesine,20317,"Casale Litta, Marconi,Villadosia",45.751408,8.728634,bus,2,24,0
+mdb-1059,Autolinee Varesine,20318,"Casalzuigno, Valcuvia/Montenudo,Zuigno",45.903775,8.71015,bus,1,21,0
+mdb-1059,Autolinee Varesine,20319,"Casalzuigno, Valcuvia fr. Montenudo",45.90364,8.710124,bus,1,7,0
+mdb-1059,Autolinee Varesine,20320,"Casalzuigno, Valcuvia fr. Sciareda",45.898,8.700613,bus,1,14,0
+mdb-1059,Autolinee Varesine,20321,"Casalzuigno, Valcuvia/Sciareda,Casale",45.897891,8.700679,bus,1,14,0
+mdb-1059,Autolinee Varesine,20322,"Casalzuigno, Zaffrani,chiesa,Casale",45.903808,8.701808,bus,1,6,0
+mdb-1059,Autolinee Varesine,20323,"Casalzuigno, Zaffrani fr. chiesa,Casale",45.90375,8.70184,bus,1,7,0
+mdb-1059,Autolinee Varesine,20324,"Casalzuigno, Liberta' fr. Montenudo",45.905029,8.705259,bus,1,6,0
+mdb-1059,Autolinee Varesine,20325,"Casalzuigno, Montenudo/Liberta',Casale",45.904884,8.705326,bus,1,7,0
+mdb-1059,Autolinee Varesine,20326,"Casalzuigno, Valcuvia,Villa Bozzolo",45.905816,8.713647,bus,1,14,0
+mdb-1059,Autolinee Varesine,20327,"Casalzuigno, Valcuvia fr. Villa Bozzolo",45.905816,8.713974,bus,1,15,0
+mdb-1059,Autolinee Varesine,20328,"Casciago, Giovanni XXIII fr. 1,Morosolo",45.824112,8.764742,bus,1,13,0
+mdb-1059,Autolinee Varesine,20329,"Casciago, Giovanni XXIII/Maroni,Morosolo",45.82406,8.764683,bus,1,13,0
+mdb-1059,Autolinee Varesine,20330,"Casciago, Dell'Acqua,chiesa",45.833622,8.786113,bus,1,13,0
+mdb-1059,Autolinee Varesine,20331,"Casciago, Mazzini 15/Fontana",45.83225,8.78212,bus,1,13,0
+mdb-1059,Autolinee Varesine,20332,"Casciago, Dell'Acqua fr. chiesa",45.833701,8.786142,bus,1,13,0
+mdb-1059,Autolinee Varesine,20333,"Casciago, Mazzini fr. 15/Trieste",45.83226,8.78206,bus,1,13,0
+mdb-1059,Autolinee Varesine,20334,"Casciago, Manzoni,cimitero Morosolo",45.823604,8.767332,bus,1,13,0
+mdb-1059,Autolinee Varesine,20335,"Casciago, Manzoni fr. cimitero,Morosolo",45.823651,8.768591,bus,1,13,0
+mdb-1059,Autolinee Varesine,20336,"Casciago, Manzoni 78,Casarico,Stazione",45.826,8.777191,bus,1,13,0
+mdb-1059,Autolinee Varesine,20337,"Casciago, Manzoni 57,Casarico,Stazione",45.825476,8.776867,bus,1,13,0
+mdb-1059,Autolinee Varesine,20338,"Casciago, Manzoni 35,Casarico",45.82363,8.773146,bus,1,13,0
+mdb-1059,Autolinee Varesine,20339,"Casciago, Manzoni/Mortirone,Casarico",45.824034,8.774442,bus,1,13,0
+mdb-1059,Autolinee Varesine,20340,"Casciago, Matteotti fr. 54",45.837267,8.78244,bus,1,26,6
+mdb-1059,Autolinee Varesine,20341,"Casciago, Matteotti 54",45.837029,8.7827,bus,1,25,6
+mdb-1059,Autolinee Varesine,20342,"Casciago, Mazzini fr. S. Eusebio",45.82963,8.778,bus,1,13,0
+mdb-1059,Autolinee Varesine,20343,"Casciago, Mazzini/S. Eusebio",45.82961,8.7781,bus,1,13,0
+mdb-1059,Autolinee Varesine,20344,"Casciago, S.Martino,piazzale,Morosolo",45.825386,8.763223,bus,1,26,0
+mdb-1059,Autolinee Varesine,20345,"Cassano V., Provinciale,ex stazione tram",45.933902,8.775119,bus,1,2,0
+mdb-1059,Autolinee Varesine,20346,"Cassano V., Provinciale fr. ex stazione",45.933746,8.77508,bus,1,1,0
+mdb-1059,Autolinee Varesine,20347,"Cassano Valcuvia, Marconi 33",45.932211,8.76924,bus,1,14,0
+mdb-1059,Autolinee Varesine,20348,"Cassano Valcuvia, Marconi/S.Giuseppe",45.932122,8.769221,bus,1,14,0
+mdb-1059,Autolinee Varesine,20349,"Cassano Valcuvia, Provinciale fr. 1290",45.939368,8.771504,bus,1,15,0
+mdb-1059,Autolinee Varesine,20350,"Cassano Valcuvia, Provinciale 1290",45.93986,8.771368,bus,1,16,0
+mdb-1059,Autolinee Varesine,20351,"Cassano Valcuvia, Noga/Sotto il Sasso",45.925137,8.766452,bus,1,14,0
+mdb-1059,Autolinee Varesine,20352,"Cassano V., Noga fr. Sotto il Sasso",45.92507,8.766544,bus,1,14,0
+mdb-1059,Autolinee Varesine,20353,"Castelletto Ticino, I Maggio/Palermo",45.719922,8.628518,bus,1,21,0
+mdb-1059,Autolinee Varesine,20354,"Castelletto Ticino, I Maggio 2/Vigevano",45.720133,8.636299,bus,1,22,0
+mdb-1059,Autolinee Varesine,20357,"Castelletto Ticino, Sempione 92",45.719754,8.617968,bus,1,11,0
+mdb-1059,Autolinee Varesine,20358,"Castelletto Ticino, Sempione fr. 92",45.71968,8.61797,bus,1,11,0
+mdb-1059,Autolinee Varesine,20359,"Castelletto Ticino, Repubblica,cabina",45.716341,8.638889,bus,1,21,0
+mdb-1059,Autolinee Varesine,20360,"Castelletto, Sempione 154,Cicognola",45.719599,8.610892,bus,1,11,0
+mdb-1059,Autolinee Varesine,20361,"Castelletto, Sempione fr. 154,Cicognola",45.719597,8.610759,bus,1,11,0
+mdb-1059,Autolinee Varesine,20362,"Castelletto, Sempione fr. 163,Cicognola",45.719412,8.602011,bus,1,11,0
+mdb-1059,Autolinee Varesine,20363,"Castelletto, Sempione 161-163,Cicognola",45.719409,8.601881,bus,1,11,0
+mdb-1059,Autolinee Varesine,20364,"Castelletto, Sempione SS33 km 59",45.719592,8.593666,bus,1,11,0
+mdb-1059,Autolinee Varesine,20365,"Castelletto, Sempione SS33 fr. km 59",45.719554,8.593526,bus,1,11,0
+mdb-1059,Autolinee Varesine,20366,"Castello Cabiaglio, Castelli/Roma,parch.",45.891416,8.75537,bus,1,21,0
+mdb-1059,Autolinee Varesine,20367,"Castelseprio, S. Giuseppe",45.716553,8.859814,bus,2,47,0
+mdb-1059,Autolinee Varesine,20368,"Castelveccana, Marconi/M.Grappa,Calde'",45.948494,8.6664,bus,1,7,0
+mdb-1059,Autolinee Varesine,20369,"Castelveccana, Marconi/Mazzini,Calde'",45.948448,8.666404,bus,1,8,0
+mdb-1059,Autolinee Varesine,20370,"Castelveccana, Europa 5/Bollette,Calde'",45.946134,8.664731,bus,1,8,0
+mdb-1059,Autolinee Varesine,20371,"Castelveccana, Europa 5,Calde',Stazione",45.946101,8.664786,bus,1,7,0
+mdb-1059,Autolinee Varesine,20372,"Castelveccana, Galilei bv. Bissaga",45.951146,8.672352,bus,1,8,0
+mdb-1059,Autolinee Varesine,20373,"Castelveccana, Galilei fr. bv. Bissaga",45.95112,8.67241,bus,1,7,0
+mdb-1059,Autolinee Varesine,20374,"Castelveccana, Marconi 24,Carabinieri",45.95412,8.67481,bus,1,8,0
+mdb-1059,Autolinee Varesine,20375,"Castelveccana, Marconi/Marchirolo",45.954275,8.67543,bus,1,7,0
+mdb-1059,Autolinee Varesine,20376,"Castelveccana, Europa 43",45.940105,8.657538,bus,1,7,0
+mdb-1059,Autolinee Varesine,20377,"Castelveccana, Europa fr. 43",45.940036,8.657369,bus,1,8,0
+mdb-1059,Autolinee Varesine,20378,"Castelveccana, Europa 85-119",45.93922,8.652855,bus,1,7,0
+mdb-1059,Autolinee Varesine,20379,"Castelveccana, Europa fr. 85-119",45.939342,8.652779,bus,1,8,0
+mdb-1059,Autolinee Varesine,20380,"Castelveccana, Europa fine galleria",45.93194,8.63917,bus,1,7,0
+mdb-1059,Autolinee Varesine,20381,"Castelveccana, Europa inizio galleria",45.931971,8.639102,bus,1,8,0
+mdb-1059,Autolinee Varesine,20382,"Tradate, Sopranzi 26/Pavoni",45.716091,8.908423,bus,2,16,0
+mdb-1059,Autolinee Varesine,20386,"Castelveccana, Municipio,Nasca",45.949118,8.68045,bus,1,16,0
+mdb-1059,Autolinee Varesine,20387,"Castiglione Olona, Mazzucchelli/Mazzini",45.75832,8.86604,bus,1,12,0
+mdb-1059,Autolinee Varesine,20388,"Castiglione O., Mazzucchelli/XXIV Maggio",45.75829,8.86611,bus,1,13,0
+mdb-1059,Autolinee Varesine,20389,"Castiglione Olona, Covalero/Europa",45.760188,8.87354,bus,1,13,0
+mdb-1059,Autolinee Varesine,20390,"Castiglione Olona, Covalero fr. Europa",45.76023,8.87365,bus,1,12,0
+mdb-1059,Autolinee Varesine,20392,"Castiglione Olona, Castiglioni 2",45.758025,8.875393,bus,1,1,0
+mdb-1059,Autolinee Varesine,20393,"Castiglione O., Volta 49/Celestino IV",45.755395,8.874699,bus,1,13,0
+mdb-1059,Autolinee Varesine,20394,"Castiglione O., Volta fr.49/Celestino IV",45.755359,8.874659,bus,1,13,0
+mdb-1059,Autolinee Varesine,20399,"Castiglione O., IV Novembre fr. 21",45.75169,8.87174,bus,1,11,0
+mdb-1059,Autolinee Varesine,20400,"Castiglione Olona, IV Novembre 21",45.75175,8.87164,bus,1,11,0
+mdb-1059,Autolinee Varesine,20401,"Castiglione O, Cimone 19,Nostra Famiglia",45.74902,8.872926,bus,1,11,0
+mdb-1059,Autolinee Varesine,20402,"Castiglione Olona, Cimone fr. 19 bis",45.74904,8.87283,bus,1,11,0
+mdb-1059,Autolinee Varesine,20403,"Castiglione O., Cimone fr. 51,Somadeo",45.744116,8.877207,bus,1,11,0
+mdb-1059,Autolinee Varesine,20404,"Castiglione O., Cimone 51,Somadeo",45.744161,8.877268,bus,1,11,0
+mdb-1059,Autolinee Varesine,20405,"Castiglione Olona, Battisti fr. Schiavo",45.74677,8.87937,bus,1,1,0
+mdb-1059,Autolinee Varesine,20406,"Castiglione Olona, Battisti/Schiavo",45.74668,8.87945,bus,1,3,0
+mdb-1059,Autolinee Varesine,20407,"Castiglione Olona, Battisti 17 bis",45.75148,8.87784,bus,1,14,0
+mdb-1059,Autolinee Varesine,20408,"Castiglione Olona, Battisti 46",45.75155,8.87776,bus,1,12,0
+mdb-1059,Autolinee Varesine,20409,"Castiglione Olona, Battisti/Rosselli",45.75489,8.87673,bus,1,14,0
+mdb-1059,Autolinee Varesine,20410,"Castiglione Olona, Battisti/Volta",45.75486,8.8766,bus,1,12,0
+mdb-1059,Autolinee Varesine,20411,"Castiglione O., Battisti fr. 22,Somadeo",45.74381,8.88022,bus,1,3,0
+mdb-1059,Autolinee Varesine,20412,"Castiglione O., Battisti fr. 3,Somadeo",45.74362,8.88017,bus,1,1,0
+mdb-1059,Autolinee Varesine,20413,"Castiglione Olona, Battisti/Piave",45.761408,8.875918,bus,1,1,0
+mdb-1059,Autolinee Varesine,20414,"Castiglione O., Liberta'/Motta,Gornate",45.751399,8.860448,bus,1,4,0
+mdb-1059,Autolinee Varesine,20415,"Castiglione O., Liberta' 66,Gornate",45.754381,8.861214,bus,1,4,0
+mdb-1059,Autolinee Varesine,20416,"Castiglione O., Novegno/Bezzecca,Gornate",45.756256,8.859872,bus,1,4,0
+mdb-1059,Autolinee Varesine,20417,"Cazzago Brabbia, Liberta',Municipio",45.796872,8.733317,bus,2,22,0
+mdb-1059,Autolinee Varesine,20418,"Cazzago Brabbia, Giovanni XXIII/Marconi",45.79527,8.73528,bus,2,8,0
+mdb-1059,Autolinee Varesine,20419,"Cazzago B., Giovanni XXIII fr. Marconi",45.79523,8.73518,bus,2,11,0
+mdb-1059,Autolinee Varesine,20420,"Cazzago Brabbia, Giovanni XXIII/Brabbia",45.79581,8.71779,bus,2,11,0
+mdb-1059,Autolinee Varesine,20421,"Cazzago Brabbia, Don Brioschi/di Giazer",45.795106,8.736504,bus,2,21,0
+mdb-1059,Autolinee Varesine,20422,"Cazzago Brabbia, Giovanni XXIII fr. 44",45.793254,8.740997,bus,1,7,0
+mdb-1059,Autolinee Varesine,20423,"Cittiglio, Valcuvia/Pianazza",45.893979,8.6741,bus,1,14,0
+mdb-1059,Autolinee Varesine,20424,"Cittiglio, Valcuvia/Alighieri",45.893903,8.674229,bus,1,14,0
+mdb-1059,Autolinee Varesine,20425,"Cittiglio, Marconi 2",45.893863,8.669336,bus,1,14,0
+mdb-1059,Autolinee Varesine,20426,"Cittiglio, Marconi 1",45.893649,8.669176,bus,1,2,0
+mdb-1059,Autolinee Varesine,20427,"Cittiglio, Binda/Marconi,Stazione FN",45.892542,8.667827,bus,2,33,0
+mdb-1059,Autolinee Varesine,20428,"Clivio, Scarpazza,parcheggio,ex deposito",45.86425,8.930813,bus,2,25,3
+mdb-1059,Autolinee Varesine,20429,"Clivio, Scarpazza fr. parcheggio,ex dep.",45.864203,8.930812,bus,2,23,3
+mdb-1059,Autolinee Varesine,20430,"Cocquio Trevisago, Milano fr. 36,c. comm",45.85919,8.68834,bus,1,5,0
+mdb-1059,Autolinee Varesine,20431,"Cocquio Trevisago, Milano 36 fr. c. comm",45.85916,8.68832,bus,1,6,0
+mdb-1059,Autolinee Varesine,20432,"Cocquio Trevisago, Verdi/Torre",45.86716,8.68032,bus,1,6,0
+mdb-1059,Autolinee Varesine,20433,"Cocquio Trevisago, Verdi fr. Torre",45.867164,8.680374,bus,1,5,0
+mdb-1059,Autolinee Varesine,20434,"Comabbio, Lago di Monate/ai Boschi",45.78012,8.67424,bus,1,1,0
+mdb-1059,Autolinee Varesine,20435,"Comabbio, Lago di Monate/Campiglio",45.78009,8.67435,bus,1,2,0
+mdb-1059,Autolinee Varesine,20436,"Comabbio, Marconi 4",45.772461,8.674594,bus,1,8,0
+mdb-1059,Autolinee Varesine,20437,"Comabbio, Garibaldi/Roma",45.770953,8.676757,bus,1,8,0
+mdb-1059,Autolinee Varesine,20438,"Comabbio, Garibaldi lato SS629,pensilina",45.771504,8.678786,bus,1,8,0
+mdb-1059,Autolinee Varesine,20439,"Comabbio, della Madonnina,parcheggio",45.772508,8.678437,bus,1,14,0
+mdb-1059,Autolinee Varesine,20442,"Comerio, Borghi,cimitero",45.840556,8.742801,bus,1,26,6
+mdb-1059,Autolinee Varesine,20443,"Comerio, Piave fr. cimitero",45.840805,8.743918,bus,1,25,6
+mdb-1059,Autolinee Varesine,20444,"Comerio, Borghi 26",45.84183,8.736547,bus,1,26,6
+mdb-1059,Autolinee Varesine,20445,"Comerio, Borghi fr. 26",45.841738,8.736514,bus,1,25,6
+mdb-1059,Autolinee Varesine,20446,"Comerio, Piave/Mattello",45.841882,8.747419,bus,1,26,6
+mdb-1059,Autolinee Varesine,20447,"Comerio, Piave 9",45.841105,8.749542,bus,1,25,6
+mdb-1059,Autolinee Varesine,20448,"Comerio, Borghi fr. Beut",45.842407,8.73036,bus,1,26,6
+mdb-1059,Autolinee Varesine,20449,"Comerio, Borghi/Beut",45.842389,8.730201,bus,1,25,6
+mdb-1059,Autolinee Varesine,20450,"Cremenaga, Provinciale/Biviglione",45.98918,8.78482,bus,1,5,0
+mdb-1059,Autolinee Varesine,20451,"Cremenaga, Provinciale fr. Biviglione",45.98922,8.78486,bus,1,6,0
+mdb-1059,Autolinee Varesine,20452,"Cremenaga, Provinciale fr. XI Febbraio",45.990612,8.800397,bus,1,6,0
+mdb-1059,Autolinee Varesine,20453,"Cremenaga, Provinciale/XI Febbraio",45.990431,8.80159,bus,1,5,0
+mdb-1059,Autolinee Varesine,20454,"Cremenaga, Provinciale fr. Dogana",45.99008,8.80603,bus,1,5,0
+mdb-1059,Autolinee Varesine,20455,"Cremenaga, Provinciale/Avigno",45.98825,8.81344,bus,1,5,0
+mdb-1059,Autolinee Varesine,20456,"Cremenaga, Provinciale/Dogana",45.990116,8.806032,bus,1,6,0
+mdb-1059,Autolinee Varesine,20457,"Cremenaga, Provinciale fr. Avigno",45.988325,8.813454,bus,1,6,0
+mdb-1059,Autolinee Varesine,20458,"Crosio della Valle, Risorgimento 23",45.76165,8.76618,bus,1,16,0
+mdb-1059,Autolinee Varesine,20459,"Crosio della Valle, Risorgimento 2",45.76407,8.76812,bus,1,15,0
+mdb-1059,Autolinee Varesine,20460,"Crosio della Valle, Risorgimento 12",45.76177,8.76616,bus,1,15,0
+mdb-1059,Autolinee Varesine,20461,"Crosio della Valle, Risorgimento 1",45.76418,8.76847,bus,1,16,0
+mdb-1059,Autolinee Varesine,20462,"Cuasso al M., Garibaldi 16-18,Borgnana",45.91356,8.88789,bus,1,13,3
+mdb-1059,Autolinee Varesine,20463,"Cuasso al M, Garibaldi fr.16-18,Borgnana",45.91355,8.88785,bus,1,12,3
+mdb-1059,Autolinee Varesine,20464,"Cuasso al Monte, Cacciatori Alpi fr. 7",45.91198,8.877957,bus,1,13,3
+mdb-1059,Autolinee Varesine,20465,"Cuasso al Monte, Cacciatori Alpi 7",45.91191,8.87803,bus,1,12,3
+mdb-1059,Autolinee Varesine,20466,"Cuasso al Monte, Cacciat. Alpi,cimitero",45.9139,8.88136,bus,1,13,3
+mdb-1059,Autolinee Varesine,20467,"Cuasso al M., Cacciat. Alpi fr. cimitero",45.91388,8.88139,bus,1,12,3
+mdb-1059,Autolinee Varesine,20468,"Cuasso al Monte, Roma 99,scuola primaria",45.909668,8.87562,bus,1,12,3
+mdb-1059,Autolinee Varesine,20469,"Cuasso al Monte, Roma fr. 99,scuola",45.90967,8.87558,bus,1,13,3
+mdb-1059,Autolinee Varesine,20470,"Cuasso al M., Pian Cavagnano/Scampini",45.907091,8.873214,bus,1,13,3
+mdb-1059,Autolinee Varesine,20471,"Cuasso al M, Pian Cavagnano fr. Scampini",45.90706,8.87329,bus,1,12,3
+mdb-1059,Autolinee Varesine,20472,"Cuasso al M., Pian Cavagnano fr. 4,dep.",45.905569,8.872125,bus,1,13,3
+mdb-1059,Autolinee Varesine,20473,"Cuasso al M., Pian Cavagnano 4 fr. dep.",45.9056,8.87226,bus,1,12,3
+mdb-1059,Autolinee Varesine,20480,"Cuasso al M., Repubblica/Geri,C.al Piano",45.89127,8.87297,bus,1,14,3
+mdb-1059,Autolinee Varesine,20481,"Cuasso al M., Repubblica fr. Geri,C.al P",45.89134,8.87312,bus,1,14,3
+mdb-1059,Autolinee Varesine,20482,"Cuasso al M., Repubblica 42,C. al Piano",45.89482,8.87672,bus,1,14,3
+mdb-1059,Autolinee Varesine,20483,"Cuasso al M, Repubblica 51-53,C.al Piano",45.89484,8.87669,bus,1,14,3
+mdb-1059,Autolinee Varesine,20484,"Cuasso al M., Rossaga 1,Cuasso al Piano",45.893835,8.877685,bus,1,8,0
+mdb-1059,Autolinee Varesine,20485,"Cuasso al M., Crocetta,Cuasso al Piano",45.892616,8.879826,bus,1,11,0
+mdb-1059,Autolinee Varesine,20486,"Cuasso al M., per Besano 3,C. al Piano",45.893821,8.882885,bus,1,9,0
+mdb-1059,Autolinee Varesine,20487,"Cuasso al M., Repubblica 48,C. al Piano",45.89634,8.8791,bus,1,13,3
+mdb-1059,Autolinee Varesine,20488,"Cuasso al M., Repubblica 61,C. al Piano",45.89636,8.87907,bus,1,12,3
+mdb-1059,Autolinee Varesine,20489,"Cuasso al M., Repubblica/Cuasso al Piano",45.899346,8.879294,bus,1,12,3
+mdb-1059,Autolinee Varesine,20490,"Cuasso al M, Repubblica 66-74,C.al Piano",45.899123,8.87954,bus,1,13,3
+mdb-1059,Autolinee Varesine,20491,"Cuasso al M., Provinciale/Zotte,C. al P.",45.90708,8.88739,bus,1,13,3
+mdb-1059,Autolinee Varesine,20492,"Cuasso al M, Provinciale fr.Zotte,C al P",45.90709,8.887358,bus,1,12,3
+mdb-1059,Autolinee Varesine,20494,"Cugliate Fabiasco, Statale/Carpio",45.939512,8.824917,bus,1,12,0
+mdb-1059,Autolinee Varesine,20495,"Cugliate Fabiasco, Statale/Filippini",45.939776,8.824956,bus,2,16,1
+mdb-1059,Autolinee Varesine,20496,"Cugliate Fabiasco, Statale fr. 14-30c",45.934795,8.824873,bus,2,30,7
+mdb-1059,Autolinee Varesine,20497,"Cugliate Fabiasco, Statale 14-30c,Prada",45.935011,8.824621,bus,2,32,7
+mdb-1059,Autolinee Varesine,20498,"Cugliate Fabiasco, De Amicis/Torino",45.945792,8.819587,bus,2,17,2
+mdb-1059,Autolinee Varesine,20499,"Cugliate Fabiasco, Vinci/De Amicis",45.946373,8.818412,bus,2,17,2
+mdb-1059,Autolinee Varesine,20500,"Cugliate Fabiasco, Vinci/Carducci",45.944457,8.816956,bus,2,17,2
+mdb-1059,Autolinee Varesine,20501,"Cugliate Fabiasco, Pascoli,parcheggio",45.946949,8.812102,bus,2,18,2
+mdb-1059,Autolinee Varesine,20502,"Cugliate Fabiasco, Taverna 28",45.94131,8.8204,bus,2,17,6
+mdb-1059,Autolinee Varesine,20503,"Cugliate Fabiasco, Filippini/Taverna",45.94216,8.82385,bus,2,18,7
+mdb-1059,Autolinee Varesine,20504,"Cugliate Fabiasco, Taverna 27",45.94128,8.82043,bus,2,18,7
+mdb-1059,Autolinee Varesine,20505,"Cugliate Fabiasco, Filippini/S.Pietro",45.94216,8.82391,bus,1,16,6
+mdb-1059,Autolinee Varesine,20506,"Cunardo, Luinese/Vaccarossi,Acquafresca",45.940745,8.795563,bus,1,21,7
+mdb-1059,Autolinee Varesine,20507,"Cunardo, Varesina fr. Filatoio bv.3Valli",45.934221,8.804707,bus,2,29,7
+mdb-1059,Autolinee Varesine,20508,"Cunardo, Varesina/Baraggia bv. Tre Valli",45.93438,8.803867,bus,1,31,7
+mdb-1059,Autolinee Varesine,20509,"Cunardo, Luinese bv.Ferrera,Fornaci",45.944071,8.78697,bus,1,26,7
+mdb-1059,Autolinee Varesine,20510,"Cunardo, Luinese fr. bv. Ferrera,Fornaci",45.944279,8.786659,bus,1,23,7
+mdb-1059,Autolinee Varesine,20511,"Cunardo, Varesina/Casanuova,Maccale'",45.932488,8.811899,bus,2,27,7
+mdb-1059,Autolinee Varesine,20512,"Cunardo, Varesina/del Maglio,Maccale'",45.93235,8.812369,bus,1,30,7
+mdb-1059,Autolinee Varesine,20513,"Cunardo, Luinese/Verdi,Villaggio Milano",45.938539,8.79892,bus,1,21,7
+mdb-1059,Autolinee Varesine,20514,"Cunardo, Luinese fr. Vaccarossi",45.940872,8.795593,bus,1,26,7
+mdb-1059,Autolinee Varesine,20515,"Cunardo, Luinese/Belvedere,Vil. Milano",45.937914,8.799353,bus,1,26,7
+mdb-1059,Autolinee Varesine,20516,"Curiglia con Monteviasco, Municipio",46.060551,8.803477,bus,1,4,0
+mdb-1059,Autolinee Varesine,20517,"Cuveglio, Battaglia S.Martino/Vidoletti",45.904392,8.732825,bus,1,15,0
+mdb-1059,Autolinee Varesine,20518,"Cuveglio, Batt. S.Martino/Verdi,Canonica",45.90432,8.732633,bus,3,50,0
+mdb-1059,Autolinee Varesine,20519,"Cuveglio, Batt.S.Martino fr.staz. Cavona",45.911499,8.753749,bus,1,15,0
+mdb-1059,Autolinee Varesine,20520,"Cuveglio, Batt. S.Martino,staz. Cavona",45.911413,8.753732,bus,1,16,0
+mdb-1059,Autolinee Varesine,20521,"Cuveglio, per Cavona,campo sport. Cavona",45.903382,8.754021,bus,1,5,0
+mdb-1059,Autolinee Varesine,20522,"Cuveglio, Battaglia S. Martino/Matteotti",45.90531,8.741919,bus,1,15,0
+mdb-1059,Autolinee Varesine,20523,"Cuveglio, Batt. S.Martino fr. Matteotti",45.905185,8.741543,bus,1,16,0
+mdb-1059,Autolinee Varesine,20524,"Cuveglio, Provinciale fr. 25,Vergobbio",45.905306,8.726272,bus,1,15,0
+mdb-1059,Autolinee Varesine,20525,"Cuveglio, Provinciale 25,Vergobbio",45.905366,8.726567,bus,1,15,0
+mdb-1059,Autolinee Varesine,20526,"Cuveglio, Battaglia S.Martino/Milano",45.904794,8.737255,bus,1,15,0
+mdb-1059,Autolinee Varesine,20527,"Cuveglio, Battaglia S.Martino fr. Milano",45.904669,8.73703,bus,1,16,0
+mdb-1059,Autolinee Varesine,20529,"Cuvio, Gemonio 8,rotonda,Comacchio",45.89112,8.71606,bus,2,18,0
+mdb-1059,Autolinee Varesine,20530,"Cuvio, Gemonio 3,rotonda,Comacchio",45.891088,8.7161,bus,2,16,0
+mdb-1059,Autolinee Varesine,20531,"Cuvio, Cappia/Peregrini",45.89615,8.72962,bus,2,16,0
+mdb-1059,Autolinee Varesine,20532,"Cuvio, Cappia fr. Peregrini",45.89612,8.72964,bus,2,17,0
+mdb-1059,Autolinee Varesine,20533,"Cuvio, Maggi/Giovanni XXIII",45.89816,8.73411,bus,2,16,0
+mdb-1059,Autolinee Varesine,20534,"Cuvio, Maggi/Tito Livio",45.898169,8.73404,bus,2,17,0
+mdb-1059,Autolinee Varesine,20535,"Daverio, Marcobi 24",45.770747,8.775306,bus,1,15,0
+mdb-1059,Autolinee Varesine,20536,"Daverio, Roma 53,parcheggio Municipio",45.77434,8.77109,bus,2,18,0
+mdb-1059,Autolinee Varesine,20537,"Daverio, Roma fr. parcheggio Municipio",45.77434,8.771064,bus,2,13,0
+mdb-1059,Autolinee Varesine,20538,"Daverio, Roma fr. 9 fr. farmacia",45.776066,8.770692,bus,2,16,0
+mdb-1059,Autolinee Varesine,20539,"Daverio, Roma 9,farmacia",45.776144,8.77068,bus,2,13,0
+mdb-1059,Autolinee Varesine,20540,"Daverio, I Maggio/IV Novembre",45.776567,8.772214,bus,2,12,0
+mdb-1059,Autolinee Varesine,20541,"Daverio, IV Novembre fr. 19/Fiume",45.777213,8.775492,bus,2,15,0
+mdb-1059,Autolinee Varesine,20542,"Daverio, IV Novembre 19/Fiume",45.777257,8.775454,bus,2,14,0
+mdb-1059,Autolinee Varesine,20543,"Daverio, Fiume/Vivaldi",45.77401,8.78111,bus,2,6,0
+mdb-1059,Autolinee Varesine,20544,"Daverio, Fiume fr. Vivaldi",45.77403,8.78114,bus,1,2,0
+mdb-1059,Autolinee Varesine,20545,"Daverio, Battisti/XXV Aprile,centro comm",45.767133,8.770701,bus,2,27,0
+mdb-1059,Autolinee Varesine,20546,"Daverio, Battisti/Caporali",45.766782,8.770544,bus,2,26,0
+mdb-1059,Autolinee Varesine,20547,"Daverio, Battisti 4",45.773312,8.781297,bus,2,27,0
+mdb-1059,Autolinee Varesine,20548,"Daverio, Battisti fr. Marcobi,pensilina",45.770381,8.775142,bus,2,26,0
+mdb-1059,Autolinee Varesine,20549,"Daverio, Battisti/Marcobi",45.770862,8.776298,bus,1,13,0
+mdb-1059,Autolinee Varesine,20550,"Dormelletto, Cavour fr. 172",45.72595,8.5807,bus,1,11,0
+mdb-1059,Autolinee Varesine,20551,"Dormelletto, Cavour 172",45.72595,8.58063,bus,1,11,0
+mdb-1059,Autolinee Varesine,20552,"Dormelletto, Cavour fr. bv. paese",45.73005,8.57745,bus,1,11,0
+mdb-1059,Autolinee Varesine,20553,"Dormelletto, Cavour 130 bv. paese",45.73004,8.5774,bus,1,11,0
+mdb-1059,Autolinee Varesine,20554,"Dormelletto, Cavour 53",45.73527,8.57339,bus,1,11,0
+mdb-1059,Autolinee Varesine,20555,"Dormelletto, Cavour fr. 53",45.73526,8.573344,bus,1,11,0
+mdb-1059,Autolinee Varesine,20556,"Dormelletto, Cavour 40,distributore",45.743112,8.567032,bus,1,11,0
+mdb-1059,Autolinee Varesine,20557,"Dormelletto, Cavour fr. 28",45.743092,8.567154,bus,1,11,0
+mdb-1059,Autolinee Varesine,20558,"Dumenza, Casnedi 3,Runo",46.0233,8.78469,bus,1,10,0
+mdb-1059,Autolinee Varesine,20559,"Dumenza, Casnedi/Fiume,Runo",46.02327,8.78465,bus,1,10,0
+mdb-1059,Autolinee Varesine,20560,"Dumenza, Risorgimento 12,Stivigliano",46.02667,8.784,bus,1,10,0
+mdb-1059,Autolinee Varesine,20561,"Dumenza, Risorgimento fr. 12,Stivigliano",46.02667,8.78396,bus,1,10,0
+mdb-1059,Autolinee Varesine,20562,"Dumenza, Liberta' fr. Matteotti bv. Agra",46.03063,8.7798,bus,1,10,0
+mdb-1059,Autolinee Varesine,20563,"Dumenza, Liberta'/Matteotti bv. Agra",46.030653,8.779865,bus,1,10,0
+mdb-1059,Autolinee Varesine,20564,"Dumenza, XXIV Maggio 18,Due Cossani",46.03298,8.78042,bus,1,2,0
+mdb-1059,Autolinee Varesine,20565,"Dumenza, XXIV Maggio fr. 18",46.033076,8.780393,bus,1,2,0
+mdb-1059,Autolinee Varesine,20566,"Dumenza, XXIV Maggio bv. Regordallo",46.03519,8.78159,bus,1,2,0
+mdb-1059,Autolinee Varesine,20567,"Dumenza, XXIV Maggio fr. bv. Regordallo",46.03519,8.78152,bus,1,2,0
+mdb-1059,Autolinee Varesine,20568,"Dumenza, XXIV Maggio/Pradecolo",46.03917,8.77958,bus,1,2,0
+mdb-1059,Autolinee Varesine,20569,"Dumenza, XXIV Maggio fr. Pradecolo",46.03916,8.77953,bus,1,2,0
+mdb-1059,Autolinee Varesine,20570,"Dumenza, SPVA6 dir. Curiglia,Campagnetta",46.04485,8.77473,bus,1,2,0
+mdb-1059,Autolinee Varesine,20571,"Dumenza, SPVA6 dir. Luino,Campagnetta",46.04482,8.77467,bus,1,2,0
+mdb-1059,Autolinee Varesine,20572,"Dumenza, Da Vinci fr. Cadorna",46.01793,8.78724,bus,1,9,0
+mdb-1059,Autolinee Varesine,20573,"Dumenza, Da Vinci/Cadorna",46.01791,8.78719,bus,1,9,0
+mdb-1059,Autolinee Varesine,20574,"Dumenza, Volta fr. Cadorna fr. chiesa",46.01906,8.78835,bus,1,10,0
+mdb-1059,Autolinee Varesine,20575,"Dumenza, Volta/Cadorna,chiesa",46.019055,8.78831,bus,1,10,0
+mdb-1059,Autolinee Varesine,20576,"Dumenza, Europa/Scappi,Carabinieri",46.01549,8.78408,bus,1,9,0
+mdb-1059,Autolinee Varesine,20577,"Dumenza, Europa fr. Scappi,Carabinieri",46.01549,8.78402,bus,1,9,0
+mdb-1059,Autolinee Varesine,20578,"Dumenza, Torbera fr. 18",46.00527,8.78177,bus,1,9,0
+mdb-1059,Autolinee Varesine,20579,"Dumenza, Torbera 18",46.00537,8.7817,bus,1,9,0
+mdb-1059,Autolinee Varesine,20580,"Dumenza, Torbera fr. 2 bv. valico Palone",46.00599,8.78656,bus,1,9,0
+mdb-1059,Autolinee Varesine,20581,"Dumenza, Torbera 2 bv. valico Palone",46.00609,8.78663,bus,1,9,0
+mdb-1059,Autolinee Varesine,20582,"Ferrera di Varese, Sassonia/Frasnetti",45.93184,8.78901,bus,1,5,0
+mdb-1059,Autolinee Varesine,20583,"Ferrera di Varese, Roma,capolinea",45.933996,8.784588,bus,1,9,0
+mdb-1059,Autolinee Varesine,20584,"Ferrera di Varese, Frasnetti/Sassonia",45.931924,8.78964,bus,1,4,0
+mdb-1059,Autolinee Varesine,20585,"Ferrera di Varese, Garibaldi,centropaese",45.934371,8.786104,bus,1,9,0
+mdb-1059,Autolinee Varesine,20586,"Galliate L, Vignetta fr. Campi Nuovi",45.790425,8.764139,bus,1,13,0
+mdb-1059,Autolinee Varesine,20587,"Galliate Lombardo, Vignetta/Campi Nuovi",45.790388,8.763826,bus,1,11,0
+mdb-1059,Autolinee Varesine,20588,"Galliate Lombardo, Fiume/Marogna",45.78137,8.77481,bus,1,11,0
+mdb-1059,Autolinee Varesine,20589,"Galliate Lombardo, Fiume fr. Marogna",45.78137,8.774742,bus,1,12,0
+mdb-1059,Autolinee Varesine,20590,"Galliate Lombardo, Alighieri",45.784853,8.77293,bus,2,27,0
+mdb-1059,Autolinee Varesine,20591,"Galliate Lombardo, Belvedere/Daverio",45.78216,8.76879,bus,2,15,0
+mdb-1059,Autolinee Varesine,20592,"Galliate Lombardo, Belvedere fr. Daverio",45.78223,8.76887,bus,2,12,0
+mdb-1059,Autolinee Varesine,20593,"Gavirate, Rovera fr. ponte,Groppello",45.823821,8.745434,bus,1,18,2
+mdb-1059,Autolinee Varesine,20594,"Gavirate, Rovera,ponte,Groppello",45.82377,8.745312,bus,1,20,2
+mdb-1059,Autolinee Varesine,20595,"Gavirate, Rovera fr. Garoni,Oltrona",45.829247,8.740481,bus,1,18,2
+mdb-1059,Autolinee Varesine,20596,"Gavirate, Rovera/Garoni,Oltrona",45.829174,8.740338,bus,1,18,2
+mdb-1059,Autolinee Varesine,20597,"Gavirate, Unione/Alioli,Oltrona",45.83148,8.739885,bus,1,18,2
+mdb-1059,Autolinee Varesine,20598,"Gavirate, Unione fr. Alioli,Oltrona",45.831453,8.739884,bus,1,18,2
+mdb-1059,Autolinee Varesine,20599,"Gavirate, Nose' fr. pensilina,Voltorre",45.838062,8.730632,bus,1,18,2
+mdb-1059,Autolinee Varesine,20600,"Gavirate, I Maggio fr. circolo,Voltorre",45.834445,8.734062,bus,1,18,2
+mdb-1059,Autolinee Varesine,20601,"Gavirate, I Maggio,circolo Voltorre",45.834459,8.733989,bus,1,18,2
+mdb-1059,Autolinee Varesine,20602,"Gavirate, Nose',pensilina,Voltorre",45.838037,8.730596,bus,1,18,2
+mdb-1059,Autolinee Varesine,20603,"Gavirate, XXV Aprile,Stazione FN,centro",45.845193,8.714247,bus,2,27,6
+mdb-1059,Autolinee Varesine,20604,"Gavirate, dei Gelsomini,distretto scol.",45.84936,8.704,bus,5,36,0
+mdb-1059,Autolinee Varesine,20605,"Gavirate, del Chiostro/Rosselli,farmacia",45.84127,8.71967,bus,1,18,2
+mdb-1059,Autolinee Varesine,20606,"Gavirate, del Chiostro fr. Rosselli",45.841082,8.719738,bus,1,20,2
+mdb-1059,Autolinee Varesine,20607,"Gavirate, Mazza/Trinita' fr. chiesa",45.843907,8.721828,bus,1,25,6
+mdb-1059,Autolinee Varesine,20608,"Gavirate, Mazza 21 fr. Trinita',chiesa",45.843801,8.721686,bus,1,26,6
+mdb-1059,Autolinee Varesine,20609,"Gavirate, al Lido/Ticino fr. posta",45.841582,8.713841,bus,1,38,4
+mdb-1059,Autolinee Varesine,20610,"Gavirate, al Lido/Ticino,posta",45.841432,8.713814,bus,1,1,0
+mdb-1059,Autolinee Varesine,20611,"Gavirate, Marconi/Riale",45.84235,8.71319,bus,2,28,6
+mdb-1059,Autolinee Varesine,20612,"Gavirate, Mazza 2 fr. Stazione FN,centro",45.84476,8.71515,bus,1,25,6
+mdb-1059,Autolinee Varesine,20613,"Gavirate, Ticino fr. Vignacce",45.839198,8.707434,bus,2,69,14
+mdb-1059,Autolinee Varesine,20614,"Gavirate, Ticino 59/Milano",45.841494,8.712287,bus,1,25,6
+mdb-1059,Autolinee Varesine,20615,"Gavirate, Ticino/Vignacce",45.839114,8.70745,bus,3,19,2
+mdb-1059,Autolinee Varesine,20616,"Gazzada Schianno, Matteotti 3,Schianno",45.782932,8.82542,bus,1,25,0
+mdb-1059,Autolinee Varesine,20617,"Gazzada Schianno, Matteotti 4,Schianno",45.782843,8.825399,bus,1,25,0
+mdb-1059,Autolinee Varesine,20618,"Gazzada Schianno, Matteotti 19-21",45.781887,8.830887,bus,1,25,0
+mdb-1059,Autolinee Varesine,20619,"Gazzada Schianno, Matteotti 44,Schianno",45.781849,8.83086,bus,1,25,0
+mdb-1059,Autolinee Varesine,20620,"Gazzada Schianno, Cremona 92/Matteotti",45.780629,8.834615,bus,1,25,0
+mdb-1059,Autolinee Varesine,20621,"Gazzada Schianno,Cremona fr.92/Matteotti",45.780611,8.8345,bus,1,25,0
+mdb-1059,Autolinee Varesine,20622,"Gazzada Schianno, Cremona 51,Gazzada",45.779944,8.829719,bus,1,25,0
+mdb-1059,Autolinee Varesine,20623,"Gazzada Schianno, Cremona 52,Gazzada",45.779905,8.829743,bus,1,25,0
+mdb-1059,Autolinee Varesine,20624,"Gazzada S., Cremona fr. 10-16,ferrovia",45.777212,8.823621,bus,1,25,0
+mdb-1059,Autolinee Varesine,20625,"Gazzada S., Cremona 10-16 fr. ferrovia",45.777193,8.823701,bus,1,25,0
+mdb-1059,Autolinee Varesine,20626,"Gazzada Schianno, Morazzone,Scuole",45.772944,8.827164,bus,2,30,0
+mdb-1059,Autolinee Varesine,20627,"Gazzada Schianno, Morazzone,fr. Scuole",45.772896,8.827099,bus,1,25,0
+mdb-1059,Autolinee Varesine,20628,"Gemonio, Caravate fr. cimitero",45.881357,8.670716,bus,2,6,0
+mdb-1059,Autolinee Varesine,20629,"Gemonio, Caravate,cimitero",45.88135,8.670494,bus,2,7,0
+mdb-1059,Autolinee Varesine,20630,"Gemonio, Verdi,Stazione FN",45.878207,8.673196,bus,2,4,0
+mdb-1059,Autolinee Varesine,20631,"Gemonio, Verdi fr. Stazione FN",45.878375,8.673124,bus,2,4,0
+mdb-1059,Autolinee Varesine,20632,"Germignaga, Mameli 20,Cinema",45.99513,8.72643,bus,1,8,0
+mdb-1059,Autolinee Varesine,20633,"Germignaga, Mameli fr. 20",45.9951,8.72641,bus,1,7,0
+mdb-1059,Autolinee Varesine,20634,"Germignaga, Bodmer fr. 11,ex Colonia",45.99532,8.72355,bus,1,8,0
+mdb-1059,Autolinee Varesine,20635,"Germignaga, Bodmer 11 fr. ex Colonia",45.99529,8.72357,bus,1,7,0
+mdb-1059,Autolinee Varesine,20636,"Germignaga, Filzi fr. scuola primaria",45.99188,8.72614,bus,1,11,0
+mdb-1059,Autolinee Varesine,20637,"Germignaga, Filzi,scuola primaria",45.99175,8.72594,bus,1,9,0
+mdb-1059,Autolinee Varesine,20638,"Germignaga, S.Giovanni fr. ai Ronchi",45.99103,8.72315,bus,1,11,0
+mdb-1059,Autolinee Varesine,20639,"Germignaga, S.Giovanni/ai Ronchi",45.991,8.72316,bus,1,9,0
+mdb-1059,Autolinee Varesine,20640,"Germignaga, Provinciale/Pont del Bric",45.980618,8.741559,bus,2,35,7
+mdb-1059,Autolinee Varesine,20641,"Germignaga, Provinciale fr. Pont Bric",45.980687,8.741544,bus,2,37,7
+mdb-1059,Autolinee Varesine,20642,"Germignaga, Stehli bv.Premaggio,Prassede",45.990553,8.734861,bus,2,35,7
+mdb-1059,Autolinee Varesine,20643,"Germignaga, Stehli fr. bv. Premaggio",45.990434,8.734842,bus,2,37,7
+mdb-1059,Autolinee Varesine,20644,"Germignaga, Stehli fr. 22,ponte vecchio",45.992847,8.731921,bus,2,35,7
+mdb-1059,Autolinee Varesine,20645,"Germignaga, Stehli 22 fr. ponte vecchio",45.992595,8.732318,bus,2,37,7
+mdb-1059,Autolinee Varesine,20646,"Germignaga, XX Settembre 52",45.994071,8.728778,bus,3,44,7
+mdb-1059,Autolinee Varesine,20647,"Germignaga, XX Settembre fr. 49",45.994272,8.728323,bus,3,48,7
+mdb-1059,Autolinee Varesine,20648,"Gornate O., I Maggio/Milano,S.Pancrazio",45.73625,8.86854,bus,1,11,0
+mdb-1059,Autolinee Varesine,20649,"Gornate O., I Maggio fr. Milano",45.73621,8.868567,bus,1,11,0
+mdb-1059,Autolinee Varesine,20650,"Gornate Olona, Grigioni",45.738768,8.860718,bus,1,27,0
+mdb-1059,Autolinee Varesine,20651,"Gornate O., Battisti fr. Marconi,Torba",45.72618,8.86583,bus,2,18,0
+mdb-1059,Autolinee Varesine,20652,"Gornate Olona, Battisti/Marconi,Torba",45.72622,8.86563,bus,2,21,0
+mdb-1059,Autolinee Varesine,20653,"Castiglione O., Asiago fr. Biciccera",45.73965,8.87169,bus,1,11,0
+mdb-1059,Autolinee Varesine,20654,"Castiglione O., Asiago/Biciccera,Somadeo",45.73964,8.87176,bus,1,11,0
+mdb-1059,Autolinee Varesine,20655,"Grantola, Mignani/Bandiera,centro paese",45.948599,8.775109,bus,1,26,7
+mdb-1059,Autolinee Varesine,20656,"Grantola, Beverina fr. bv. Pandore'",45.95139,8.77518,bus,1,2,0
+mdb-1059,Autolinee Varesine,20657,"Grantola, Mignani/Gandini,centro paese",45.94861,8.77488,bus,1,23,7
+mdb-1059,Autolinee Varesine,20658,"Grantola, Beverina/Curtatone,scuole",45.950305,8.773053,bus,1,2,0
+mdb-1059,Autolinee Varesine,20659,"Grantola, Beverina bv. Pandore'",45.951338,8.775224,bus,1,2,0
+mdb-1059,Autolinee Varesine,20660,"Inarzo, Verdi 10,zona industriale",45.789976,8.743739,bus,3,9,0
+mdb-1059,Autolinee Varesine,20661,"Inarzo, Verdi fr. 10,zona industriale",45.79003,8.744102,bus,3,12,0
+mdb-1059,Autolinee Varesine,20662,"Inarzo, Patrioti 49",45.787871,8.740513,bus,3,12,0
+mdb-1059,Autolinee Varesine,20663,"Inarzo, Patrioti fr. 49",45.78772,8.740334,bus,3,9,0
+mdb-1059,Autolinee Varesine,20664,"Inarzo, 18 Marzo 1958 fr. Municipio",45.786081,8.735687,bus,3,26,0
+mdb-1059,Autolinee Varesine,20665,"Inarzo, Sessa/del Bozzone",45.788946,8.735877,bus,3,9,0
+mdb-1059,Autolinee Varesine,20666,"Inarzo, Sessa fr. del Bozzone",45.788929,8.735818,bus,3,16,0
+mdb-1059,Autolinee Varesine,20667,"Inarzo, S.Francesco 33",45.791219,8.736847,bus,3,16,0
+mdb-1059,Autolinee Varesine,20668,"Inarzo, S.Francesco fr. 33",45.791197,8.736882,bus,3,9,0
+mdb-1059,Autolinee Varesine,20669,"Induno Olona, Olona bv. paese",45.843834,8.827203,bus,1,30,7
+mdb-1059,Autolinee Varesine,20670,"Induno O., SS233 fr. Grotte di Valganna",45.855857,8.823907,bus,1,28,7
+mdb-1059,Autolinee Varesine,20671,"Induno O., SS233,Grotte di Valganna",45.855858,8.823795,bus,1,30,7
+mdb-1059,Autolinee Varesine,20672,"Induno Olona, Cesariano bv. paese",45.84566,8.829446,bus,1,28,7
+mdb-1059,Autolinee Varesine,20674,"Induno O., Jamoretti 153,S.Cassano",45.83736,8.842284,bus,2,74,12
+mdb-1059,Autolinee Varesine,20675,"Induno O., Jamoretti fr. 153,S.Cassano",45.837353,8.842201,bus,1,6,0
+mdb-1059,Autolinee Varesine,20676,"Induno Olona, Jamoretti/S.Pietro",45.840496,8.841389,bus,2,40,6
+mdb-1059,Autolinee Varesine,20677,"Induno Olona, Jamoretti fr. S.Pietro",45.840782,8.84136,bus,2,40,6
+mdb-1059,Autolinee Varesine,20678,"Induno Olona, Jamoretti/Mughetti",45.843551,8.840592,bus,2,40,6
+mdb-1059,Autolinee Varesine,20679,"Induno Olona, Jamoretti/Cappelletta",45.843398,8.840528,bus,2,40,6
+mdb-1059,Autolinee Varesine,20680,"Induno Olona, Porro 6,rotonda",45.84859,8.83919,bus,2,38,6
+mdb-1059,Autolinee Varesine,20681,"Induno Olona, Jamoretti 2,rotonda",45.847666,8.839373,bus,2,36,6
+mdb-1059,Autolinee Varesine,20682,"Induno Olona, Porro/Bianchi fr. farmacia",45.851308,8.838753,bus,2,36,6
+mdb-1059,Autolinee Varesine,20683,"Induno Olona, Porro fr. Bianchi,farmacia",45.851383,8.838909,bus,2,38,6
+mdb-1059,Autolinee Varesine,20684,"Induno O., Porro fr. Toscani,parcheggio",45.853293,8.840623,bus,2,38,6
+mdb-1059,Autolinee Varesine,20685,"Induno O., Porro/Toscani fr. parcheggio",45.853254,8.84065,bus,2,36,6
+mdb-1059,Autolinee Varesine,20686,"Induno Olona, Porro 136,Pezza",45.855314,8.847075,bus,2,38,6
+mdb-1059,Autolinee Varesine,20687,"Induno Olona, Porro fr. 136,Pezza",45.855358,8.847055,bus,2,36,6
+mdb-1059,Autolinee Varesine,20688,"Induno Olona, Porro fr. 180",45.857039,8.851215,bus,2,36,6
+mdb-1059,Autolinee Varesine,20689,"Induno Olona, Porro 180",45.856987,8.851263,bus,2,38,6
+mdb-1059,Autolinee Varesine,20691,"Ispra, Don Guanella,chiesa Barza",45.798547,8.621476,bus,1,1,0
+mdb-1059,Autolinee Varesine,20692,"Ispra, Varese/Brugherascia,Carera",45.819107,8.624275,bus,2,32,7
+mdb-1059,Autolinee Varesine,20693,"Ispra, Varese fr. Brugherascia,Carera",45.819083,8.624354,bus,2,38,7
+mdb-1059,Autolinee Varesine,20694,"Ispra, Milano fr. Verdi,case popolari",45.808844,8.609463,bus,1,29,7
+mdb-1059,Autolinee Varesine,20695,"Ispra, Milano/Verdi,case popolari",45.808914,8.60956,bus,1,24,7
+mdb-1059,Autolinee Varesine,20696,"Ispra, Fermi,JRC Euratom,Cadrezzate",45.80303,8.629823,bus,3,28,0
+mdb-1059,Autolinee Varesine,20697,"Ispra, Varese/Cascine,S.Giacomo",45.821682,8.633851,bus,2,38,7
+mdb-1059,Autolinee Varesine,20698,"Ispra, Varese fr. Cascine,S.Giacomo",45.821646,8.634301,bus,2,32,7
+mdb-1059,Autolinee Varesine,20699,"Ispra, Mazzini 309 fr. circolo",45.816383,8.614277,bus,2,38,7
+mdb-1059,Autolinee Varesine,20700,"Ispra, Mazzini 322,circolo",45.816234,8.614274,bus,2,32,7
+mdb-1059,Autolinee Varesine,20701,"Ispra, Mazzini/Roma,distributore",45.814313,8.612432,bus,2,32,7
+mdb-1059,Autolinee Varesine,20702,"Ispra, Mazzini 59,banca",45.814431,8.612378,bus,2,39,7
+mdb-1059,Autolinee Varesine,20703,"Ispra, Fermi 1061,passaggio a livello",45.81072,8.62029,bus,1,8,0
+mdb-1059,Autolinee Varesine,20704,"Ispra, Fermi 1060,passaggio a livello",45.8107,8.62024,bus,1,8,0
+mdb-1059,Autolinee Varesine,20705,"Ispra, Milano/Vecchia Varesina,Quassa",45.801045,8.609558,bus,1,24,7
+mdb-1059,Autolinee Varesine,20706,"Ispra, Milano fr.Vecchia Varesina,Quassa",45.80107,8.609645,bus,1,29,7
+mdb-1059,Autolinee Varesine,20707,"Ispra, Milano fr. 1733,Quassa",45.79756,8.6062,bus,2,30,7
+mdb-1059,Autolinee Varesine,20708,"Ispra, Milano 1733,Quassa",45.797667,8.606173,bus,1,24,7
+mdb-1059,Autolinee Varesine,20710,"Lavena P.T., Matteotti,chiesa",45.958197,8.868315,bus,2,28,7
+mdb-1059,Autolinee Varesine,20711,"Lavena P.T., Marconi,Guardia di Finanza",45.960728,8.861711,bus,3,40,7
+mdb-1059,Autolinee Varesine,20712,"Lavena P.T., Marconi fr. GdF",45.960845,8.861731,bus,3,39,7
+mdb-1059,Autolinee Varesine,20713,"Lavena P.T., Marconi fr. bv. Ardena",45.957899,8.86832,bus,1,11,0
+mdb-1059,Autolinee Varesine,20714,"Lavena P.T., Marconi bv. Ardena",45.95771,8.86866,bus,3,40,7
+mdb-1059,Autolinee Varesine,20715,"Lavena P.T., Marconi 11/Taiana",45.957049,8.871008,bus,3,40,7
+mdb-1059,Autolinee Varesine,20716,"Lavena P.T., Marconi fr. 11/Taiana",45.957028,8.871145,bus,1,11,0
+mdb-1059,Autolinee Varesine,20717,"Lavena P.T., Zanzi,capolinea",45.958471,8.871533,bus,2,60,14
+mdb-1059,Autolinee Varesine,20718,"Lavena P. Tresa, Ungheria fr.Staz.Autol.",45.965385,8.85858,bus,3,41,7
+mdb-1059,Autolinee Varesine,20719,"Lavena P. Tresa, Ungheria,Staz. Autol.",45.965227,8.858518,bus,3,40,7
+mdb-1059,Autolinee Varesine,20720,"L. Ponte Tresa, Colombo 59",45.964315,8.85381,bus,1,25,7
+mdb-1059,Autolinee Varesine,20721,"L. Ponte Tresa, Colombo fr. 67",45.964304,8.853714,bus,1,24,7
+mdb-1059,Autolinee Varesine,20722,"L. Ponte Tresa, Luino 74",45.969638,8.850893,bus,1,8,0
+mdb-1059,Autolinee Varesine,20723,"L. Ponte Tresa, Luino fr. 74",45.969599,8.85082,bus,1,6,0
+mdb-1059,Autolinee Varesine,20724,"L. Ponte Tresa, Piacco fr. Sorgenti",45.957652,8.852261,bus,1,12,3
+mdb-1059,Autolinee Varesine,20725,"L. Ponte Tresa, Piacco/Sorgenti",45.95772,8.852506,bus,1,12,3
+mdb-1059,Autolinee Varesine,20726,"L. Ponte Tresa, Gibilisco fr. 10-16",45.966735,8.855735,bus,1,25,7
+mdb-1059,Autolinee Varesine,20727,"L. Ponte Tresa, Varese,centro anziani",45.966812,8.853513,bus,3,44,7
+mdb-1059,Autolinee Varesine,20728,"Lavena P.T., Brusimpiano 18 fr. lago",45.95386,8.87777,bus,1,12,0
+mdb-1059,Autolinee Varesine,20729,"Lavena P.T., Brusimpiano fr.18,lato lago",45.95392,8.87778,bus,1,12,0
+mdb-1059,Autolinee Varesine,20730,"Lavena P.T., Pezzalunga,scuola primaria",45.959536,8.861091,bus,1,3,0
+mdb-1059,Autolinee Varesine,20731,"Laveno Mombello, Alpini/Corte,Mombello",45.891889,8.620382,bus,1,4,0
+mdb-1059,Autolinee Varesine,20732,"Laveno Mombello, Alpini/Verdi,Mombello",45.89203,8.620405,bus,1,4,0
+mdb-1059,Autolinee Varesine,20733,"L. Mombello, S.Stefano fr. chiesa",45.890394,8.62546,bus,2,6,0
+mdb-1059,Autolinee Varesine,20734,"L. Mombello, S.Stefano,chiesa",45.890343,8.625041,bus,2,7,0
+mdb-1059,Autolinee Varesine,20735,"Laveno Mombello, Roma,Monumentino,Laveno",45.915403,8.617944,bus,1,8,0
+mdb-1059,Autolinee Varesine,20736,"Laveno M., Roma fr. Monumentino",45.915091,8.618006,bus,1,7,0
+mdb-1059,Autolinee Varesine,20737,"Laveno M., Garibaldi 8,Stazione FN",45.908488,8.619109,bus,3,42,0
+mdb-1059,Autolinee Varesine,20738,"L. Mombello, Bellorini fr. Fiume",45.893229,8.617696,bus,1,4,0
+mdb-1059,Autolinee Varesine,20739,"L. Mombello, Bellorini/Fiume",45.893272,8.617404,bus,1,4,0
+mdb-1059,Autolinee Varesine,20741,"Laveno M., Profare' fr. Don Milani",45.90032,8.61123,bus,1,4,0
+mdb-1059,Autolinee Varesine,20742,"Laveno M., Via Chiso 28/Sul Monte",45.901978,8.612353,bus,1,4,0
+mdb-1059,Autolinee Varesine,20743,"Laveno Mombello, Chiso/Don Bosco,Laveno",45.903581,8.617595,bus,1,4,0
+mdb-1059,Autolinee Varesine,20744,"Laveno M., Chiso/Maria Ausiliatrice",45.903842,8.617647,bus,1,4,0
+mdb-1059,Autolinee Varesine,20745,"L. Mombello, Gorizia/Spalato",45.888202,8.619771,bus,1,4,0
+mdb-1059,Autolinee Varesine,20746,"Laveno Mombello, Gorizia/Canese,Mombello",45.888253,8.619241,bus,1,4,0
+mdb-1059,Autolinee Varesine,20747,"Laveno M., Profare'/Don Milani",45.900345,8.611074,bus,1,4,0
+mdb-1059,Autolinee Varesine,20748,"Laveno Mombello, Chiso/Profare',Laveno",45.90183,8.6123,bus,1,4,0
+mdb-1059,Autolinee Varesine,20749,"L. Mombello, Bellorini/Rebolgiane",45.895024,8.613773,bus,1,4,0
+mdb-1059,Autolinee Varesine,20750,"L. Mombello, Gorizia/Bellorini",45.895088,8.61362,bus,1,4,0
+mdb-1059,Autolinee Varesine,20751,"L. Mombello, Rebolgiane fr. da Vinci",45.896969,8.612813,bus,1,4,0
+mdb-1059,Autolinee Varesine,20752,"L. Mombello, Rebolgiane/da Vinci",45.897072,8.612711,bus,1,4,0
+mdb-1059,Autolinee Varesine,20753,"L. Mombello, Redaelli fr. Trento",45.890242,8.630096,bus,2,7,0
+mdb-1059,Autolinee Varesine,20754,"L. Mombello, Redaelli/Trento",45.890222,8.629957,bus,2,6,0
+mdb-1059,Autolinee Varesine,20755,"Laveno Mombello, Rossini/Fiume,Mombello",45.890039,8.617289,bus,1,4,0
+mdb-1059,Autolinee Varesine,20756,"L. Mombello, Rossini/Gorizia",45.890215,8.617302,bus,1,4,0
+mdb-1059,Autolinee Varesine,20760,"L. Mombello, Spalato fr. del Carroccio",45.890052,8.623164,bus,2,6,0
+mdb-1059,Autolinee Varesine,20761,"L. Mombello, Spalato/del Carroccio",45.889996,8.623157,bus,2,7,0
+mdb-1059,Autolinee Varesine,20762,"Laveno M., Martiri della Liberta' fr. 36",45.905647,8.621991,bus,2,14,0
+mdb-1059,Autolinee Varesine,20763,"Laveno M., Martiri della Liberta' 36",45.90569,8.62191,bus,2,13,0
+mdb-1059,Autolinee Varesine,20764,"Laveno M., Reno/Sempione,Cerro-Ceresolo",45.892284,8.598061,bus,1,9,0
+mdb-1059,Autolinee Varesine,20765,"Laveno M, Reno fr.Sempione,CerroCeresolo",45.892286,8.598143,bus,1,10,0
+mdb-1059,Autolinee Varesine,20766,"Laveno Mombello, Reno fr. Russolo,Cerro",45.897997,8.597721,bus,1,10,0
+mdb-1059,Autolinee Varesine,20767,"Laveno Mombello, Reno/Russolo,Cerro",45.897973,8.597673,bus,1,9,0
+mdb-1059,Autolinee Varesine,20768,"Laveno M., Fortino fr. Miralago",45.90624,8.61722,bus,1,10,0
+mdb-1059,Autolinee Varesine,20769,"Laveno Mombello, Fortino/Miralago,Laveno",45.90627,8.61725,bus,1,9,0
+mdb-1059,Autolinee Varesine,20770,"L. Mombello, Leggiuno/Bostano",45.88472,8.61985,bus,1,3,0
+mdb-1059,Autolinee Varesine,20771,"L. Mombello, Leggiuno fr. Bostano",45.88473,8.619807,bus,1,2,0
+mdb-1059,Autolinee Varesine,20772,"Leggiuno, Europa,chiesa Cellina",45.86998,8.6097,bus,2,13,0
+mdb-1059,Autolinee Varesine,20773,"Leggiuno, Europa fr. chiesa Cellina",45.869995,8.609634,bus,2,11,0
+mdb-1059,Autolinee Varesine,20774,"Leggiuno, Europa bv. Sasso Moro,Arolo",45.85745,8.61339,bus,1,9,0
+mdb-1059,Autolinee Varesine,20775,"Leggiuno, Europa fr.bv. Sasso Moro,Arolo",45.85745,8.61345,bus,1,10,0
+mdb-1059,Autolinee Varesine,20776,"Leggiuno, Europa 32,Arolo",45.86297,8.6112,bus,1,9,0
+mdb-1059,Autolinee Varesine,20777,"Leggiuno, Europa 55,Arolo",45.862985,8.611264,bus,1,10,0
+mdb-1059,Autolinee Varesine,20778,"Leggiuno, Roma fr.Milano,Arolo-Ballarate",45.86366,8.6113,bus,1,2,0
+mdb-1059,Autolinee Varesine,20779,"Leggiuno, Roma/Milano,Arolo-Ballarate",45.86362,8.61131,bus,1,3,0
+mdb-1059,Autolinee Varesine,20780,"Leggiuno, Alighieri 8,Arolo-Baraggia",45.86874,8.62761,bus,1,2,0
+mdb-1059,Autolinee Varesine,20781,"Leggiuno, Alighieri fr. 8,Arolo-Baraggia",45.86878,8.62761,bus,1,3,0
+mdb-1059,Autolinee Varesine,20782,"Leggiuno, Marconi 2,Municipio",45.87495,8.62073,bus,2,21,0
+mdb-1059,Autolinee Varesine,20783,"Leggiuno, Marconi 12-14/Gioberti",45.87493,8.6208,bus,1,3,0
+mdb-1059,Autolinee Varesine,20784,"Leggiuno, Piave fr. 41g",45.877321,8.609667,bus,2,21,0
+mdb-1059,Autolinee Varesine,20785,"Leggiuno, Piave 41g",45.87729,8.60968,bus,2,22,0
+mdb-1059,Autolinee Varesine,20786,"Leggiuno, Piave 10 fr. Fontana Vecchia",45.87519,8.61774,bus,1,2,0
+mdb-1059,Autolinee Varesine,20787,"Leggiuno, Piave fr. 10/Fontana Vecchia",45.875143,8.61773,bus,2,22,0
+mdb-1059,Autolinee Varesine,20788,"Leggiuno, Verbano/Brughiera,Reno",45.881,8.601962,bus,1,10,0
+mdb-1059,Autolinee Varesine,20789,"Leggiuno, Verbano fr. Brughiera,Reno",45.880848,8.602143,bus,1,9,0
+mdb-1059,Autolinee Varesine,20790,"Leggiuno, Verbano 78,Reno fine paese",45.88571,8.6005,bus,1,10,0
+mdb-1059,Autolinee Varesine,20791,"Leggiuno, Verbano fr. 78,Reno iniz.paese",45.8857,8.600454,bus,1,9,0
+mdb-1059,Autolinee Varesine,20793,"Lozza, Battisti 90/Baracca",45.77928,8.86486,bus,1,13,0
+mdb-1059,Autolinee Varesine,20794,"Lozza, Battisti fr. 90 fr. Baracca",45.7793,8.86482,bus,1,12,0
+mdb-1059,Autolinee Varesine,20795,"Lozza, Battisti fr. 41/Rossi",45.77643,8.86109,bus,1,13,0
+mdb-1059,Autolinee Varesine,20796,"Lozza, Battisti 41 fr. Rossi",45.77645,8.86104,bus,1,12,0
+mdb-1059,Autolinee Varesine,20797,"Lozza, Battisti/dei Frassini",45.77551,8.85791,bus,1,13,0
+mdb-1059,Autolinee Varesine,20798,"Lozza, Battisti fr. dei Frassini",45.77553,8.85785,bus,1,12,0
+mdb-1059,Autolinee Varesine,20800,"Lozza, Volta 2 fr. cimitero",45.7729,8.86025,bus,1,13,0
+mdb-1059,Autolinee Varesine,20801,"Lozza, V.Veneto fr. Volta,cimitero",45.77285,8.86023,bus,1,12,0
+mdb-1059,Autolinee Varesine,20802,"Lozza, Provinciale,Ponte Vedano",45.776062,8.869313,bus,1,2,0
+mdb-1059,Autolinee Varesine,20803,"Luino, Ghiringhelli,parcheggio,Ospedale",45.99768,8.746632,bus,4,31,0
+mdb-1059,Autolinee Varesine,20804,"Luino, Marconi,Stazione FS",45.997413,8.737717,bus,8,176,14
+mdb-1059,Autolinee Varesine,20805,"Luino, Risorgimento 1A,GdF",46.000685,8.744809,bus,4,21,0
+mdb-1059,Autolinee Varesine,20806,"Luino, Risorgimento 11,farmacia",46.00024,8.744848,bus,7,65,0
+mdb-1059,Autolinee Varesine,20807,"Luino, Luini 19A,liceo musicale",45.999389,8.746691,bus,5,25,0
+mdb-1059,Autolinee Varesine,20808,"Luino, Luini fr. 19A/De Amicis",45.999389,8.746586,bus,5,31,0
+mdb-1059,Autolinee Varesine,20809,"Luino, Cervinia fr. ISIS,Luino Scuole",46.00301,8.7588,bus,8,40,0
+mdb-1059,Autolinee Varesine,20810,"Luino, Dante fr. 9-17",46.001295,8.740025,bus,7,135,7
+mdb-1059,Autolinee Varesine,20811,"Luino, Dante fr. 47/Lido",45.998303,8.73477,bus,3,48,7
+mdb-1059,Autolinee Varesine,20812,"Luino, S.Francesco",46.00314,8.746112,bus,4,15,0
+mdb-1059,Autolinee Varesine,20813,"Luino, Lugano 2/S.Francesco",46.00289,8.746452,bus,3,16,0
+mdb-1059,Autolinee Varesine,20814,"Luino, Lugano fr. Carnella",46.00508,8.74821,bus,3,16,0
+mdb-1059,Autolinee Varesine,20815,"Luino, Lugano/Carnella",46.005116,8.748158,bus,4,15,0
+mdb-1059,Autolinee Varesine,20816,"Luino, Don Folli,ex Pesa lato fiume",45.993901,8.734491,bus,1,4,0
+mdb-1059,Autolinee Varesine,20817,"Luino, Don Folli fr. ex Pesa",45.993932,8.734626,bus,1,8,0
+mdb-1059,Autolinee Varesine,20819,"Luino, Ghiringhelli,supermerc.,Ospedale",45.997702,8.746719,bus,4,26,0
+mdb-1059,Autolinee Varesine,20820,"Luino, Sogno,Luino Scuole",46.003584,8.750598,bus,7,40,0
+mdb-1059,Autolinee Varesine,20821,"Luino, Menotti/Leopardi,Luino Scuole",46.003993,8.752695,bus,3,7,0
+mdb-1059,Autolinee Varesine,20822,"Luino, Voldomino 32,Luino Ospedale",45.997007,8.744432,bus,4,28,0
+mdb-1059,Autolinee Varesine,20823,"Luino, Forlanini fr. Voldomino,Ospedale",45.996782,8.744631,bus,3,22,0
+mdb-1059,Autolinee Varesine,20826,"Luino, XXV Aprile 31,supermercato",45.99961,8.742631,bus,8,97,7
+mdb-1059,Autolinee Varesine,20827,"Luino, Dante 9",46.001335,8.740411,bus,7,79,7
+mdb-1059,Autolinee Varesine,20828,"Luino, Dante 47,distributore",45.998177,8.734783,bus,3,44,7
+mdb-1059,Autolinee Varesine,20829,"Luino, Cervinia 18/Brughiere",45.998087,8.757426,bus,2,6,0
+mdb-1059,Autolinee Varesine,20830,"Luino, Cervinia fr. 4,tornante",45.99635,8.756192,bus,1,5,0
+mdb-1059,Autolinee Varesine,20831,"Luino, Lugano 41,c.sportivo,Luino Scuole",46.004105,8.757382,bus,3,7,0
+mdb-1059,Autolinee Varesine,20832,"Luino, Cervinia fr.Moncucco",46.000001,8.75731,bus,2,6,0
+mdb-1059,Autolinee Varesine,20833,"Luino, Creva 20,Creva",45.99629,8.7517,bus,3,11,0
+mdb-1059,Autolinee Varesine,20834,"Luino, Creva 29,farmacia,Creva",45.995422,8.753357,bus,2,10,0
+mdb-1059,Autolinee Varesine,20835,"Luino, Tolini,Creva",45.994848,8.755626,bus,3,17,0
+mdb-1059,Autolinee Varesine,20836,"Luino, Creva 84,circolo Creva",45.994156,8.756081,bus,1,10,0
+mdb-1059,Autolinee Varesine,20837,"Luino, Creva 100,asilo Creva",45.993262,8.757444,bus,2,15,0
+mdb-1059,Autolinee Varesine,20838,"Luino, Creva 121,croce rossa Creva",45.99161,8.76036,bus,2,15,0
+mdb-1059,Autolinee Varesine,20839,"Luino, Copelli/Baggiolina,Voldomino Sup.",45.988515,8.748771,bus,2,13,0
+mdb-1059,Autolinee Varesine,20840,"Luino, Ospedale,farmacia Voldomino Ponte",45.993736,8.7438,bus,2,10,0
+mdb-1059,Autolinee Varesine,20841,"Luino, Asmara fr. 45,Pretura,Voldomino P",45.991484,8.746585,bus,2,13,0
+mdb-1059,Autolinee Varesine,20842,"Luino, Gorizia 2/Montegrino,Pasque'",45.989881,8.7516,bus,1,5,0
+mdb-1059,Autolinee Varesine,20843,"Luino, Dumenza fr. Rebisello,Rebisello",46.01298,8.76178,bus,1,10,0
+mdb-1059,Autolinee Varesine,20844,"Luino, Dumenza/Rebisello,Rebisello",46.012935,8.761828,bus,1,10,0
+mdb-1059,Autolinee Varesine,20845,"Luino, Dumenza/Tecco,Speranza",46.00666,8.75328,bus,1,10,0
+mdb-1059,Autolinee Varesine,20846,"Luino, Dumenza fr. Tecco,Speranza",46.0067,8.75323,bus,1,10,0
+mdb-1059,Autolinee Varesine,20847,"Luino, Torbiere/Pianazzo,Torbera",46.00412,8.77561,bus,1,9,0
+mdb-1059,Autolinee Varesine,20848,"Luino, Torbiere fr. Pianazzo,Torbera",46.00415,8.77557,bus,1,9,0
+mdb-1059,Autolinee Varesine,20849,"Luino, Motte/Dumenza,parch. bv. Poppino",46.0158,8.76337,bus,1,9,0
+mdb-1059,Autolinee Varesine,20850,"Luino, Motte/Dumenza fr.parch.bv.Poppino",46.01584,8.76341,bus,1,9,0
+mdb-1059,Autolinee Varesine,20851,"Luino, Motte,chiesa Motte",46.01358,8.76475,bus,1,9,0
+mdb-1059,Autolinee Varesine,20852,"Luino, Motte fr. chiesa Motte",46.01357,8.76472,bus,1,9,0
+mdb-1059,Autolinee Varesine,20853,"Luino, Motte fr. 37/B,Motte Case Nuove",46.01036,8.7671,bus,1,9,0
+mdb-1059,Autolinee Varesine,20854,"Luino, Motte 37/B,Motte Case Nuove",46.01036,8.76716,bus,1,9,0
+mdb-1059,Autolinee Varesine,20855,"Luino, Palazzi dir. Luino,parch.Colmegna",46.024702,8.751303,bus,1,13,0
+mdb-1059,Autolinee Varesine,20856,"Luino, Palazzi dir. Maccagno,Colmegna",46.024921,8.751351,bus,1,14,0
+mdb-1059,Autolinee Varesine,20857,"Luino, Liberta' fr. imbarcadero",46.0032,8.74276,bus,2,17,0
+mdb-1059,Autolinee Varesine,20858,"Luino, Liberta',Imbarcadero",46.003228,8.742671,bus,5,21,0
+mdb-1059,Autolinee Varesine,20860,"Luino, Turati 35,Creva",45.99346,8.75602,bus,2,16,0
+mdb-1059,Autolinee Varesine,20861,"Luino, Fornara,supermercato",45.99526,8.73007,bus,1,16,0
+mdb-1059,Autolinee Varesine,20862,"Luino, Fornara fr. supermercato",45.99534,8.73017,bus,1,19,0
+mdb-1059,Autolinee Varesine,20863,"Luino, Ospedale fr.farmacia,Voldomino P.",45.99373,8.7439,bus,2,11,0
+mdb-1059,Autolinee Varesine,20864,"Luino, Della Roggia 7,parco,Voldomino P.",45.992065,8.741722,bus,1,3,0
+mdb-1059,Autolinee Varesine,20865,"Luino, Copelli 1,Pretura,Voldomino Ponte",45.991153,8.747648,bus,2,12,0
+mdb-1059,Autolinee Varesine,20866,"Luino, Copelli/S.Biagio,Voldomino Sup.",45.988488,8.748913,bus,2,12,0
+mdb-1059,Autolinee Varesine,20867,"Luino, Montegrino fr. Gorizia,Pasque'",45.989993,8.751707,bus,1,4,0
+mdb-1059,Autolinee Varesine,20868,"Luino, Montegrino 18,Governo",45.987756,8.755872,bus,1,5,0
+mdb-1059,Autolinee Varesine,20869,"Luino, Montegrino fr. 18,Governo",45.987807,8.755654,bus,1,4,0
+mdb-1059,Autolinee Varesine,20870,"Luino, Montegrino fr. bv. Biviglione",45.98504,8.7617,bus,1,5,0
+mdb-1059,Autolinee Varesine,20871,"Luino, Montegrino bv. Biviglione,Cascine",45.985285,8.761844,bus,1,4,0
+mdb-1059,Autolinee Varesine,20872,"Luino, Montegrino 26,Tamagno",45.98347,8.76188,bus,1,5,0
+mdb-1059,Autolinee Varesine,20873,"Luino, Montegrino fr. 26,Tamagno",45.98345,8.76194,bus,1,4,0
+mdb-1059,Autolinee Varesine,20874,"Luino, Creva fr. S.Pietro,cimitero",45.99749,8.748716,bus,3,11,0
+mdb-1059,Autolinee Varesine,20875,"Luino, Creva/S.Pietro,cimitero",45.9975,8.74879,bus,2,10,0
+mdb-1059,Autolinee Varesine,20876,"Luino, Creva fr. 25A,sc. primaria Creva",45.995767,8.753075,bus,3,11,0
+mdb-1059,Autolinee Varesine,20877,"Luino, Creva 17,Creva",45.996316,8.751753,bus,2,10,0
+mdb-1059,Autolinee Varesine,20878,"Luino, Cervinia/Dei Prati",46.00122,8.75682,bus,1,5,0
+mdb-1059,Autolinee Varesine,20879,"Luino, Menotti fr. Leopardi,Luino Scuole",46.003867,8.752758,bus,1,5,0
+mdb-1059,Autolinee Varesine,20880,"Luino, Lugano fr. 41,c.sportivo,Luino Sc",46.004129,8.757443,bus,2,6,0
+mdb-1059,Autolinee Varesine,20881,"Luino, Cervinia,parch. ISIS,Luino Scuole",46.003034,8.758773,bus,2,9,0
+mdb-1059,Autolinee Varesine,20882,"Luino, Cervinia fr. Dei Prati",46.001239,8.756785,bus,1,5,0
+mdb-1059,Autolinee Varesine,20883,"Luino, Cervinia 2,tornante",45.996209,8.755861,bus,2,6,0
+mdb-1059,Autolinee Varesine,20884,"Luvinate, Vittorio Veneto fr. Rancio",45.838312,8.773782,bus,1,26,6
+mdb-1059,Autolinee Varesine,20885,"Luvinate, Vittorio Veneto/Rancio",45.838253,8.773352,bus,1,25,6
+mdb-1059,Autolinee Varesine,20886,"Luvinate, Vittorio Veneto fr. chiesa",45.839785,8.766882,bus,1,26,6
+mdb-1059,Autolinee Varesine,20887,"Luvinate, Vittorio Veneto,chiesa",45.83964,8.76699,bus,1,25,6
+mdb-1059,Autolinee Varesine,20888,"Maccagno, SPVA5 bv. Forcora,Armio",46.06971,8.79455,bus,1,4,0
+mdb-1059,Autolinee Varesine,20889,"Maccagno, SPVA5 fr. bv. Forcora,Armio",46.069552,8.794847,bus,1,5,0
+mdb-1059,Autolinee Varesine,20890,"Maccagno, Ragusa/Liberta',Armio",46.07059,8.79802,bus,1,5,0
+mdb-1059,Autolinee Varesine,20891,"Maccagno, Ragusa fr. Liberta',Armio",46.07072,8.79796,bus,1,4,0
+mdb-1059,Autolinee Varesine,20892,"Maccagno, SPVA5,parcheggio Biegno",46.083221,8.814569,bus,1,9,0
+mdb-1059,Autolinee Varesine,20893,"Maccagno, IV Novembre bv. Piero,Lozzo",46.07526,8.80717,bus,1,5,0
+mdb-1059,Autolinee Varesine,20894,"Maccagno, IV Novembre fr.bv. Piero,Lozzo",46.07528,8.80712,bus,1,4,0
+mdb-1059,Autolinee Varesine,20895,"Maccagno, SPVA5,chiesa Cadero",46.056266,8.773612,bus,1,5,0
+mdb-1059,Autolinee Varesine,20896,"Maccagno, SPVA5 fr. chiesa,Cadero",46.056261,8.773483,bus,1,4,0
+mdb-1059,Autolinee Varesine,20897,"Maccagno, Solera 15,Campagnano",46.050036,8.744741,bus,1,4,0
+mdb-1059,Autolinee Varesine,20898,"Maccagno, M.tegrappa dir.Biegno,Campagn.",46.05151,8.74514,bus,1,4,0
+mdb-1059,Autolinee Varesine,20899,"Maccagno, Marchelli fr. parch.,Graglio",46.06541,8.78294,bus,1,5,0
+mdb-1059,Autolinee Varesine,20900,"Maccagno, Marchelli,parcheggio,Graglio",46.06542,8.78288,bus,1,4,0
+mdb-1059,Autolinee Varesine,20901,"Maccagno, Garibaldi/Roma,Maccagno Inf.",46.036391,8.74224,bus,1,14,0
+mdb-1059,Autolinee Varesine,20902,"Maccagno, Garibaldi fr.Roma,Maccagno Inf",46.03647,8.74216,bus,1,13,0
+mdb-1059,Autolinee Varesine,20903,"Maccagno, Garibaldi fr. 9,case popolari",46.039603,8.74061,bus,1,13,0
+mdb-1059,Autolinee Varesine,20904,"Maccagno, Garibaldi fr. 20,case pololari",46.039335,8.74068,bus,1,14,0
+mdb-1059,Autolinee Varesine,20905,"Maccagno, Garibaldi/Oliari,scuole medie",46.041323,8.740179,bus,1,14,0
+mdb-1059,Autolinee Varesine,20906,"Maccagno, Garibaldi fr. Alpini,scuole",46.041564,8.7398,bus,1,13,0
+mdb-1059,Autolinee Varesine,20907,"Maccagno, Vittorio Veneto,Stazione FS",46.043397,8.73803,bus,1,28,0
+mdb-1059,Autolinee Varesine,20908,"Maccagno, Baroggi/Catenazzi,Veddo",46.04486,8.74186,bus,1,5,0
+mdb-1059,Autolinee Varesine,20909,"Maccagno, Baroggi fr. Catenazzi,Veddo",46.04487,8.74178,bus,1,4,0
+mdb-1059,Autolinee Varesine,20910,"Maccagno, SPVA5 dir. Biegno,Piantonazzo",46.046174,8.749447,bus,1,5,0
+mdb-1059,Autolinee Varesine,20911,"Maccagno, SPVA5 dir.Maccagno,Piantonazzo",46.046179,8.749573,bus,1,4,0
+mdb-1059,Autolinee Varesine,20912,"Maccagno, SPVA5 2,parcheggio Caviggia",46.04721,8.75195,bus,1,5,0
+mdb-1059,Autolinee Varesine,20913,"Maccagno, SPVA5 1A fr. parch. Caviggia",46.04721,8.75189,bus,1,4,0
+mdb-1059,Autolinee Varesine,20914,"Maccagno, Solera fr. 2 SPVA5dir,Ronchi",46.04932,8.75177,bus,1,4,0
+mdb-1059,Autolinee Varesine,20915,"Maccagno, Solera 2 SPVA5dir,Ronchi",46.049315,8.751739,bus,1,4,0
+mdb-1059,Autolinee Varesine,20916,"Maccagno, S.Rocco,chiesa,Campagnano",46.052426,8.742041,bus,1,4,0
+mdb-1059,Autolinee Varesine,20917,"Maccagno, S.Rocco fr. chiesa,Campagnano",46.052455,8.742147,bus,1,4,0
+mdb-1059,Autolinee Varesine,20918,"Maccagno, S.Carlo fr. chiesa,Garabiolo",46.053471,8.765239,bus,1,5,0
+mdb-1059,Autolinee Varesine,20919,"Maccagno, S.Carlo,chiesa,Garabiolo",46.053444,8.765114,bus,1,4,0
+mdb-1059,Autolinee Varesine,20920,"Maccagno, Europa,dogana italiana Zenna",46.103621,8.755591,bus,1,8,0
+mdb-1059,Autolinee Varesine,20921,"Maccagno, SS394 bv. Stazione FS,Pino",46.098733,8.736642,bus,1,4,0
+mdb-1059,Autolinee Varesine,20922,"Maccagno, SS394 fr.bv. Stazione FS,Pino",46.098896,8.736644,bus,1,4,0
+mdb-1059,Autolinee Varesine,20923,"Maccagno, Solera fr. 15,Campagnano",46.05001,8.74472,bus,1,4,0
+mdb-1059,Autolinee Varesine,20924,"Maccagno, M.tegrappa dir. Macc.,Campagn.",46.051542,8.745174,bus,1,4,0
+mdb-1059,Autolinee Varesine,20925,"Maccagno, Solera/S.Rocco,Campagnano",46.05095,8.74442,bus,1,4,0
+mdb-1059,Autolinee Varesine,20926,"Maccagno,S.Rocco fr. Solera,Campagnano",46.05098,8.74438,bus,1,4,0
+mdb-1059,Autolinee Varesine,20927,"Malgesso, Varese,chiesa",45.828249,8.673309,bus,1,4,0
+mdb-1059,Autolinee Varesine,20929,"Malgesso, Rimembranze,Municipio",45.828389,8.675138,bus,1,6,0
+mdb-1059,Autolinee Varesine,20930,"Malgesso, Rimembranze 56/Roma",45.826077,8.677627,bus,1,6,0
+mdb-1059,Autolinee Varesine,20931,"Malnate, Fiume fr. 11,Folla",45.802078,8.871601,bus,1,19,3
+mdb-1059,Autolinee Varesine,20932,"Malnate, Fiume 11,Folla",45.801855,8.871609,bus,1,20,3
+mdb-1059,Autolinee Varesine,20933,"Marchirolo, Statale fr. bv. Ardena",45.951195,8.841877,bus,1,12,3
+mdb-1059,Autolinee Varesine,20934,"Marchirolo, Statale bv. Ardena",45.951026,8.84168,bus,1,13,3
+mdb-1059,Autolinee Varesine,20935,"Marchirolo, Statale fr. S.Pietro",45.944588,8.832484,bus,2,30,7
+mdb-1059,Autolinee Varesine,20936,"Marchirolo, Statale 28/S.Pietro",45.944689,8.832551,bus,1,12,3
+mdb-1059,Autolinee Varesine,20937,"Marchirolo, Statale fr. Baraggia",45.9417,8.8281,bus,2,30,7
+mdb-1059,Autolinee Varesine,20938,"Marchirolo, Statale/Baraggia",45.941739,8.828019,bus,2,32,7
+mdb-1059,Autolinee Varesine,20939,"Marchirolo, Statale/Scogno",45.948386,8.837303,bus,1,13,3
+mdb-1059,Autolinee Varesine,20940,"Marchirolo, Statale fr. Scogno",45.94871,8.837557,bus,1,12,3
+mdb-1059,Autolinee Varesine,20941,"Marchirolo, Pella fr. acquedotto",45.95202,8.83739,bus,2,20,4
+mdb-1059,Autolinee Varesine,20942,"Marchirolo, Pella,acquedotto",45.952025,8.837467,bus,2,16,4
+mdb-1059,Autolinee Varesine,20943,"Marchirolo, Sapori,Ufficio Postale",45.947734,8.834331,bus,2,18,4
+mdb-1059,Autolinee Varesine,20944,"Marchirolo, Sapori fr. Ufficio Postale",45.947595,8.834313,bus,2,20,4
+mdb-1059,Autolinee Varesine,20945,"Marchirolo, S.Pietro/Statale",45.944856,8.832502,bus,2,20,4
+mdb-1059,Autolinee Varesine,20946,"Marzio, Roma/Madonna degli Alpini",45.93444,8.84991,bus,1,3,0
+mdb-1059,Autolinee Varesine,20947,"Marzio, Roma fr. Madonna degli Alpini",45.934387,8.849953,bus,1,3,0
+mdb-1059,Autolinee Varesine,20948,"Marzio, Berini,capolinea",45.937996,8.858006,bus,1,6,0
+mdb-1059,Autolinee Varesine,20949,"Masciago P., Bedero fr. campo sportivo",45.91557,8.78155,bus,1,2,0
+mdb-1059,Autolinee Varesine,20950,"Masciago Primo, Bedero,campo sportivo",45.91559,8.78161,bus,1,3,0
+mdb-1059,Autolinee Varesine,20951,"Mercallo, Bagaglio fr. della Selva",45.7469,8.67164,bus,1,9,0
+mdb-1059,Autolinee Varesine,20952,"Mercallo, Bagaglio/della Selva",45.74686,8.671579,bus,1,7,0
+mdb-1059,Autolinee Varesine,20953,"Mercallo, Balconi,farmacia",45.74969,8.66966,bus,1,9,0
+mdb-1059,Autolinee Varesine,20954,"Mercallo, Balconi fr. farmacia",45.749696,8.66972,bus,1,7,0
+mdb-1059,Autolinee Varesine,20955,"Mercallo, Roma 227",45.748261,8.668153,bus,1,7,0
+mdb-1059,Autolinee Varesine,20956,"Mercallo, Roma fr. 227",45.748286,8.668117,bus,1,9,0
+mdb-1059,Autolinee Varesine,20957,"Mercallo, Roma/Cane'e",45.74495,8.66632,bus,1,9,0
+mdb-1059,Autolinee Varesine,20958,"Mercallo, Roma fr. Cane'e",45.74495,8.66637,bus,1,7,0
+mdb-1059,Autolinee Varesine,20959,"Mesenzana, Provinciale fr. bv Malpensata",45.948388,8.766919,bus,3,51,7
+mdb-1059,Autolinee Varesine,20960,"Mesenzana, Provinciale bv. Malpensata",45.948728,8.766961,bus,3,50,7
+mdb-1059,Autolinee Varesine,20961,"Mesenzana, Provinciale/Molino D'Anna",45.952694,8.765223,bus,3,43,7
+mdb-1059,Autolinee Varesine,20962,"Mesenzana, Provinciale fr. Molino D'Anna",45.952737,8.765141,bus,3,43,7
+mdb-1059,Autolinee Varesine,20963,"Mesenzana, Provinciale 61,Ca' Bianca",45.95787,8.760095,bus,3,40,7
+mdb-1059,Autolinee Varesine,20964,"Mesenzana, Provinciale fr. 61,Ca' Bianca",45.957878,8.760213,bus,3,37,7
+mdb-1059,Autolinee Varesine,20965,"Mesenzana, Diaz,scuola primaria",45.947495,8.759145,bus,1,6,0
+mdb-1059,Autolinee Varesine,20966,"Mesenzana, Della Chiesa,torre",45.947543,8.754745,bus,1,4,0
+mdb-1059,Autolinee Varesine,20967,"Montegrino V., Moroni/Belvedere,Bosco",45.958972,8.775062,bus,1,4,0
+mdb-1059,Autolinee Varesine,20968,"Montegrino V., Moroni bv. Sorti,Bosco",45.957186,8.774311,bus,1,4,0
+mdb-1059,Autolinee Varesine,20969,"Montegrino V., Castendallo/Montegrino",45.961026,8.782474,bus,1,2,0
+mdb-1059,Autolinee Varesine,20970,"Montegrino V., Risorgimento/Gragna,Bosco",45.96172,8.77468,bus,1,6,0
+mdb-1059,Autolinee Varesine,20971,"Montegrino V., Risorgimento fr. Gragna",45.961715,8.774644,bus,1,6,0
+mdb-1059,Autolinee Varesine,20972,"Montegrino V, Margorabbia fr.ponte,Cucco",45.968091,8.7567,bus,2,7,0
+mdb-1059,Autolinee Varesine,20973,"Montegrino V., Margorabbia,ponte Cucco",45.967971,8.756836,bus,2,6,0
+mdb-1059,Autolinee Varesine,20974,"Montegrino V., Margorabbia fr. Monti",45.961763,8.760295,bus,2,6,0
+mdb-1059,Autolinee Varesine,20975,"Montegrino V., Margorabbia/Monti,Riviera",45.961791,8.760274,bus,2,7,0
+mdb-1059,Autolinee Varesine,20976,"Montegrino V., Risorgimento bivio Bonera",45.96856,8.77161,bus,1,6,0
+mdb-1059,Autolinee Varesine,20977,"Montegrino V., Risorgimento fr.bv.Bonera",45.96855,8.77156,bus,1,6,0
+mdb-1059,Autolinee Varesine,20978,"Montegrino V., V.Veneto/Girani,chiesa",45.97297,8.76896,bus,1,6,0
+mdb-1059,Autolinee Varesine,20979,"Montegrino V, V.Veneto fr. Girani,chiesa",45.972955,8.768919,bus,1,6,0
+mdb-1059,Autolinee Varesine,20980,"Montegrino Valtravaglia, Verbano 50",45.97822,8.76356,bus,1,6,0
+mdb-1059,Autolinee Varesine,20981,"Montegrino Valtravaglia, Verbano fr. 50",45.978194,8.763466,bus,1,6,0
+mdb-1059,Autolinee Varesine,20982,"MontegrinoV, Risorgimento bv.Castendallo",45.959681,8.776168,bus,1,14,0
+mdb-1059,Autolinee Varesine,20983,"Montegrino V., Grantola/Ortensie,Bosco",45.954152,8.773105,bus,1,4,0
+mdb-1059,Autolinee Varesine,20984,"Monvalle, Trento 4,Turro",45.846218,8.62854,bus,2,11,0
+mdb-1059,Autolinee Varesine,20985,"Monvalle, Trento/Monte Nero/Roma,Turro",45.84624,8.628638,bus,2,12,0
+mdb-1059,Autolinee Varesine,20986,"Monvalle, Monte Nero,Lido Turro",45.847613,8.62105,bus,2,23,0
+mdb-1059,Autolinee Varesine,20987,"Monvalle, Delle Piane,rotonda",45.85119,8.625868,bus,2,23,0
+mdb-1059,Autolinee Varesine,20988,"Monvalle, Mendozza,Municipio",45.857961,8.631258,bus,2,23,0
+mdb-1059,Autolinee Varesine,20989,"Monvalle, XXV Aprile/Trieste",45.854839,8.63363,bus,1,19,0
+mdb-1059,Autolinee Varesine,20992,"Monvalle, Roma 22,Cantone lato lago",45.85556,8.61944,bus,1,9,0
+mdb-1059,Autolinee Varesine,20993,"Monvalle, Roma fr. 22,Cantone",45.85559,8.6194,bus,1,10,0
+mdb-1059,Autolinee Varesine,20995,"Monvalle, Massino 2-12/Varese,Turro",45.846836,8.637519,bus,1,1,0
+mdb-1059,Autolinee Varesine,20996,"Monvalle, IV Novembre fr. Mazzini",45.85825,8.63544,bus,2,4,0
+mdb-1059,Autolinee Varesine,20997,"Monvalle, Mazzini/IV Novembre",45.858247,8.635346,bus,2,3,0
+mdb-1059,Autolinee Varesine,20998,"Morazzone, Liberta' fronte 34,Pesa",45.767148,8.827436,bus,1,22,0
+mdb-1059,Autolinee Varesine,20999,"Morazzone, Liberta' 34 fr. Pesa",45.767173,8.827518,bus,1,25,0
+mdb-1059,Autolinee Varesine,21000,"Morazzone, Liberta' 17",45.764595,8.828474,bus,1,22,0
+mdb-1059,Autolinee Varesine,21001,"Morazzone, Liberta' 12",45.764526,8.828598,bus,1,25,0
+mdb-1059,Autolinee Varesine,21002,"Morazzone, Europa,campo sportivo",45.76385,8.83643,bus,1,3,0
+mdb-1059,Autolinee Varesine,21003,"Morazzone, per Caronno 66,Caramamma",45.758894,8.835356,bus,1,21,0
+mdb-1059,Autolinee Varesine,21004,"Morazzone, per Caronno 51-53,Caramamma",45.758891,8.835254,bus,1,24,0
+mdb-1059,Autolinee Varesine,21005,"Morazzone, per Caronno 100,Roncaccio",45.754979,8.835238,bus,1,21,0
+mdb-1059,Autolinee Varesine,21006,"Morazzone, per Caronno fr. 100,Roncaccio",45.75497,8.835318,bus,1,24,0
+mdb-1059,Autolinee Varesine,21007,"Mornago, Cavour 26,circolo Montonate",45.7482,8.77247,bus,1,5,0
+mdb-1059,Autolinee Varesine,21008,"Mornago, Provinciale fr. chiesetta",45.75593,8.75837,bus,1,15,0
+mdb-1059,Autolinee Varesine,21009,"Mornago, Provinciale,chiesetta",45.75597,8.75832,bus,1,14,0
+mdb-1059,Autolinee Varesine,21010,"Mornago, Provinciale 31/Pisacane",45.750931,8.753803,bus,1,14,0
+mdb-1059,Autolinee Varesine,21011,"Mornago, Provinciale fr. Pisacane",45.750934,8.753888,bus,1,15,0
+mdb-1059,Autolinee Varesine,21012,"Mornago, Provinciale 1 fr. Carugo",45.747328,8.754081,bus,1,14,0
+mdb-1059,Autolinee Varesine,21013,"Mornago, Provinciale/Carugo fr. farmacia",45.747242,8.754073,bus,1,15,0
+mdb-1059,Autolinee Varesine,21014,"Mornago, Stazione fr. Colombo",45.741366,8.749089,bus,1,12,0
+mdb-1059,Autolinee Varesine,21015,"Mornago, Stazione/Colombo",45.741389,8.748992,bus,1,11,0
+mdb-1059,Autolinee Varesine,21016,"Mornago, Stazione 51",45.738662,8.746567,bus,1,12,0
+mdb-1059,Autolinee Varesine,21017,"Mornago, Stazione 52",45.738694,8.746503,bus,1,11,0
+mdb-1059,Autolinee Varesine,21018,"Mornago, Stazione fr. Mazzini,Crugnola",45.732263,8.736065,bus,1,11,0
+mdb-1059,Autolinee Varesine,21019,"Mornago, Stazione/Mazzini,Crugnola",45.732212,8.736114,bus,1,12,0
+mdb-1059,Autolinee Varesine,21020,"Mornago, Mazzini,Stazione FS,Crugnola",45.72989,8.73505,bus,1,2,0
+mdb-1059,Autolinee Varesine,21021,"Mornago, Mazzini fr.Stazione FS,Crugnola",45.729953,8.735077,bus,1,2,0
+mdb-1059,Autolinee Varesine,21022,"Mornago, Verdi/Carso,Crugnola",45.729099,8.746786,bus,1,2,0
+mdb-1059,Autolinee Varesine,21023,"Mornago, Verdi fr. Carso,Crugnola",45.729177,8.746665,bus,1,2,0
+mdb-1059,Autolinee Varesine,21024,"Mornago, Cellini 4/Grandini,Vinago",45.739251,8.753761,bus,1,2,0
+mdb-1059,Autolinee Varesine,21025,"Mornago, Cellini 1 fr. Grandini,Vinago",45.739216,8.753641,bus,1,2,0
+mdb-1059,Autolinee Varesine,21026,"Orino, Garibaldi 2,autorimessa",45.88303,8.71787,bus,2,20,0
+mdb-1059,Autolinee Varesine,21027,"Orino, Garibaldi 1",45.883029,8.717843,bus,1,15,0
+mdb-1059,Autolinee Varesine,21028,"Orino, Cadorna bv. Caldana",45.88369,8.71276,bus,2,20,0
+mdb-1059,Autolinee Varesine,21029,"Orino, Cadorna fr. bv. Caldana",45.88374,8.71268,bus,2,19,0
+mdb-1059,Autolinee Varesine,21030,"Orino, S.Lorenzo 40 fr. Monterosa",45.8855,8.72029,bus,1,10,0
+mdb-1059,Autolinee Varesine,21031,"Orino, S.Lorenzo/Monterosa",45.885515,8.720258,bus,2,16,0
+mdb-1059,Autolinee Varesine,21032,"Osmate, Marconi fr. lavatoio",45.789419,8.659053,bus,1,17,3
+mdb-1059,Autolinee Varesine,21033,"Osmate, Marconi,lavatoio",45.789443,8.659131,bus,1,17,3
+mdb-1059,Autolinee Varesine,21034,"Osmate, Marconi 41",45.791244,8.654084,bus,1,15,3
+mdb-1059,Autolinee Varesine,21035,"Osmate, Marconi fr. 41",45.791268,8.654184,bus,1,15,3
+mdb-1059,Autolinee Varesine,21036,"Osmate, Marconi 50",45.791312,8.649351,bus,1,15,3
+mdb-1059,Autolinee Varesine,21037,"Osmate, Marconi fr. 50",45.791322,8.649418,bus,1,15,3
+mdb-1059,Autolinee Varesine,21038,"Osmate, Roma 29",45.785416,8.65499,bus,1,3,0
+mdb-1059,Autolinee Varesine,21039,"Osmate, Roma fr. 29",45.785454,8.655077,bus,1,3,0
+mdb-1059,Autolinee Varesine,21040,"Porto Ceresio, Matteotti/Fornasotto",45.898125,8.897993,bus,1,12,0
+mdb-1059,Autolinee Varesine,21041,"Porto Ceresio, Matteotti fr. Fornasotto",45.898165,8.897977,bus,1,12,0
+mdb-1059,Autolinee Varesine,21042,"Porto Ceresio, Matteotti 15",45.901954,8.903696,bus,1,12,0
+mdb-1059,Autolinee Varesine,21043,"Porto Ceresio, Matteotti 12-16",45.901971,8.903605,bus,1,12,0
+mdb-1059,Autolinee Varesine,21044,"Porto Ceresio, Mazzini fr. Stazione FS",45.903504,8.901088,bus,1,12,0
+mdb-1059,Autolinee Varesine,21045,"Porto Ceresio, Mazzini,Stazione FS",45.90379,8.900714,bus,1,13,0
+mdb-1059,Autolinee Varesine,21046,"Porto Ceresio, Cantine 13,Cantine",45.907369,8.895629,bus,1,12,0
+mdb-1059,Autolinee Varesine,21047,"Porto Ceresio, Cantine fr. 13,Cantine",45.907358,8.89571,bus,1,12,0
+mdb-1059,Autolinee Varesine,21048,"Porto Ceresio, Casamora fr. 4,Cantine",45.911444,8.897833,bus,1,12,0
+mdb-1059,Autolinee Varesine,21049,"Porto Ceresio, Casamora 4,Cantine",45.911461,8.89792,bus,1,12,0
+mdb-1059,Autolinee Varesine,21050,"Porto C., Casamora fr. 67,GdF,Cantine",45.9204,8.89547,bus,1,12,0
+mdb-1059,Autolinee Varesine,21051,"Porto Ceresio, Casamora 67,GdF,Cantine",45.92038,8.89541,bus,1,12,0
+mdb-1059,Autolinee Varesine,21052,"Porto V., Mediavalle/Domo fr. Girelli",45.95389,8.69234,bus,1,8,0
+mdb-1059,Autolinee Varesine,21053,"Porto V., Mediavalle/Girelli fr. Domo",45.95386,8.69237,bus,1,8,0
+mdb-1059,Autolinee Varesine,21054,"Porto V., Mediavalle/Nave,Musadino",45.955284,8.694717,bus,1,8,0
+mdb-1059,Autolinee Varesine,21055,"Porto V., Mediavalle/Rivolta,Musadino",45.955417,8.695126,bus,1,8,0
+mdb-1059,Autolinee Varesine,21056,"Porto V., Repubblica fr. Montesole",45.9714,8.69881,bus,1,8,0
+mdb-1059,Autolinee Varesine,21057,"Porto V., Repubblica/Montesole",45.971388,8.69884,bus,1,7,0
+mdb-1059,Autolinee Varesine,21058,"Porto V., XX Settembre/Ronchetto,Muceno",45.96279,8.70778,bus,1,8,0
+mdb-1059,Autolinee Varesine,21059,"Porto V., XX Settembre fr. Ronchetto",45.96286,8.70776,bus,1,8,0
+mdb-1059,Autolinee Varesine,21060,"Porto Valtravaglia, Colombo 19,Muceno",45.96099,8.70461,bus,1,8,0
+mdb-1059,Autolinee Varesine,21061,"Porto Valtravaglia, Colombo fr.19,Muceno",45.960976,8.704638,bus,1,8,0
+mdb-1059,Autolinee Varesine,21062,"Porto V., Repubblica/Castello,cimitero",45.96249,8.6843,bus,1,7,0
+mdb-1059,Autolinee Varesine,21063,"Porto V., Repubblica fr. Castello",45.96253,8.68428,bus,1,8,0
+mdb-1059,Autolinee Varesine,21064,"Porto Valtr., Imbarcadero fr. Municipio",45.962075,8.680655,bus,1,8,0
+mdb-1059,Autolinee Varesine,21065,"Porto V., Imbarcadero 11,Municipio",45.961913,8.680568,bus,1,7,0
+mdb-1059,Autolinee Varesine,21066,"Porto V., Lucchini/Roma,ponte ferrovia",45.95835,8.67624,bus,1,7,0
+mdb-1059,Autolinee Varesine,21067,"Porto V, Lucchini/Marconi,ponte ferrovia",45.95835,8.67618,bus,1,8,0
+mdb-1059,Autolinee Varesine,21068,"Porto V., Lucchini bv. Saltirana",45.9571,8.68038,bus,1,8,0
+mdb-1059,Autolinee Varesine,21069,"Porto V., Lucchini fr. bv. Saltirana",45.95714,8.68035,bus,1,7,0
+mdb-1059,Autolinee Varesine,21070,"Porto V., XX Settembre/Ticinallo",45.96525,8.70976,bus,1,8,0
+mdb-1059,Autolinee Varesine,21071,"Porto V., XX Settembre fr. Ticinallo",45.96522,8.70978,bus,1,8,0
+mdb-1059,Autolinee Varesine,21072,"Rancio V., Ratti 7/Matteotti,Cantevria",45.919986,8.763901,bus,1,14,0
+mdb-1059,Autolinee Varesine,21073,"Rancio V., Ratti fr. 7/Matteotti",45.919915,8.76431,bus,1,14,0
+mdb-1059,Autolinee Varesine,21074,"Rancio V., Provinciale fr. stazione tram",45.918535,8.766792,bus,1,15,0
+mdb-1059,Autolinee Varesine,21075,"Rancio V., Provinciale,stazione tram",45.918348,8.766784,bus,1,16,0
+mdb-1059,Autolinee Varesine,21076,"Rancio Valcuvia, per Cavona,parcheggio",45.915826,8.769888,bus,1,6,0
+mdb-1059,Autolinee Varesine,21077,"Rancio V., Provinciale,centro vaccini",45.914486,8.758062,bus,1,16,0
+mdb-1059,Autolinee Varesine,21078,"Rancio V, Provinciale fr. centro vaccini",45.914441,8.758288,bus,1,15,0
+mdb-1059,Autolinee Varesine,21079,"Rancio V., Roma bv. Masciago,monumento",45.91579,8.77361,bus,1,2,0
+mdb-1059,Autolinee Varesine,21080,"Rancio V, Roma bv .Masciago fr.monumento",45.915799,8.773496,bus,1,4,0
+mdb-1059,Autolinee Varesine,21081,"Ranco, Piave SPVA4 fr. chiesa",45.797617,8.57099,bus,1,21,7
+mdb-1059,Autolinee Varesine,21082,"Ranco, Piave SPVA4,chiesa",45.797539,8.571016,bus,1,1,6
+mdb-1059,Autolinee Varesine,21083,"Ranco, Lungolago Ciani,imbarcadero",45.797482,8.568834,bus,1,21,7
+mdb-1059,Autolinee Varesine,21084,"Ranco, Lungolago Ciani fr. imbarcadero",45.797333,8.568764,bus,1,1,6
+mdb-1059,Autolinee Varesine,21085,"Angera, Liberta' fr. 60 SPVA4",45.784399,8.564415,bus,1,21,7
+mdb-1059,Autolinee Varesine,21086,"Angera, Liberta' 60 SPVA4",45.784332,8.564592,bus,1,1,6
+mdb-1059,Autolinee Varesine,21087,"Rodero, Liberta'",45.821878,8.913979,bus,1,5,0
+mdb-1059,Autolinee Varesine,21088,"Saltrio, Cavour fr. Municipio",45.873348,8.923961,bus,2,22,3
+mdb-1059,Autolinee Varesine,21089,"Saltrio, Cavour,Municipio",45.873377,8.924149,bus,2,23,3
+mdb-1059,Autolinee Varesine,21090,"Saltrio, Cavour 6 fr. Garibaldi",45.874161,8.921938,bus,2,22,3
+mdb-1059,Autolinee Varesine,21091,"Saltrio, Cavour 7/Garibaldi",45.874202,8.921813,bus,2,23,3
+mdb-1059,Autolinee Varesine,21092,"Saltrio, Clivio 30-32-34",45.867738,8.923446,bus,2,22,3
+mdb-1059,Autolinee Varesine,21093,"Saltrio, Clivio 41",45.867976,8.922977,bus,2,23,3
+mdb-1059,Autolinee Varesine,21094,"Saltrio, Viggiu' 59",45.874138,8.917185,bus,2,22,3
+mdb-1059,Autolinee Varesine,21095,"Saltrio, Viggiu' fr. 59",45.874186,8.916979,bus,2,23,3
+mdb-1059,Autolinee Varesine,21096,"Saltrio, Molino di Sopra,scuole medie",45.861912,8.91791,bus,2,4,0
+mdb-1059,Autolinee Varesine,21097,"Sangiano, Besozzi/IV Novembre",45.874627,8.634222,bus,2,6,0
+mdb-1059,Autolinee Varesine,21098,"Sangiano, Besozzi/Carlo Alberto",45.87456,8.633943,bus,2,7,0
+mdb-1059,Autolinee Varesine,21099,"Sangiano, Besozzi 3",45.877124,8.630213,bus,2,6,0
+mdb-1059,Autolinee Varesine,21100,"Sangiano, Besozzi/Vittorio Veneto",45.877255,8.629969,bus,2,7,0
+mdb-1059,Autolinee Varesine,21101,"Sesto C., alla Piana/Imani,Piana Lentate",45.75281,8.64099,bus,1,3,0
+mdb-1059,Autolinee Varesine,21102,"Sesto C., alla Piana bv. Taino,Piana",45.75279,8.64103,bus,1,3,0
+mdb-1059,Autolinee Varesine,21103,"Sesto C., Lentate fr. 24,Lentate dosso",45.76094,8.64875,bus,1,3,0
+mdb-1059,Autolinee Varesine,21104,"Sesto Calende, Lentate 24,Lentate dosso",45.76093,8.64879,bus,1,3,0
+mdb-1059,Autolinee Varesine,21105,"Sesto Calende, Lentate 15,Lentate",45.75629,8.64448,bus,1,3,0
+mdb-1059,Autolinee Varesine,21106,"Sesto Calende, Lentate 14,Lentate",45.75627,8.64452,bus,1,3,0
+mdb-1059,Autolinee Varesine,21107,"Sesto C., Lentate fr. Stallone,Lentate",45.76792,8.65292,bus,1,3,0
+mdb-1059,Autolinee Varesine,21108,"Sesto Calende, Lentate/Stallone,Lentate",45.76791,8.65297,bus,1,3,0
+mdb-1059,Autolinee Varesine,21109,"Sesto Calende, Angera bv. paese,Lisanza",45.740766,8.602531,bus,1,15,5
+mdb-1059,Autolinee Varesine,21110,"Sesto C., Angera fr. bv. paese,Lisanza",45.740997,8.602397,bus,1,14,5
+mdb-1059,Autolinee Varesine,21111,"Sesto C., Angera fr. Cucchino,Lisanza",45.748959,8.59732,bus,1,15,5
+mdb-1059,Autolinee Varesine,21112,"Sesto C., Angera/Cucchino,Lisanza",45.748953,8.597387,bus,1,14,5
+mdb-1059,Autolinee Varesine,21113,"Sesto C., Angera fr. Lavaggione,Lisanza",45.735799,8.608601,bus,1,15,5
+mdb-1059,Autolinee Varesine,21114,"Sesto C., Angera/Lavaggione,Lisanza",45.735894,8.608756,bus,1,14,5
+mdb-1059,Autolinee Varesine,21115,"Sesto C., alla Piana fr. Piave,S.Giorgio",45.737398,8.639372,bus,1,3,0
+mdb-1059,Autolinee Varesine,21116,"Sesto C., alla Piana/Piave,S.Giorgio",45.73736,8.63948,bus,1,3,0
+mdb-1059,Autolinee Varesine,21117,"Sesto Calende, Angera/S.Anna,Oca",45.73191,8.615861,bus,1,15,5
+mdb-1059,Autolinee Varesine,21118,"Sesto Calende, Angera/Incasale,Oca",45.731931,8.615995,bus,1,14,5
+mdb-1059,Autolinee Varesine,21119,"Sesto Calende, Dell'Acqua,Scuole",45.73072,8.63224,bus,4,19,0
+mdb-1059,Autolinee Varesine,21120,"Sesto Calende, Stazione FS",45.726151,8.629182,bus,3,74,10
+mdb-1059,Autolinee Varesine,21121,"Sesto Calende, Barbieri,giardini",45.723894,8.629316,bus,1,14,5
+mdb-1059,Autolinee Varesine,21122,"Sesto Calende, Barbieri fr. giardini",45.723838,8.629062,bus,1,15,5
+mdb-1059,Autolinee Varesine,21123,"Sesto Calende, Oneda/Legorino,Oneda",45.73366,8.66013,bus,1,7,0
+mdb-1059,Autolinee Varesine,21124,"Sesto Calende, Oneda fr. Legorino,Oneda",45.73369,8.66008,bus,1,9,0
+mdb-1059,Autolinee Varesine,21125,"Sesto Calende, Oriano 52/Sciuino",45.72915,8.64874,bus,1,9,0
+mdb-1059,Autolinee Varesine,21126,"Sesto Calende, Oriano fr. Sciuino",45.72914,8.648775,bus,1,7,0
+mdb-1059,Autolinee Varesine,21127,"Sesto Calende, Matteotti 45/Dell'Olmo",45.725496,8.633362,bus,2,21,0
+mdb-1059,Autolinee Varesine,21128,"Sesto C., Matteotti 56 fr. Dell'Olmo",45.725568,8.632666,bus,2,21,0
+mdb-1059,Autolinee Varesine,21129,"Sesto Calende, Manzoni 24 SS33",45.72467,8.643956,bus,2,19,0
+mdb-1059,Autolinee Varesine,21130,"Sesto Calende, Manzoni fr. 24 SS33",45.724686,8.643832,bus,2,21,0
+mdb-1059,Autolinee Varesine,21131,"Sesto C., Sempione 66/Meregino,Molini",45.722882,8.658337,bus,1,12,0
+mdb-1059,Autolinee Varesine,21132,"Sesto C., Sempione fr. Meregino, Molini",45.722945,8.658396,bus,2,12,0
+mdb-1059,Autolinee Varesine,21133,"Sesto C., Sempione 2 fr. Fontana Mora",45.72392,8.65014,bus,1,12,0
+mdb-1059,Autolinee Varesine,21134,"Sesto C., Sempione fr. 2 /Fontana Mora",45.724028,8.650063,bus,2,12,0
+mdb-1059,Autolinee Varesine,21135,"Sesto Calende, Abbazia/Bogni,sc. medie",45.727112,8.632493,bus,1,4,0
+mdb-1059,Autolinee Varesine,21136,"Solbiate Arno, Madonnina 2/Manzoni",45.719665,8.814399,bus,1,13,0
+mdb-1059,Autolinee Varesine,21137,"Solbiate A., Carnago 16,scuola primaria",45.71956,8.82292,bus,1,6,0
+mdb-1059,Autolinee Varesine,21138,"Solbiate A., Carnago/Monte Bianco",45.71916,8.82256,bus,1,6,0
+mdb-1059,Autolinee Varesine,21139,"Taino, Marconi fr. 39,Cheglio",45.769602,8.611037,bus,1,11,5
+mdb-1059,Autolinee Varesine,21140,"Taino, Marconi 39,Cheglio",45.769498,8.610901,bus,1,14,5
+mdb-1059,Autolinee Varesine,21141,"Taino, Pajetta,Municipio",45.764894,8.615444,bus,2,26,10
+mdb-1059,Autolinee Varesine,21142,"Taino, Sist fr. Prati Bassi",45.762361,8.60949,bus,1,9,5
+mdb-1059,Autolinee Varesine,21143,"Taino, Sist/Prati Bassi",45.762458,8.609435,bus,1,12,5
+mdb-1059,Autolinee Varesine,21144,"Taino, Sist 131,passaggio a livello",45.758818,8.600216,bus,1,12,5
+mdb-1059,Autolinee Varesine,21145,"Taino, Sist fr. 131,passaggio a livello",45.758734,8.600217,bus,1,9,5
+mdb-1059,Autolinee Varesine,21146,"Ternate, Cava fronte campo sportivo",45.78332,8.69136,bus,2,3,0
+mdb-1059,Autolinee Varesine,21147,"Ternate, Cava,campo sportivo",45.78331,8.69142,bus,1,1,0
+mdb-1059,Autolinee Varesine,21148,"Ternate, Mazzini/Pacit,Chalet",45.79435,8.69869,bus,3,12,0
+mdb-1059,Autolinee Varesine,21149,"Ternate, Mazzini fr. Pacit,Chalet",45.79432,8.69876,bus,3,13,0
+mdb-1059,Autolinee Varesine,21150,"Ternate, Mazzini 5-7,distributore Chalet",45.785976,8.698947,bus,3,12,0
+mdb-1059,Autolinee Varesine,21151,"Ternate, Mazzini fr. 5-7,Chalet",45.785664,8.698919,bus,3,16,0
+mdb-1059,Autolinee Varesine,21152,"Ternate, Roma/Moro",45.78197,8.69414,bus,1,8,0
+mdb-1059,Autolinee Varesine,21153,"Ternate, Roma fr. Moro",45.78202,8.69414,bus,2,11,0
+mdb-1059,Autolinee Varesine,21154,"Ternate, Via Roma 83,Carabinieri",45.78011,8.69815,bus,2,9,0
+mdb-1059,Autolinee Varesine,21155,"Ternate, Roma fr. 83,Carabinieri",45.78007,8.69814,bus,1,8,0
+mdb-1059,Autolinee Varesine,21156,"Ternate, Stazione,Stazione FS",45.78209,8.70094,bus,2,10,0
+mdb-1059,Autolinee Varesine,21157,"Ternate, Stazione fr. Stazione FS",45.78209,8.70099,bus,1,16,0
+mdb-1059,Autolinee Varesine,21158,"Ternate, Motta fr. Libertà",45.78228,8.69039,bus,1,8,0
+mdb-1059,Autolinee Varesine,21159,"Ternate, Motta/Libertà",45.78225,8.69042,bus,1,7,0
+mdb-1059,Autolinee Varesine,21160,"Ternate, S.Sepolcro 2-38",45.7769,8.685,bus,1,8,0
+mdb-1059,Autolinee Varesine,21161,"Ternate, S.Sepolcro fr. 2-38",45.776889,8.685044,bus,1,6,0
+mdb-1059,Autolinee Varesine,21162,"Tradate, Piave,Stazione FN,capolinea",45.71063,8.90547,bus,2,36,0
+mdb-1059,Autolinee Varesine,21164,"Tradate, Rossini 45,sc. primaria Ceppine",45.7195,8.89104,bus,2,17,0
+mdb-1059,Autolinee Varesine,21165,"Tradate, Rossini fr. 45,Ceppine",45.719511,8.891061,bus,2,20,0
+mdb-1059,Autolinee Varesine,21166,"Tradate, Rossini fr. Galvani,Ceppine",45.725012,8.882303,bus,2,17,0
+mdb-1059,Autolinee Varesine,21167,"Tradate, Rossini 122/Galvani,Ceppine",45.725082,8.882288,bus,2,20,0
+mdb-1059,Autolinee Varesine,21168,"Tradate, Gramsci,Isitituti superiori",45.719165,8.91338,bus,2,16,0
+mdb-1059,Autolinee Varesine,21169,"Tradate, Tornaghi,Scuole Curie",45.704051,8.906909,bus,2,15,0
+mdb-1059,Autolinee Varesine,21170,"Travedona Monate, Repubblica fr. Marcobi",45.80488,8.66209,bus,1,19,3
+mdb-1059,Autolinee Varesine,21171,"Travedona Monate, Repubblica/Marcobi",45.80486,8.66202,bus,1,20,3
+mdb-1059,Autolinee Varesine,21172,"Travedona M., Moro, chiesa",45.804506,8.672872,bus,1,20,3
+mdb-1059,Autolinee Varesine,21173,"Travedona M., V.Veneto fr. Chiossetto",45.804547,8.679582,bus,1,20,3
+mdb-1059,Autolinee Varesine,21174,"Travedona M., Vittorio Veneto/Chiossetto",45.804427,8.679347,bus,1,20,3
+mdb-1059,Autolinee Varesine,21175,"Travedona M., V. Veneto/Fontana S.Carlo",45.803606,8.686821,bus,1,20,3
+mdb-1059,Autolinee Varesine,21176,"Travedona M., Veneto fr. Fontana S.Carlo",45.803687,8.686586,bus,1,20,3
+mdb-1059,Autolinee Varesine,21177,"Travedona M, V.Veneto fr.Motta,Vil.Ignis",45.800187,8.697993,bus,1,20,3
+mdb-1059,Autolinee Varesine,21178,"Travedona M., V. Veneto/Motta,Vil. Ignis",45.80037,8.69733,bus,1,20,3
+mdb-1059,Autolinee Varesine,21179,"Travedona M., Matteotti/Leopardi",45.7946,8.678605,bus,1,1,0
+mdb-1059,Autolinee Varesine,21180,"Travedona M., Matteotti/Montale",45.797653,8.677396,bus,1,11,0
+mdb-1059,Autolinee Varesine,21181,"Travedona M., Leva",45.804803,8.670982,bus,1,20,3
+mdb-1059,Autolinee Varesine,21182,"Travedona Monate, Cadorna fr. Binda",45.80426,8.66489,bus,1,19,3
+mdb-1059,Autolinee Varesine,21183,"Travedona Monate, Cadorna/Binda",45.80423,8.66475,bus,1,20,3
+mdb-1059,Autolinee Varesine,21184,"Travedona Monate, De Gasperi/Diaz",45.80444,8.66745,bus,1,19,3
+mdb-1059,Autolinee Varesine,21185,"Travedona Monate, De Gasperi fr. Diaz",45.80435,8.66753,bus,1,20,3
+mdb-1059,Autolinee Varesine,21186,"Travedona Monate, Trieste",45.803631,8.677145,bus,1,20,3
+mdb-1059,Autolinee Varesine,21187,"Travedona M., Vittorio Veneto fr. 167",45.802958,8.675738,bus,1,20,3
+mdb-1059,Autolinee Varesine,21188,"Tronzano L.M, SS394 fr.52,RoncoScigolino",46.074709,8.726541,bus,1,4,0
+mdb-1059,Autolinee Varesine,21189,"Tronzano L.M, SS394 n.54,Ronco Scigolino",46.074458,8.726951,bus,1,4,0
+mdb-1059,Autolinee Varesine,21190,"Tronzano L.M, SS394 km46 fr. lago,Poggio",46.080415,8.722509,bus,1,4,0
+mdb-1059,Autolinee Varesine,21191,"Tronzano L.M, SS394 n28,lato lago Poggio",46.080788,8.721803,bus,1,4,0
+mdb-1059,Autolinee Varesine,21192,"Valganna, Roma 4,ufficio postale Ganna",45.902756,8.825842,bus,1,2,0
+mdb-1059,Autolinee Varesine,21193,"Valganna, Roma fr. 4,uff. postale Ganna",45.902652,8.825974,bus,2,61,14
+mdb-1059,Autolinee Varesine,21194,"Valganna, Valganna SS233 km 61,1,Ganna",45.89383,8.829881,bus,1,28,7
+mdb-1059,Autolinee Varesine,21195,"Valganna, Valganna 1 SS233,Ganna",45.894578,8.829325,bus,1,30,7
+mdb-1059,Autolinee Varesine,21196,"Valganna, Stazione,Autostazione Ghirla",45.923084,8.821265,bus,3,143,28
+mdb-1059,Autolinee Varesine,21197,"Valganna, SS233 km 64 fr. lago,Ghirla",45.918753,8.823998,bus,1,28,7
+mdb-1059,Autolinee Varesine,21198,"Valganna, SS233 km 64,lato lago,Ghirla",45.919062,8.823209,bus,1,32,7
+mdb-1059,Autolinee Varesine,21199,"Valganna, Valganna/Baita S.Gemolo",45.877897,8.836547,bus,1,28,7
+mdb-1059,Autolinee Varesine,21200,"Valganna, Valganna fr. Baita S.Gemolo",45.878075,8.836513,bus,1,30,7
+mdb-1059,Autolinee Varesine,21201,"Casalzuigno, Valcuvia 21-27, Zuigno",45.906741,8.719414,bus,1,14,0
+mdb-1059,Autolinee Varesine,21203,"Varano Borghi, Veneto 56 fr. De Gasperi",45.777265,8.703628,bus,2,9,0
+mdb-1059,Autolinee Varesine,21204,"Varano Borghi, V. Veneto/De Gasperi",45.777248,8.703572,bus,1,16,0
+mdb-1059,Autolinee Varesine,21205,"Varano Borghi, Matteotti fr. Contini",45.774056,8.703712,bus,1,22,0
+mdb-1059,Autolinee Varesine,21206,"Varano Borghi, Matteotti/Contini",45.774043,8.703631,bus,2,13,0
+mdb-1059,Autolinee Varesine,21207,"Varano Borghi, Motta 16/dei Martiri",45.76915,8.705071,bus,1,11,0
+mdb-1059,Autolinee Varesine,21208,"Varano Borghi, Motta 3-5/dei Martiri",45.76916,8.70513,bus,2,15,0
+mdb-1059,Autolinee Varesine,21209,"Varano Borghi, Repubblica 1 fr. Fermi",45.774364,8.700156,bus,1,9,0
+mdb-1059,Autolinee Varesine,21210,"Varano Borghi, Repubblica/Fermi",45.774377,8.700237,bus,2,6,0
+mdb-1059,Autolinee Varesine,21211,"Varese, Kennedy,Autostazione",45.817924,8.834408,bus,14,512,66
+mdb-1059,Autolinee Varesine,21215,"Varese, Gasparotto/Borri lato ferrovia",45.807789,8.83656,bus,4,65,4
+mdb-1059,Autolinee Varesine,21216,"Varese, Gasparotto/Borri dir. Varese",45.807808,8.836637,bus,4,66,4
+mdb-1059,Autolinee Varesine,21217,"Varese, Gasparotto 66/Europa",45.799457,8.833355,bus,6,98,17
+mdb-1059,Autolinee Varesine,21218,"Varese, Gasparotto fr. 66/Europa",45.799866,8.83369,bus,6,101,18
+mdb-1059,Autolinee Varesine,21219,"Varese, Gasparotto 104 fr. bv. A8,Loreto",45.795051,8.833403,bus,4,71,4
+mdb-1059,Autolinee Varesine,21220,"Varese, Gasparotto bivio A8,Loreto",45.794936,8.83346,bus,4,73,4
+mdb-1059,Autolinee Varesine,21221,"Varese, Gasparotto 124,Loreto",45.791953,8.831199,bus,4,71,4
+mdb-1059,Autolinee Varesine,21222,"Varese, Gasparotto/Vigano',Loreto",45.792164,8.831333,bus,4,73,4
+mdb-1059,Autolinee Varesine,21223,"Varese, General Cantore 2,Loreto",45.788682,8.827064,bus,3,46,4
+mdb-1059,Autolinee Varesine,21224,"Varese, General Cantore fr. 2,Loreto",45.788645,8.827139,bus,3,48,4
+mdb-1059,Autolinee Varesine,21225,"Varese, General Cantore 46,Loreto",45.786219,8.822064,bus,3,46,4
+mdb-1059,Autolinee Varesine,21226,"Varese, General Cantore fr. 46,Loreto",45.786182,8.822139,bus,3,48,4
+mdb-1059,Autolinee Varesine,21227,"Varese, General Cantore 66,Loreto",45.785179,8.817928,bus,3,46,4
+mdb-1059,Autolinee Varesine,21228,"Varese, General Cantore fr. 66,Loreto",45.785022,8.81788,bus,3,48,4
+mdb-1059,Autolinee Varesine,21230,"Varese, XXV Aprile,Masso Sacro",45.819544,8.817907,bus,5,37,2
+mdb-1059,Autolinee Varesine,21231,"Varese, Dei Mille/Scola fr. cinema Nuovo",45.823551,8.835473,bus,2,40,6
+mdb-1059,Autolinee Varesine,21232,"Varese, Vanetti 38,Valgella",45.828724,8.839037,bus,2,40,6
+mdb-1059,Autolinee Varesine,21233,"Varese, Vanetti 47,Valgella",45.828776,8.83894,bus,2,40,6
+mdb-1059,Autolinee Varesine,21234,"Varese, Vanetti/TintorettoSS712,Valgella",45.831713,8.840342,bus,2,40,6
+mdb-1059,Autolinee Varesine,21235,"Varese, Vanetti 2/Merano,Valgella",45.832163,8.841795,bus,2,40,6
+mdb-1059,Autolinee Varesine,21236,"Varese, Ippodromo 50,Bettole",45.830551,8.833582,bus,1,28,7
+mdb-1059,Autolinee Varesine,21237,"Varese, Ippodromo fr. 48,Bettole",45.830633,8.833635,bus,1,30,7
+mdb-1059,Autolinee Varesine,21238,"Varese, Grilli,supermercato,Masnago",45.83462,8.79105,bus,1,26,6
+mdb-1059,Autolinee Varesine,21239,"Varese, Grilli fr. supermercato,Masnago",45.834247,8.790964,bus,1,25,6
+mdb-1059,Autolinee Varesine,21240,"Varese, Lungolago bv. Lissago,Schiranna",45.807503,8.784707,bus,1,18,2
+mdb-1059,Autolinee Varesine,21241,"Varese, Lungolago,Schiranna dir. Varese",45.807519,8.784357,bus,1,20,2
+mdb-1059,Autolinee Varesine,21242,"Varese, Lungolago/rotonda dir. Gavirate",45.814042,8.762512,bus,1,18,2
+mdb-1059,Autolinee Varesine,21243,"Varese, Lungolago/rotonda dir.Varese",45.81411,8.762427,bus,1,20,2
+mdb-1059,Autolinee Varesine,21244,"Varese, Lungolago 178,Calcinate P.",45.820089,8.754139,bus,1,18,2
+mdb-1059,Autolinee Varesine,21245,"Varese, Lungolago 183-189,Calcinate P.",45.819993,8.754097,bus,1,20,2
+mdb-1059,Autolinee Varesine,21246,"Varese, Aguggiari 56,Bettole",45.829934,8.823471,bus,1,18,5
+mdb-1059,Autolinee Varesine,21247,"Varese, Aguggiari 108,Peugeot",45.833376,8.820808,bus,1,18,5
+mdb-1059,Autolinee Varesine,21248,"Varese, Provinciale 24,Rasa",45.85202,8.80204,bus,1,20,5
+mdb-1059,Autolinee Varesine,21249,"Varese, Provinciale 52,Rasa",45.857522,8.804124,bus,1,20,5
+mdb-1059,Autolinee Varesine,21250,"Varese, Provinciale fr. 52,Rasa",45.857597,8.804195,bus,1,20,5
+mdb-1059,Autolinee Varesine,21251,"Varese, Provinciale fr. S.Gottardo,Rasa",45.863893,8.805151,bus,1,20,5
+mdb-1059,Autolinee Varesine,21252,"Varese, Provinciale/S.Gottardo,Rasa",45.864167,8.805458,bus,1,20,5
+mdb-1059,Autolinee Varesine,21253,"Varese, Provinciale fr.130 bv. Rasa",45.86731,8.80427,bus,1,20,5
+mdb-1059,Autolinee Varesine,21254,"Varese, Provinciale 130 bv. centro Rasa",45.867319,8.804316,bus,1,20,5
+mdb-1059,Autolinee Varesine,21255,"Varese, Provinciale,Rasa Vil. Cagnola",45.87188,8.80457,bus,1,20,5
+mdb-1059,Autolinee Varesine,21256,"Varese, Provinciale fr. Vil.Cagnola,Rasa",45.87188,8.80462,bus,1,20,5
+mdb-1059,Autolinee Varesine,21257,"Varese, Caracciolo fr. 26/Nievo,Masnago",45.83011,8.79826,bus,2,37,6
+mdb-1059,Autolinee Varesine,21258,"Varese, Casula/Trento,Stazione FN",45.81858,8.83317,bus,2,40,6
+mdb-1059,Autolinee Varesine,21259,"Varese, Europa 86,distributore",45.80408,8.83278,bus,3,6,0
+mdb-1059,Autolinee Varesine,21260,"Varese, Ghiringhelli,Provincia",45.81771,8.81353,bus,5,38,2
+mdb-1059,Autolinee Varesine,21261,"Varese, Ippodromo/Martiri della Liberta'",45.83031,8.82596,bus,1,30,7
+mdb-1059,Autolinee Varesine,21262,"Varese, Ledro fr. 5,Distributore",45.81998,8.83979,bus,1,19,3
+mdb-1059,Autolinee Varesine,21263,"Varese, Belforte 250",45.80571,8.86211,bus,1,19,3
+mdb-1059,Autolinee Varesine,21264,"Varese, Monte Golico/Belforte",45.8213,8.83858,bus,2,40,6
+mdb-1059,Autolinee Varesine,21265,"Varese, Morosini,Stazione FS FN",45.81744,8.83146,bus,9,123,20
+mdb-1059,Autolinee Varesine,21266,"Varese, Orrigoni 6",45.81641,8.83099,bus,3,35,4
+mdb-1059,Autolinee Varesine,21267,"Varese, Piave 4",45.81549,8.83163,bus,3,35,4
+mdb-1059,Autolinee Varesine,21268,"Varese, Belforte/Valle Venosta",45.81225,8.85314,bus,1,19,3
+mdb-1059,Autolinee Varesine,21269,"Comabbio, della Madonnina/Garibaldi",45.772461,8.678386,bus,1,8,0
+mdb-1059,Autolinee Varesine,21270,"Varese, Sanvito/Monte Tabor",45.82397,8.81225,bus,2,38,6
+mdb-1059,Autolinee Varesine,21271,"Varese, Sanvito/Risorgimento",45.82183,8.81825,bus,2,38,6
+mdb-1059,Autolinee Varesine,21272,"Varese, Sanvito 110/Campigli,Masnago",45.8255,8.80549,bus,2,37,6
+mdb-1059,Autolinee Varesine,21273,"Varese, Valganna fr. 165,Bettole",45.83569,8.83204,bus,1,28,7
+mdb-1059,Autolinee Varesine,21276,"Varese, Veratti fr. 28/S.Bosco",45.821229,8.825195,bus,2,49,12
+mdb-1059,Autolinee Varesine,21277,"Varese, Veratti/Sacco",45.81873,8.82519,bus,2,49,12
+mdb-1059,Autolinee Varesine,21278,"Varese, Virgilio 27,S.Ambrogio",45.84186,8.80866,bus,1,20,5
+mdb-1059,Autolinee Varesine,21279,"Varese, Belforte 70/Podgora",45.81814,8.84395,bus,1,19,3
+mdb-1059,Autolinee Varesine,21280,"Varese, Bossi,Bobbiate",45.81078,8.7992,bus,1,20,2
+mdb-1059,Autolinee Varesine,21281,"Varese, Aguggiari/Montello",45.82894,8.82369,bus,1,19,5
+mdb-1059,Autolinee Varesine,21282,"Varese, Borri 126/Talizia,Bizzozero",45.801169,8.842633,bus,1,12,0
+mdb-1059,Autolinee Varesine,21283,"Varese, Borri 156 fr. Rossi,Bizzozero",45.79853,8.84355,bus,1,12,0
+mdb-1059,Autolinee Varesine,21284,"Varese, Borri fr. BTicino,Bizzozero",45.79359,8.84839,bus,1,12,0
+mdb-1059,Autolinee Varesine,21285,"Varese, Borri fr. Catalani",45.81041,8.83541,bus,5,77,4
+mdb-1059,Autolinee Varesine,21286,"Varese, Borri fr. Ospedale di Circolo",45.80809,8.83712,bus,1,12,0
+mdb-1059,Autolinee Varesine,21287,"Varese, Borri 388/Aurora,Bizzozero",45.78562,8.85163,bus,1,12,0
+mdb-1059,Autolinee Varesine,21289,"Varese, Moro fr. INPS",45.81747,8.82693,bus,9,121,20
+mdb-1059,Autolinee Varesine,21290,"Varese, Moro/S.Giuseppe,INPS",45.8174,8.82738,bus,9,124,20
+mdb-1059,Autolinee Varesine,21291,"Varese, Sacco fr. 12,Municipio",45.818879,8.823235,bus,7,76,8
+mdb-1059,Autolinee Varesine,21292,"Varese, Sacco/Robbioni fr. 5,Municipio",45.818724,8.824148,bus,7,76,8
+mdb-1059,Autolinee Varesine,21293,"Varese, Sanvito/XXV Aprile",45.819625,8.821139,bus,1,13,0
+mdb-1059,Autolinee Varesine,21294,"Varese, Sanvito 10/Marcello",45.819681,8.821377,bus,1,13,0
+mdb-1059,Autolinee Varesine,21295,"Varese, V. Veneto 9",45.817285,8.82988,bus,9,121,20
+mdb-1059,Autolinee Varesine,21296,"SOPPRESSA Varese, XXV Aprile/Giuliani",45.81909,8.8166,bus,1,1,0
+mdb-1059,Autolinee Varesine,21297,"Varese, Caracciolo 26/Ferrucci,Masnago",45.83025,8.79818,bus,2,36,6
+mdb-1059,Autolinee Varesine,21298,"Varese, Carcano 27/Cairoli",45.82153,8.83536,bus,1,21,3
+mdb-1059,Autolinee Varesine,21299,"Varese, Dei Mille 37",45.82422,8.83535,bus,2,40,6
+mdb-1059,Autolinee Varesine,21300,"Varese, Europa 65",45.80556,8.8322,bus,3,7,0
+mdb-1059,Autolinee Varesine,21301,"Varese, Ghiringhelli,Questura,Istituti",45.81769,8.81323,bus,5,35,2
+mdb-1059,Autolinee Varesine,21302,"Varese, Aguggiari 6/Beccaria",45.82167,8.82546,bus,2,46,12
+mdb-1059,Autolinee Varesine,21303,"Varese, Ippodromo fr. M.Liberta',Bettole",45.83028,8.82626,bus,1,28,7
+mdb-1059,Autolinee Varesine,21304,"Varese, Magenta 37,Ponte FN",45.81325,8.83263,bus,2,33,4
+mdb-1059,Autolinee Varesine,21306,"Varese, Belforte fr. 250",45.80561,8.86246,bus,1,21,3
+mdb-1059,Autolinee Varesine,21307,"Varese, Trieste,Stazione FS",45.816493,8.832415,bus,6,94,13
+mdb-1059,Autolinee Varesine,21308,"Varese, Belforte 99/Laurana",45.81827,8.84412,bus,1,21,3
+mdb-1059,Autolinee Varesine,21310,"Varese, Belforte 207/Ruffini",45.81263,8.85301,bus,1,21,3
+mdb-1059,Autolinee Varesine,21311,"Varese, Sanvito/D'acquisto",45.82222,8.81779,bus,1,26,6
+mdb-1059,Autolinee Varesine,21312,"Varese, Sanvito fr. 110/Campigli,Masnago",45.82592,8.8044,bus,2,36,6
+mdb-1059,Autolinee Varesine,21313,"Varese, Sanvito 56/Nicotera",45.82315,8.81558,bus,1,13,0
+mdb-1059,Autolinee Varesine,21314,"Varese, Sanvito/Proserpio",45.82473,8.8096,bus,2,39,6
+mdb-1059,Autolinee Varesine,21318,"Varese, Valganna 159/Ferraris,Bettole",45.83557,8.83216,bus,1,30,7
+mdb-1059,Autolinee Varesine,21321,"Varese, Veratti 14/Del Cairo",45.81981,8.8252,bus,2,46,12
+mdb-1059,Autolinee Varesine,21322,"Varese, Virgilio 54/Robarello,S.Ambrogio",45.8435,8.80712,bus,1,20,5
+mdb-1059,Autolinee Varesine,21323,"Varese, Daverio 146,Bobbiate",45.81132,8.79995,bus,1,18,2
+mdb-1059,Autolinee Varesine,21324,"Varese, Borri 231,BTicino,Bizzozero",45.79393,8.8478,bus,1,13,0
+mdb-1059,Autolinee Varesine,21325,"Varese, Borri 133,Casa Rip. Molina,Bizz.",45.80074,8.84287,bus,1,13,0
+mdb-1059,Autolinee Varesine,21326,"Varese, Borri 19/Catalani",45.809839,8.835857,bus,5,79,4
+mdb-1059,Autolinee Varesine,21327,"Varese, Borri 156/Rossi,Bizzozero",45.79814,8.84373,bus,1,13,0
+mdb-1059,Autolinee Varesine,21328,"Varese, Borri 331 fr. Aurora,Bizzozero",45.78687,8.85078,bus,1,13,0
+mdb-1059,Autolinee Varesine,21329,"Varese, Borri,Ospedale di Circolo",45.80786,8.837362,bus,1,13,0
+mdb-1059,Autolinee Varesine,21330,"Varese, Bolchini fr. De Gasperi,Masnago",45.832843,8.80089,bus,1,3,0
+mdb-1059,Autolinee Varesine,21331,"Varese, Bolchini/De Gasperi,Masnago",45.83276,8.8007,bus,1,1,0
+mdb-1059,Autolinee Varesine,21332,"Varese, Aguggiari 136/Ronchetto Fe'",45.8359,8.81788,bus,1,19,5
+mdb-1059,Autolinee Varesine,21333,"Varese, Virgilio 26,S.Ambrogio",45.841846,8.808781,bus,1,20,5
+mdb-1059,Autolinee Varesine,21335,"Varese, Aguggiari 209/Busca",45.83568,8.81802,bus,1,20,5
+mdb-1059,Autolinee Varesine,21336,"Varese, Aguggiari 175/Palazzi",45.83382,8.82022,bus,1,19,5
+mdb-1059,Autolinee Varesine,21337,"Varese, Virgilio 84/Archimede,Fogliaro",45.845498,8.802833,bus,1,20,5
+mdb-1059,Autolinee Varesine,21338,"Varese, Virgilio 79/Pitagora,Fogliaro",45.84547,8.80272,bus,1,20,5
+mdb-1059,Autolinee Varesine,21339,"Varese, Provinciale fr. 24,Rasa",45.85203,8.80198,bus,1,20,5
+mdb-1059,Autolinee Varesine,21340,"Venegono Inferiore, Kennedy 41 SPVA233",45.73731,8.88282,bus,1,1,0
+mdb-1059,Autolinee Varesine,21341,"Venegono Inf., Kennedy fr. 41 SPVA233",45.7375,8.882823,bus,1,3,0
+mdb-1059,Autolinee Varesine,21342,"Venegono Inf, Kennedy fr. 26/Castiglioni",45.730784,8.885782,bus,1,1,0
+mdb-1059,Autolinee Varesine,21343,"Venegono Inf., Kennedy 26/Castiglioni",45.730956,8.886008,bus,1,3,0
+mdb-1059,Autolinee Varesine,21344,"Vergiate, Leopardi/Azalee,Corgeno",45.75044,8.6928,bus,1,5,0
+mdb-1059,Autolinee Varesine,21345,"Vergiate, Leopardi fr. Azalee,Corgeno",45.75042,8.69283,bus,1,5,0
+mdb-1059,Autolinee Varesine,21346,"Vergiate, Gramsci,parcheggio Corgeno",45.74766,8.68909,bus,1,5,0
+mdb-1059,Autolinee Varesine,21347,"Vergiate, Gramsci fr. parcheggio,Corgeno",45.74761,8.6891,bus,1,5,0
+mdb-1059,Autolinee Varesine,21348,"Vergiate, Rosselli,cimitero Corgeno",45.74392,8.68676,bus,1,5,0
+mdb-1059,Autolinee Varesine,21349,"Vergiate, Rosselli fr. cimitero,Corgeno",45.743933,8.686681,bus,1,6,0
+mdb-1059,Autolinee Varesine,21350,"Vergiate, De Amicis 1,Cuirone chiesa",45.742934,8.70398,bus,1,5,0
+mdb-1059,Autolinee Varesine,21351,"Vergiate, Stazione/SPVA17,Cimbro",45.72887,8.72703,bus,1,10,0
+mdb-1059,Autolinee Varesine,21352,"Vergiate, Stazione/SPVA17/Lunga,Cimbro",45.72885,8.72696,bus,1,12,0
+mdb-1059,Autolinee Varesine,21353,"Vergiate, Stazione/Croce fr. farmacia",45.73476,8.72223,bus,1,12,0
+mdb-1059,Autolinee Varesine,21354,"Vergiate, Stazione fr. Croce,farmacia",45.7348,8.72228,bus,1,10,0
+mdb-1059,Autolinee Varesine,21355,"Vergiate, S.Martino fr. monumento,Cimbro",45.73627,8.71992,bus,1,10,0
+mdb-1059,Autolinee Varesine,21356,"Vergiate, S.Martino,monumento Cimbro",45.73628,8.719888,bus,1,12,0
+mdb-1059,Autolinee Varesine,21357,"Vergiate, Di Vittorio 97,Carabinieri",45.722389,8.705722,bus,1,14,0
+mdb-1059,Autolinee Varesine,21358,"Vergiate, Di Vittorio 78",45.722298,8.706912,bus,1,14,0
+mdb-1059,Autolinee Varesine,21359,"Vergiate, Di Vittorio,cimitero",45.722363,8.700201,bus,1,14,0
+mdb-1059,Autolinee Varesine,21360,"Vergiate, Di Vittorio/Vivaldi,cimitero",45.722381,8.700181,bus,1,14,0
+mdb-1059,Autolinee Varesine,21361,"Vergiate, Matteotti fr. chiesa",45.721618,8.694261,bus,1,14,0
+mdb-1059,Autolinee Varesine,21362,"Vergiate, Roma 2/Matteotti,chiesa",45.721352,8.693925,bus,1,14,0
+mdb-1059,Autolinee Varesine,21363,"Vergiate, Dante fr. 6,Sesona",45.718454,8.691617,bus,1,12,0
+mdb-1059,Autolinee Varesine,21364,"Vergiate, Dante fr. 9,Sesona",45.718476,8.691382,bus,1,11,0
+mdb-1059,Autolinee Varesine,21365,"Viggiu', Varese,cimitero Baraggia",45.864963,8.90872,bus,2,24,3
+mdb-1059,Autolinee Varesine,21366,"Viggiu', Varese 65-67,Baraggia",45.858168,8.909111,bus,2,25,3
+mdb-1059,Autolinee Varesine,21367,"Viggiu', Varese 91/Madonnina,Baraggia",45.854585,8.908727,bus,1,21,3
+mdb-1059,Autolinee Varesine,21368,"Viggiu', Varese 36-38,Baraggia",45.858387,8.90883,bus,2,25,3
+mdb-1059,Autolinee Varesine,21369,"Viggiu', Varese 66/Indipendenza,Baraggia",45.85476,8.908593,bus,2,25,3
+mdb-1059,Autolinee Varesine,21370,"Viggiu', Varese 115/Bevera,Baraggia",45.850849,8.909028,bus,1,21,3
+mdb-1059,Autolinee Varesine,21371,"Viggiu', Varese fr. 115/Bevera,Baraggia",45.850456,8.908976,bus,2,25,3
+mdb-1059,Autolinee Varesine,21372,"Viggiu', Indipendenza fr. Alle Sorgenti",45.85584,8.904088,bus,1,4,0
+mdb-1059,Autolinee Varesine,21373,"Viggiu', Indipendenza/Alle Sorgenti",45.855802,8.904093,bus,1,8,0
+mdb-1059,Autolinee Varesine,21374,"Viggiu', Indipendenza/Torbiere,Baraggia",45.862676,8.897655,bus,1,4,0
+mdb-1059,Autolinee Varesine,21375,"Viggiu', Indipendenza fr. Torbiere",45.862698,8.897706,bus,1,8,0
+mdb-1059,Autolinee Varesine,21376,"Viggiu', Varese fr. Fratellanza",45.86992,8.90831,bus,2,23,3
+mdb-1059,Autolinee Varesine,21377,"Viggiu', Fratellanza",45.869926,8.908359,bus,2,22,3
+mdb-1059,Autolinee Varesine,21378,"Viggiu', Varese/Castagna fr. cimitero",45.863884,8.908777,bus,2,25,3
+mdb-1059,Autolinee Varesine,21379,"Viggiu', Risorgimento",45.872076,8.909791,bus,2,23,3
+mdb-1059,Autolinee Varesine,21380,"Viggiu', Roma 108/Risorgimento",45.872011,8.909733,bus,2,22,3
+mdb-1059,Autolinee Varesine,21381,"Viggiu', Indipendenza,chiesa Baraggia",45.85553,8.90774,bus,1,4,0
+mdb-1059,Autolinee Varesine,21382,"Viggiu, Indipendenza fr. chiesa Baraggia",45.855515,8.907714,bus,1,8,0
+mdb-1059,Autolinee Varesine,21383,"L. Ponte Tresa, Crocetta 3",45.9689,8.85155,bus,1,3,0
+mdb-1059,Autolinee Varesine,21384,"Ranco, Uponne/Varesina,Uponne",45.78623,8.59384,bus,1,1,6
+mdb-1059,Autolinee Varesine,21385,"Cazzago Brabbia, Brabbia/Giovanni XXIII",45.796,8.71507,bus,2,8,0
+mdb-1059,Autolinee Varesine,21386,"Leggiuno, Piave  27-27bis/Bignessi",45.877446,8.613194,bus,2,22,0
+mdb-1059,Autolinee Varesine,21387,"Leggiuno, Piave 32 fr. Bignessi",45.877554,8.613061,bus,1,2,0
+mdb-1059,Autolinee Varesine,21388,"Castiglione Olona, Battisti fr. Piave",45.761516,8.876021,bus,1,1,0
+mdb-1059,Autolinee Varesine,21398,"Brezzo di B, Germignaga/Frank,ParcoAmeno",45.98672,8.71698,bus,1,9,0
+mdb-1059,Autolinee Varesine,21399,"Brezzo B., Germignaga fr. Frank,P.Ameno",45.98675,8.71685,bus,1,9,0
+mdb-1059,Autolinee Varesine,21400,"Castelveccana, Campagna/Prada,Saltirana",45.95197,8.68612,bus,1,8,0
+mdb-1059,Autolinee Varesine,21401,"Castelveccana, Campagna fr. Prada",45.95201,8.68602,bus,1,8,0
+mdb-1059,Autolinee Varesine,21402,"Luino, Motte 38,Motte",46.00704,8.7698,bus,1,9,0
+mdb-1059,Autolinee Varesine,21403,"Luino, Motte fr. 38,Motte",46.00708,8.76987,bus,1,9,0
+mdb-1059,Autolinee Varesine,21404,"Porto V., Mediavalle/Pre',Musadino",45.95648,8.69763,bus,1,8,0
+mdb-1059,Autolinee Varesine,21405,"Porto V., Mediavalle fr. Pre',Musadino",45.95643,8.69758,bus,1,8,0
+mdb-1059,Autolinee Varesine,21407,"Casciago, Dell'Acqua fr. 19",45.83387,8.79031,bus,1,13,0
+mdb-1059,Autolinee Varesine,21408,"Casciago, Dell'Acqua 19",45.83391,8.79028,bus,1,13,0
+mdb-1059,Autolinee Varesine,21409,"Brezzo di Bedero, Dante/Stretta,lavatoio",45.970302,8.712393,bus,1,8,0
+mdb-1059,Autolinee Varesine,21410,"Brezzo di Bedero, Dante fr. Stretta",45.97029,8.712299,bus,1,8,0
+mdb-1059,Autolinee Varesine,21413,"Luino, Menotti 3,Luino Scuole",46.003851,8.750535,bus,2,6,0
+mdb-1059,Autolinee Varesine,21414,"Luino, Menotti/Sogno,Luino Scuole",46.003796,8.750842,bus,1,5,0
+mdb-1059,Autolinee Varesine,21415,"L. Ponte Tresa, Luino 89,Samada",45.97102,8.84867,bus,1,6,0
+mdb-1059,Autolinee Varesine,21416,"L. Ponte Tresa, Luino 86,Samada",45.970902,8.848952,bus,1,6,0
+mdb-1059,Autolinee Varesine,21417,"Porto Valtravaglia, per Muceno 37,Muceno",45.960557,8.694848,bus,1,0,0
+mdb-1059,Autolinee Varesine,21418,"Porto V., per Muceno fr. 37,Muceno",45.960492,8.694584,bus,1,0,0
+mdb-1059,Autolinee Varesine,21419,"Porto Valtravaglia, per Muceno fr. 8-10",45.960433,8.687247,bus,1,0,0
+mdb-1059,Autolinee Varesine,21420,"Porto Valtravaglia, per Muceno 8-10",45.960404,8.687187,bus,1,0,0
+mdb-1059,Autolinee Varesine,21421,"Luino, Cervinia 11",45.997089,8.756816,bus,1,5,0
+mdb-1059,Autolinee Varesine,21422,"Luino, Cervinia fr. 13",45.997461,8.757283,bus,2,6,0
+mdb-1059,Autolinee Varesine,21423,"Castelletto Ticino, I Maggio fr. Palermo",45.719989,8.628524,bus,1,22,0
+mdb-1059,Autolinee Varesine,21424,"Castelletto Ticino, I Maggio/Oldrina",45.720063,8.636173,bus,1,21,0
+mdb-1059,Autolinee Varesine,21428,"Brissago-V., Mesenzana fr. fontana",45.94959,8.748783,bus,1,2,0
+mdb-1059,Autolinee Varesine,21429,"Brissago-Valtravaglia, Luini,cimitero",45.952579,8.744352,bus,1,4,0
+mdb-1059,Autolinee Varesine,21430,"Brissago-V., Dante fr. 8,Roggiano",45.960035,8.74115,bus,1,2,0
+mdb-1059,Autolinee Varesine,21431,"Casale Litta, Roma 81/Tordera Inferiore",45.767609,8.732264,bus,1,1,0
+mdb-1059,Autolinee Varesine,21432,"Casale Litta, Tordera Inferiore fr. 50",45.762754,8.732427,bus,1,1,0
+mdb-1059,Autolinee Varesine,21433,"Casale Litta, Tordera Inf./Cervi,Tordera",45.757456,8.731998,bus,1,1,0
+mdb-1059,Autolinee Varesine,21435,"Gavirate, Verbano,Stazione FN,distretto",45.851097,8.70607,bus,1,0,0
+mdb-1059,Autolinee Varesine,21436,"Gavirate, Verbano fr. Staz. FN,distretto",45.851084,8.705947,bus,1,1,0
+mdb-1059,Autolinee Varesine,21438,"Bedero Valcuvia, Masciago Primo/Milano",45.908459,8.791619,bus,1,1,0
+mdb-1059,Autolinee Varesine,21439,"Bedero Valcuvia, Milano fr. Masciago P.",45.908437,8.791698,bus,1,7,0
+mdb-1059,Autolinee Varesine,21442,"Monvalle, Mendozza/Sottomonte",45.856043,8.627045,bus,2,10,0
+mdb-1059,Autolinee Varesine,21443,"Monvalle, Mendozza fr. Sottomonte",45.856001,8.627096,bus,2,10,0
+mdb-1059,Autolinee Varesine,21446,"Besozzo, Trieste fr. 30-34,Beverina",45.857557,8.672723,bus,1,2,0
+mdb-1059,Autolinee Varesine,21447,"Besozzo, Trieste 30-34,Beverina",45.857608,8.67277,bus,1,1,0
+mdb-1059,Autolinee Varesine,21448,"Besozzo, Trieste 7",45.85308,8.675506,bus,1,2,0
+mdb-1059,Autolinee Varesine,21449,"Besozzo, Trieste 2-4",45.853198,8.67556,bus,1,1,0
+mdb-1059,Autolinee Varesine,21450,"Leggiuno, Roma 36-42,Arolo Ballarate",45.866113,8.616331,bus,1,3,0
+mdb-1059,Autolinee Varesine,21451,"Leggiuno, Roma fr. 36-42,Arolo Ballarate",45.866054,8.616348,bus,1,2,0
+mdb-1059,Autolinee Varesine,21452,"Gavirate, Verbano/Buzzi",45.847201,8.711418,bus,1,0,0
+mdb-1059,Autolinee Varesine,21453,"Gavirate, Verbano fr. Buzzi",45.847172,8.711335,bus,1,1,0
+mdb-1059,Autolinee Varesine,21454,"Monvalle, Varese 2/Tripoli,Turro",45.846658,8.631503,bus,1,1,0
+mdb-1059,Autolinee Varesine,21455,"Monvalle, Varese fr. 2 fr. Tripoli,Turro",45.846698,8.631524,bus,1,2,0
+mdb-1059,Autolinee Varesine,21458,"L. Mombello, Leggiuno/Spalato",45.88799,8.619918,bus,1,3,0
+mdb-1059,Autolinee Varesine,21459,"L. Mombello, Leggiuno 2/Gorizia",45.888003,8.619813,bus,1,2,0
+mdb-1059,Autolinee Varesine,21460,"Monvalle, Varese/Massino SPVA32,Turro",45.846993,8.637403,bus,1,2,0
+mdb-1059,Autolinee Varesine,21461,"Luino, Creva 109,Croce Rossa,Creva",45.991344,8.761023,bus,1,6,0
+mdb-1059,Autolinee Varesine,21462,"Induno Olona, Pavia fr.2,Stazione FS",45.846295,8.838052,bus,2,72,12
+mdb-1059,Autolinee Varesine,21463,"Luino, Cervinia/Moncucco",45.999973,8.75726,bus,1,5,0
+mdb-1059,Autolinee Varesine,21464,"Luino, Cervinia fr. Brughiere",45.998147,8.757338,bus,1,5,0
+mdb-1059,Autolinee Varesine,21465,"Castelletto Sopra Ticino, Aronco 14",45.7138,8.63711,bus,1,28,0
+mdb-1059,Autolinee Varesine,21466,"Luino, Gorizia 48D,Voldomino Sup.",45.981588,8.749403,bus,2,6,0
+mdb-1059,Autolinee Varesine,21467,"Luino, Gorizia fr. 48D,Voldomino Sup.",45.981594,8.749581,bus,2,6,0
+mdb-1059,Autolinee Varesine,21468,"Varese, Leonardo Da Vinci 19",45.81548,8.83528,bus,3,46,0
+mdb-1059,Autolinee Varesine,21469,"Varese, XXV Aprile/Sanvito",45.819974,8.819509,bus,5,37,2
+mdb-1059,Autolinee Varesine,21470,"Varese, Virgilio 47/Ausonio,S.Ambrogio",45.843309,8.807247,bus,1,20,5
+mdb-1059,Autolinee Varesine,21471,"Varese, Piatti,Palasport",45.836725,8.804632,bus,1,2,0
+mdb-1059,Autolinee Varesine,21472,"Luino, Menotti fr.2A,Luino Scuole",46.004938,8.74919,bus,7,16,0
+mdb-1059,Autolinee Varesine,21477,"Varese, Milano 5,Confartigianato",45.816859,8.832085,bus,3,61,9
+mdb-1059,Autolinee Varesine,U1,"Varese, Aguggiari 209/Busca",45.835701,8.818,bus,4,79,33
+mdb-1059,Autolinee Varesine,U10,"Varese, Aguggiari 136/Ronchetto Fe'",45.835917,8.817895,bus,4,65,39
+mdb-1059,Autolinee Varesine,U100,"Varese, Fe',Capolago",45.793582,8.807738,bus,2,55,14
+mdb-1059,Autolinee Varesine,U101,"Varese, Caracciolo fr. 26/Nievo,Masnago",45.830075,8.798171,bus,2,72,31
+mdb-1059,Autolinee Varesine,U102,"Varese, Caracciolo fr. Piemonte",45.827655,8.801603,bus,1,72,24
+mdb-1059,Autolinee Varesine,U103,"Varese, Caracciolo/Saffi",45.831684,8.796313,bus,1,72,24
+mdb-1059,Autolinee Varesine,U104,"Varese, Caracciolo 26/Ferrucci,Masnago",45.830245,8.798214,bus,1,72,24
+mdb-1059,Autolinee Varesine,U105,"Varese, Caracciolo 55 fr. Saffi",45.83168,8.796269,bus,2,72,31
+mdb-1059,Autolinee Varesine,U106,"Varese, Carcano 27/Cairoli",45.821537,8.835396,bus,3,146,58
+mdb-1059,Autolinee Varesine,U107,"Varese, Crispi 20/S.Croce",45.823857,8.81597,bus,3,45,20
+mdb-1059,Autolinee Varesine,U108,"Varese, Carnia/Galmarini",45.812634,8.839455,bus,2,52,33
+mdb-1059,Autolinee Varesine,U109,"Varese, Carnia/Guicciardini",45.804512,8.847758,bus,2,56,32
+mdb-1059,Autolinee Varesine,U11,"Varese, Aguggiari 15/Grandi",45.822766,8.825162,bus,6,119,59
+mdb-1059,Autolinee Varesine,U110,"Varese, Carnia/Malnasca",45.811257,8.84193,bus,2,52,33
+mdb-1059,Autolinee Varesine,U111,"Varese, Monte Generoso/Carnia",45.799281,8.857085,bus,1,43,32
+mdb-1059,Autolinee Varesine,U112,"Varese, Carnia/Rodari",45.808121,8.849445,bus,2,52,33
+mdb-1059,Autolinee Varesine,U113,"Varese, Carnia 100/Tagliamento",45.809699,8.847005,bus,2,56,32
+mdb-1059,Autolinee Varesine,U114,"Varese, Carnia 267/Negri",45.801953,8.855041,bus,2,50,33
+mdb-1059,Autolinee Varesine,U115,"Varese, Carnia 270",45.802074,8.854974,bus,1,43,32
+mdb-1059,Autolinee Varesine,U116,"Varese, Carnia 44/Sebenico",45.810579,8.845184,bus,2,56,32
+mdb-1059,Autolinee Varesine,U117,"Varese, Carnia 55 fr.Tagliamento",45.809786,8.847325,bus,2,52,33
+mdb-1059,Autolinee Varesine,U118,"Varese, Carnia fr. 172,Istituto A.Frank",45.805223,8.847936,bus,2,52,33
+mdb-1059,Autolinee Varesine,U119,"Varese, Carnia fr. 223",45.803606,8.852135,bus,2,53,32
+mdb-1059,Autolinee Varesine,U12,"Varese, Aguggiari 161,Scuola Materna",45.832477,8.821806,bus,3,67,33
+mdb-1059,Autolinee Varesine,U120,"Varese, Carnia fr. 238",45.80356,8.85184,bus,2,50,33
+mdb-1059,Autolinee Varesine,U122,"Varese, Carnia 35 fr. Roncaccio",45.810628,8.844926,bus,2,52,33
+mdb-1059,Autolinee Varesine,U123,"Varese, Daverio fr. Stazione Casbeno FN",45.815373,8.81271,bus,2,23,13
+mdb-1059,Autolinee Varesine,U124,"Varese, Daverio/Meucci,Casbeno FN",45.815381,8.811496,bus,2,24,13
+mdb-1059,Autolinee Varesine,U125,"Varese, Casula/Trento,Stazione FN",45.818567,8.833205,bus,3,140,58
+mdb-1059,Autolinee Varesine,U126,"Varese, Cimabue fr. 39",45.834512,8.822208,bus,2,24,13
+mdb-1059,Autolinee Varesine,U127,"Varese, Cimabue fr. Giambellino",45.834275,8.822491,bus,2,24,13
+mdb-1059,Autolinee Varesine,U128,"Varese, Conca d'Oro",45.807821,8.833323,bus,2,27,13
+mdb-1059,Autolinee Varesine,U129,"Varese, Corridoni/Cantu'",45.810495,8.80755,bus,2,24,13
+mdb-1059,Autolinee Varesine,U13,"Varese, Aguggiari 20/Bertini",45.823713,8.824986,bus,7,115,65
+mdb-1059,Autolinee Varesine,U130,"Varese, Corridoni 8/Castellini",45.812452,8.808655,bus,2,23,13
+mdb-1059,Autolinee Varesine,U131,"Varese, Corridoni,piazzale capolinea",45.806607,8.806054,bus,2,47,26
+mdb-1059,Autolinee Varesine,U132,"Varese, Corridoni 26 fr. Cantu'",45.810613,8.807489,bus,2,23,13
+mdb-1059,Autolinee Varesine,U133,"Varese, Corridoni 31/Castellini",45.812541,8.808747,bus,2,24,13
+mdb-1059,Autolinee Varesine,U134,"Varese, Corridoni 64/Perla",45.808847,8.805389,bus,2,23,13
+mdb-1059,Autolinee Varesine,U135,"Varese, Corridoni 91/Maroncelli",45.808833,8.805303,bus,2,24,13
+mdb-1059,Autolinee Varesine,U136,"Varese, Moro fr. INPS",45.817516,8.826899,bus,11,405,162
+mdb-1059,Autolinee Varesine,U137,"Varese, Moro/S.Giuseppe,INPS",45.817376,8.827345,bus,11,424,161
+mdb-1059,Autolinee Varesine,U138,"Varese, Crispi/Bolchini,Oratorio Masnago",45.830859,8.800945,bus,3,49,20
+mdb-1059,Autolinee Varesine,U139,"Varese, Crispi fr. 78",45.826897,8.810142,bus,3,49,20
+mdb-1059,Autolinee Varesine,U14,"Varese, De Gasperi fr. Park and Bus",45.833209,8.800253,bus,3,34,7
+mdb-1059,Autolinee Varesine,U140,"Varese, Crispi/Giovanni XXIII",45.823296,8.818931,bus,3,49,20
+mdb-1059,Autolinee Varesine,U141,"Varese, Crispi/Oldofredi",45.827826,8.807799,bus,3,49,20
+mdb-1059,Autolinee Varesine,U142,"Varese, Crispi 130 fr. Monguelfo",45.828804,8.80534,bus,3,45,20
+mdb-1059,Autolinee Varesine,U143,"Varese, Crispi 178/Bolchini",45.830877,8.801117,bus,3,45,20
+mdb-1059,Autolinee Varesine,U144,"Varese, Crispi 23/Nicotera",45.824064,8.814898,bus,3,49,20
+mdb-1059,Autolinee Varesine,U145,"Varese, Crispi 35/Castoldi",45.824691,8.813239,bus,3,49,20
+mdb-1059,Autolinee Varesine,U146,"Varese, Crispi 4,Brunella",45.82337,8.818769,bus,3,45,20
+mdb-1059,Autolinee Varesine,U147,"Varese, Crispi 66/Cernuschi",45.825617,8.812246,bus,3,45,20
+mdb-1059,Autolinee Varesine,U148,"Varese, Crispi 75/Monguelfo",45.828629,8.80559,bus,3,49,20
+mdb-1059,Autolinee Varesine,U149,"Varese, Crispi 80-82",45.82688,8.81016,bus,3,45,20
+mdb-1059,Autolinee Varesine,U15,"Varese, Aguggiari 58/Cimabue",45.830266,8.823431,bus,4,65,39
+mdb-1059,Autolinee Varesine,U150,"Varese, Crispi 98 fr. Oldofredi",45.828137,8.807267,bus,3,45,20
+mdb-1059,Autolinee Varesine,U152,"Varese, Dalmazia fr.36",45.824711,8.841769,bus,1,52,20
+mdb-1059,Autolinee Varesine,U153,"Varese, Dalmazia/Merano",45.824363,8.844968,bus,1,52,20
+mdb-1059,Autolinee Varesine,U154,"Varese, Dalmazia/Turati",45.823079,8.83656,bus,1,52,20
+mdb-1059,Autolinee Varesine,U155,"Varese, Dalmazia 36",45.82453,8.841912,bus,1,49,20
+mdb-1059,Autolinee Varesine,U156,"Varese, Dalmazia fr. 18",45.824001,8.839318,bus,1,52,20
+mdb-1059,Autolinee Varesine,U157,"Varese, Daverio fr. 128",45.812042,8.8014,bus,1,50,18
+mdb-1059,Autolinee Varesine,U158,"Varese, Daverio fr. Centenate",45.814334,8.803877,bus,1,46,18
+mdb-1059,Autolinee Varesine,U159,"Varese, Daverio fr. Corridoni",45.815726,8.808659,bus,3,69,31
+mdb-1059,Autolinee Varesine,U16,"Varese, Poligono fr.17",45.838237,8.811335,bus,1,16,0
+mdb-1059,Autolinee Varesine,U160,"Varese, Daverio/Redipuglia",45.814557,8.804224,bus,1,50,18
+mdb-1059,Autolinee Varesine,U161,"Varese, Daverio/Rosselli",45.812777,8.802498,bus,1,46,18
+mdb-1059,Autolinee Varesine,U162,"Varese, Campigli/Faido",45.824939,8.803963,bus,1,16,6
+mdb-1059,Autolinee Varesine,U163,"Varese, Campigli fr. 108",45.822163,8.803611,bus,1,16,6
+mdb-1059,Autolinee Varesine,U164,"Varese, Campigli fr. 73",45.821606,8.804587,bus,1,16,0
+mdb-1059,Autolinee Varesine,U165,"Varese, Campigli fr. Menotti",45.818804,8.812238,bus,1,16,0
+mdb-1059,Autolinee Varesine,U166,"Varese, Campigli fr. Pellico",45.819613,8.810144,bus,1,16,6
+mdb-1059,Autolinee Varesine,U167,"Varese, Campigli fr. Trentini",45.818204,8.813488,bus,1,16,0
+mdb-1059,Autolinee Varesine,U168,"Varese, Campigli fr. Truno",45.820568,8.805954,bus,1,16,0
+mdb-1059,Autolinee Varesine,U169,"Varese, Campigli fr. Faido",45.82462,8.803781,bus,1,16,0
+mdb-1059,Autolinee Varesine,U17,"Varese, Poligono 17/Colle",45.838228,8.811467,bus,1,16,0
+mdb-1059,Autolinee Varesine,U170,"Varese, Campigli/Menotti",45.81869,8.812332,bus,1,16,6
+mdb-1059,Autolinee Varesine,U171,"Varese, Campigli/Pellico",45.81962,8.810177,bus,1,16,0
+mdb-1059,Autolinee Varesine,U172,"Varese, Campigli/Trentini",45.818237,8.813433,bus,1,16,6
+mdb-1059,Autolinee Varesine,U173,"Varese, Campigli/Truno",45.820607,8.805895,bus,1,16,6
+mdb-1059,Autolinee Varesine,U174,"Varese, Dei Mille 18 fr. Da Panicale",45.824841,8.835329,bus,2,44,20
+mdb-1059,Autolinee Varesine,U175,"Varese, Dei Mille 37",45.824223,8.835293,bus,2,47,20
+mdb-1059,Autolinee Varesine,U176,"Varese, Ceppo bv. Campo dei Fiori",45.862797,8.787627,bus,2,27,22
+mdb-1059,Autolinee Varesine,U177,"Varese, Ceppo fr. Fincara',Funicolare",45.861568,8.790532,bus,1,20,12
+mdb-1059,Autolinee Varesine,U178,"Varese, Ceppo 37",45.864139,8.790211,bus,1,21,12
+mdb-1059,Autolinee Varesine,U179,"Varese, Ceppo 51/Fincara',Funicolare",45.861599,8.79061,bus,2,30,30
+mdb-1059,Autolinee Varesine,U18,"Varese, Martiri della Liberta'/Albani",45.830456,8.82558,bus,2,24,13
+mdb-1059,Autolinee Varesine,U180,"Varese, Ceppo fr. 37",45.864154,8.790177,bus,2,29,30
+mdb-1059,Autolinee Varesine,U181,"Varese, Del Molino/Vigevano",45.80904,8.787385,bus,1,46,18
+mdb-1059,Autolinee Varesine,U182,"Varese, Del Santuario/Immacolata",45.85035,8.795951,bus,1,20,12
+mdb-1059,Autolinee Varesine,U183,"Varese, Deledda/Maiano",45.802226,8.850322,bus,1,92,65
+mdb-1059,Autolinee Varesine,U184,"Varese, Dezza fr. 15",45.810295,8.796357,bus,1,43,18
+mdb-1059,Autolinee Varesine,U185,"Varese, Dezza 15",45.810328,8.796516,bus,1,46,18
+mdb-1059,Autolinee Varesine,U186,"Varese, Duca degli Abruzzi 78",45.812718,8.767517,bus,1,43,18
+mdb-1059,Autolinee Varesine,U187,"Varese, Europa,Chiesa Immacolata",45.802338,8.833716,bus,2,27,13
+mdb-1059,Autolinee Varesine,U188,"Varese, Europa 86,distributore",45.804065,8.832762,bus,2,27,13
+mdb-1059,Autolinee Varesine,U189,"Varese, Europa 65",45.805553,8.832166,bus,2,28,14
+mdb-1059,Autolinee Varesine,U19,"Varese, Albani,Ippodromo",45.830751,8.82627,bus,2,24,13
+mdb-1059,Autolinee Varesine,U190,"Varese, Europa 95",45.802488,8.833871,bus,2,28,14
+mdb-1059,Autolinee Varesine,U191,"Varese, Gasparotto/Tasso",45.797543,8.833981,bus,2,28,14
+mdb-1059,Autolinee Varesine,U192,"Varese, Ghiringhelli,Provincia",45.817711,8.81357,bus,1,50,18
+mdb-1059,Autolinee Varesine,U193,"Varese, Ghiringhelli,Questura",45.817665,8.813245,bus,2,47,18
+mdb-1059,Autolinee Varesine,U194,"Varese, Giordani fr.9",45.82739,8.796936,bus,1,16,6
+mdb-1059,Autolinee Varesine,U195,"Varese, Giordani fr. 152",45.822123,8.788663,bus,1,0,6
+mdb-1059,Autolinee Varesine,U197,"Varese, Giordani 101",45.82406,8.790337,bus,1,16,6
+mdb-1059,Autolinee Varesine,U198,"Varese, Giordani 152",45.822075,8.788663,bus,1,32,6
+mdb-1059,Autolinee Varesine,U199,"Varese, Giordani 66/A",45.82594,8.79247,bus,1,16,6
+mdb-1059,Autolinee Varesine,U2,"Varese, Aguggiari 6/Beccaria",45.82169,8.82544,bus,7,115,65
+mdb-1059,Autolinee Varesine,U20,"Varese, Appiani fr. 18",45.833594,8.823706,bus,2,24,13
+mdb-1059,Autolinee Varesine,U200,"Varese, Giordani 43",45.8263,8.793052,bus,1,16,6
+mdb-1059,Autolinee Varesine,U201,"Varese, Giordani 86/Campanile",45.824441,8.790643,bus,1,16,6
+mdb-1059,Autolinee Varesine,U202,"Varese, Goldoni fr. 14",45.809803,8.834894,bus,2,28,14
+mdb-1059,Autolinee Varesine,U203,"Varese, Guercino fr. 39",45.829058,8.813954,bus,1,46,20
+mdb-1059,Autolinee Varesine,U204,"Varese, Guercino 3",45.830472,8.818276,bus,1,47,20
+mdb-1059,Autolinee Varesine,U205,"Varese, Guercino 37",45.829179,8.814241,bus,1,47,20
+mdb-1059,Autolinee Varesine,U206,"Varese, Guercino 4",45.83045,8.818237,bus,1,46,20
+mdb-1059,Autolinee Varesine,U207,"Varese, Ippodromo fr. M.Liberta',Bettole",45.830292,8.826232,bus,2,26,13
+mdb-1059,Autolinee Varesine,U208,"Varese, Ippodromo/Martiri della Liberta'",45.830302,8.826002,bus,2,28,13
+mdb-1059,Autolinee Varesine,U209,"Varese, Isonzo/Castiglioni",45.827771,8.826871,bus,2,28,13
+mdb-1059,Autolinee Varesine,U21,"Varese, Appiani 18",45.833567,8.824145,bus,2,24,13
+mdb-1059,Autolinee Varesine,U210,"Varese, Isonzo fr. Masaccio",45.828087,8.827228,bus,2,26,13
+mdb-1059,Autolinee Varesine,U211,"Varese, Ledro fr. 5,Distributore",45.819931,8.839794,bus,1,47,18
+mdb-1059,Autolinee Varesine,U212,"Varese, Leonardo Da Vinci/Biroldi",45.815072,8.835134,bus,2,56,32
+mdb-1059,Autolinee Varesine,U213,"Varese, Leonardo Da Vinci 19",45.815468,8.835211,bus,2,52,33
+mdb-1059,Autolinee Varesine,U214,"Varese, Liberta'/Montebello",45.817557,8.81392,bus,3,24,13
+mdb-1059,Autolinee Varesine,U215,"Varese, Biancamano/Palmieri,Lissago",45.811217,8.785754,bus,1,43,18
+mdb-1059,Autolinee Varesine,U216,"Varese, Palmieri/Biancamano,Lissago",45.811091,8.785923,bus,1,46,18
+mdb-1059,Autolinee Varesine,U217,"Varese, Lungolago/Agello",45.80906,8.779089,bus,1,43,18
+mdb-1059,Autolinee Varesine,U218,"Varese, Lungolago/Baracca",45.809812,8.775074,bus,1,43,18
+mdb-1059,Autolinee Varesine,U219,"Varese, Lungolago fr. Agello",45.808844,8.779952,bus,1,45,18
+mdb-1059,Autolinee Varesine,U22,"Varese, Oriani,Avigno",45.839088,8.797255,bus,3,74,40
+mdb-1059,Autolinee Varesine,U220,"Varese, Lungolago fr. Baracca",45.809824,8.774675,bus,1,45,18
+mdb-1059,Autolinee Varesine,U221,"Varese, Lungolago fr. Duca Abruzzi",45.810839,8.769112,bus,1,45,18
+mdb-1059,Autolinee Varesine,U222,"Varese, Macchi fr. 107",45.804376,8.784318,bus,1,89,36
+mdb-1059,Autolinee Varesine,U223,"Varese, Macchi fr. 91",45.80618,8.7846,bus,1,89,36
+mdb-1059,Autolinee Varesine,U224,"Varese, Macchi fr. Da Giussano",45.809875,8.794569,bus,1,46,18
+mdb-1059,Autolinee Varesine,U225,"Varese, Macchi 52/Ferravilla",45.809767,8.793452,bus,1,43,18
+mdb-1059,Autolinee Varesine,U226,"Varese, Magenta 36,Ponte FN",45.812882,8.83286,bus,2,80,24
+mdb-1059,Autolinee Varesine,U227,"Varese, Magenta 37,Ponte FN",45.813229,8.832632,bus,4,109,39
+mdb-1059,Autolinee Varesine,U228,"Varese, Maggiore/Tasso",45.794293,8.810246,bus,2,28,14
+mdb-1059,Autolinee Varesine,U229,"Varese, Manin fr. 79",45.838913,8.806447,bus,2,17,0
+mdb-1059,Autolinee Varesine,U23,"Varese, Belforte,Cimitero",45.808773,8.856318,bus,1,27,17
+mdb-1059,Autolinee Varesine,U230,"Varese, Manin/Valverde,Palasport",45.835443,8.803181,bus,4,39,0
+mdb-1059,Autolinee Varesine,U231,"Varese, Manin,Palasport,licei Masnago",45.835605,8.80297,bus,5,46,36
+mdb-1059,Autolinee Varesine,U232,"Varese, Manin 81",45.839077,8.806691,bus,3,18,6
+mdb-1059,Autolinee Varesine,U233,"Varese, Marzorati fr. Zara",45.823486,8.820412,bus,1,46,20
+mdb-1059,Autolinee Varesine,U234,"Varese, Marzorati fr. Centro Sportivo",45.827003,8.816044,bus,1,47,20
+mdb-1059,Autolinee Varesine,U235,"Varese, Marzorati,Centro Sportivo",45.8267,8.816354,bus,1,46,20
+mdb-1059,Autolinee Varesine,U236,"Varese, Marzorati 24/Zara",45.823288,8.820625,bus,1,47,20
+mdb-1059,Autolinee Varesine,U237,"Varese, Maspero/Kennedy,Stazione FS FN",45.81752,8.832983,bus,2,66,33
+mdb-1059,Autolinee Varesine,U238,"Varese, Maspero fr. 25",45.816602,8.836414,bus,1,0,0
+mdb-1059,Autolinee Varesine,U239,"Varese, Maspero 10",45.816805,8.834938,bus,2,66,32
+mdb-1059,Autolinee Varesine,U24,"Varese, Belforte 250",45.80569,8.862086,bus,1,33,9
+mdb-1059,Autolinee Varesine,U240,"Varese, Maspero,Cimitero Giubiano",45.816223,8.840464,bus,1,0,0
+mdb-1059,Autolinee Varesine,U241,"Varese, Monte Nero,Cascina Mentasti,MCTC",45.81312,8.861274,bus,1,67,19
+mdb-1059,Autolinee Varesine,U242,"Varese, Milano 15 fr. Stazione FN",45.81909,8.83246,bus,3,146,58
+mdb-1059,Autolinee Varesine,U243,"Varese, Monfalcone/Bernasconi",45.83202,8.850384,bus,1,52,20
+mdb-1059,Autolinee Varesine,U245,"Varese, Monte Generoso 44/Vigno'",45.796319,8.854723,bus,2,93,65
+mdb-1059,Autolinee Varesine,U246,"Varese, Monte Generoso 71,ATS",45.798472,8.855012,bus,2,63,32
+mdb-1059,Autolinee Varesine,U247,"Varese, Monte Generoso 84 fr. ATS",45.798728,8.854911,bus,2,63,33
+mdb-1059,Autolinee Varesine,U248,"Varese, Monte Generoso 88/Carnia",45.79918,8.856875,bus,2,50,33
+mdb-1059,Autolinee Varesine,U249,"Varese, Monte Golico/Belforte",45.821275,8.838734,bus,2,93,40
+mdb-1059,Autolinee Varesine,U25,"Varese, Belforte fr. 250",45.805595,8.862436,bus,1,34,10
+mdb-1059,Autolinee Varesine,U250,"Varese, Montebello/Daverio",45.815439,8.813259,bus,2,24,13
+mdb-1059,Autolinee Varesine,U251,"Varese, Montebello/della Liberta'",45.817593,8.814125,bus,2,24,13
+mdb-1059,Autolinee Varesine,U252,"Varese, Montello/Mameli,Scuola Europea",45.831531,8.80945,bus,1,93,40
+mdb-1059,Autolinee Varesine,U253,"Varese, Montello 61 fr. Romans sur Isere",45.831763,8.814556,bus,1,46,20
+mdb-1059,Autolinee Varesine,U254,"Varese, Montello 96/Romans sur Isere",45.831746,8.813785,bus,1,47,20
+mdb-1059,Autolinee Varesine,U255,"Varese, Morandi 12",45.822442,8.822062,bus,2,91,40
+mdb-1059,Autolinee Varesine,U256,"Varese, Morandi 9",45.822723,8.821345,bus,3,96,40
+mdb-1059,Autolinee Varesine,U257,"Varese, Morosini,Stazione FS FN",45.817433,8.831431,bus,5,211,91
+mdb-1059,Autolinee Varesine,U258,"Varese, Olona,Mulini Grassi",45.845686,8.82535,bus,2,91,40
+mdb-1059,Autolinee Varesine,U259,"Varese, Orrigoni 6",45.81642,8.831027,bus,4,107,37
+mdb-1059,Autolinee Varesine,U26,"Varese, Belforte fr. Del Lazzaretto",45.814899,8.849428,bus,1,47,18
+mdb-1059,Autolinee Varesine,U260,"Varese, Trieste,Stazione FS",45.816521,8.832428,bus,10,215,77
+mdb-1059,Autolinee Varesine,U261,"Varese, Piatti,Palasport",45.836716,8.804568,bus,5,83,0
+mdb-1059,Autolinee Varesine,U262,"Varese, Palmieri fr. 23",45.808347,8.784243,bus,1,43,18
+mdb-1059,Autolinee Varesine,U263,"Varese, Palmieri 23",45.808379,8.784262,bus,1,46,18
+mdb-1059,Autolinee Varesine,U264,"Varese, Per Bregazzana 19/Molinetto",45.845975,8.8107,bus,1,16,6
+mdb-1059,Autolinee Varesine,U265,"Varese, Per Bregazzana 32 fr. Martica",45.847407,8.817374,bus,1,16,6
+mdb-1059,Autolinee Varesine,U266,"Varese, Per Bregazzana fr. 19",45.846089,8.810644,bus,1,16,6
+mdb-1059,Autolinee Varesine,U267,"Varese, Per Bregazzana fr. 32/Martica",45.847402,8.817121,bus,1,16,6
+mdb-1059,Autolinee Varesine,U268,"Varese, Pergine fr. 5,Scuola Media",45.829795,8.851318,bus,1,49,20
+mdb-1059,Autolinee Varesine,U269,"Varese, Pergine 3/Rovereto",45.829594,8.851245,bus,1,52,20
+mdb-1059,Autolinee Varesine,U27,"Varese, Belforte fr. Merini",45.82266,8.83692,bus,3,91,38
+mdb-1059,Autolinee Varesine,U270,"Varese, Peschiera,Centro Commerciale",45.809143,8.863802,bus,1,34,10
+mdb-1059,Autolinee Varesine,U271,"Varese, Piave 4",45.815509,8.831635,bus,4,107,37
+mdb-1059,Autolinee Varesine,U272,"Varese, Piemonte fr. 27",45.8281,8.799473,bus,1,16,6
+mdb-1059,Autolinee Varesine,U273,"Varese, Piemonte 27",45.82815,8.79942,bus,1,16,6
+mdb-1059,Autolinee Varesine,U274,"Varese, Piemonte 4",45.827446,8.800938,bus,1,16,6
+mdb-1059,Autolinee Varesine,U275,"Varese, Montanari,Prima Cappella",45.850194,8.794843,bus,1,69,33
+mdb-1059,Autolinee Varesine,U276,"Varese, Montanari/Velate,Prima Cappella",45.850432,8.794716,bus,2,109,33
+mdb-1059,Autolinee Varesine,U277,"Varese, Prima Cappella/Quintino Sella",45.848876,8.797526,bus,1,49,33
+mdb-1059,Autolinee Varesine,U278,"Varese, Quintino Sella/Prima Cappella",45.848892,8.797971,bus,1,47,33
+mdb-1059,Autolinee Varesine,U279,"Varese, Quintino Sella fr. 28/Adige",45.846555,8.797524,bus,1,49,33
+mdb-1059,Autolinee Varesine,U28,"Varese, Belforte 99/Laurana",45.81825,8.84414,bus,1,47,18
+mdb-1059,Autolinee Varesine,U280,"Varese, Quintino Sella 30/Adige",45.846618,8.797372,bus,1,47,33
+mdb-1059,Autolinee Varesine,U281,"Varese, Robarello/Virgilio",45.844539,8.806168,bus,1,16,6
+mdb-1059,Autolinee Varesine,U282,"Varese, Virgilio 15 fr. Milite Ignoto",45.840113,8.810887,bus,2,64,40
+mdb-1059,Autolinee Varesine,U283,"Varese, Virgilio/Milite Ignoto",45.840159,8.810798,bus,2,66,40
+mdb-1059,Autolinee Varesine,U284,"Varese, Rovereto,S.Fermo",45.831799,8.845765,bus,1,101,40
+mdb-1059,Autolinee Varesine,U285,"Varese, S.Giusto 15/Parenzo",45.814486,8.836659,bus,2,52,33
+mdb-1059,Autolinee Varesine,U286,"Varese, S.Giusto 6",45.814409,8.836928,bus,2,56,32
+mdb-1059,Autolinee Varesine,U287,"Varese, Pogliaghi,S.Monte",45.863786,8.791819,bus,2,52,44
+mdb-1059,Autolinee Varesine,U288,"Varese, Sacco/Bernascone",45.818338,8.824872,bus,5,162,62
+mdb-1059,Autolinee Varesine,U289,"Varese, Sacco/Robbioni",45.818766,8.824036,bus,6,159,55
+mdb-1059,Autolinee Varesine,U29,"Varese, Belforte 207/Ruffini",45.812644,8.853046,bus,1,47,18
+mdb-1059,Autolinee Varesine,U290,"Varese, Saffi/Borghi",45.83455,8.795962,bus,1,39,25
+mdb-1059,Autolinee Varesine,U291,"Varese, Saffi fr. 147",45.839633,8.795956,bus,2,45,24
+mdb-1059,Autolinee Varesine,U292,"Varese, Saffi fr. Oriani",45.838768,8.796661,bus,2,45,25
+mdb-1059,Autolinee Varesine,U293,"Varese, Saffi fr. Sarca",45.841884,8.792937,bus,2,45,25
+mdb-1059,Autolinee Varesine,U294,"Varese, Saffi/Po",45.844176,8.792262,bus,2,45,24
+mdb-1059,Autolinee Varesine,U295,"Varese, Saffi/Sarca",45.841988,8.792902,bus,2,45,24
+mdb-1059,Autolinee Varesine,U296,"Varese, Saffi/Vivaldi",45.83547,8.795929,bus,1,38,24
+mdb-1059,Autolinee Varesine,U297,"Varese, Saffi 150/Carrano",45.838015,8.796713,bus,3,82,44
+mdb-1059,Autolinee Varesine,U298,"Varese, Saffi 185 fr. Po",45.844039,8.792215,bus,2,45,25
+mdb-1059,Autolinee Varesine,U299,"Varese, Salvore fr. 20",45.813932,8.838888,bus,1,0,0
+mdb-1059,Autolinee Varesine,U3,"Varese, Aguggiari fr. Vannucci",45.836773,8.816855,bus,4,65,39
+mdb-1059,Autolinee Varesine,U30,"Varese, Belforte/Valle Venosta",45.812298,8.853232,bus,1,47,18
+mdb-1059,Autolinee Varesine,U300,"Varese, Borromini/Sangallo",45.837572,8.821551,bus,2,48,26
+mdb-1059,Autolinee Varesine,U301,"Varese, Sangallo fr. Bernini",45.83684,8.821318,bus,2,24,13
+mdb-1059,Autolinee Varesine,U302,"Varese, Sanvito fr. Nicotera",45.82318,8.81526,bus,1,72,25
+mdb-1059,Autolinee Varesine,U303,"Varese, Sanvito/Castoldi",45.824048,8.81227,bus,1,72,24
+mdb-1059,Autolinee Varesine,U304,"Varese, Sanvito/D'acquisto",45.822257,8.817845,bus,1,72,24
+mdb-1059,Autolinee Varesine,U305,"Varese, Sanvito fr. 110/Campigli,Masnago",45.825938,8.804381,bus,2,88,24
+mdb-1059,Autolinee Varesine,U306,"Varese, Sanvito/Monte Tabor",45.823936,8.81223,bus,1,72,25
+mdb-1059,Autolinee Varesine,U307,"Varese, Sanvito 56/Nicotera",45.823166,8.815596,bus,1,72,24
+mdb-1059,Autolinee Varesine,U308,"Varese, Sanvito/Oldofredi",45.825128,8.807377,bus,1,72,24
+mdb-1059,Autolinee Varesine,U309,"Varese, Sanvito/Proserpio",45.82472,8.80963,bus,1,72,24
+mdb-1059,Autolinee Varesine,U31,"Varese, Belforte 106/Folgaria",45.816582,8.846507,bus,1,47,18
+mdb-1059,Autolinee Varesine,U310,"Varese, Sanvito/Risorgimento",45.821848,8.818297,bus,1,72,25
+mdb-1059,Autolinee Varesine,U311,"Varese, Sanvito/XXV Aprile",45.8197,8.82125,bus,5,162,62
+mdb-1059,Autolinee Varesine,U312,"Varese, Sanvito 10/Marcello",45.8197,8.82138,bus,6,159,55
+mdb-1059,Autolinee Varesine,U313,"Varese, Sanvito 110/Campigli,Masnago",45.82546,8.805451,bus,1,72,25
+mdb-1059,Autolinee Varesine,U314,"Varese, Sanvito 115/Piemonte",45.826934,8.802406,bus,2,88,31
+mdb-1059,Autolinee Varesine,U315,"Varese, Sanvito 75 fr. Oldofredi",45.825006,8.808035,bus,1,72,25
+mdb-1059,Autolinee Varesine,U316,"Varese, Canottieri/Dei Prati,Schiranna",45.802993,8.78278,bus,1,89,36
+mdb-1059,Autolinee Varesine,U317,"Varese, Sorrisole fr. 39",45.836805,8.80862,bus,1,16,0
+mdb-1059,Autolinee Varesine,U318,"Varese, Sorrisole fr. Manin",45.837376,8.805501,bus,1,16,0
+mdb-1059,Autolinee Varesine,U319,"Varese, Sorrisole/Manin",45.837384,8.805459,bus,1,16,0
+mdb-1059,Autolinee Varesine,U320,"Varese, Sorrisole 39",45.836818,8.808549,bus,1,16,0
+mdb-1059,Autolinee Varesine,U321,"Varese, Stadio fr. 36",45.835611,8.801176,bus,2,43,20
+mdb-1059,Autolinee Varesine,U322,"Varese, Stadio fr. Palasport",45.835047,8.802292,bus,2,43,20
+mdb-1059,Autolinee Varesine,U323,"Varese, Stadio/Palasport",45.835165,8.80229,bus,2,44,20
+mdb-1059,Autolinee Varesine,U324,"Varese, Stadio 36",45.835644,8.80109,bus,2,44,20
+mdb-1059,Autolinee Varesine,U325,"Varese, Tarvisio fr. Val di Sole",45.833412,8.84872,bus,1,52,40
+mdb-1059,Autolinee Varesine,U326,"Varese, Tarvisio fr. Presolana",45.831636,8.84799,bus,1,100,20
+mdb-1059,Autolinee Varesine,U327,"Varese, Tarvisio/Presolana",45.831568,8.848023,bus,1,1,20
+mdb-1059,Autolinee Varesine,U328,"Varese, Tarvisio/Val di Sole",45.833599,8.848306,bus,1,49,0
+mdb-1059,Autolinee Varesine,U329,"Varese, Tarvisio 4",45.832566,8.850028,bus,1,49,20
+mdb-1059,Autolinee Varesine,U33,"Varese, Belforte 145/Coni Zugna",45.816939,8.846165,bus,1,47,18
+mdb-1059,Autolinee Varesine,U330,"Varese, Tasso,Capolago,Campo Sportivo",45.795995,8.813055,bus,2,28,14
+mdb-1059,Autolinee Varesine,U331,"Varese, Tasso/dei Boderi",45.797399,8.816443,bus,2,27,13
+mdb-1059,Autolinee Varesine,U332,"Varese, Tasso fr. 7",45.797625,8.832994,bus,2,27,13
+mdb-1059,Autolinee Varesine,U333,"Varese, Tasso fr. Campo Sportivo",45.79628,8.813109,bus,2,27,13
+mdb-1059,Autolinee Varesine,U334,"Varese, Tasso fr. 41/Stoppiani,Cartabbia",45.799347,8.828574,bus,2,27,13
+mdb-1059,Autolinee Varesine,U335,"Varese, Tasso/Novellina",45.797869,8.81762,bus,2,28,14
+mdb-1059,Autolinee Varesine,U336,"Varese, Tasso 41/Prati,Cartabbia",45.79929,8.82851,bus,2,28,14
+mdb-1059,Autolinee Varesine,U337,"Varese, Tasso 64",45.800299,8.823191,bus,2,27,13
+mdb-1059,Autolinee Varesine,U339,"Varese, Trolli/Daverio",45.814518,8.807809,bus,1,50,18
+mdb-1059,Autolinee Varesine,U34,"Varese, Belforte 150/Del Lazzaretto",45.814898,8.849165,bus,1,47,18
+mdb-1059,Autolinee Varesine,U340,"Varese, Uberti fr. 6",45.806681,8.832601,bus,2,27,13
+mdb-1059,Autolinee Varesine,U341,"Varese, Uberti 6",45.806772,8.832662,bus,2,28,14
+mdb-1059,Autolinee Varesine,U342,"Varese, Valcamonica",45.832116,8.85214,bus,1,49,20
+mdb-1059,Autolinee Varesine,U343,"Varese, Valganna 125",45.833093,8.834417,bus,2,47,20
+mdb-1059,Autolinee Varesine,U344,"Varese, Valganna/Canova",45.826562,8.835146,bus,2,47,20
+mdb-1059,Autolinee Varesine,U345,"Varese, Valganna fr. 139",45.833367,8.834447,bus,2,44,20
+mdb-1059,Autolinee Varesine,U346,"Varese, Valganna fr. 165,Bettole",45.835704,8.832,bus,2,44,20
+mdb-1059,Autolinee Varesine,U347,"Varese, Valganna 128 fr. Butti,Bettole",45.831568,8.834689,bus,2,44,20
+mdb-1059,Autolinee Varesine,U348,"Varese, Valganna 159/Ferraris,Bettole",45.835556,8.832178,bus,2,47,20
+mdb-1059,Autolinee Varesine,U349,"Varese, Valganna 19",45.828125,8.835006,bus,2,47,20
+mdb-1059,Autolinee Varesine,U35,"Varese, Belforte 198,Cascina Giunta",45.810887,8.854351,bus,1,47,18
+mdb-1059,Autolinee Varesine,U350,"Varese, Valganna 34,Supermercato",45.828008,8.835162,bus,2,44,20
+mdb-1059,Autolinee Varesine,U351,"Varese, Valganna 41/Montorfano",45.829915,8.834804,bus,2,47,20
+mdb-1059,Autolinee Varesine,U352,"Varese, Valganna 60 fr. Ippodromo",45.829734,8.83488,bus,2,44,20
+mdb-1059,Autolinee Varesine,U353,"Varese, Valganna 97/Butti,Bettole",45.83194,8.83458,bus,2,47,20
+mdb-1059,Autolinee Varesine,U354,"Varese, S.Stefano,Velate",45.84587,8.791663,bus,2,90,49
+mdb-1059,Autolinee Varesine,U355,"Varese, Vellone fr. 34",45.836805,8.799224,bus,2,43,20
+mdb-1059,Autolinee Varesine,U356,"Varese, Vellone 34",45.836922,8.79924,bus,2,44,20
+mdb-1059,Autolinee Varesine,U357,"Varese, Veratti fr. 28/S.Bosco",45.82122,8.82524,bus,8,226,99
+mdb-1059,Autolinee Varesine,U358,"Varese, Veratti/Sacco",45.81876,8.8252,bus,8,226,99
+mdb-1059,Autolinee Varesine,U359,"Varese, Veratti 14/Del Cairo",45.819785,8.825187,bus,8,207,105
+mdb-1059,Autolinee Varesine,U36,"Varese, Belforte 235,Cascina Giunta",45.811023,8.854343,bus,1,47,18
+mdb-1059,Autolinee Varesine,U360,"Varese, Vigevano/Del Molino",45.809212,8.787375,bus,1,43,18
+mdb-1059,Autolinee Varesine,U361,"Varese, Virgilio 26,S.Ambrogio",45.841803,8.808826,bus,2,63,39
+mdb-1059,Autolinee Varesine,U362,"Varese, Virgilio 27,S.Ambrogio",45.841834,8.808605,bus,2,65,39
+mdb-1059,Autolinee Varesine,U363,"Varese, Virgilio 47/Ausonio,S.Ambrogio",45.843367,8.807165,bus,2,65,39
+mdb-1059,Autolinee Varesine,U364,"Varese, Virgilio 54/Robarello,S.Ambrogio",45.843519,8.807159,bus,2,63,39
+mdb-1059,Autolinee Varesine,U365,"Varese, Virgilio 84/Archimede,Fogliaro",45.84545,8.80283,bus,1,47,33
+mdb-1059,Autolinee Varesine,U366,"Varese, Virgilio 79/Pitagora,Fogliaro",45.845457,8.8027,bus,1,49,33
+mdb-1059,Autolinee Varesine,U367,"Varese, V. Veneto 9",45.817274,8.829859,bus,11,402,162
+mdb-1059,Autolinee Varesine,U368,"Varese, XXV Aprile/Dante",45.819847,8.819044,bus,5,87,31
+mdb-1059,Autolinee Varesine,U369,"Varese, XXV Aprile fr. Giuliani",45.818969,8.816,bus,5,87,31
+mdb-1059,Autolinee Varesine,U370,"Varese, XXV Aprile/Giuliani",45.81911,8.81659,bus,4,90,37
+mdb-1059,Autolinee Varesine,U371,"Varese, XXV Aprile/Sanvito",45.82,8.8195,bus,4,90,37
+mdb-1059,Autolinee Varesine,U372,"Varese, Stazione Funicolare Vellone",45.858365,8.787892,bus,1,40,42
+mdb-1059,Autolinee Varesine,U373,"Varese, Guicciardini fr.Osp. Circolo",45.80739,8.84039,bus,1,8,0
+mdb-1059,Autolinee Varesine,U374,"Varese, Guicciardini,Osp.Circolo",45.807343,8.841182,bus,1,8,0
+mdb-1059,Autolinee Varesine,U377,"Varese, Giordani fr. 8",45.827821,8.798055,bus,1,16,6
+mdb-1059,Autolinee Varesine,U378,"Varese, Dalmazia fr. Misurina",45.82313,8.83792,bus,1,49,20
+mdb-1059,Autolinee Varesine,U379,"Varese, De Gasperi,Park and Bus",45.833106,8.800127,bus,2,35,1
+mdb-1059,Autolinee Varesine,U38,"Varese, Belforte 70/Podgora",45.818127,8.843976,bus,1,47,18
+mdb-1059,Autolinee Varesine,U380,"Varese, Carnia 132 fr. Rodari",45.807567,8.849454,bus,1,46,32
+mdb-1059,Autolinee Varesine,U381,"Varese, Belforte 71/Molina",45.819288,8.842472,bus,1,47,18
+mdb-1059,Autolinee Varesine,U39,"Varese, Bernini 67/Ronchetto Fe'",45.836899,8.819244,bus,2,24,13
+mdb-1059,Autolinee Varesine,U4,"Varese, Aguggiari fr. Veronese",45.827896,8.82407,bus,7,115,65
+mdb-1059,Autolinee Varesine,U40,"Varese, Litta,Biumo Superiore",45.825449,8.829117,bus,2,54,26
+mdb-1059,Autolinee Varesine,U41,"Varese, Generoso/Nabresina,Bizzozero",45.793857,8.853016,bus,2,126,65
+mdb-1059,Autolinee Varesine,U42,"Varese, Per Lozza,Bizzozero",45.784415,8.853688,bus,1,145,49
+mdb-1059,Autolinee Varesine,U43,"Varese, Bossi,Bobbiate",45.810769,8.799222,bus,1,50,18
+mdb-1059,Autolinee Varesine,U44,"Varese, Daverio 146,Bobbiate",45.811328,8.799977,bus,1,46,18
+mdb-1059,Autolinee Varesine,U45,"Varese, Bolchini/De Gasperi",45.832747,8.800752,bus,3,49,20
+mdb-1059,Autolinee Varesine,U46,"Varese, Bolchini fr. De Gasperi",45.83282,8.800834,bus,3,45,20
+mdb-1059,Autolinee Varesine,U47,"Varese, Borghi/Saffi,Masnago",45.833654,8.797427,bus,2,33,6
+mdb-1059,Autolinee Varesine,U48,"Varese, Borghi/Alesini",45.834545,8.792098,bus,2,72,31
+mdb-1059,Autolinee Varesine,U49,"Varese, Borghi/De Gasperi,Masnago",45.833433,8.798471,bus,1,34,0
+mdb-1059,Autolinee Varesine,U5,"Varese, Aguggiari/Montello",45.828947,8.823654,bus,7,131,59
+mdb-1059,Autolinee Varesine,U50,"Varese, Borghi fr. Alesini",45.83452,8.792283,bus,1,72,24
+mdb-1059,Autolinee Varesine,U51,"Varese, Borri 231,BTicino,Bizzozero",45.793926,8.847774,bus,1,73,25
+mdb-1059,Autolinee Varesine,U52,"Varese, Borri/Buenos Aires",45.805016,8.839699,bus,1,72,24
+mdb-1059,Autolinee Varesine,U53,"Varese, Borri 133,Casa Rip. Molina,Bizz.",45.80075,8.842899,bus,1,73,25
+mdb-1059,Autolinee Varesine,U54,"Varese, Borri/Cassiodoro",45.805344,8.839575,bus,1,73,25
+mdb-1059,Autolinee Varesine,U55,"Varese, Borri,Chiesa Frati Cappuccini",45.803103,8.84142,bus,1,72,24
+mdb-1059,Autolinee Varesine,U56,"Varese, Borri,Chiesa S.Carlo",45.799977,8.843041,bus,1,72,24
+mdb-1059,Autolinee Varesine,U57,"Varese, Borri/Del Bacino",45.794261,8.846686,bus,1,72,24
+mdb-1059,Autolinee Varesine,U58,"Varese, Borri 156 fr. Rossi,Bizzozero",45.798545,8.843529,bus,1,72,24
+mdb-1059,Autolinee Varesine,U59,"Varese, Borri fr. BTicino,Bizzozero",45.793577,8.848338,bus,1,72,24
+mdb-1059,Autolinee Varesine,U6,"Varese, Aguggiari/Nuvolone",45.832598,8.821747,bus,4,65,39
+mdb-1059,Autolinee Varesine,U60,"Varese, Borri fr. Catalani",45.810384,8.835414,bus,2,80,24
+mdb-1059,Autolinee Varesine,U61,"Varese, Borri fr. Ospedale di Circolo",45.808078,8.837077,bus,2,80,24
+mdb-1059,Autolinee Varesine,U62,"Varese, Borri,Ospedale di Circolo",45.80786,8.83739,bus,2,81,25
+mdb-1059,Autolinee Varesine,U63,"Varese, Borri/Parini",45.802767,8.841876,bus,1,73,25
+mdb-1059,Autolinee Varesine,U64,"Varese, Borri/S.Maria Maddalena",45.795994,8.844345,bus,1,72,24
+mdb-1059,Autolinee Varesine,U65,"Varese, Borri/Settimo",45.79084,8.849346,bus,1,72,24
+mdb-1059,Autolinee Varesine,U66,"Varese, Borri 19/Catalani",45.809858,8.835844,bus,2,81,25
+mdb-1059,Autolinee Varesine,U67,"Varese, Borri 159/Rossi,Bizzozero",45.798157,8.843754,bus,1,73,25
+mdb-1059,Autolinee Varesine,U68,"Varese, Borri 191/Iacopino da Tradate",45.796208,8.844369,bus,1,73,25
+mdb-1059,Autolinee Varesine,U69,"Varese, Borri 215",45.794449,8.846214,bus,1,73,25
+mdb-1059,Autolinee Varesine,U7,"Varese, Aguggiari 175/Palazzi",45.833845,8.820184,bus,3,67,33
+mdb-1059,Autolinee Varesine,U70,"Varese, Borri 267,Conte Verde",45.791457,8.849855,bus,1,73,25
+mdb-1059,Autolinee Varesine,U71,"Varese, Borri 331 fr. Aurora,Bizzozero",45.786883,8.85081,bus,1,73,25
+mdb-1059,Autolinee Varesine,U72,"Varese, Borri 388/Aurora,Bizzozero",45.785561,8.851553,bus,1,72,24
+mdb-1059,Autolinee Varesine,U73,"Varese, Borromini/Bernini",45.837106,8.820687,bus,2,24,13
+mdb-1059,Autolinee Varesine,U74,"Varese, Limido,Bosto",45.810853,8.833661,bus,2,28,14
+mdb-1059,Autolinee Varesine,U75,"Varese, S.Imerio,Bosto",45.811908,8.832642,bus,2,27,13
+mdb-1059,Autolinee Varesine,U76,"Varese, Mondino,Cimitero Bregazzana",45.847392,8.821071,bus,1,32,6
+mdb-1059,Autolinee Varesine,U77,"Varese, Mondino/Magnani,Bregazzana",45.84834,8.819812,bus,1,16,6
+mdb-1059,Autolinee Varesine,U78,"Varese, Per Bregazzana 2/Magnani",45.848265,8.819912,bus,1,16,6
+mdb-1059,Autolinee Varesine,U79,"Varese, Brennero/Belmonte",45.826173,8.849177,bus,1,49,20
+mdb-1059,Autolinee Varesine,U8,"Varese, Aguggiari/Vannucci",45.836812,8.81663,bus,4,79,33
+mdb-1059,Autolinee Varesine,U80,"Varese, Brennero 47/Torbole",45.826142,8.848968,bus,1,52,20
+mdb-1059,Autolinee Varesine,U81,"Varese, Brennero 78/Mori",45.8249,8.846462,bus,1,49,20
+mdb-1059,Autolinee Varesine,U82,"Varese, Buccari 33",45.84358,8.824661,bus,2,44,20
+mdb-1059,Autolinee Varesine,U83,"Varese, Buccari fr. 33",45.843227,8.824455,bus,2,47,20
+mdb-1059,Autolinee Varesine,U85,"Varese, Campo Dei Fiori,VII Cappella",45.856163,8.793431,bus,2,22,12
+mdb-1059,Autolinee Varesine,U86,"Varese, Campo Dei Fiori/Annunciazione",45.8511,8.795438,bus,2,22,12
+mdb-1059,Autolinee Varesine,U87,"Varese, Campo Dei Fiori/Ceppo",45.862518,8.787277,bus,1,5,9
+mdb-1059,Autolinee Varesine,U88,"Varese, Campo Dei Fiori,Grand Hotel",45.86556,8.779187,bus,1,10,18
+mdb-1059,Autolinee Varesine,U89,"Varese, Campo Dei Fiori fr. VII Cappella",45.855495,8.793465,bus,1,20,12
+mdb-1059,Autolinee Varesine,U9,"Varese, Aguggiari 114/Del Sarto",45.834145,8.819932,bus,4,65,39
+mdb-1059,Autolinee Varesine,U90,"Varese, Campo Dei Fiori 70",45.860391,8.782255,bus,1,5,9
+mdb-1059,Autolinee Varesine,U91,"Varese, Campo Dei Fiori fr. 42",45.859421,8.78389,bus,1,5,9
+mdb-1059,Autolinee Varesine,U92,"Varese, Campo Dei Fiori 75",45.860323,8.779066,bus,1,5,9
+mdb-1059,Autolinee Varesine,U93,"Varese, Campo Dei Fiori 42,Vil. Lorini",45.859367,8.783894,bus,1,5,9
+mdb-1059,Autolinee Varesine,U94,"Varese, Campo Dei Fiori bv. S.Monte",45.862576,8.787674,bus,1,21,13
+mdb-1059,Autolinee Varesine,U95,"Varese, Cadore 18 fr. Galmarini",45.812732,8.839208,bus,1,46,32
+mdb-1059,Autolinee Varesine,U96,"Varese, Cadore 55/Lazio",45.811966,8.840385,bus,1,46,32
+mdb-1059,Autolinee Varesine,U97,"Varese, Pesa,Calcinate degli Origoni",45.819787,8.787293,bus,1,32,6
+mdb-1059,Autolinee Varesine,U98,"Varese, Ponti,Calcinate del Pesce",45.814669,8.762615,bus,1,89,36
+mdb-1059,Autolinee Varesine,U99,"Varese, De Amicis,Capolago",45.794356,8.809566,bus,2,27,13

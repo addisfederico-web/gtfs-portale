@@ -1,0 +1,26 @@
+id_feed,gestore,id_fermata,nome,lat,lon,mezzi,linee,partenze_feriale,partenze_domenica
+tld-7005,Trasporto Ferroviario Toscano,ALB_22,Albergo (Xxx),43.386177,11.752205,bus,1,28,0
+tld-7005,Trasporto Ferroviario Toscano,AR-RFI_22,Arezzo Rfi,43.460996,11.87545,bus,2,60,0
+tld-7005,Trasporto Ferroviario Toscano,BAC_22,Baciano (Xxx),43.597013,11.871119,bus,1,32,0
+tld-7005,Trasporto Ferroviario Toscano,BIB_22,Bibbiena,43.693348,11.809633,bus,1,32,0
+tld-7005,Trasporto Ferroviario Toscano,CAL_22,Calbenzano (Xxx),43.614792,11.863551,bus,1,32,0
+tld-7005,Trasporto Ferroviario Toscano,CAP_22,Capolona,43.56368,11.856883,bus,1,32,0
+tld-7005,Trasporto Ferroviario Toscano,CC1_22,Arezzo Cc1 (Xxx),43.470106,11.867396,bus,1,32,0
+tld-7005,Trasporto Ferroviario Toscano,CC3_22,Puglia - Ceciliano (Xxx),43.49421,11.872591,bus,1,32,0
+tld-7005,Trasporto Ferroviario Toscano,CIV_22,Civitella Bp,43.401303,11.769394,bus,1,28,0
+tld-7005,Trasporto Ferroviario Toscano,COR_22,Bibbiena Corsalone,43.686002,11.825731,bus,1,32,0
+tld-7005,Trasporto Ferroviario Toscano,FOI_22,Foiano (Xxx),43.24051,11.796933,bus,1,26,0
+tld-7005,Trasporto Ferroviario Toscano,GIO_22,Giovi,43.526794,11.864625,bus,1,32,0
+tld-7005,Trasporto Ferroviario Toscano,LUC_22,Lucignano-Marciano,43.28855,11.771883,bus,1,26,0
+tld-7005,Trasporto Ferroviario Toscano,MEM_22,Memmenano (Xxx),43.711533,11.785723,bus,1,32,0
+tld-7005,Trasporto Ferroviario Toscano,MSS_22,Monte San Savino,43.332105,11.731699,bus,1,28,0
+tld-7005,Trasporto Ferroviario Toscano,PESCAIOLA_22,Arezzo Pescaiola,43.463338,11.858548,bus,1,28,0
+tld-7005,Trasporto Ferroviario Toscano,POP_22,Poppi,43.730225,11.768096,bus,1,32,0
+tld-7005,Trasporto Ferroviario Toscano,POR_22,Porrena,43.744583,11.74642,bus,1,32,0
+tld-7005,Trasporto Ferroviario Toscano,PRA_22,Pratovecchio,43.787857,11.723075,bus,1,32,0
+tld-7005,Trasporto Ferroviario Toscano,RAS_22,Rassina,43.649757,11.836475,bus,1,32,0
+tld-7005,Trasporto Ferroviario Toscano,SINALUNGA_22,Sinalunga Rfi,43.216404,11.744897,bus,1,26,0
+tld-7005,Trasporto Ferroviario Toscano,SMA_22,Santa Mama (Xxx),43.628097,11.853932,bus,1,32,0
+tld-7005,Trasporto Ferroviario Toscano,STIA_22,Stia,43.794886,11.715222,bus,1,32,0
+tld-7005,Trasporto Ferroviario Toscano,SUB_22,Subbiano,43.573835,11.865347,bus,1,32,0
+tld-7005,Trasporto Ferroviario Toscano,VCH_22,Via Chiari (Xxx),43.457167,11.827227,bus,1,28,0

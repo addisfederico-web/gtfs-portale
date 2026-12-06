@@ -1,0 +1,26 @@
+id_feed,gestore,id_fermata,nome,lat,lon,mezzi,linee,partenze_feriale,partenze_domenica
+mdb-891,Alilaguna,AEROA,Aeroporto (A),45.500799,12.337204,traghetto,1,55,55
+mdb-891,Alilaguna,AEROBR,Aeroporto (BR),45.500747,12.337317,traghetto,1,64,64
+mdb-891,Alilaguna,ARSEDX,Arsenale (Fermata a destra),45.432895,12.348355,traghetto,1,31,31
+mdb-891,Alilaguna,ARSESX,Arsenale (Fermata a sinistra),45.432779,12.348544,traghetto,1,33,33
+mdb-891,Alilaguna,BACI,Bacini - Arsenale Nord,45.439188,12.357276,traghetto,1,64,64
+mdb-891,Alilaguna,CARE,Ca' Rezzonico,45.433285,12.327132,traghetto,1,55,55
+mdb-891,Alilaguna,FERR,Ferrovia Compartimentale (ex F30),45.439795,12.319153,traghetto,1,44,44
+mdb-891,Alilaguna,FTE9A,"F.te Nove ""A""",45.443943,12.339092,traghetto,2,68,68
+mdb-891,Alilaguna,GIGL,S. Maria del Giglio,45.431452,12.332637,traghetto,1,55,55
+mdb-891,Alilaguna,GIUD,Giudecca Hilton,45.428311,12.320154,traghetto,1,64,64
+mdb-891,Alilaguna,GUGLDX,Guglie (Fermata a destra),45.444296,12.32446,traghetto,1,28,28
+mdb-891,Alilaguna,GUGLSX,Guglie (Fermata a sinistra),45.444201,12.324718,traghetto,1,27,27
+mdb-891,Alilaguna,LSMEC,"Lido (S.M.E.) ""C""",45.417683,12.368217,traghetto,1,64,64
+mdb-891,Alilaguna,MCOLC,"Murano Colonna ""C""",45.451134,12.348564,traghetto,1,64,64
+mdb-891,Alilaguna,MORT,Madonna dell'Orto,45.44748,12.332783,traghetto,2,58,58
+mdb-891,Alilaguna,OSPE,Ospedale,45.440871,12.344759,traghetto,1,64,64
+mdb-891,Alilaguna,RIALA,"Rialto ""A""",45.436882,12.334633,traghetto,1,27,27
+mdb-891,Alilaguna,RIALB,"Rialto ""B""",45.437075,12.334775,traghetto,1,28,28
+mdb-891,Alilaguna,SANG,S. Angelo,45.435598,12.330402,traghetto,1,55,55
+mdb-891,Alilaguna,SMAR,S. Marco,45.43233,12.33798,traghetto,1,64,64
+mdb-891,Alilaguna,STAE,San Stae,45.441746,12.330798,traghetto,1,55,55
+mdb-891,Alilaguna,TRONDX,Tronchetto,45.440094,12.306348,traghetto,1,22,22
+mdb-891,Alilaguna,TRONSX,Tronchetto,45.440308,12.306533,traghetto,1,22,22
+mdb-891,Alilaguna,ZACB1,"S. Zaccaria ""B1""",45.433666,12.34424,traghetto,1,64,64
+mdb-891,Alilaguna,ZATT,Zattere Gesuati,45.429195,12.327404,traghetto,1,64,64

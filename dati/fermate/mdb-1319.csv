@@ -1,0 +1,314 @@
+id_feed,gestore,id_fermata,nome,lat,lon,mezzi,linee,partenze_feriale,partenze_domenica
+mdb-1319,Trenitalia,S01645_1,Milano P. Garibaldi,45.485032,9.187585,treno,1,2,2
+mdb-1319,Trenitalia,S01700_1,Milano C.Le,45.486321,9.204341,treno,1,1,1
+mdb-1319,Trenitalia,S01701_1,Milano Lambrate,45.484993,9.237231,treno,1,2,2
+mdb-1319,Trenitalia,S01820_1,Milano Rogoredo,45.433922,9.239011,treno,1,3,3
+mdb-1319,Trenitalia,S01825_1,Lodi,45.30915,9.497526,treno,1,3,3
+mdb-1319,Trenitalia,S01827_1,Casalpusterlengo,45.182549,9.653741,treno,1,1,1
+mdb-1319,Trenitalia,S01828_1,Codogno,45.155027,9.701414,treno,1,1,1
+mdb-1319,Trenitalia,S04220_1,Genova Sampierdarena,44.413174,8.887229,treno,1,1,1
+mdb-1319,Trenitalia,S04529_1,Albisola,44.334767,8.511976,treno,1,1,1
+mdb-1319,Trenitalia,S04530_1,Celle,44.342528,8.542473,treno,1,1,1
+mdb-1319,Trenitalia,S04531_1,Varazze,44.356923,8.566481,treno,1,1,1
+mdb-1319,Trenitalia,S04532_1,Cogoleto,44.389843,8.643795,treno,1,1,1
+mdb-1319,Trenitalia,S04533_1,Arenzano,44.403211,8.678126,treno,1,1,1
+mdb-1319,Trenitalia,S04534_1,Genova Voltri,44.428567,8.758064,treno,1,1,1
+mdb-1319,Trenitalia,S04535_1,Genova Pra,44.425544,8.789166,treno,1,1,1
+mdb-1319,Trenitalia,S04536_1,Genova Pegli,44.42633,8.81663,treno,1,1,1
+mdb-1319,Trenitalia,S04537_1,Genova Sestri P.,44.422442,8.847636,treno,1,1,1
+mdb-1319,Trenitalia,S04538_1,Genova Cornigliano,44.414847,8.864928,treno,1,1,1
+mdb-1319,Trenitalia,S04700_1,Genova P.Principe,44.417655,8.919592,treno,1,1,1
+mdb-1319,Trenitalia,S04702_1,Genova Brignole,44.40729,8.947569,treno,2,10,10
+mdb-1319,Trenitalia,S04703_1,Genova Sturla,44.398104,8.981424,treno,1,2,2
+mdb-1319,Trenitalia,S04704_1,Genova Quarto,44.388688,8.995973,treno,1,2,2
+mdb-1319,Trenitalia,S04705_1,Genova Quinto,44.385279,9.020439,treno,1,2,2
+mdb-1319,Trenitalia,S04707_1,Genova Nervi,44.381362,9.039788,treno,2,10,10
+mdb-1319,Trenitalia,S04709_1,Bogliasco,44.379542,9.065527,treno,1,1,1
+mdb-1319,Trenitalia,S04711_1,Pieve Ligure,44.37294,9.090328,treno,1,1,1
+mdb-1319,Trenitalia,S04712_1,Sori,44.370908,9.105101,treno,1,1,1
+mdb-1319,Trenitalia,S04714_1,Recco,44.361324,9.146727,treno,2,10,10
+mdb-1319,Trenitalia,S04716_1,Camogli S.F.,44.348262,9.156708,treno,1,2,2
+mdb-1319,Trenitalia,S04718_1,S.Margherita,44.336874,9.216582,treno,2,10,10
+mdb-1319,Trenitalia,S04720_1,Rapallo,44.351507,9.231225,treno,2,10,10
+mdb-1319,Trenitalia,S04721_1,Zoagli,44.335927,9.268434,treno,1,2,1
+mdb-1319,Trenitalia,S04722_1,Chiavari,44.315283,9.322453,treno,2,10,10
+mdb-1319,Trenitalia,S04723_1,Lavagna,44.305787,9.346333,treno,1,2,2
+mdb-1319,Trenitalia,S04725_1,Sestri Levante,44.276369,9.397552,treno,3,10,10
+mdb-1319,Trenitalia,S04726_1,Riva Trigoso,44.26402,9.429226,treno,2,1,0
+mdb-1319,Trenitalia,S04727_1,Moneglia,44.242527,9.486979,treno,2,1,1
+mdb-1319,Trenitalia,S04728_1,Deiva Marina,44.217349,9.519021,treno,2,1,1
+mdb-1319,Trenitalia,S04729_1,Framura,44.201955,9.555185,treno,2,1,1
+mdb-1319,Trenitalia,S04730_1,Bonassola,44.185027,9.58268,treno,2,1,1
+mdb-1319,Trenitalia,S04731_1,Levanto,44.174246,9.616061,treno,3,10,10
+mdb-1319,Trenitalia,S04732_1,Monterosso,44.14581,9.649035,treno,3,8,8
+mdb-1319,Trenitalia,S04733_1,Vernazza,44.135214,9.684665,treno,3,2,3
+mdb-1319,Trenitalia,S04734_1,Corniglia,44.119945,9.711168,treno,2,1,2
+mdb-1319,Trenitalia,S04735_1,Manarola,44.110039,9.727315,treno,2,2,3
+mdb-1319,Trenitalia,S04736_1,Riomaggiore,44.100495,9.736466,treno,2,7,7
+mdb-1319,Trenitalia,S04801_1,Savona,44.306902,8.470236,treno,1,1,1
+mdb-1319,Trenitalia,S05000_1,Piacenza,45.052418,9.706373,treno,1,3,3
+mdb-1319,Trenitalia,S05007_1,Fiorenzuola,44.928915,9.917335,treno,1,2,2
+mdb-1319,Trenitalia,S05009_1,Fidenza,44.867861,10.063501,treno,1,3,3
+mdb-1319,Trenitalia,S05014_1,Parma,44.810346,10.328308,treno,1,11,10
+mdb-1319,Trenitalia,S05043_1,Bologna C.Le,44.50622,11.342228,treno,2,34,15
+mdb-1319,Trenitalia,S05054_1,Imola,44.359553,11.718744,treno,1,0,0
+mdb-1319,Trenitalia,S05056_1,Castelbolognese,44.325496,11.804139,treno,1,0,0
+mdb-1319,Trenitalia,S05058_1,Faenza,44.293681,11.883276,treno,2,12,12
+mdb-1319,Trenitalia,S05059_1,Forli`,44.224259,12.054847,treno,1,0,0
+mdb-1319,Trenitalia,S05066_1,Cesena,44.145706,12.249824,treno,1,0,0
+mdb-1319,Trenitalia,S05071_1,Rimini,44.06402,12.573994,treno,1,0,0
+mdb-1319,Trenitalia,S05081_1,Bologna S.Vitale,44.496419,11.373251,treno,1,33,15
+mdb-1319,Trenitalia,S05110_1,Porretta Terme,44.155762,10.977868,treno,1,12,9
+mdb-1319,Trenitalia,S05112_1,Molino Del Pall.,44.099915,10.960991,treno,1,12,9
+mdb-1319,Trenitalia,S05113_1,Pracchia,44.055075,10.906964,treno,1,12,9
+mdb-1319,Trenitalia,S05115_1,Corbezzi,43.994177,10.91991,treno,1,12,9
+mdb-1319,Trenitalia,S05118_1,San Momme`,44.028135,10.914912,treno,1,12,9
+mdb-1319,Trenitalia,S05119_1,Biagioni Lagacci,44.086126,10.948143,treno,1,12,9
+mdb-1319,Trenitalia,S05122_1,Castagno,44.012319,10.91533,treno,1,12,9
+mdb-1319,Trenitalia,S05123_1,Ponte Venturina,44.128697,10.990703,treno,1,12,9
+mdb-1319,Trenitalia,S05130_1,S.Ruffillo,44.462674,11.372793,treno,1,33,15
+mdb-1319,Trenitalia,S05131_1,Pianoro,44.380626,11.340427,treno,1,32,14
+mdb-1319,Trenitalia,S05132_1,Monzuno,44.322292,11.262107,treno,1,32,14
+mdb-1319,Trenitalia,S05133_1,Grizzana,44.25831,11.181287,treno,1,32,14
+mdb-1319,Trenitalia,S05134_1,S.Benedetto Scp,44.216402,11.189291,treno,2,34,15
+mdb-1319,Trenitalia,S05135_1,Vernio,44.044022,11.152267,treno,2,37,15
+mdb-1319,Trenitalia,S05136_1,Vaiano,43.961858,11.130728,treno,2,37,15
+mdb-1319,Trenitalia,S05138_1,Rastignano,44.443334,11.357501,treno,1,32,14
+mdb-1319,Trenitalia,S05139_1,Rastignano Sfm,44.392869,11.339203,treno,1,32,14
+mdb-1319,Trenitalia,S05140_1,Mazzini,44.482075,11.376274,treno,1,33,15
+mdb-1319,Trenitalia,S05151_1,Pistoia Ovest,43.933707,10.904012,treno,1,12,9
+mdb-1319,Trenitalia,S06000_1,La Spezia C.,44.111449,9.813821,treno,4,71,60
+mdb-1319,Trenitalia,S06001_1,Lastra A Signa,43.767386,11.100506,treno,2,44,31
+mdb-1319,Trenitalia,S06003_1,Luni,44.075586,10.014459,treno,1,7,3
+mdb-1319,Trenitalia,S06004_1,La Spezia Migl.,44.123309,9.840187,treno,3,55,44
+mdb-1319,Trenitalia,S06005_1,Carrara Avenza,44.051274,10.062862,treno,4,53,40
+mdb-1319,Trenitalia,S06006_1,Arcola,44.118677,9.91459,treno,1,4,2
+mdb-1319,Trenitalia,S06007_1,Sarzana,44.10909,9.96049,treno,4,54,40
+mdb-1319,Trenitalia,S06009_1,Massa Centro,44.023833,10.13616,treno,4,53,40
+mdb-1319,Trenitalia,S06011_1,Forte Dei Marmi,43.977738,10.199364,treno,4,54,40
+mdb-1319,Trenitalia,S06012_1,Pietrasanta,43.955899,10.229931,treno,4,54,40
+mdb-1319,Trenitalia,S06013_1,Aulla Lunigiana,44.218878,9.976878,treno,3,49,30
+mdb-1319,Trenitalia,S06015_1,Torre Del Lago,43.826522,10.290411,treno,2,35,20
+mdb-1319,Trenitalia,S06025_1,Vada,43.352715,10.470221,treno,2,21,13
+mdb-1319,Trenitalia,S06026_1,Cecina,43.310535,10.51429,treno,2,47,38
+mdb-1319,Trenitalia,S06028_1,Bolgheri,43.244712,10.550628,treno,2,18,12
+mdb-1319,Trenitalia,S06029_1,Castagneto C.,43.168732,10.563902,treno,2,29,22
+mdb-1319,Trenitalia,S06030_1,S.Vincenzo,43.100395,10.539716,treno,2,43,36
+mdb-1319,Trenitalia,S06031_1,Campiglia M.Ma,43.01738,10.586578,treno,2,55,42
+mdb-1319,Trenitalia,S06032_1,Vignale Riotorto,42.967642,10.667369,treno,2,11,4
+mdb-1319,Trenitalia,S06033_1,Follonica,42.9266,10.75572,treno,2,37,29
+mdb-1319,Trenitalia,S06035_1,Scarlino,42.941955,10.836775,treno,2,14,7
+mdb-1319,Trenitalia,S06036_1,Gavorrano,42.947994,10.933478,treno,2,15,8
+mdb-1319,Trenitalia,S06038_1,Montepescali,42.869565,11.068989,treno,3,40,32
+mdb-1319,Trenitalia,S06039_1,Grosseto,42.767421,11.106645,treno,3,47,36
+mdb-1319,Trenitalia,S06040_1,Viareggio,43.873954,10.252689,treno,5,113,79
+mdb-1319,Trenitalia,S06043_1,Camaiore Lido C.,43.912239,10.247607,treno,4,32,25
+mdb-1319,Trenitalia,S06044_1,Ca`Di Boschetti,44.118086,9.863627,treno,3,14,11
+mdb-1319,Trenitalia,S06071_1,Pratovecchio Stia,43.79636,11.713525,treno,1,2,0
+mdb-1319,Trenitalia,S06072_1,Pratovecchio,43.789088,11.722782,treno,1,2,0
+mdb-1319,Trenitalia,S06073_1,Porrena-Strada-Montemignaio,43.745927,11.745597,treno,1,1,0
+mdb-1319,Trenitalia,S06074_1,Poppi,43.735494,11.760138,treno,1,2,0
+mdb-1319,Trenitalia,S06076_1,Bibbiena,43.695907,11.806653,treno,1,2,0
+mdb-1319,Trenitalia,S06077_1,Bibbiena Corsalone,43.687048,11.825381,treno,1,1,0
+mdb-1319,Trenitalia,S06078_1,Rassina,43.648853,11.836656,treno,1,2,0
+mdb-1319,Trenitalia,S06080_1,Calbenzano,43.615644,11.862948,treno,1,1,0
+mdb-1319,Trenitalia,S06082_1,Subbiano,43.582511,11.867396,treno,1,2,0
+mdb-1319,Trenitalia,S06083_1,Capolona,43.569308,11.86413,treno,1,1,0
+mdb-1319,Trenitalia,S06084_1,Giovi,43.528326,11.864357,treno,1,2,0
+mdb-1319,Trenitalia,S06102_1,Medesano,44.749378,10.140152,treno,1,2,2
+mdb-1319,Trenitalia,S06150_1,Vicofertile,44.778353,10.258291,treno,1,11,10
+mdb-1319,Trenitalia,S06151_1,Collecchio,44.755296,10.212335,treno,1,11,10
+mdb-1319,Trenitalia,S06152_1,Ozzano Taro,44.712439,10.14082,treno,1,11,10
+mdb-1319,Trenitalia,S06153_1,Fornovo,44.693953,10.101826,treno,1,14,13
+mdb-1319,Trenitalia,S06156_1,Solignano,44.613973,9.980196,treno,1,14,13
+mdb-1319,Trenitalia,S06158_1,Berceto,44.555981,9.931551,treno,1,14,13
+mdb-1319,Trenitalia,S06160_1,Ostia Parmense,44.520272,9.844749,treno,1,12,11
+mdb-1319,Trenitalia,S06161_1,Borgo Val Taro,44.486512,9.781565,treno,3,20,14
+mdb-1319,Trenitalia,S06163_1,Pontremoli,44.371894,9.887522,treno,3,27,18
+mdb-1319,Trenitalia,S06165_1,Filattiera,44.331478,9.933436,treno,3,26,17
+mdb-1319,Trenitalia,S06166_1,Villafranca-Bagn,44.294436,9.948214,treno,3,27,18
+mdb-1319,Trenitalia,S06170_1,S.Stefano Magra,44.155929,9.915606,treno,3,27,18
+mdb-1319,Trenitalia,S06171_1,Vezzano Ligure,44.126967,9.889222,treno,3,37,32
+mdb-1319,Trenitalia,S06222_1,F.Rometta-Solie.,44.202293,10.061017,treno,1,21,12
+mdb-1319,Trenitalia,S06223_1,Fivizzano-Gass.,44.202877,10.091659,treno,1,14,8
+mdb-1319,Trenitalia,S06224_1,Gragnola,44.191163,10.109104,treno,1,21,12
+mdb-1319,Trenitalia,S06225_1,Monzone,44.165774,10.123858,treno,1,21,12
+mdb-1319,Trenitalia,S06226_1,Equi Terme,44.170239,10.153647,treno,1,21,12
+mdb-1319,Trenitalia,S06227_1,Minucciano P. C.,44.194342,10.193815,treno,2,25,12
+mdb-1319,Trenitalia,S06300_1,Castelnuovo Gar.,44.116437,10.409185,treno,2,26,13
+mdb-1319,Trenitalia,S06301_1,Fosciandora-Ces.,44.118664,10.444314,treno,2,4,5
+mdb-1319,Trenitalia,S06302_1,Castelvecchio P.,44.090181,10.455058,treno,1,10,8
+mdb-1319,Trenitalia,S06303_1,Barga-Gallicano,44.068124,10.452101,treno,2,25,13
+mdb-1319,Trenitalia,S06304_1,Fornaci Di Barga,44.045026,10.474285,treno,2,26,13
+mdb-1319,Trenitalia,S06306_1,Ghivizzano-Cor.,44.02772,10.510281,treno,2,25,13
+mdb-1319,Trenitalia,S06308_1,Bagni Di Lucca,44.003472,10.551756,treno,2,26,13
+mdb-1319,Trenitalia,S06309_1,Borgo A Mozzano,43.977306,10.54128,treno,2,24,13
+mdb-1319,Trenitalia,S06310_1,Diecimo-Pescagl.,43.95949,10.50777,treno,2,26,13
+mdb-1319,Trenitalia,S06312_1,Ponte A Moriano,43.908382,10.534134,treno,2,25,13
+mdb-1319,Trenitalia,S06313_1,S.Pietro A Vico,43.875088,10.531057,treno,2,20,12
+mdb-1319,Trenitalia,S06322_1,Villetta S. Rom.,44.1469,10.367699,treno,2,20,9
+mdb-1319,Trenitalia,S06323_1,Poggio-Car.-Vag.,44.148485,10.35064,treno,1,18,11
+mdb-1319,Trenitalia,S06324_1,Camporgiano,44.161474,10.33472,treno,2,24,13
+mdb-1319,Trenitalia,S06325_1,Piazza Al Serch.,44.182691,10.2967,treno,2,33,14
+mdb-1319,Trenitalia,S06350_1,Massarosa Bozzan,43.859161,10.346156,treno,1,21,11
+mdb-1319,Trenitalia,S06351_1,Nozzano,43.829912,10.40713,treno,2,16,8
+mdb-1319,Trenitalia,S06400_1,S.Giuliano Terme,43.764855,10.436916,treno,2,56,31
+mdb-1319,Trenitalia,S06401_1,Rigoli,43.789761,10.41981,treno,2,11,7
+mdb-1319,Trenitalia,S06402_1,Ripafratta,43.821737,10.415844,treno,2,51,28
+mdb-1319,Trenitalia,S06404_1,Lucca,43.837397,10.506153,treno,2,133,82
+mdb-1319,Trenitalia,S06405_1,Tassignano,43.834301,10.570532,treno,1,21,11
+mdb-1319,Trenitalia,S06406_1,Porcari,43.831357,10.619262,treno,1,22,11
+mdb-1319,Trenitalia,S06407_1,Altopascio,43.817386,10.672838,treno,1,52,40
+mdb-1319,Trenitalia,S06408_1,Montecarlo S.Sal,43.850878,10.685447,treno,1,21,11
+mdb-1319,Trenitalia,S06409_1,Pescia,43.886938,10.685994,treno,1,53,41
+mdb-1319,Trenitalia,S06410_1,Borgo A Buggiano,43.880738,10.730058,treno,1,24,12
+mdb-1319,Trenitalia,S06411_1,Montecatini T.,43.879412,10.780587,treno,2,80,50
+mdb-1319,Trenitalia,S06412_1,Montecatini C.,43.881407,10.770419,treno,1,53,41
+mdb-1319,Trenitalia,S06413_1,Serravalle Pist.,43.908138,10.851618,treno,2,49,20
+mdb-1319,Trenitalia,S06414_1,Pistoia,43.926912,10.914592,treno,3,120,63
+mdb-1319,Trenitalia,S06415_1,Montale Agliana,43.912988,11.008501,treno,2,77,26
+mdb-1319,Trenitalia,S06416_1,Prato C.Le,43.878723,11.109289,treno,3,161,69
+mdb-1319,Trenitalia,S06417_1,Calenzano,43.856412,11.14531,treno,3,62,13
+mdb-1319,Trenitalia,S06418_1,Sesto Fiorentino,43.833445,11.191779,treno,3,130,56
+mdb-1319,Trenitalia,S06419_1,Firenze Castello,43.819728,11.218802,treno,4,80,16
+mdb-1319,Trenitalia,S06420_1,Firenze Rifredi,43.800158,11.236402,treno,7,270,152
+mdb-1319,Trenitalia,S06421_1,Firenze Smn,43.776789,11.247934,treno,8,376,246
+mdb-1319,Trenitalia,S06422_1,Prato P.Serragl.,43.884511,11.09836,treno,2,105,54
+mdb-1319,Trenitalia,S06423_1,Pratignone,43.849508,11.161709,treno,3,62,13
+mdb-1319,Trenitalia,S06424_1,Il Neto,43.839788,11.183037,treno,3,64,15
+mdb-1319,Trenitalia,S06425_1,Zambra,43.826077,11.205712,treno,3,59,12
+mdb-1319,Trenitalia,S06426_1,Prato Borgonuovo,43.891477,11.075059,treno,2,45,12
+mdb-1319,Trenitalia,S06430_1,Firenze Statuto,43.787436,11.249958,treno,4,36,0
+mdb-1319,Trenitalia,S06500_1,Pisa C.Le,43.708231,10.398389,treno,6,248,159
+mdb-1319,Trenitalia,S06501_1,Pisa S.Rossore,43.723446,10.387754,treno,5,120,73
+mdb-1319,Trenitalia,S06502_1,Navacchio,43.686018,10.487235,treno,2,43,21
+mdb-1319,Trenitalia,S06504_1,S.Frediano A S.,43.680915,10.516213,treno,2,42,20
+mdb-1319,Trenitalia,S06505_1,Cascina,43.674657,10.545433,treno,2,45,23
+mdb-1319,Trenitalia,S06506_1,Pontedera C.T.,43.662342,10.628906,treno,3,118,79
+mdb-1319,Trenitalia,S06508_1,S.Romano,43.69059,10.760179,treno,2,60,44
+mdb-1319,Trenitalia,S06509_1,S.Miniato F.,43.701366,10.831589,treno,2,63,45
+mdb-1319,Trenitalia,S06510_1,Empoli,43.715933,10.949475,treno,5,186,115
+mdb-1319,Trenitalia,S06511_1,Montelupo,43.733385,11.019041,treno,2,81,44
+mdb-1319,Trenitalia,S06513_1,Signa,43.775527,11.095732,treno,3,75,48
+mdb-1319,Trenitalia,S06514_1,S.Donnino Badia,43.785495,11.141802,treno,1,18,4
+mdb-1319,Trenitalia,S06516_1,Le Piagge,43.789739,11.173542,treno,1,50,25
+mdb-1319,Trenitalia,S06601_1,Montorsoli,43.835743,11.282897,treno,1,2,1
+mdb-1319,Trenitalia,S06602_1,Vaglia,43.906072,11.283184,treno,1,40,20
+mdb-1319,Trenitalia,S06603_1,S.Piero A Sieve,43.958301,11.322631,treno,1,40,20
+mdb-1319,Trenitalia,S06604_1,Borgo S.L.,43.959806,11.380285,treno,2,68,39
+mdb-1319,Trenitalia,S06606_1,Ronta,44.009425,11.434209,treno,1,7,10
+mdb-1319,Trenitalia,S06607_1,Crespino D.Lam.,44.041844,11.548322,treno,1,7,10
+mdb-1319,Trenitalia,S06610_1,Marradi,44.079851,11.619142,treno,1,12,12
+mdb-1319,Trenitalia,S06612_1,Popolano,44.092994,11.636402,treno,1,2,2
+mdb-1319,Trenitalia,S06613_1,S.Martino In G.,44.113221,11.667152,treno,1,12,12
+mdb-1319,Trenitalia,S06614_1,Brisighella,44.220736,11.76968,treno,1,12,12
+mdb-1319,Trenitalia,S06615_1,S.Cassiano,44.143688,11.687437,treno,1,12,12
+mdb-1319,Trenitalia,S06617_1,Strada Casale,44.183529,11.697602,treno,1,2,2
+mdb-1319,Trenitalia,S06618_1,Fognano,44.203291,11.727695,treno,1,11,11
+mdb-1319,Trenitalia,S06659_1,Campomigliaio,43.937079,11.303377,treno,1,17,3
+mdb-1319,Trenitalia,S06700_1,Vicchio,43.933591,11.457712,treno,1,30,19
+mdb-1319,Trenitalia,S06701_1,Dicomano,43.89354,11.519297,treno,1,30,19
+mdb-1319,Trenitalia,S06702_1,Contea Londa,43.865303,11.531412,treno,1,30,19
+mdb-1319,Trenitalia,S06703_1,Rufina,43.822251,11.485215,treno,1,30,19
+mdb-1319,Trenitalia,S06704_1,Borgo S.L.Rimor.,43.953778,11.398803,treno,1,29,18
+mdb-1319,Trenitalia,S06705_1,Scopeti,43.842552,11.497045,treno,1,28,19
+mdb-1319,Trenitalia,S06725_1,Livorno C.Le,43.554213,10.3364,treno,5,98,74
+mdb-1319,Trenitalia,S06727_1,Antignano,43.49548,10.329089,treno,2,16,6
+mdb-1319,Trenitalia,S06728_1,Quercianella,43.454986,10.372732,treno,2,25,17
+mdb-1319,Trenitalia,S06729_1,Castiglioncello,43.404594,10.414399,treno,2,27,20
+mdb-1319,Trenitalia,S06730_1,Rosignano,43.387968,10.438227,treno,2,44,36
+mdb-1319,Trenitalia,S06770_1,Piombino,42.924798,10.530952,treno,2,14,10
+mdb-1319,Trenitalia,S06773_1,Populonia,42.996528,10.54059,treno,2,9,6
+mdb-1319,Trenitalia,S06775_1,Piomb.Bin.Mare,42.92859,10.544675,treno,2,14,10
+mdb-1319,Trenitalia,S06801_1,Granaiolo,43.652307,10.945293,treno,2,29,13
+mdb-1319,Trenitalia,S06802_1,Castelfiorentino,43.605602,10.968051,treno,3,58,32
+mdb-1319,Trenitalia,S06803_1,Certaldo,43.547234,11.037745,treno,3,58,32
+mdb-1319,Trenitalia,S06805_1,Poggibonsi,43.46806,11.149437,treno,3,58,32
+mdb-1319,Trenitalia,S06806_1,Barberino V.E,43.5015,11.108861,treno,2,28,12
+mdb-1319,Trenitalia,S06807_1,Ponte A Elsa,43.694429,10.905874,treno,2,24,12
+mdb-1319,Trenitalia,S06808_1,Castellina Ch.,43.408777,11.212269,treno,2,30,15
+mdb-1319,Trenitalia,S06809_1,Siena,43.3318,11.322643,treno,4,101,65
+mdb-1319,Trenitalia,S06811_1,Arbia,43.294346,11.406317,treno,1,10,14
+mdb-1319,Trenitalia,S06812_1,Castelnuovo Ber.,43.306957,11.484973,treno,1,16,14
+mdb-1319,Trenitalia,S06813_1,Asciano,43.235662,11.579735,treno,1,17,14
+mdb-1319,Trenitalia,S06820_1,Monte Antico,42.981463,11.360648,treno,2,8,8
+mdb-1319,Trenitalia,S06822_1,Civitella,42.940111,11.283292,treno,2,8,8
+mdb-1319,Trenitalia,S06823_1,Roccastrada,42.957871,11.192989,treno,2,8,8
+mdb-1319,Trenitalia,S06824_1,Sticciano,42.929138,11.118722,treno,2,8,8
+mdb-1319,Trenitalia,S06825_1,Asciano M.O.M.,43.231905,11.563617,treno,1,24,14
+mdb-1319,Trenitalia,S06826_1,P.M. Badesse,43.385638,11.272996,treno,2,40,20
+mdb-1319,Trenitalia,S06850_1,Rapolano Terme,43.283361,11.602559,treno,1,21,14
+mdb-1319,Trenitalia,S06851_1,Rigomagno,43.25683,11.706516,treno,1,2,0
+mdb-1319,Trenitalia,S06852_1,Sinalunga,43.216334,11.744831,treno,1,24,14
+mdb-1319,Trenitalia,S06854_1,Torrita Di Siena,43.174131,11.787682,treno,1,24,14
+mdb-1319,Trenitalia,S06855_1,Montepulciano,43.135388,11.856742,treno,1,23,14
+mdb-1319,Trenitalia,S06867_1,Siena Zona Ind.,43.265158,11.376813,treno,1,2,1
+mdb-1319,Trenitalia,S06869_1,Ponte A Tressa,43.250858,11.396243,treno,3,16,15
+mdb-1319,Trenitalia,S06871_1,Monteroni D`Arb.,43.230123,11.41979,treno,3,23,20
+mdb-1319,Trenitalia,S06874_1,Buonconvento,43.136293,11.483686,treno,3,23,20
+mdb-1319,Trenitalia,S06876_1,Murlo,43.114154,11.400306,treno,1,2,2
+mdb-1319,Trenitalia,S06900_1,Firenze C.M.,43.77694,11.276873,treno,6,148,66
+mdb-1319,Trenitalia,S06901_1,Firenze Rovezzano,43.769045,11.30936,treno,2,56,27
+mdb-1319,Trenitalia,S06902_1,Compiobbi,43.782512,11.358793,treno,2,60,26
+mdb-1319,Trenitalia,S06903_1,Sieci,43.790878,11.394573,treno,2,92,46
+mdb-1319,Trenitalia,S06904_1,Pontassieve,43.774238,11.438113,treno,3,103,48
+mdb-1319,Trenitalia,S06905_1,S.Ellero,43.742166,11.46983,treno,1,65,27
+mdb-1319,Trenitalia,S06906_1,Rignano Sull'Arno Reggello,43.720904,11.45231,treno,1,66,29
+mdb-1319,Trenitalia,S06907_1,Incisa,43.655926,11.452502,treno,1,66,29
+mdb-1319,Trenitalia,S06908_1,Figline Valdarno,43.62165,11.473531,treno,2,90,46
+mdb-1319,Trenitalia,S06909_1,S.Giovanni V.No,43.566215,11.527019,treno,2,90,46
+mdb-1319,Trenitalia,S06910_1,Montevarchi T.,43.52534,11.564125,treno,2,90,46
+mdb-1319,Trenitalia,S06911_1,Bucine,43.48049,11.617606,treno,1,43,28
+mdb-1319,Trenitalia,S06912_1,Laterina,43.496604,11.660624,treno,1,42,27
+mdb-1319,Trenitalia,S06913_1,Ponticino,43.481604,11.716471,treno,1,41,27
+mdb-1319,Trenitalia,S06915_1,Arezzo,43.461116,11.875629,treno,2,78,48
+mdb-1319,Trenitalia,S06920_1,Castigl.Fiorent.,43.341022,11.914265,treno,1,34,26
+mdb-1319,Trenitalia,S06921_1,Camucia Cortona,43.261349,11.971367,treno,1,34,26
+mdb-1319,Trenitalia,S06922_1,Terontola,43.210402,12.008133,treno,1,36,27
+mdb-1319,Trenitalia,S06923_1,Castigl.Del Lago,43.123873,12.033571,treno,1,31,25
+mdb-1319,Trenitalia,S06925_1,Chiusi C.T.,43.00254,11.957723,treno,2,60,40
+mdb-1319,Trenitalia,S06950_1,Binario.S.M.V.,43.791052,11.267678,treno,1,32,20
+mdb-1319,Trenitalia,S06952_1,Pian Del Mugnone,43.819653,11.295974,treno,1,8,0
+mdb-1319,Trenitalia,S06953_1,Fiesole Caldine,43.830332,11.307788,treno,1,40,20
+mdb-1319,Trenitalia,S06957_1,Cionfo Binlecure,43.786359,11.268466,treno,1,10,0
+mdb-1319,Trenitalia,S07001_1,Passignano T.,43.188388,12.133134,treno,1,2,2
+mdb-1319,Trenitalia,S07002_1,Magione,43.137442,12.202239,treno,1,2,2
+mdb-1319,Trenitalia,S07003_1,Ellera Corciano,43.094804,12.318563,treno,1,2,2
+mdb-1319,Trenitalia,S07004_1,Perugia,43.103869,12.375657,treno,1,2,2
+mdb-1319,Trenitalia,S07005_1,Perugia P.S.G.,43.091921,12.438192,treno,1,2,1
+mdb-1319,Trenitalia,S07007_1,Bastia,43.071394,12.547731,treno,1,2,1
+mdb-1319,Trenitalia,S07008_1,Assisi,43.059026,12.585298,treno,1,2,1
+mdb-1319,Trenitalia,S07010_1,Spello,42.984499,12.668941,treno,1,2,1
+mdb-1319,Trenitalia,S07101_1,Riccione,43.999205,12.658548,treno,1,0,0
+mdb-1319,Trenitalia,S07102_1,Cattolica S.G.G.,43.959941,12.745056,treno,1,0,0
+mdb-1319,Trenitalia,S07104_1,Pesaro,43.906012,12.904808,treno,1,0,0
+mdb-1319,Trenitalia,S07105_1,Fano,43.842938,13.024824,treno,1,0,0
+mdb-1319,Trenitalia,S07107_1,Marotta Mondolfo,43.769681,13.137367,treno,1,0,0
+mdb-1319,Trenitalia,S07108_1,Senigallia,43.716224,13.221704,treno,1,0,0
+mdb-1319,Trenitalia,S07111_1,Falconara M.,43.630571,13.397363,treno,1,0,0
+mdb-1319,Trenitalia,S07113_1,Ancona,43.607704,13.497591,treno,1,0,0
+mdb-1319,Trenitalia,S07119_1,Misano Adriatico,43.977463,12.697179,treno,1,0,0
+mdb-1319,Trenitalia,S07217_1,Foligno,42.954348,12.711149,treno,1,2,1
+mdb-1319,Trenitalia,S08002_1,Talamone,42.564694,11.164625,treno,2,5,2
+mdb-1319,Trenitalia,S08003_1,Albinia,42.502217,11.211499,treno,2,17,16
+mdb-1319,Trenitalia,S08004_1,Orbetello,42.450444,11.249051,treno,2,17,16
+mdb-1319,Trenitalia,S08006_1,Capalbio,42.408188,11.371141,treno,1,12,14
+mdb-1319,Trenitalia,S08008_1,Montalto Di Cas.,42.334683,11.595101,treno,1,12,14
+mdb-1319,Trenitalia,S08009_1,Tarquinia,42.239556,11.726996,treno,1,12,14
+mdb-1319,Trenitalia,S08010_1,Civitavecchia,42.088309,11.798136,treno,1,12,14
+mdb-1319,Trenitalia,S08015_1,Santa Marinella,42.035933,11.863085,treno,1,12,14
+mdb-1319,Trenitalia,S08020_1,Maccarese-Fregene,41.879015,12.237362,treno,1,3,4
+mdb-1319,Trenitalia,S08021_1,Cerveteri-Ladispoli,41.953551,12.081702,treno,1,12,14
+mdb-1319,Trenitalia,S08022_1,Marina Di Cerveteri,41.979172,12.047952,treno,1,12,14
+mdb-1319,Trenitalia,S08201_1,Fabro Ficulle,42.874878,12.041336,treno,1,16,16
+mdb-1319,Trenitalia,S08202_1,Allerona,42.785088,12.035338,treno,1,5,5
+mdb-1319,Trenitalia,S08203_1,Orvieto,42.723275,12.127228,treno,1,16,16
+mdb-1319,Trenitalia,S08206_1,Alviano,42.591913,12.259718,treno,1,16,16
+mdb-1319,Trenitalia,S08207_1,Attigliano,42.518155,12.294879,treno,1,16,16
+mdb-1319,Trenitalia,S08209_1,Orte,42.437278,12.408795,treno,1,16,16
+mdb-1319,Trenitalia,S08217_1,Roma Tiburtina,41.910861,12.530687,treno,1,12,12
+mdb-1319,Trenitalia,S08323_1,Roma S.Pietro,41.89625,12.454556,treno,1,12,14
+mdb-1319,Trenitalia,S08405_1,Roma Trastevere,41.87237,12.466141,treno,1,12,14
+mdb-1319,Trenitalia,S08406_1,Roma Ostiense,41.872778,12.483893,treno,1,12,14
+mdb-1319,Trenitalia,S08408_1,Roma Tuscolana,41.879405,12.523398,treno,1,2,2
+mdb-1319,Trenitalia,S08409_1,Roma Termini,41.900534,12.501878,treno,2,22,24

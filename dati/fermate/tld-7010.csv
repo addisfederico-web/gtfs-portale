@@ -1,0 +1,858 @@
+id_feed,gestore,id_fermata,nome,lat,lon,mezzi,linee,partenze_feriale,partenze_domenica
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0001_600,Stazione Fs Lato Via Pdf,43.461773,11.876161,bus,8,227,78
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0002_600,"Via Del Tramarino, 5",43.47943,11.864026,bus,1,32,8
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0003_600,Arezzo Terminal (Esterna),43.462188,11.875154,bus,6,111,34
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0004_600,"Loc. Sant'Andrea A Pigli, 65",43.400532,11.850957,bus,2,18,7
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0005_600,Arezzo Terminal,43.462351,11.875212,bus,6,63,12
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0006_600,San Zeno - Zona Industriale,43.427403,11.832169,bus,1,6,0
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0007_600,Viale Cittadini,43.462178,11.872773,bus,12,185,53
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0008_600,Via Veneto 66/A,43.458494,11.874782,bus,2,56,17
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0009_600,Via Baldaccio D'Anghiari,43.465288,11.871359,bus,13,207,61
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0009_A_600,Via Baldaccio D'Anghiari (Arrivo),43.465288,11.871359,bus,1,24,8
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0010_600,Via Veneto 126 - Saione,43.45651,11.872401,bus,2,56,17
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0011_600,Via Romana 60 Opp Chiesa San Marco,43.451054,11.865602,bus,1,42,13
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0012_600,Via Arno Civ. 32,43.455071,11.873904,bus,1,14,4
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0013_600,Via Veneto Opp Distributore Agip,43.455561,11.871199,bus,1,42,13
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0014_600,Via Veneto 220 Opp Pallanca,43.453279,11.868417,bus,1,42,13
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0015_600,Via Romana 92 Ang V. Tripoli,43.450042,11.864309,bus,1,42,13
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0016_600,Via Romana 188 - San Lazzaro,43.446048,11.859281,bus,4,38,11
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0017_600,Via Romana Opp 155,43.444173,11.857038,bus,4,38,11
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0018_600,La Mossa,43.442237,11.854574,bus,3,24,7
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0020_600,Olmo Palazzini,43.437327,11.851415,bus,3,24,7
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0021_600,Svincolo Sr71 E Sp73 Opp 59,43.434077,11.847432,bus,2,18,7
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0022_600,Sr71 Loc. Il Matto 20,43.407998,11.84905,bus,2,18,7
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0023_600,Località San Leo Direzione Pratantico,43.476802,11.831253,bus,3,26,8
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0024_600,Località San Leo Direzione Arezzo,43.476482,11.832619,bus,3,25,8
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0025_600,Olmo Sr71 Civ. 54 (Opp. Agenzia Pt),43.431166,11.843219,bus,2,18,7
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0026_600,Madonna Di Mezzastrada 63,43.42189,11.848182,bus,2,18,7
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0027_600,Sr71 Opp Pieve A Quarto,43.420318,11.848911,bus,2,18,7
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0028_600,Sr71 Loc. Il Matto 1,43.411309,11.848415,bus,2,18,7
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0029_600,Sr71 Olmo 189 - Opp Chiesa,43.426656,11.844959,bus,2,18,7
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0030_600,Sant'Andrea A Pigli 58/B,43.403362,11.849894,bus,2,18,7
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0031_600,Policiano 153 Opp Biv Gorello,43.397524,11.852382,bus,2,18,7
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0032_600,Policiano Opp 72/A (2),43.387745,11.857841,bus,2,18,7
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0033_600,Policiano 95/C (3),43.385451,11.859202,bus,2,18,7
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0034_600,Policiano Opp 103 - Distributore Ip,43.38301,11.860658,bus,2,18,7
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0035_600,Policiano Prima Del Cimitero,43.394552,11.853852,bus,2,18,7
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0036_600,Rigutino Ovest Prima Bv. Frassineto,43.378926,11.864135,bus,2,18,7
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0037_600,Rigutino Ovest 34,43.376909,11.866639,bus,2,18,7
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0038_600,San Zeno Zona Industriale Strada E,43.42856,11.827437,bus,1,4,0
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0039_600,Policiano Opp 43 (Frantoio),43.389178,11.857046,bus,2,18,7
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0041_600,Rigutino Ovest Op 54 Bivio,43.375228,11.86867,bus,2,18,7
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0045_600,Rigutino Ovest 41 - Opp Confar,43.372151,11.873375,bus,2,20,0
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0047_600,Rigutino Sr71 Di Fr. Planet,43.370733,11.87595,bus,2,40,0
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0060_600,Rigutino 121 Nord,43.37686,11.866851,bus,2,18,7
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0063_600,Rigutino 143 Est - Confar,43.372373,11.873202,bus,2,20,0
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0064_600,Rigutino Opp 8 Opp Biv Frassineto,43.378344,11.865063,bus,2,18,7
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0065_600,Rigutino 72 Nord,43.375697,11.868297,bus,2,18,7
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0066_600,Policiano Opp 95/B Case Popolari,43.38553,11.859291,bus,2,18,7
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0067_600,Policiano 71/B (Bar),43.38734,11.858205,bus,2,18,7
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0068_600,Policiano 103/A Opp Distr. Ip,43.383016,11.86081,bus,2,18,7
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0069_600,Policiano 40 (Frantoio),43.389432,11.856994,bus,2,18,7
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0070_600,Policiano Bivio Gorello,43.397612,11.852489,bus,2,18,7
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0071_600,Policiano Cimitero,43.392988,11.854482,bus,2,18,7
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0072_600,Policiano Opp 148/A,43.395312,11.853702,bus,2,18,7
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0074_600,Sant'Andrea A Pigli Opp 153,43.403465,11.849967,bus,2,18,7
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0075_600,Sr71 Loc. Il Matto Opp 1/B,43.411316,11.848501,bus,2,18,7
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0076_600,Pieve A Quarto 4,43.419528,11.849183,bus,2,18,7
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0077_600,Madonna Di Mezzastrada Opp 4,43.42278,11.847668,bus,2,18,7
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0078_600,Sr71 Loc. Il Matto 23,43.40776,11.849187,bus,2,18,7
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0079_600,Sr71 Olmo Opp 187 - Chiesa,43.427049,11.844743,bus,2,18,7
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0080_600,Cicaleto 59 Prima Biv Palazzini,43.434116,11.847658,bus,2,18,7
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0081_600,Sr71 Olmo 294 - Agenzia Pt,43.431456,11.843504,bus,2,18,7
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0082_600,La Mossa,43.442738,11.855379,bus,3,24,7
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0083_600,Via Romana 155 - Mossa,43.44444,11.85752,bus,4,38,11
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0084_600,Via Romana 135 - San Lazzaro,43.446513,11.85998,bus,4,38,11
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0085_600,Via Romana 77 - Sella (Farmacia),43.449461,11.863751,bus,1,42,13
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0086_600,Via Romana 68 - Chiesa San Marco,43.450813,11.86547,bus,1,42,13
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0087_600,Via Veneto - Distributore Agip,43.45545,11.871264,bus,1,42,13
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0088_600,Olmo Palazzini,43.437341,11.851564,bus,3,24,7
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0089_600,Via Veneto 127/E - Saione (Pino),43.456785,11.872921,bus,1,42,13
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0090_600,Via Veneto 211 - Pallanca,43.453004,11.868256,bus,1,42,13
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0091_600,Via Veneto 127 - Ang Via N. Sauro,43.458069,11.874502,bus,1,42,13
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0092_600,Via Veneto 37 - Sottopasso Ff.Ss.,43.459577,11.876347,bus,11,170,49
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0093_600,Stazione Fs Lato Via Spinello,43.461622,11.876451,bus,5,131,37
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0095_600,V.Le Dante Scuola Severi,43.451366,11.862123,bus,4,38,11
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0096_600,V.Le Dante Opp Scuola Severi,43.451213,11.862126,bus,4,38,11
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0097_600,Via Veneto 187/A - Pasticceria,43.454114,11.869594,bus,1,42,13
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0101_600,Arezzo G.Monaco (Lato Assicurazioni),43.462757,11.878223,bus,5,141,42
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0102_600,V.Le Giotto 78 - Opp Chiesa,43.457399,11.887176,bus,3,54,17
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0103_600,V.Le Giotto 140,43.455303,11.889215,bus,3,54,17
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0104_600,Via Sanzio Vs Via Cagli (Opp. Giardini),43.454693,11.890919,bus,3,45,13
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0105_600,Via Crispi 66,43.460578,11.882262,bus,9,165,57
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0106_600,Via Cimabue 22,43.456279,11.891919,bus,1,42,13
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0107_600,Via Cimabue 64,43.458062,11.891905,bus,1,42,13
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0109_600,V.Le Giotto - Cciaa,43.459098,11.884427,bus,3,54,17
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0111_600,V. Ristoro 79 Ang Via Giambologna,43.458013,11.889345,bus,1,42,13
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0112_600,V.Le Sansovino 8/B,43.461163,11.887121,bus,5,106,38
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0113_600,V.Le Matteotti,43.463091,11.889571,bus,5,106,38
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0114_600,Via Sangallo 20 - Cimitero,43.464397,11.88992,bus,3,78,26
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0115_600,Via Ristoro 35,43.459043,11.887654,bus,1,42,13
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0116_600,V.Le Buozzi - Cimitero,43.464238,11.887677,bus,1,24,8
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0117_600,V.Le Buozzi Opp 5 - Prato,43.465512,11.88506,bus,1,24,8
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0119_600,Via Ristoro Opp 8 - Largo Campioni,43.460066,11.88671,bus,1,42,13
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0121_600,Via Ricasoli (Duomo/Municipio),43.466928,11.882489,bus,1,24,8
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0122_600,V.Le Santa Margherita 18 (Bar),43.472644,11.879256,bus,2,55,18
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0123_600,Via Benvenuti 8,43.473559,11.877945,bus,1,42,13
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0124_600,Via Liguria 9,43.473828,11.874421,bus,1,42,13
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0125_600,Via Della Chimera 27 Ang Via Umbria,43.470327,11.875059,bus,8,126,39
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0126_600,Via Varchi 40 - San Lorentino,43.468026,11.875259,bus,8,126,39
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0127_600,Piazza San Domenico,43.468732,11.881928,bus,1,24,8
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0128_600,Via Padre Caprara,43.470717,11.880822,bus,1,24,8
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0130_600,Porta San Clemente,43.471307,11.879789,bus,1,24,8
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0131_600,Via B.Rossellino Dir. G.Monaco,43.466625,11.874779,bus,11,163,54
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0135_600,Via Petrarca 51,43.464676,11.875842,bus,11,149,50
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0139_600,Arezzo G.Monaco (Lato Inail),43.46323,11.877652,bus,12,271,97
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0144_600,Via Petrarca Opp 57,43.464834,11.875824,bus,4,69,21
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0145_600,Via Della Chimera 28,43.471015,11.874931,bus,7,103,32
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0146_600,Via B.Rossellino Dir. Porta S.Lorentino,43.466594,11.874917,bus,10,141,48
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0147_600,Via Liguria Opp 9,43.473781,11.874493,bus,1,42,13
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0148_600,San Lorentino Lato Mura,43.468202,11.875428,bus,7,103,32
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0149_600,Via Benvenuti 19,43.47335,11.87781,bus,1,42,13
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0151_600,Via Sangallo 12 - Cimitero,43.464098,11.889659,bus,2,54,17
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0152_600,V.Le Matteotti Vs T. Trieste,43.462835,11.889388,bus,4,84,28
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0153_600,Porta T. Trieste Lato Mura,43.461492,11.886951,bus,7,114,40
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0154_600,Via Ristoro 8 - Largo Campioni,43.459916,11.886421,bus,1,42,13
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0160_600,Via Ristoro 72 Ang Via Cellini,43.458828,11.887781,bus,1,42,13
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0161_600,Via Cimabue 18,43.456173,11.891864,bus,1,42,13
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0162_600,Via Sanzio Vs V.Le Giotto (Giardini),43.454954,11.891091,bus,3,44,13
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0163_600,V.Le Giotto 89 - Edicola,43.456798,11.888483,bus,3,54,17
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0164_600,Via Ristoro Av. 89,43.457467,11.889812,bus,1,42,13
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0165_600,V.Le Giotto - Chiesa,43.457764,11.886964,bus,3,54,17
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0166_600,V.Le Giotto 29 - (Pino),43.459144,11.88475,bus,3,54,17
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0167_600,Viale Mecenate Opp. Incr. Via Accolti,43.455311,11.880764,bus,3,19,4
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0168_600,Via Cimabue 23,43.457617,11.892057,bus,1,42,13
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0169_600,V.Le Mecenate Opp 40,43.453679,11.881166,bus,3,19,4
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0170_600,Via Donatello Opp. Civ. 34,43.449926,11.878407,bus,1,19,4
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0171_600,S.Firmina Dopo 110/D Prima Di Cimitero,43.437053,11.879585,bus,1,19,3
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0172_600,S.C. Del Bagnoro Vs Bagnoro,43.440943,11.893259,bus,1,11,4
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0173_600,Bagnoro 2/E - Succursale Poste,43.43427,11.892797,bus,1,11,4
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0174_600,Via Roma Portici (Prima Fermata),43.462507,11.879451,bus,3,82,28
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0175_600,Arezzo G.Monaco (Lato Galleria),43.463123,11.878861,bus,4,58,17
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0178_600,Via Roma Portici (Seconda Fermata),43.462587,11.879321,bus,3,40,19
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0182_600,Via Della Robbia Opp 57 - Bivio Ex Vega,43.448001,11.878869,bus,1,19,4
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0183_600,Via Della Robbia 106,43.44599,11.879701,bus,1,19,4
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0184_600,S.C. Del Bagnoro Vs Bagnoro (Opp Civ.25),43.438548,11.893576,bus,1,11,4
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0185_600,Sc Nc182 Verso Santa Firmina,43.440836,11.880222,bus,1,19,4
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0187_600,Sc Verso Santa Firmina,43.439343,11.879978,bus,1,19,4
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0189_600,Santa Firmina Opp 110/D,43.437277,11.878791,bus,1,19,3
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0190_600,Sc Gragnone Opp 57,43.431693,11.89538,bus,1,11,4
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0191_600,Sc Gragnone 18/C,43.427413,11.8994,bus,1,11,4
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0192_600,Ponte Di Scopeto,43.424702,11.902977,bus,1,11,4
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0193_600,Gragnone Opp 49 - Fattoria,43.419177,11.905665,bus,1,11,4
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0194_600,Gragnone,43.417864,11.907011,bus,1,22,8
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0195_600,Sc Gragnone 49 - Fattoria,43.419411,11.905701,bus,1,11,4
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0196_600,Ponte Di Scopeto,43.424686,11.903248,bus,1,11,4
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0197_600,Sc Gragnone Opp 18/C,43.427531,11.899344,bus,1,11,4
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0198_600,Sc Gragnone 57,43.431507,11.895581,bus,1,11,4
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0199_600,Bagnoro 1 - Scuole Elementari,43.434361,11.892776,bus,1,11,4
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0201_600,Via Gamurrini 24 - Archi,43.467756,11.892404,bus,2,54,18
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0202_600,V. Montefeltro 6/C,43.472677,11.885438,bus,2,28,9
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0203_600,V. Montefeltro 42 - Ponte Lanino,43.475615,11.885658,bus,2,28,9
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0204_600,V. Montefeltro 44 - Distributore Agip,43.478707,11.885892,bus,2,28,9
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0205_600,Via Tarlati 3 - Vill. Oriente,43.469618,11.888179,bus,2,96,31
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0206_600,V. Montefeltro 50 Ang V. Fontebranda,43.480864,11.886044,bus,2,28,9
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0207_600,V. Montefeltro 54/E,43.484049,11.886282,bus,2,28,9
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0208_600,V. Montefeltro 60 - Ca' De Cio,43.487364,11.886536,bus,2,28,9
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0209_600,V. Montefeltro 2 - Catona,43.470951,11.885312,bus,2,28,9
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0211_600,Ca' De Cio - Edilizia Aretina,43.489786,11.886754,bus,2,28,9
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0212_600,Sp Tregozzano 83 V. Scolari,43.510269,11.888201,bus,1,14,5
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0213_600,Maesta' Di Tregozzano 77,43.512983,11.888392,bus,1,14,5
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0214_600,Sp Tregozzano 56/B,43.515581,11.888578,bus,1,14,5
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0215_600,V. Montefeltro 66/B - Ca' De Cio,43.491683,11.886894,bus,2,28,9
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0216_600,Sp Tregozzano 222 - Campriano,43.519843,11.890204,bus,1,14,5
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0221_600,Chiassa Vecchia 27,43.525979,11.893579,bus,1,14,5
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0222_600,Chiassa Superiore 56 - Ponte,43.533905,11.897398,bus,1,14,5
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0223_600,Sp Libbia 18,43.530693,11.893742,bus,1,14,5
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0224_600,Sp Libbia 76 Opp Vico,43.527818,11.887789,bus,1,14,5
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0225_600,Chiassa Superiore 299 - C. Sportivo,43.528774,11.895197,bus,1,14,5
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0226_600,Sp Libbia 51 Opp Sereni,43.527197,11.883527,bus,1,14,5
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0229_600,Chiassa Superiore 250/A Prima Ponte,43.53141,11.896722,bus,1,14,5
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0231_600,Vico 76,43.527802,11.888073,bus,1,13,4
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0232_600,Fornaci Sp Libbia 90,43.526766,11.877584,bus,1,14,5
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0233_600,Sp Libbia Opp 18,43.530848,11.894009,bus,1,13,4
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0234_600,Fornaci Opp 90,43.526695,11.877712,bus,1,13,4
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0235_600,Chiassa Superiore 194 - Ponte,43.53377,11.896662,bus,1,13,4
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0236_600,Chiassa Superiore Dopo Ponte,43.533299,11.897481,bus,1,13,4
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0237_600,Chiassa Superiore 245,43.531518,11.896702,bus,1,13,4
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0238_600,Sp Libbia 51,43.527174,11.883736,bus,1,13,4
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0240_600,Chiassa Superiore Opp 299 - C. Sportivo,43.528822,11.8951,bus,1,13,4
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0241_600,Tregozzano 56/B,43.515502,11.888488,bus,1,13,4
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0242_600,Sp Catona Opp 77 Opp Maesta',43.512797,11.888297,bus,1,13,4
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0243_600,Sp Catona Opp 83/R,43.509723,11.888076,bus,1,13,4
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0244_600,Chiassa Vecchia Opp 27,43.526133,11.893561,bus,1,13,4
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0245_600,Sp Catona 58/F Biv Puglia,43.506875,11.887816,bus,1,13,4
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0246_600,Sp Catona Opp 60 Chianacce,43.500177,11.887435,bus,1,8,1
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0247_600,Loc. Ca' De Cio Opp. Nc.138,43.495054,11.887055,bus,1,8,1
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0248_600,Sp Tregozzano Opp 27 - Bivio Campriano,43.520405,11.890404,bus,1,13,4
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0250_600,V. Montefeltro 305 - Ca' De Cio,43.491558,11.886826,bus,1,13,4
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0251_600,V. Montefeltro Opp 54/E,43.484579,11.886237,bus,1,13,4
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0252_600,V. Montefeltro Opp 48 Bv. S.Polo,43.481036,11.885978,bus,2,27,8
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0253_600,Via Montefeltro 44 - Piscina Florida,43.478681,11.885829,bus,2,27,8
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0254_600,Ca' De Cio - Fronte Chiesa,43.489384,11.886623,bus,1,13,4
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0255_600,V. Montefeltro Opp 42 - Ponte Lanino,43.475142,11.885487,bus,2,27,8
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0256_600,V. Montefeltro 57 - Catona,43.472463,11.885347,bus,2,27,8
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0257_600,V. Tarlati 80 - Catona,43.470303,11.885657,bus,2,54,17
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0258_600,V. Montefeltro 235 - Ca' De Cio,43.487075,11.886439,bus,1,13,4
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0260_600,Via Tarlati 132 Ang Vill. Oriente,43.469558,11.888199,bus,2,54,17
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0261_600,V.Le S.Margherita - Distributore Ip,43.475451,11.878628,bus,1,13,5
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0262_600,V.Le S.Margherita 44,43.478022,11.878058,bus,1,13,5
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0263_600,Centro Chirurgico Toscano,43.480683,11.877489,bus,1,13,5
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0264_600,V. Gamurrini Opp 24 - Archi,43.468456,11.891758,bus,2,54,17
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0265_600,Sr71 Opp 5 - Podere Sperimentale,43.482839,11.876988,bus,1,13,5
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0266_600,Sr71 - Rotatoria Vs Ceciliano,43.488904,11.875703,bus,1,13,5
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0267_600,Sr71 Distrib. Agip,43.492041,11.875016,bus,1,13,5
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0268_600,Via Gamurrini - Piazzale Cimitero,43.46609,11.890755,bus,2,54,17
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0269_600,Sr71 Opp 87 - Case Nuove Ceciliano,43.493911,11.874571,bus,1,13,5
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0270_600,Sr71 Opp 215,43.498093,11.873669,bus,1,13,5
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0271_600,Sr71 Opp 309 - Opp Deposito Gas,43.502067,11.872831,bus,1,13,5
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0272_600,Sr71 Opp Bivio Stroppiello,43.504838,11.872195,bus,1,13,5
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0273_600,Sr71 14,43.508432,11.871438,bus,1,13,5
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0274_600,Sr71 Opp Bivio Sitorni,43.51188,11.870711,bus,1,13,5
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0275_600,Sr71 Opp 30,43.517526,11.869271,bus,1,13,5
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0276_600,Sr71 330 Ponte Alla Chiassa,43.522839,11.867086,bus,1,13,5
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0277_600,Sr71 310 Ponte Alla Chiassa,43.524764,11.866769,bus,1,13,5
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0278_600,Sr71 238 Ponte Alla Chiassa,43.526294,11.866458,bus,2,27,10
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0279_600,Borgo A Giovi (Parch. Ex Bowling),43.528675,11.865229,bus,1,13,5
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0280_600,Borgo A Giovi (Capolinea),43.529587,11.864666,bus,1,25,9
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0281_600,Sr71 Borgo A Giovi,43.528964,11.865557,bus,2,14,5
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0282_600,Sr71 Dopo Borgo A Giovi,43.533247,11.86279,bus,2,14,5
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0283_600,Sr71 Curva Pazienza,43.543246,11.860776,bus,2,14,5
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0284_600,Sr71 Opp 48/C - Pazienza,43.54515,11.858799,bus,2,14,5
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0285_600,Bv. Marcena Vs Castelnuovo,43.550287,11.85507,bus,2,14,5
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0286_600,Bv. Marcena Vs Arezzo,43.549926,11.855169,bus,1,13,4
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0287_600,Sr71 48/C,43.545502,11.858431,bus,1,13,4
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0288_600,Sr71 Prima Curva Pazienza,43.543101,11.860831,bus,1,13,4
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0289_600,Sr71 Op 120 Borgo A Giovi,43.53303,11.862829,bus,1,13,4
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0290_600,Sr71 Nc 21-23,43.530232,11.864785,bus,1,13,4
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0291_600,Sr71 147 Ponte Alla Chiassa,43.528166,11.865779,bus,1,13,4
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0292_600,Sr71 101 Ponte Alla Chiassa,43.526069,11.866435,bus,2,25,8
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0293_600,Sr71 57 Ponte Alla Chiassa,43.524686,11.866666,bus,1,12,4
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0294_600,Sr71 20 Ponte Alla Chiassa,43.522641,11.867064,bus,1,12,4
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0295_600,Sr71 30,43.516876,11.869315,bus,1,12,4
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0296_600,Sr71 Bivio Sitorni,43.511955,11.870603,bus,1,12,4
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0297_600,Sr71 Opp 14,43.508606,11.87131,bus,1,12,4
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0298_600,Sr71 Bivio Stroppiello,43.504532,11.872181,bus,1,12,4
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0299_600,Sr71 309 - Deposito Gas,43.502115,11.872721,bus,1,12,4
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0301_600,Via Della Chimera 90/B Ang Via Liguria,43.473748,11.873639,bus,3,32,10
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0302_600,Sp Setteponti 258 - Motorizzazione,43.479433,11.864895,bus,2,16,6
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0303_600,Sp Setteponti 76 - Maspino,43.481024,11.861755,bus,3,32,10
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0304_600,Sp Setteponti Civ 104,43.482411,11.859068,bus,3,32,10
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0305_600,Sp Setteponti 16 - Konz,43.476549,11.870573,bus,3,32,10
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0306_600,Sp Setteponti 530,43.493783,11.836524,bus,2,21,6
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0307_600,Sp Setteponti Opp 508,43.492787,11.838517,bus,2,21,6
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0308_600,Sp Setteponti Opp 510,43.491626,11.840776,bus,2,21,6
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0309_600,Sp Setteponti - Al Magnifico Vs Perif,43.477918,11.867865,bus,3,32,10
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0310_600,Sp Setteponti Prima Di Rotat. Patrignone,43.487778,11.848385,bus,2,21,6
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0311_600,Sp Setteponti 166,43.489962,11.844209,bus,2,21,6
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0312_600,Sp Setteponti Opp Civ 104,43.482433,11.858824,bus,2,21,6
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0313_600,Sp Setteponti Opp 78 Maspino Vs Ar,43.481132,11.861414,bus,2,21,6
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0314_600,Sp Setteponti 77 - Opp Motorizzazione,43.479938,11.863781,bus,2,21,6
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0315_600,Sp Setteponti 510,43.491697,11.840819,bus,2,21,6
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0316_600,Sp Setteponti - Opp Al Magnifico,43.477507,11.868476,bus,2,21,6
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0317_600,Sp Setteponti 508,43.492773,11.838689,bus,2,21,6
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0318_600,Via Della Chimera 115,43.473504,11.873689,bus,2,21,6
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0319_600,Sp Setteponti Opp 530,43.49384,11.836607,bus,2,21,6
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0320_600,Sp Setteponti 493,43.494677,11.834967,bus,2,21,6
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0321_600,Quarata 189,43.502129,11.82725,bus,2,21,6
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0322_600,Sc Buonriposo Opp 17 - Acquedotto,43.516574,11.832729,bus,1,16,4
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0323_600,Sp Setteponti 411,43.49664,11.831146,bus,2,21,6
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0324_600,Sp Setteponti 345 - Ripa Quarata,43.49762,11.829133,bus,2,21,6
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0325_600,Quarata - Cimitero Vs Campoluci,43.502687,11.83031,bus,1,16,4
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0326_600,Sp Setteponti Vecchia Opp 248 S.Elem.,43.49883,11.82684,bus,2,21,6
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0327_600,Sp Setteponti Vecchia 181 Succ. Pp.Tt.,43.500175,11.825604,bus,2,21,6
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0328_600,Stroppiello (2) - Piazzetta,43.503984,11.863173,bus,1,11,4
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0329_600,Sc Campoluci Opp 43 Biv Venere,43.504182,11.832137,bus,1,16,4
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0331_600,Sc Buonriposo Opp 16,43.51873,11.83111,bus,1,16,4
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0340_600,Sc Buon Riposo 16,43.518622,11.831105,bus,1,16,4
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0341_600,Campoluci 37,43.510138,11.837388,bus,1,16,4
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0342_600,Campoluci (Maesta'),43.509702,11.837529,bus,1,16,4
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0343_600,Sc Campoluci 41,43.507287,11.836154,bus,1,16,4
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0344_600,Sc B.Riposo 17 - Opp Biv Acquedotto,43.516521,11.832677,bus,1,16,4
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0345_600,Sc Campoluci 43 - Biv Venere,43.504273,11.832091,bus,1,16,4
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0346_600,Quarata - Cimitero Vs Arezzo,43.502829,11.830403,bus,1,16,4
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0348_600,Sc B.Riposo - Dopo Fonte Caro,43.51309,11.835238,bus,1,16,4
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0351_600,Quarata - Chiesa,43.500168,11.822239,bus,1,5,2
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0352_600,Quarata 20,43.500552,11.812124,bus,1,5,2
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0353_600,Str. Setteponti 74 Opp Biv Cerace,43.501106,11.804262,bus,1,5,2
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0354_600,Ponte Buriano Vs Cincelli,43.506458,11.798519,bus,1,6,2
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0355_600,Quarata 5,43.499784,11.819909,bus,1,5,2
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0356_600,Sp Spicchio Biv Cincelli,43.508524,11.798408,bus,1,3,2
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0359_600,Str. Settep. Vecchia Quarata Z.Ind,43.500652,11.814872,bus,1,5,2
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0360_600,Ponte Buriano Verso Osteria Nuova,43.507002,11.795121,bus,1,5,2
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0361_600,La Doccia Verso Osteria Nuova,43.507237,11.786251,bus,1,2,0
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0364_600,Loc. Rondine (Cittadella Della Pace),43.509203,11.766548,bus,1,7,2
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0365_600,La Doccia 24/A Verso Meliciano,43.509099,11.783915,bus,1,2,0
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0367_600,Sc Cincelli 17 - Opp Chiesa,43.511752,11.797852,bus,1,3,2
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0368_600,Sc Cincelli - Biv Spicchio,43.508482,11.798307,bus,1,3,2
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0369_600,Sc Cincelli Ponte Buriano,43.505935,11.79861,bus,1,1,0
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0371_600,Sc Meliciano 43,43.511633,11.78983,bus,1,5,2
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0372_600,Meliciano 2 - Chiesa,43.523552,11.788054,bus,1,5,2
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0375_600,Sc Meliciano 40,43.515889,11.789569,bus,1,5,2
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0379_600,Sc Meliciano Opp Scuola,43.521884,11.788534,bus,1,5,2
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0380_600,Meliciano - Cimitero,43.52405,11.786122,bus,1,8,4
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0381_600,Sc Meliciano Opp 40,43.515784,11.789465,bus,1,5,2
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0383_600,Costa Di Ferro 7,43.507372,11.792931,bus,1,2,0
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0384_600,Meliciano - Opp Chiesa,43.5237,11.787912,bus,1,5,2
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0385_600,Costa Di Ferro,43.507322,11.79327,bus,1,3,2
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0386_600,Ponte Buriano Opp 19/B,43.506338,11.795406,bus,1,5,2
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0387_600,Ponte Buriano 2,43.50532,11.798347,bus,1,5,2
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0388_600,Meliciano 11/D Ex Scuola Elementare,43.521943,11.788338,bus,1,5,2
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0390_600,Sp Setteponti Opp 74,43.501062,11.804198,bus,1,5,2
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0391_600,Sp Setteponti Opp 5 - Case Popolari,43.499779,11.820106,bus,1,5,2
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0392_600,Quarata - Opp Chiesa,43.500139,11.822325,bus,1,5,2
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0393_600,Quarata Via Dello Stadio,43.501794,11.82751,bus,2,21,6
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0394_600,Sp Setteponti Opp 20,43.500497,11.812187,bus,1,5,2
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0395_600,Sp Setteponti Opp 345 - Ripa Quarata,43.497445,11.829312,bus,2,21,6
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0396_600,Sp Setteponti Opp 411 Lot La Ripa,43.496507,11.831196,bus,2,21,6
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0398_600,Str. Settep. Vecchia Quarata Z.Ind Vs Ar,43.500516,11.814769,bus,1,5,2
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0399_600,Sp Setteponti 494,43.494697,11.834729,bus,2,21,6
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0401_600,Via Monte Cervino Opp 14,43.46797,11.873575,bus,3,38,16
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0402_600,V. Fiorentina Opp 51 - Mcdonald'S,43.470453,11.865744,bus,3,38,16
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0403_600,V. Fiorentina 78 - Orciolaia,43.470974,11.862925,bus,3,38,16
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0404_600,V. Fiorentina 214 - Opp Campo Scuola,43.471658,11.859203,bus,3,38,16
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0405_600,V. Perennio 52 - Hotel Toscana,43.469527,11.870707,bus,3,38,16
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0406_600,V. Fiorentina 302,43.47215,11.856693,bus,3,26,8
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0407_600,V. Fiorentina 436 Ang Linneo,43.47259,11.854112,bus,3,25,8
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0409_600,V. Perennio 82 - Prima Pass. Livello,43.469883,11.868745,bus,3,38,16
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0411_600,V. Fiorentina 476 - Caselle,43.472891,11.852519,bus,3,25,8
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0412_600,Via Di San Leo 69,43.475608,11.837786,bus,3,26,8
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0413_600,Pratantico 49 - Portobello,43.478035,11.823768,bus,3,26,8
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0414_600,Pratantico 18,43.478475,11.821637,bus,3,26,8
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0415_600,Stab. Uno A Erre - Via Fiorentina 552,43.473566,11.848809,bus,3,25,8
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0416_600,Pratantico Opp 97 - Opp Chiesa,43.479401,11.816586,bus,2,2,0
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0417_600,Via F.Lli Lumière Incr. Via Einstein,43.471801,11.846711,bus,2,19,8
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0418_600,Sr69 Pratantico La Valle Vs Indicatore,43.479932,11.813461,bus,2,2,0
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0419_600,Via Di S.Leo Opp 9,43.474865,11.84186,bus,4,44,16
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0420_600,Sr69 Pratantico Opp 94/H,43.480691,11.808794,bus,2,2,0
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0421_600,Sr69 - Cipressi,43.481492,11.804059,bus,2,2,0
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0422_600,Sc M.S.Rondine - Indicatore,43.484016,11.798557,bus,2,2,0
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0423_600,Strada Comunale Msr Civ. 126,43.485754,11.795267,bus,2,2,0
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0424_600,Sc M.S.Rondine 143 (1),43.487834,11.793965,bus,2,2,0
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0425_600,Indicatore 11/D Bivio M.S.Rondine,43.482786,11.800898,bus,2,2,0
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0426_600,Sc M.S.Rondine (2),43.489673,11.794631,bus,2,2,0
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0427_600,Sc M.S.Rondine 66 (3),43.491302,11.795374,bus,2,2,0
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0428_600,Sc M.S.Rondine 66/G (4),43.493071,11.795567,bus,2,2,0
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0429_600,Sc M.S.Rondine - Biv Cartiera,43.497518,11.793781,bus,2,2,0
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0430_600,Monte Sopra Rondine,43.500316,11.791632,bus,2,5,0
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0431_600,Sc M.S.Rondine 66/H (2),43.491439,11.795318,bus,2,3,0
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0432_600,Sc M.S.Rondine (3),43.489968,11.794731,bus,2,3,0
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0433_600,Sc M.S.Rondine 143 (4),43.487881,11.79388,bus,2,3,0
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0434_600,Sc M.S.Rondine - Opp Biv Cartiera,43.497474,11.793729,bus,2,3,0
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0435_600,Strada Comunale Msr Fronte Civ. 126,43.485725,11.795172,bus,2,3,0
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0436_600,Sc M.S.Rondine (5),43.484019,11.798467,bus,2,3,0
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0437_600,Sc M.S.Rondine Opp 11/D Innesto Ss.69,43.483014,11.8002,bus,2,3,0
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0438_600,Sc M.S.Rondine 66/P (1),43.493046,11.795504,bus,2,3,0
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0440_600,Indicatore - Dep. Anas,43.481653,11.802978,bus,2,3,0
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0441_600,Pratantico 97 - Chiesa,43.479163,11.817453,bus,2,3,0
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0442_600,Pratantico Opp 18 - Piazzetta,43.478395,11.821695,bus,3,25,8
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0443_600,Pratantico Opp 53 - Portobello,43.477856,11.824452,bus,3,25,8
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0444_600,Sr69 Pratantico 94/H,43.480625,11.808927,bus,2,3,0
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0445_600,Via S. Leo 27 Ang Via Cocchi,43.475285,11.83918,bus,3,25,8
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0446_600,Sr69 Pratantico La Valle Vs Arezzo,43.479866,11.813411,bus,2,3,0
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0447_600,Via Di S.Leo 7,43.474774,11.841988,bus,4,43,15
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0448_600,Pratantico La Chiesa,43.478982,11.817518,bus,3,46,16
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0449_600,Via F.Lli Lumière Civ. 16/B,43.471327,11.848422,bus,1,18,8
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0450_600,Via Fiorentina 391 - Op Uno-A-Erre,43.473623,11.848066,bus,3,25,7
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0451_600,V. Fiorentina 201 Ang Spallanzani,43.471774,11.858146,bus,3,37,15
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0452_600,V. Fiorentina 175 - Campo Scuola,43.471418,11.859954,bus,3,37,15
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0453_600,V. Fiorentina - Orciolaia,43.470893,11.862909,bus,3,37,15
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0454_600,V. Fiorentina 339 Ang V Malpighi,43.472853,11.852233,bus,3,25,7
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0455_600,V. Fiorentina 17 Opp Distributore Agip,43.470321,11.865985,bus,3,37,15
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0456_600,V. Perennio 93/E Dopo Pass. Livello,43.469884,11.86835,bus,3,37,15
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0458_600,V. Fiorentina 261 Ang V Ubertini,43.47232,11.855212,bus,3,25,7
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0460_600,Via Perennio Opp Via Genova,43.469423,11.870912,bus,3,37,15
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0464_600,Via Monte Cervino 14,43.467896,11.873262,bus,3,37,15
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0465_600,Sr71 215 - Case Nuove Ceciliano,43.497933,11.873624,bus,1,12,4
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0466_600,Sr71 87 - Case Nuove Ceciliano,43.493831,11.87453,bus,2,24,8
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0467_600,Sr71 25 Opp Str. Cadecio,43.491425,11.875037,bus,2,24,8
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0468_600,Sr71 - Rotatoria Vs Arezzo,43.489436,11.875459,bus,2,24,8
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0469_600,Sr71 5 - Podere Sperimentale,43.481944,11.877131,bus,2,24,8
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0470_600,Opp Centro Chirurgico Toscano,43.479946,11.877554,bus,2,24,8
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0471_600,V.Le S.Margherita 91 - Tucciarello,43.4774,11.878078,bus,2,24,8
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0472_600,V.Le S.Margherita Ang V. Fossombroni,43.4752,11.878554,bus,2,24,8
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0473_600,V.Le S.Margherita 25 Ang V. Benvenuti,43.473488,11.878992,bus,2,24,8
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0474_600,V. Tarlati 87 - Catona,43.470739,11.884462,bus,3,57,17
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0475_600,Via Tarlati 5,43.472042,11.880271,bus,3,57,17
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0476_600,Via Tarlati 14,43.471908,11.880586,bus,3,100,30
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0478_600,Via Della Robbia 159/C - Quadrivio,43.443406,11.881518,bus,1,19,4
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0481_600,Sc Meliciano Opp 43,43.511347,11.78977,bus,1,5,2
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0501_600,Via Masaccio 8,43.459301,11.873139,bus,7,83,23
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0502_600,Via De Gasperi,43.458952,11.867697,bus,3,45,12
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0503_600,Ospedale Nuovo - Pronto Soccorso,43.459686,11.865867,bus,3,45,12
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0504_600,Ospedale Nuovo,43.461303,11.865473,bus,4,129,38
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0505_600,V. Masaccio 52 Ang Via Curtatone,43.457863,11.871254,bus,7,83,23
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0506_600,Via Nenni (Parcheggio Ospedale),43.462164,11.863831,bus,4,87,25
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0507_600,Via Colombo Civ. 18,43.456078,11.868972,bus,4,38,11
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0509_600,V. Curtatone 52 - Ex Pediatrico,43.458189,11.869725,bus,3,45,12
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0511_600,V. Borro 86/E - Pescaiola Cavalcavia,43.464187,11.860916,bus,4,46,12
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0512_600,Via Croce 98 - Fontina,43.463668,11.855042,bus,4,46,12
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0513_600,V. Croce 148 Opp Via G. Bruno,43.463396,11.851998,bus,4,46,12
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0514_600,V.Calamandrei Prima V.Toniolo (M.Gian.),43.463035,11.847908,bus,2,39,12
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0515_600,V. Croce 20 - Passaggio Livello,43.463999,11.858555,bus,4,46,12
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0516_600,V.Calamandrei Op 7 Ang V.Toniolo,43.462916,11.846685,bus,2,39,12
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0517_600,V. Calamandrei Opp 53,43.462721,11.844402,bus,2,39,12
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0518_600,V. Borro 64 - Pescaiola,43.464335,11.86271,bus,4,46,12
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0519_600,Via Croce Ang V. Plutone,43.463864,11.857039,bus,4,46,12
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0521_600,V. Calamandrei 120,43.462494,11.841956,bus,2,39,12
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0522_600,V. Calamandrei Opp 305 Opp Caterpillar,43.460558,11.82419,bus,2,39,12
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0523_600,Sp21 Indicatore Opp 1 - Biv Chiani,43.46178,11.819883,bus,1,19,6
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0524_600,Sp21 Indicatore Opp 57/C,43.466565,11.818289,bus,1,19,6
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0525_600,V. Calamandrei 152 Ang V. Pastore,43.462141,11.838775,bus,2,39,12
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0526_600,Sp21 Indicatore - Opp Shell,43.471693,11.813322,bus,1,19,6
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0527_600,Sp21 Indicatore Opp 80/D,43.474346,11.807227,bus,1,19,6
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0528_600,Sp21 Indicatore Prima Biv Talzano,43.477472,11.803477,bus,1,19,6
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0529_600,V. Calamandrei Opp 255 Opp Ex Sacfem,43.461327,11.830414,bus,2,39,12
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0535_600,Indicatore 72 Zona C Biv Talzano,43.478935,11.802416,bus,1,19,6
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0536_600,Indicatore Opp 112 Zona E Sr69,43.482287,11.799891,bus,1,19,6
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0537_600,Indicatore Opp 21/G,43.48337,11.795391,bus,1,19,6
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0538_600,Indicatore 59/G - Opp Saima,43.483884,11.792585,bus,3,43,12
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0539_600,Indicatore 22 Zona E,43.480864,11.801025,bus,1,19,6
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0550_600,Sr69 Indicatore 21/G - Dopo Cap.,43.483306,11.795437,bus,1,21,6
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0551_600,Indicatore Opp 4 Zona F,43.482342,11.799486,bus,1,21,6
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0552_600,Indicatore 22 Zona E,43.480381,11.801262,bus,1,21,6
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0553_600,Indicatore Opp 72 Zona C Biv Talzano,43.478786,11.802413,bus,1,21,6
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0560_600,Indicatore Dopo Biv Talzano,43.477357,11.80341,bus,1,21,6
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0561_600,V. Calamandrei 255 - Ex Sacfem,43.461208,11.830301,bus,2,41,12
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0564_600,Sp21 Indicatore 80 Zona D,43.474293,11.807175,bus,1,21,6
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0565_600,Sp21 Indicatore 57/C - Cantina Soc.,43.46663,11.818205,bus,1,21,6
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0566_600,Sp21 Indicatore 1 - Ponte A Chiani,43.462182,11.819667,bus,1,21,6
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0567_600,V. Calamandrei 305 - Caterpillar,43.460854,11.826404,bus,2,41,12
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0568_600,Sp21 Indicatore - Distributore,43.471677,11.813235,bus,1,21,6
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0569_600,Via Calamandrei - Daro,43.461425,11.832437,bus,2,41,12
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0570_600,Via Calamandrei Opp 154,43.461998,11.8384,bus,2,41,12
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0571_600,V. Calamandrei 7 Ang V. Della Fiorandola,43.462776,11.846555,bus,2,41,12
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0572_600,Via Calamandrei Dopo Ang Via Fiorandola,43.462896,11.847665,bus,2,41,12
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0573_600,V. B. Croce 117 Ang Via Giordano Bruno,43.463345,11.852609,bus,4,47,12
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0574_600,V. Calamandrei 101,43.462253,11.8415,bus,2,41,12
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0575_600,V. B. Croce 45 - Opp Fontina,43.463588,11.855564,bus,4,47,12
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0576_600,Via Croce Opp Scuola,43.463737,11.85726,bus,4,47,12
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0578_600,V. Calamandrei 49,43.462575,11.844506,bus,2,41,12
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0580_600,V. Croce Opp 18 - Passaggio Livello,43.463887,11.858672,bus,4,47,12
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0581_600,Via Uguccione Della Faggiola,43.462767,11.863131,bus,4,88,25
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0582_600,Via De Gasperi - Giardini,43.459548,11.865797,bus,3,46,12
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0583_600,V. Kennedy 39 - San Donato,43.457938,11.866833,bus,3,46,12
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0584_600,V. Dal Borro 57 - Sottopasso Anulare,43.464112,11.861097,bus,4,47,12
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0588_600,V. Dal Borro 45 - Chiesa,43.464233,11.86247,bus,4,47,12
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0590_600,Via Del Trionfo 67,43.457145,11.86902,bus,3,46,12
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0591_600,Ponte A Chiani - Bivio Chiani Paese,43.460953,11.818405,bus,1,20,6
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0592_600,Via Colombo Opp. Distributore,43.455111,11.867958,bus,4,38,11
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0593_600,Chiani Paese - Retro Civ. 82,43.460171,11.816143,bus,1,20,6
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0594_600,V.Le Colombo 1/A,43.457332,11.870871,bus,7,84,23
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0595_600,Chiani Paese 82,43.459961,11.815893,bus,1,20,6
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0596_600,Ponte A Chiani - Bivio Chiani Vs Ar,43.461111,11.818695,bus,1,20,6
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0597_600,Chiani Paese - Civ. 110a,43.460679,11.813054,bus,1,20,6
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0598_600,Via Masaccio 15,43.459297,11.873312,bus,7,84,23
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0599_600,Chiani Paese - Opp Civ. 110a,43.460666,11.812882,bus,1,20,6
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0601_600,Via Trento Trieste 48,43.46116,11.889766,bus,2,29,11
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0602_600,V. Anconetana 32 Ang V. Cagli,43.459314,11.897922,bus,2,29,11
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0603_600,V. Anconetana Opp 37,43.458524,11.90069,bus,4,32,11
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0604_600,Via Anconetana Opp 90,43.457886,11.902769,bus,4,32,11
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0605_600,V. T.Trieste 90 Ang V. Pantanino,43.460767,11.892108,bus,2,29,11
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0606_600,Via Salmi (1a Fermata Vs Staggiano),43.457042,11.906552,bus,1,1,0
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0607_600,Via Salmi (2a Fermata Vs Staggiano),43.457316,11.909247,bus,2,28,12
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0608_600,Via Salmi (Capolinea),43.457466,11.909755,bus,1,55,24
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0609_600,V. Anconetana 14 Ang V. Pantano,43.459768,11.896374,bus,2,29,11
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0611_600,Via Severi Opp Ang Via Falciai,43.457475,11.911133,bus,2,29,12
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0615_600,V. Severi 62/E - Staggiano Basso,43.455543,11.913809,bus,2,29,12
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0620_600,Staggiano Alto - V. Severi 64,43.454164,11.915992,bus,2,29,12
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0623_600,V. Anconetana 119 - Soldino,43.453959,11.907419,bus,4,32,12
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0624_600,Via Severi 155,43.452547,11.917608,bus,2,29,12
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0625_600,Ponte Santa Flora Vs La Pace,43.44901,11.919662,bus,2,29,12
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0626_600,V. Anconetana 187 - La Pace,43.449684,11.916531,bus,4,32,12
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0627_600,V. Anconetana 155 - Due Fiumi,43.450689,11.913477,bus,4,32,12
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0628_600,Via Severi - Opp Scuola Elementare,43.451297,11.918264,bus,2,29,12
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0629_600,Via Anconetana 129 - Salci,43.451799,11.911269,bus,4,32,12
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0630_600,V. Anconetana 99 - Succ. Poste,43.457982,11.902901,bus,4,32,12
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0634_600,V. Anconetana 37 Ang V. Pacioli,43.458853,11.900125,bus,4,32,12
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0635_600,V. Anconetana 11 - Ponte,43.459899,11.896158,bus,3,30,12
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0636_600,V. T.Trieste 101 Ang Via Folli,43.460829,11.89216,bus,3,30,12
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0637_600,V. T.Trieste 53,43.461281,11.889586,bus,3,30,12
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0638_600,V. Anconetana Opp 44 Ang V.Signorini,43.459267,11.898377,bus,3,30,12
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0651_600,V. Fonte Veneziana 8,43.463774,11.891077,bus,2,28,12
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0652_600,V. Redi 34 - Opp Fontina,43.462,11.9003,bus,2,28,12
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0653_600,Via Redi Opp 19 Ang Via Pieraccini,43.461365,11.902606,bus,2,28,12
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0654_600,Via Redi 110,43.460682,11.905045,bus,2,28,12
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0655_600,Via Redi Opp 7/3 - Cappuccini,43.46363,11.894101,bus,2,28,12
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0656_600,Via Perelli - Chiesa,43.459377,11.904692,bus,1,1,0
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0657_600,Via Alessi Civ. 9,43.458618,11.90689,bus,1,27,12
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0659_600,Via Redi 10 - Opp Parco,43.462599,11.897993,bus,2,28,12
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0666_600,Via Alessi Opp. Civ. 34,43.459113,11.906283,bus,1,28,11
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0667_600,Via Redi 23,43.460924,11.904402,bus,2,30,11
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0668_600,Via Perelli Opp 65,43.4597,11.905777,bus,2,30,11
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0669_600,Via Redi 19,43.461349,11.902914,bus,2,30,11
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0670_600,Via Redi Op 10 - Parco,43.462419,11.899047,bus,2,30,11
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0671_600,Via Redi 13 - Villa Severi,43.462831,11.897349,bus,2,30,11
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0672_600,Via Redi Opp 4 - Cappuccini,43.463553,11.8948,bus,2,30,11
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0673_600,V. Fonte Veneziana 17,43.463786,11.890954,bus,2,30,11
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0674_600,Via Salmi (1a Fermata Vs Arezzo),43.457478,11.908884,bus,2,30,11
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0675_600,Via Salmi (2a Fermata Vs Arezzo),43.457209,11.906387,bus,1,2,0
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0676_600,V. Anconetana Opp 187 - La Pace,43.449671,11.916339,bus,3,30,11
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0677_600,Ponte Santa Flora Vs Staggiano,43.448945,11.919037,bus,3,30,11
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0678_600,Via Severi - Chiesa,43.44934,11.919935,bus,2,29,11
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0679_600,Staggiano - Via Severi (Capolinea),43.449684,11.919991,bus,1,55,22
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0680_600,Via Severi - Scuola Elementare,43.451209,11.918358,bus,2,30,11
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0681_600,V. Severi 155,43.452662,11.917589,bus,2,30,11
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0682_600,Via Della Regghia 49,43.453079,11.915115,bus,2,30,11
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0683_600,Via Della Regghia 29,43.454674,11.913402,bus,2,30,11
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0684_600,Via Severi Ang Via Falciai,43.457404,11.911297,bus,2,30,11
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0705_600,Via Calamandrei Di Fronte Vanni Auto,43.461545,11.832296,bus,2,39,12
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0727_600,Battifolle Loc.La Cinguetta Nc.35/C,43.441864,11.782045,bus,1,20,6
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0728_600,Battifolle La Cinguetta Di Fronte Nc.35p,43.441894,11.781921,bus,1,20,6
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0729_600,Battifolle Centro Nc. 9,43.442816,11.784019,bus,1,20,6
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0730_600,Battifolle Centro Nc. 12,43.442886,11.78407,bus,1,20,6
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0731_600,Battifolle Nc.18/C,43.443472,11.786638,bus,1,20,6
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0732_600,Battifolle Poderina Bassa Nc.83,43.445054,11.789344,bus,1,20,6
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0733_600,San Giuliano Di Fronte Nc.8,43.446776,11.794038,bus,1,20,6
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0734_600,San Giuliano Nc. 10/A,43.44761,11.796376,bus,1,20,6
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0737_600,Ruscello Di Fronte Nc. 57,43.449842,11.79419,bus,1,21,7
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0738_600,Ruscello Nc. 57,43.449767,11.794131,bus,1,21,7
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0739_600,Ruscello Nc. 28,43.452293,11.790059,bus,1,21,7
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0740_600,Ruscello Paese,43.453395,11.789046,bus,1,21,7
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0741_600,Ruscello Cimitero,43.451966,11.790198,bus,1,21,7
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0742_600,San Giuliano Nc. 33,43.450573,11.801133,bus,1,20,6
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0743_600,San Giuliano Nc. 13 Chiesa,43.450621,11.801012,bus,1,20,6
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0744_600,S.Giuliano Di Fronte Nc.26 Rist.Il Muret,43.451434,11.801636,bus,1,20,6
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0745_600,San Giuliano Rist.Il Muretto Nc.26,43.451264,11.801598,bus,1,20,6
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0752_600,Le Poggiola Nc. 18/A,43.458728,11.806521,bus,1,20,6
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0753_600,Le Poggiola Di Fronte Nc. 18/A,43.458762,11.806449,bus,1,20,6
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0755_600,Poggiola Sottopasso Ferrovia,43.45889,11.808691,bus,1,20,6
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0760_600,Battifolle Loc. La Cinguetta Case Nuove,43.440899,11.781015,bus,1,20,6
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0765_600,San Giuliano Di Fronte Nc. 10/A,43.447462,11.795997,bus,1,20,6
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0766_600,San Giuliano Nc. 7,43.446774,11.793364,bus,1,20,6
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0767_600,Battifolle Loc. Poderina Bassa Fr. Nc.84,43.444883,11.788594,bus,1,20,6
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0768_600,Battifolle Di Fronte Nc.17,43.443189,11.78589,bus,1,20,6
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0769_600,Ingresso Autostrada,43.438544,11.778816,bus,1,20,6
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0778_600,San Giuliano Nc. 103,43.452904,11.802878,bus,1,20,6
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0779_600,San Giuliano Nc. 127,43.454612,11.804454,bus,1,20,6
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0795_600,Arezzo Scuole Vasari Pescaiola,43.464859,11.856499,bus,1,4,0
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0806_600,Chiassa Dir Giovi,43.53427,11.897014,bus,1,13,5
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0807_600,Chiassa Dir Scheggia,43.534316,11.897157,bus,1,13,5
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0812_600,Loc. Quarata Di Fronte Nc.54,43.500318,11.824971,bus,1,5,2
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0820_600,Sp Setteponti Di Fr. Nc. 24 (Bv. Rondine,43.508957,11.78389,bus,1,2,0
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0822_600,Sp Setteponti Nc. 24 (Bv. Rondine),43.509062,11.783423,bus,1,5,2
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0829_600,Sr69 I Simoni Vs Indicatore,43.480363,11.810787,bus,2,2,0
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0830_600,Sr69 I Simoni Vs Arezzo,43.480342,11.810588,bus,2,3,0
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0833_600,Bivio Ansina,43.361071,12.063545,bus,1,2,0
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0834_600,Casarloso,43.370242,12.058855,bus,1,1,0
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0841_600,Salceta,43.404962,11.988911,bus,1,2,0
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0842_600,Bv. Sant'Agata,43.40056,12.000052,bus,1,1,0
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0843_600,Santa Maria Alla Rassinata,43.386382,12.057423,bus,1,1,0
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0844_600,Largnano,43.392254,12.034617,bus,1,1,0
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0847_600,Arezzo Stadio,43.452463,11.890275,bus,1,11,4
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0848_600,Arezzo Esso,43.448791,11.891205,bus,1,11,4
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0849_600,Le Pietre,43.44531,11.892148,bus,1,11,4
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0850_600,Le Pietre,43.444781,11.892191,bus,1,11,4
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0862_600,Passo Scopetone,43.427472,11.93415,bus,1,1,0
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0863_600,Passo Scopetone,43.427487,11.934224,bus,1,1,0
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0874_600,Chiassa Tesar,43.536756,11.900558,bus,1,13,5
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0875_600,Chiassa Tesar,43.536929,11.900804,bus,1,13,5
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0876_600,Arezzo Stadio,43.453017,11.889911,bus,1,11,4
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0877_600,Arezzo Esso,43.449416,11.890953,bus,1,11,4
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0888_600,Bv. Capannelle,43.402333,11.991473,bus,1,1,0
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0889_600,Bv. Capannelle,43.402319,11.99139,bus,1,1,0
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0890_600,Bv. Casa Nuova,43.404008,11.990205,bus,1,1,0
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0891_600,Bv. Casa Nuova,43.403963,11.990201,bus,1,1,0
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0892_600,Salceta Bottega,43.408751,11.985194,bus,1,2,0
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0893_600,Salceta Bottega,43.408709,11.985193,bus,1,2,0
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0894_600,Bv. Parnacciano,43.413485,11.981639,bus,1,2,0
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0895_600,Bv. Parnacciano,43.413468,11.981598,bus,1,2,0
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0896_600,Palazzo Del Pero Scuole,43.421139,11.978265,bus,1,2,0
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0897_600,Palazzo Del Pero Scuole,43.421149,11.97818,bus,1,2,0
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0898_600,Ponte Alto,43.431262,11.930504,bus,1,1,0
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0899_600,Ponte Alto,43.431282,11.93057,bus,1,1,0
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0900_600,Vignanella,43.435865,11.928685,bus,1,1,0
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0901_600,Vignanella,43.435894,11.928759,bus,1,1,0
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0902_600,Fonte Di Sala Cimitero,43.43895,11.925854,bus,1,1,0
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0903_600,Fonte Di Sala Cimitero,43.438941,11.92591,bus,1,1,0
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0904_600,Fonte Di Sala,43.441614,11.926499,bus,1,1,0
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0905_600,Fonte Di Sala,43.441605,11.926574,bus,1,1,0
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0908_600,Bv. Uvica,43.393129,12.01861,bus,1,1,0
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0909_600,Bv. Uvica,43.393223,12.018644,bus,1,1,0
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0910_600,Bv. San Biagio,43.388018,12.044138,bus,1,1,0
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0911_600,Bv. San Biagio,43.388139,12.044112,bus,1,1,0
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0912_600,Rassinata Fabbrica,43.385523,12.058276,bus,1,1,0
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0913_600,Rassinata La Corte,43.379646,12.05954,bus,1,1,0
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0914_600,Ortaglia,43.375631,12.055119,bus,1,1,0
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0918_600,Casarloso,43.370396,12.058796,bus,1,1,0
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0919_600,Ortaglia,43.375746,12.055128,bus,1,1,0
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0920_600,Rassinata La Corte,43.379762,12.05979,bus,1,1,0
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0921_600,Rassinata Fabbrica,43.385495,12.058375,bus,1,1,0
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0922_600,Santa Maria Alla Rassinata,43.386529,12.057334,bus,1,1,0
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0923_600,Largnano,43.392199,12.034715,bus,1,1,0
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0924_600,Bv. Sant'Agata,43.400495,11.999902,bus,1,1,0
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0925_600,Salceta,43.404844,11.988979,bus,1,2,0
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0926_600,Formicheto,43.401687,11.995816,bus,1,1,0
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0927_600,Formicheto,43.401689,11.99621,bus,1,1,0
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0928_600,Palazzo Del Pero Campi,43.419387,11.978068,bus,1,2,0
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0929_600,Palazzo Del Pero Campi,43.419503,11.97798,bus,1,2,0
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0930_600,Chiani Paese (Antares) Di Fr. N.C. 154,43.459727,11.809768,bus,1,20,6
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0931_600,Chiani Paese (Inizio Lottizz.) Vs Ar,43.459524,11.809494,bus,1,20,6
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0932_600,Rancioni Dir. Palazzo Del Pero,43.388146,12.041624,bus,1,1,0
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0933_600,Rancioni Dir. S.Maria Alla Rassinata,43.387828,12.04136,bus,1,1,0
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0934_600,San Giuliano Valle Del Vingone,43.451319,11.798036,bus,1,20,6
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0936_600,San Giuliano Opp. Nc. 129,43.45501,11.804442,bus,1,20,6
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0937_600,San Giuliano Opp. Nc. 106,43.452678,11.802476,bus,1,20,6
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0938_600,Loc. Le Poggiola Nc 16,43.455682,11.804441,bus,1,20,6
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0939_600,Loc. Le Poggiola Nc 49c,43.456283,11.804347,bus,1,20,6
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0940_600,Loc. Le Poggiola Nc 16b,43.457033,11.804718,bus,1,20,6
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0941_600,Loc. Le Poggiola Nc Opp 16/B,43.457394,11.804786,bus,1,20,6
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0942_600,Via Nenni-Opp.Parcheggio Ospedale,43.461907,11.864312,bus,4,88,25
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR0943_600,"Via Della Chimera, 87",43.472487,11.874267,bus,3,63,19
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1101_600,V. Romana 256 - Mossa,43.442762,11.85513,bus,1,14,4
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1102_600,Vignale Opp 12/A - Il Cantonaccio,43.446342,11.845166,bus,1,14,4
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1103_600,Sc Agazzi Opp 28 - Il Curvone,43.446562,11.840319,bus,1,14,4
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1104_600,Agazzi Basso Opp 145 - Piazza,43.447699,11.835862,bus,1,14,4
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1105_600,Vignale Opp 13/A,43.444758,11.84912,bus,1,14,4
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1106_600,Agazzi Opp 162 - Opp Lottizzazione,43.447537,11.833321,bus,1,14,4
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1107_600,Agazzi Opp 45,43.447728,11.830686,bus,1,14,4
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1109_600,Vignale Opp 126 - Maesta',43.445483,11.846794,bus,1,14,4
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1115_600,Vignale 126 - Opp Maesta',43.445514,11.84661,bus,1,14,4
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1150_600,Il Poggiolo,43.449352,11.827892,bus,1,28,8
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1151_600,Sc Agazzi 145 Basso,43.447284,11.836444,bus,1,14,4
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1152_600,Sc Agazzi 28 - Curvone,43.446506,11.840809,bus,1,14,4
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1153_600,Vignale 12/A - Il Cantonaccio,43.446421,11.84491,bus,1,14,4
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1154_600,Sc Agazzi Opp 44,43.44745,11.831006,bus,1,14,4
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1155_600,Vignale 13/A,43.444724,11.849056,bus,1,14,4
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1158_600,Sc Agazzi 162 - Lottizzazione,43.447888,11.833696,bus,1,14,4
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1190_600,S.C. Del Bagnoro Vs Arezzo (Civ. 25),43.438346,11.893721,bus,1,11,4
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1191_600,S.C. Del Bagnoro Vs Arezzo,43.441442,11.893356,bus,1,11,4
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1192_600,Sc Santa Firmina 197,43.441094,11.880729,bus,1,19,3
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1193_600,Via Della Robbia Opp 159/C - Quadrivio,43.443573,11.88165,bus,1,19,3
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1194_600,Via Della Robbia 125,43.446006,11.8798,bus,1,19,3
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1195_600,Via Della Robbia 57 - Bivio Ex Vega,43.448144,11.878926,bus,1,19,3
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1196_600,Via Donatello Civ. 32,43.449939,11.878631,bus,1,19,3
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1197_600,Viale Mecenate Opp. Park Multipiano,43.455479,11.880916,bus,3,33,7
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1198_600,Via Emilia - Giardini,43.472235,11.876163,bus,3,29,9
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1199_600,Via Emilia - Scuola,43.472333,11.876576,bus,5,63,20
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1200_600,V.Le Signorelli 26 - Aci,43.460058,11.885251,bus,6,92,36
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1201_600,V.Le Signorelli 13 - Opp Aci,43.460079,11.884795,bus,6,70,27
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1202_600,Santa Firmina Vs Gaville,43.437742,11.878321,bus,1,19,4
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1203_600,Loc. Gaville (Opp Nuova Lott.),43.437658,11.874499,bus,1,19,4
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1204_600,Loc. Gaville,43.437102,11.872839,bus,1,38,7
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1205_600,Loc. Gaville (Nuova Lott.),43.437396,11.874894,bus,1,19,3
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1206_600,Santa Firmina Vs Arezzo,43.437756,11.878099,bus,1,19,3
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1207_600,Via Xxv Aprile 44,43.457866,11.88113,bus,4,33,7
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1209_600,Via Xxv Aprile 29,43.456407,11.884373,bus,2,2,0
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1210_600,Via Xxv Aprile 17,43.457465,11.882767,bus,2,2,0
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1211_600,Via Sanzio Vs Via Cagli (C.R.I.),43.457165,11.893555,bus,2,3,0
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1212_600,Via Cagli Opp Via Tanucci,43.458104,11.898433,bus,2,3,0
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1213_600,Via Cagli Ang Via Tanucci,43.458383,11.898446,bus,2,2,0
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1214_600,Via Sanzio Vs V.Le Giotto (Opp. C.R.I.),43.457213,11.893434,bus,2,2,0
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1306_600,Sp Setteponti 116 - Dopo Maspino,43.484016,11.855924,bus,3,32,10
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1307_600,Sp Setteponti 132,43.485575,11.852961,bus,3,32,10
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1308_600,Sp Setteponti Dopo Rotat. Patrignone,43.487982,11.848147,bus,2,21,6
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1309_600,Sp Setteponti Opp 166,43.489842,11.844315,bus,2,21,6
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1311_600,Sp Setteponti 116 - Prima Maspino,43.48489,11.854061,bus,2,21,6
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1315_600,Centro Comm.Le Setteponti,43.476297,11.863325,bus,1,32,8
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1317_600,Sp Setteponti 7 - Opp Konz,43.476106,11.871194,bus,2,21,6
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1319_600,Stroppiello (1),43.503471,11.864263,bus,1,11,4
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1322_600,Stroppiello (3),43.503098,11.864419,bus,1,11,4
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1401_600,Via Donizetti Opp 3/A,43.475412,11.841325,bus,1,18,8
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1402_600,Montione Opp 17,43.479689,11.848166,bus,1,18,8
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1403_600,Montione Pozzo,43.482354,11.847809,bus,1,18,8
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1404_600,Sc Montione 208,43.485555,11.849625,bus,1,36,15
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1405_600,V. Donizetti 6 - La Nave,43.476653,11.839925,bus,1,18,8
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1409_600,Via Rossini Opp 14,43.477404,11.842321,bus,1,18,8
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1420_600,Sc Montione Opp 208,43.485755,11.849561,bus,1,18,7
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1421_600,Via Rossini 14,43.47745,11.842274,bus,1,18,7
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1422_600,Via Donizetti 15,43.476484,11.839855,bus,1,18,7
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1423_600,Via Donizetti 3/A,43.475398,11.841176,bus,1,18,7
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1424_600,Sc Montione Opp Piazzetta,43.482419,11.847737,bus,1,18,7
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1428_600,V. Bellini 17 - Ponte Di Montione,43.47946,11.848328,bus,1,18,7
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1500_600,Rigutino Ovest 103 Vs Frassineto,43.374911,11.868407,bus,1,8,7
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1501_600,Rigutino Ovest 138 (1),43.373598,11.865816,bus,1,8,7
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1502_600,Rigutino Ovest (4),43.3701,11.857752,bus,1,8,7
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1503_600,Stazione Di Frassineto - Bivio,43.370787,11.853687,bus,1,8,7
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1504_600,Stazione Di Frassineto 12,43.368572,11.855484,bus,1,8,7
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1505_600,Rigutino Ovest 170 (2),43.371954,11.862431,bus,1,8,7
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1506_600,Stazione Frassineto - Le Capanne Vs Fr,43.367196,11.853605,bus,1,8,7
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1507_600,Sp Frassineto 42/B - Fornaci,43.365868,11.851605,bus,1,8,7
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1509_600,Rigutino Ovest 194 (3),43.370533,11.859513,bus,1,8,7
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1511_600,Sp Frassineto 47 - Bivio Ristradella,43.363465,11.847988,bus,1,8,7
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1512_600,Via Di Caggiolo Opp 54 (3),43.35784,11.846071,bus,1,8,7
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1513_600,Via Di Caggiolo Opp 98 (4),43.357858,11.842826,bus,1,8,7
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1514_600,Via Di Caggiolo Opp 117/G (5),43.357154,11.840362,bus,1,8,7
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1515_600,Via Di Caggiolo (1),43.361181,11.848226,bus,1,8,7
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1519_600,Via Di Caggiolo 47 (2),43.358317,11.848265,bus,1,8,7
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1553_600,Via Di Caggiolo 117/G (1),43.357013,11.840208,bus,1,8,7
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1554_600,Via Di Caggiolo 98 (2),43.357727,11.842635,bus,1,8,7
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1555_600,Via Di Caggiolo 61/B (3),43.357765,11.845833,bus,1,8,7
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1556_600,Via Di Caggiolo 54 (4),43.358237,11.848187,bus,1,8,7
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1557_600,Via Di Caggiolo (5),43.361233,11.84829,bus,1,8,7
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1558_600,Frassineto - Fattoria,43.355333,11.840068,bus,1,16,14
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1560_600,Sp Frassineto Opp 47 - Bivio Ristradella,43.36347,11.848136,bus,1,8,7
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1561_600,Stazione Di Frassineto Opp 12,43.368758,11.855603,bus,1,8,7
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1562_600,Stazione Di Frassineto - Sottopasso,43.370793,11.853774,bus,1,8,7
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1563_600,Rigutino Ovest - Dopo Sottopasso,43.369889,11.85789,bus,1,8,7
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1564_600,Sp Frassineto Opp 42 - Fornaci,43.365865,11.851753,bus,1,8,7
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1565_600,Rigutino Ovest 235 (1),43.370383,11.859382,bus,1,8,7
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1566_600,Rigutino Ovest 197 (2),43.371789,11.862225,bus,1,8,7
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1567_600,Rigutino Ovest 154 (3),43.373629,11.866027,bus,1,8,7
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1568_600,Stazione Frassineto - Le Capanne,43.367239,11.853809,bus,1,8,7
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1569_600,Rigutino Sud 118 Vs Sp71,43.374681,11.868138,bus,1,8,7
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1601_600,Sc Patrignone 87 - Bivio Magnanini,43.487421,11.850798,bus,1,11,4
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1602_600,Sc Patrignone 42 - Coll'Allegro,43.500496,11.853251,bus,1,11,4
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1603_600,Sc Patrignone Opp 46,43.499331,11.855187,bus,1,11,4
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1604_600,Sc Patrignone 71 - Le Querce,43.497961,11.857064,bus,1,11,4
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1605_600,Sc Patrignone 47 - Bivio Ceciliano,43.496903,11.853267,bus,1,11,4
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1606_600,Sc Patrignone Opp 67,43.497392,11.859647,bus,1,11,4
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1607_600,Sc Patrignone - Bivio Stroppiello,43.498479,11.862617,bus,1,23,8
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1609_600,Patrignone 9/D,43.498752,11.852605,bus,1,11,4
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1611_600,P.Zza Ceciliano Alto L. Chierici,43.496007,11.864974,bus,1,12,4
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1612_600,Sc Ceciliano Opp 63 Pas. Livello,43.494024,11.87188,bus,1,12,4
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1615_600,Sc Ceciliano 25 - Fontina,43.495385,11.866996,bus,1,12,4
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1619_600,Sc Ceciliano Opp 53 Opp Scuole Element.,43.494028,11.869184,bus,1,12,4
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1701_600,Via Chiarini Vs Via Alfieri,43.449548,11.861394,bus,1,42,13
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1702_600,Via Alfieri Lato V.Gio Dante,43.453017,11.860915,bus,1,42,13
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1703_600,Via Alfieri 180 - Ex Capolinea,43.455521,11.860156,bus,1,42,13
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1704_600,Via Alfieri 54 - Dopo Ex Cap.Circolari,43.457683,11.859405,bus,1,42,13
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1705_600,Via Chiarini Opp 23,43.449894,11.859062,bus,1,42,13
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1709_600,V. Alfieri 23 - Scuole Elementari,43.451199,11.859099,bus,1,42,13
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1712_600,Via A. Dal Borro 2,43.464619,11.867388,bus,2,43,13
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1713_600,Via A. Dal Borro,43.464414,11.864951,bus,2,43,13
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1714_600,Via A. Borro 7 - Opp Distr. Api,43.464541,11.867413,bus,2,43,13
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1715_600,Via A. Dal Borro - Opp Foro Boario,43.464553,11.864934,bus,2,43,13
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1747_600,Via Alfieri 15/A,43.451054,11.858783,bus,1,42,13
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1748_600,Via Chiarini 23,43.449759,11.859081,bus,1,42,13
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1749_600,Via Chiarini 1/M,43.449361,11.862003,bus,1,42,13
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1750_600,Meridiana - Ex Capolinea,43.459602,11.857582,bus,1,42,13
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1751_600,Meridiana,43.459825,11.855303,bus,1,42,13
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1752_600,Via Concino Concini (1),43.461823,11.853744,bus,1,42,13
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1753_600,Via Concino Concini (2),43.461142,11.853471,bus,1,84,26
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1754_600,Via Alfieri - Centro Commerciale,43.455479,11.860043,bus,1,42,13
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1755_600,Meridiana,43.459704,11.855276,bus,1,42,13
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1756_600,Meridiana - Opp. Ex Capolinea,43.459534,11.857399,bus,1,42,13
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1757_600,Via Alfieri 180 - Op V.Gio Dante,43.453264,11.860779,bus,1,42,13
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1758_600,Prima Di Ex Cap. Circolari Vs Ar Opp.54,43.45764,11.859304,bus,1,42,13
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1759_600,Via Alfieri 49/51 - Opp Scuola Severi,43.452313,11.860264,bus,1,42,13
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1801_600,Via Spallanzani - Giardini,43.470947,11.856816,bus,3,25,8
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1805_600,Via Fleming,43.469508,11.855315,bus,3,25,8
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1809_600,Via Degli Ubertini 60,43.469814,11.852436,bus,3,25,8
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1810_600,Via Giovan Battista Vico,43.468349,11.849998,bus,2,6,0
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1850_600,Via Giovan Battista Vico (Semaforo),43.466925,11.850225,bus,2,7,0
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1852_600,Via F.Lli Lebole Dir. Via Fiorentina,43.47062,11.850529,bus,2,19,8
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1853_600,Via F.Lli Lebole Dir. Via Vico,43.470295,11.850204,bus,1,18,8
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1854_600,Via Degli Ubertini Opp 60,43.469783,11.852212,bus,3,25,8
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1855_600,Via Spallanzani 11,43.470961,11.85699,bus,3,25,8
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1858_600,Via Fleming - Hotel,43.469449,11.854805,bus,3,25,8
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1901_600,Sc Puglia Chianacce (1),43.492662,11.885209,bus,1,14,5
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1902_600,Puglia Bassa 41,43.500153,11.883067,bus,1,14,5
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1903_600,Puglia Alta 15/B - Piazza,43.502736,11.882028,bus,1,14,5
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1904_600,Sc Puglia - Lott. Boschetto,43.504438,11.882381,bus,1,14,5
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1905_600,Sc Puglia Chianacce (2),43.494887,11.884091,bus,1,14,5
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1906_600,Sc Puglia - Bivio,43.505678,11.887474,bus,1,14,5
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1909_600,Sc Puglia (3),43.49787,11.883243,bus,1,14,5
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1920_600,S.Firenze 1 - Chiesa,43.440083,11.923444,bus,1,4,0
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1921_600,Scopetone 231,43.448646,11.920421,bus,2,3,0
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1922_600,S.Firenze Opp 27/A - Pietra Morta,43.448448,11.91497,bus,1,2,0
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1923_600,V. Anconetana - Lott. Vicchio,43.452782,11.909462,bus,4,32,11
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1924_600,Scopetone 32 - Fonte Sala,43.441006,11.926874,bus,2,3,0
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1925_600,V. Anconetana 129 - Opp Pizzeria,43.451637,11.911411,bus,4,32,11
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1926_600,S.Firenze Opp 26 - La Corta,43.444173,11.915513,bus,1,2,0
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1927_600,S.Firenze 26/B - La Fonte,43.441879,11.91472,bus,1,2,0
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1928_600,Scopetone Opp 17,43.443283,11.925667,bus,2,3,0
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1929_600,V. Anconetana Opp 155 - Due Fiumi,43.450799,11.913131,bus,4,32,11
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1930_600,S.Firenze - Bivio Stoppe D'Arca,43.438211,11.917175,bus,1,2,0
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1931_600,S.Firenze 6 - Il Cipresso,43.439862,11.920287,bus,1,2,0
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1932_600,S.Firenze 32/A,43.446187,11.915629,bus,1,2,0
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1933_600,V. Anconetana Opp 119,43.453958,11.907282,bus,4,32,11
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1934_600,S.Firenze Opp 28/E,43.439753,11.915817,bus,1,2,0
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1950_600,Sc Puglia - Lott. Boschetto Vs Ar,43.504271,11.882212,bus,1,5,3
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1951_600,Sc Puglia Dopo Puglia Bassa,43.498638,11.882785,bus,1,5,3
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1952_600,Sc Puglia Chianacce (1),43.495096,11.884002,bus,1,5,3
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1953_600,Sc Puglia Chianacce (2),43.492672,11.885135,bus,1,5,3
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1954_600,Puglia Alta Opp 15/B - Piazza,43.502584,11.881983,bus,1,5,3
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1958_600,Puglia Bassa Opp 42,43.500092,11.882978,bus,1,5,3
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1960_600,Sp Libbia 27 - Le Cave,43.525962,11.872517,bus,1,14,5
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1961_600,Sp Libbia Opp 275 Biv Sr71,43.525416,11.868433,bus,1,13,4
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1962_600,Sp .Libbia 31 - I Villini 1,43.525959,11.872987,bus,1,13,4
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1963_600,Via B. Da Maiano (Ang. Via Tricca),43.453669,11.885631,bus,3,5,0
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR1964_600,Sp Libbia 275 Bivio Sr71,43.525351,11.867452,bus,1,14,5
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR2000_600,Str. Cadecio 60 - Il Pozzo,43.493436,11.891269,bus,1,14,4
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR2001_600,Str. Cadecio Opp 75,43.496198,11.906884,bus,1,14,4
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR2002_600,Str. Antria 16/D - Il Mulino,43.49745,11.90833,bus,1,14,4
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR2003_600,Antria - Chiesa,43.499515,11.911051,bus,1,29,8
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR2004_600,Str. Cadecio - Biv Libbia Nuova,43.494026,11.894624,bus,1,14,4
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR2005_600,Str. Antria Opp 16/D - Op Il Mulino,43.497549,11.908347,bus,1,15,4
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR2006_600,Str. San Polo 41 - Vignalino,43.496971,11.910892,bus,1,15,4
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR2007_600,Str. San Polo 48 - Vaialla,43.494246,11.911491,bus,1,15,4
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR2008_600,Str. Cadecio 2,43.494649,11.89845,bus,1,14,4
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR2009_600,Str. San Polo 51 - I Villini,43.492416,11.91123,bus,1,15,4
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR2010_600,Str. San Polo - Biv La Nunziata,43.489889,11.911788,bus,1,15,4
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR2011_600,San Polo - Chiesa,43.486641,11.910733,bus,1,15,4
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR2012_600,San Polo - Cimitero,43.485165,11.913082,bus,1,15,4
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR2013_600,San Polo - Dopo Cimitero,43.484424,11.91376,bus,1,15,4
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR2014_600,San Polo - Nuova Lottizzazione (1),43.483526,11.912422,bus,1,15,4
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR2015_600,San Polo - Nuova Lottizzazione (2),43.482707,11.910986,bus,1,15,4
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR2016_600,San Polo - Biv San Fabiano,43.48149,11.909682,bus,1,15,4
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR2017_600,San Polo Bivio S. Fabiano,43.481901,11.907081,bus,1,15,4
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR2018_600,V. Fontebranda 53 - Ponticino,43.483044,11.904819,bus,1,15,4
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR2019_600,V. Fontebranda Opp 158,43.482056,11.895869,bus,1,15,4
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR2020_600,V. Fontebranda Opp 30,43.481697,11.890461,bus,1,15,4
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR2051_600,Sp73 Ripa Olmo 12 (1),43.43491,11.847224,bus,1,6,0
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR2052_600,Sp73 Ripa Olmo 55,43.429653,11.838914,bus,1,6,0
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR2053_600,Sp73 Ripa Olmo 104,43.427958,11.835515,bus,1,6,0
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR2055_600,Ripa Dell'Olmo,43.431407,11.841834,bus,1,6,0
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR2056_600,San Zeno - Zona Industriale Str D2 (1),43.426477,11.829324,bus,1,4,0
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR2057_600,San Zeno - Zona Industriale Str C14,43.427709,11.830135,bus,1,4,0
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR2058_600,San Zeno - Zona Industriale Str B3,43.429516,11.82994,bus,1,4,0
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR2059_600,Sp73 Ripa Olmo 41 (3),43.430259,11.840033,bus,1,6,0
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR2060_600,Sc San Zeno - Chiesa,43.433058,11.829025,bus,1,4,0
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR2061_600,Sc San Zeno - Cimitero,43.43438,11.826529,bus,1,3,0
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR2062_600,Sc San Zeno 72,43.439132,11.821563,bus,1,3,0
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR2063_600,Sc San Zeno Prima Sottopasso Dirett.Ma,43.440174,11.819039,bus,1,3,0
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR2064_600,Sc San Zeno 69/C,43.441832,11.816089,bus,1,3,0
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR2065_600,Sc S.Zeno Opp 1 - Ponte Alla Nave,43.445728,11.812896,bus,1,3,0
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR2066_600,Sc San Zeno Centrale Enel,43.446519,11.809323,bus,1,6,0
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR2067_600,Sc S.Zeno 1 - Ponte Alla Nave,43.445678,11.813104,bus,1,3,0
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR2068_600,Sc San Zeno Opp 69/C,43.441761,11.816036,bus,1,3,0
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR2069_600,Sc San Zeno Dopo Sottopasso Dirett.Ma,43.440025,11.81923,bus,1,3,0
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR2070_600,Sc San Zeno Opp 72/H,43.439009,11.821753,bus,1,3,0
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR2071_600,Sc San Zeno - Opp Cimitero,43.434277,11.826685,bus,1,3,0
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR2072_600,San Zeno - Opp. Cimitero (Capolinea),43.434211,11.826648,bus,1,2,0
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR2073_600,Sc San Zeno - Opp Chiesa,43.432985,11.829059,bus,1,4,0
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR2074_600,San Zeno - Zona Industriale Str B4,43.429619,11.829746,bus,1,10,0
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR2075_600,San Zeno - Zona Industriale Str C14,43.427685,11.83001,bus,1,4,0
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR2076_600,San Zeno - Zona Industriale Str. D1,43.426577,11.829304,bus,1,4,0
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR2077_600,Ripa Olmo - San Zeno,43.427276,11.834354,bus,1,6,0
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR2078_600,Sp73 Ripa Olmo 230,43.42963,11.839034,bus,1,6,0
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR2079_600,Sp73 Ripa Olmo Opp 41,43.430414,11.840478,bus,1,6,0
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR2080_600,Ripa Dell'Olmo,43.43173,11.842257,bus,1,6,0
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR2081_600,Sp73 Ripa Olmo 14 - S.Flora,43.434907,11.84736,bus,1,6,0
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR2101_600,Venere - Prima Della Maesta',43.507334,11.829897,bus,1,16,4
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR2102_600,Str. Venere 6/C - Fonte Caro,43.514507,11.833288,bus,1,16,4
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR2105_600,Venere - Maesta',43.511526,11.827878,bus,1,16,4
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR2109_600,Venere Opp 3/A,43.512627,11.828152,bus,1,16,4
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR8800_600,Palazzo Del Pero Panificio,43.421683,11.974288,bus,1,2,0
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR8801_600,Palazzo Del Pero Panificio,43.421722,11.974169,bus,1,2,0
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR8855_600,Forestale,43.427563,11.944474,bus,1,1,0
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR8856_600,Molinaccio,43.423776,11.959321,bus,1,1,0
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR8857_600,Palazzo Del Pero Le Fosse,43.422913,11.96371,bus,1,1,0
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR8858_600,Palazzo Del Pero Le Fosse,43.422791,11.963752,bus,1,1,0
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR8859_600,Palazzo Del Pero Crescioli,43.422028,11.968172,bus,1,1,0
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR8860_600,Palazzo Del Pero Crescioli,43.42197,11.968122,bus,1,1,0
+tld-7010,Autolinee Toscane - Urbano Arezzo,AR8879_600,Molinaccio,43.423635,11.959854,bus,1,1,0
+tld-7010,Autolinee Toscane - Urbano Arezzo,CPL015_600,Castelluccio Opp 68 - L'Isola,43.523138,11.831638,bus,1,16,4
+tld-7010,Autolinee Toscane - Urbano Arezzo,CPL016_600,Castelluccio - Via 2 Giugno Opp 98/A,43.522466,11.832246,bus,1,16,4
+tld-7010,Autolinee Toscane - Urbano Arezzo,CPL059_600,Castelluccio - Scuola (Capolinea 1),43.524162,11.831028,bus,1,32,8
+tld-7010,Autolinee Toscane - Urbano Arezzo,CPL073_600,Castelluccio 68 - L'Isola,43.522991,11.831755,bus,1,16,4
+tld-7010,Autolinee Toscane - Urbano Arezzo,CPL074_600,Castelluccio - Via 2 Giugno 98/A,43.521617,11.83195,bus,1,16,4
+tld-7010,Autolinee Toscane - Urbano Arezzo,CVT147_600,Viciomaggio Via Del Cantone,43.435395,11.771683,bus,1,20,6
+tld-7010,Autolinee Toscane - Urbano Arezzo,CVT148_600,Viciomaggio Via Del Cantone,43.435292,11.771816,bus,1,40,12
+tld-7010,Autolinee Toscane - Urbano Arezzo,CVT151_600,Viciomaggio Di Fronte Nc. 140,43.437008,11.774231,bus,1,20,6
+tld-7010,Autolinee Toscane - Urbano Arezzo,SBB001_600,Castelnuovo Di Subbiano Nc.122,43.553189,11.853441,bus,2,14,5
+tld-7010,Autolinee Toscane - Urbano Arezzo,SBB002_600,Castelnuovo Nc.159,43.555307,11.852995,bus,2,14,5
+tld-7010,Autolinee Toscane - Urbano Arezzo,SBB003_600,Loc. Castelnuovo Di Fronte Nc.54,43.558117,11.853691,bus,2,14,5
+tld-7010,Autolinee Toscane - Urbano Arezzo,SBB112_600,Castelnuovo Ingr. Combipel,43.55227,11.853859,bus,2,14,5
+tld-7010,Autolinee Toscane - Urbano Arezzo,SBB115_600,Ca' Di Buffa (Interno Lottizzazione),43.542156,11.908972,bus,1,13,5
+tld-7010,Autolinee Toscane - Urbano Arezzo,SBB117_600,Castelnuovo Opp. Simply Store,43.558246,11.850002,bus,2,14,5
+tld-7010,Autolinee Toscane - Urbano Arezzo,SBB118_600,Castelnuovo Opp. Nc.159,43.555566,11.852883,bus,1,13,4
+tld-7010,Autolinee Toscane - Urbano Arezzo,SBB119_600,Castelnuovo Opp. Nc.122,43.553282,11.853233,bus,1,13,4
+tld-7010,Autolinee Toscane - Urbano Arezzo,SBB121_600,Castelnuovo Zona Ind.Le - Via Righi,43.555795,11.848312,bus,2,11,5
+tld-7010,Autolinee Toscane - Urbano Arezzo,SBB122_600,Castelnuovo Zona Ind.Le - Via Natta,43.556851,11.847939,bus,2,14,5
+tld-7010,Autolinee Toscane - Urbano Arezzo,SBB123_600,Castelnuovo Simply Store,43.558374,11.850592,bus,2,27,9
+tld-7010,Autolinee Toscane - Urbano Arezzo,SBB124_600,Loc. Castelnuovo Nc.54,43.557842,11.853176,bus,1,13,4
+tld-7010,Autolinee Toscane - Urbano Arezzo,SBB128_600,Castelnuovo Opp Ingr. Combipel,43.55241,11.85364,bus,1,13,4
+tld-7010,Autolinee Toscane - Urbano Arezzo,SBB151_600,Via Olivetti,43.552419,11.851438,bus,1,3,0
+tld-7010,Autolinee Toscane - Urbano Arezzo,SBB208_600,Ca' Di Buffa (S.P. Della Libbia),43.5413,11.909335,bus,1,13,5

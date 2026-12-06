@@ -1,0 +1,419 @@
+id_feed,gestore,id_fermata,nome,lat,lon,mezzi,linee,partenze_feriale,partenze_domenica
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,CAS005_600,Navacchio Centro Commerciale,43.675094,10.473131,bus,1,36,0
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,CAS216_600,Musigliano,43.709355,10.456529,bus,1,24,6
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,CAS217_600,Navacchio Cammeo 2,43.687284,10.485748,bus,1,18,0
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,CAS245_600,Pettori Borgo B,43.701602,10.46326,bus,1,12,3
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,CAS329_600,Casciavola Cammeo 1,43.691885,10.48806,bus,1,18,0
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,CAS330_600,Zambra Giardino 1,43.698298,10.49433,bus,1,18,0
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,CAS331_600,Zambra Nord 1,43.702301,10.497668,bus,1,18,0
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,CAS413_600,Zambra Nord 2,43.70211,10.497376,bus,1,18,0
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,CAS419_600,Zambra Giardino 2,43.697991,10.493944,bus,1,18,0
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,CAS420_600,Casciavola Cammeo 2,43.691446,10.487707,bus,1,18,0
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,CAS688_600,Navacchio Variante 1,43.687607,10.483453,bus,1,18,0
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,CAS691_600,Navacchio Variante 2,43.687939,10.482202,bus,1,18,0
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,CAS808_600,Garzella Argine,43.70597,10.450299,bus,1,12,3
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,CAS809_600,Garzella,43.705774,10.453235,bus,1,12,3
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,CAS810_600,San Sisto,43.708432,10.455374,bus,1,12,3
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,CAS811_600,Musigliano Chiesa,43.708287,10.46049,bus,1,12,3
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,CAS812_600,Musigliano Deledda,43.704897,10.459372,bus,1,12,3
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,CAS813_600,Pettori Piastroni,43.702696,10.457626,bus,1,12,3
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,CAS814_600,Pettori Borgo A,43.702486,10.460359,bus,1,12,3
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,CAS815_600,Pettori Giardino,43.700723,10.463955,bus,1,12,3
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,CAS816_600,Pettori Ex Fornace,43.699074,10.463818,bus,1,12,3
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,CAS817_600,Pettori San Donato,43.696546,10.462996,bus,1,12,3
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,CAS818_600,Piantalbis,43.695942,10.462029,bus,1,12,3
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,CAS819_600,Badia San Savino,43.694791,10.459766,bus,1,12,3
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,CAS820_600,Badia Vecchia Fiorentina A,43.695464,10.45899,bus,1,12,3
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,CAS821_600,Badia Vecchia Fiorentina B,43.696814,10.456115,bus,1,12,3
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,CAS917_600,Navacchio Cammeo 1,43.687588,10.486006,bus,1,18,0
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,CLC001_600,Calci Campo Sportivo,43.727333,10.517059,bus,1,86,0
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,CLC010_600,Chiasso San Lorenzo 1,43.718738,10.528723,bus,1,12,0
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,CLC011_600,Chiasso Badie 1,43.719703,10.533492,bus,1,12,0
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,CLC032_600,Calci 1,43.72567,10.515906,bus,1,31,0
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,CLC034_600,Pontegrande 1,43.733042,10.518369,bus,1,12,0
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,CLC066_600,Castelmaggiore Nuova 1,43.738753,10.523472,bus,1,12,0
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,CLC080_600,Nicosia 1,43.719084,10.519785,bus,1,12,0
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,CLC206_600,Montemagno,43.72037,10.536366,bus,1,25,0
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,CLC334_600,La Corte Zucchini 2,43.718368,10.510275,bus,1,18,0
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,CLC335_600,Calci San Vito 1,43.722584,10.513512,bus,1,31,0
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,CLC389_600,Pirone 2,43.742529,10.527229,bus,1,13,0
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,CLC390_600,Castelmaggiore Semaforo 2,43.74142,10.525984,bus,1,13,0
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,CLC393_600,Castelmaggiore Benvenuti 2,43.739963,10.524851,bus,1,13,0
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,CLC394_600,Castelmaggiore Nuova 2,43.738818,10.523343,bus,1,13,0
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,CLC395_600,Chiostra 2,43.736122,10.520775,bus,1,13,0
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,CLC396_600,Calci Distretto Sanitario 2,43.72901,10.517795,bus,1,13,0
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,CLC401_600,Pontegrande 2,43.732965,10.51827,bus,1,13,0
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,CLC411_600,Calci 2,43.725827,10.515877,bus,1,30,0
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,CLC412_600,Calci San Vito 2,43.72232,10.513342,bus,1,30,0
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,CLC492_600,Pirone 1,43.742598,10.527567,bus,1,12,0
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,CLC493_600,Castelmaggiore Semaforo 1,43.74118,10.526117,bus,1,12,0
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,CLC494_600,Castelmaggiore Benvenuti 1,43.73987,10.525065,bus,1,12,0
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,CLC660_600,Calci  Supermercato 2,43.724087,10.514623,bus,1,30,0
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,CLC663_600,Calci  Supermercato 1,43.723873,10.514506,bus,1,31,0
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,CLC811_600,Tre Colli,43.743345,10.532371,bus,1,25,0
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,CLC840_600,La Corte Zucchini 1,43.718877,10.5106,bus,1,18,0
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,CLC866_600,Chiostra 1,43.736226,10.52111,bus,1,12,0
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,CLC868_600,Calci Distretto Sanitario 1,43.72904,10.518002,bus,1,12,0
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,CLC912_600,Chiasso Badie 2,43.719749,10.533447,bus,1,13,0
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,CLC913_600,Chiasso San Lorenzo 2,43.718781,10.528621,bus,1,13,0
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,CLC915_600,Rezzano Certosa 2,43.718993,10.524199,bus,1,13,0
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,CLC918_600,Nicosia 2,43.719237,10.519602,bus,1,13,0
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,CLC997_600,Rezzano Certosa 1,43.718958,10.524118,bus,1,12,0
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI0003_600,Stazione 3,43.70853,10.399297,bus,1,18,18
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI0005_600,Stazione 5,43.708982,10.399135,bus,1,12,12
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI0006_600,Stazione 6,43.708862,10.399293,bus,1,14,14
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI0010_600,Gramsci,43.709341,10.398922,bus,3,77,2
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI0014_600,Pisa Battisti,43.710363,10.396321,bus,4,27,9
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI0016_600,Pisa Sesta Porta,43.710255,10.395857,bus,5,29,9
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI0032_600,Pisa Sant'Antonio,43.710909,10.397458,bus,3,9,3
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI0044_600,San Jacopo Bufalina,43.730766,10.39278,bus,1,3,0
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI0143_600,Contessa Matilde Itis 1,43.724637,10.393828,bus,2,4,0
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI0152_600,Bagni Di Nerone 1,43.722934,10.402353,bus,1,3,0
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI0278_600,Brennero San Zeno 1,43.724028,10.407008,bus,1,3,0
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI0383_600,Riglione 2,43.694815,10.446166,bus,1,12,3
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI0570_600,Contessa Matilde Itis 2,43.72452,10.395114,bus,2,2,0
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI0571_600,Bagni Di Nerone 2,43.723093,10.402572,bus,1,1,0
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI0572_600,Brennero San Zeno 2,43.724298,10.407623,bus,1,1,0
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI0900_600,Nenni - Complesso Marchesi,43.713985,10.42116,bus,1,6,3
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI0929_600,Vittorio Veneto,43.721282,10.409931,bus,1,3,0
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI1339_600,Riglione Marsala 1,43.695053,10.442369,bus,1,12,3
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI1340_600,Riglione Chiesa,43.697358,10.448333,bus,1,12,3
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI1376_600,Riglione Calatafimi,43.695351,10.446872,bus,1,12,3
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI1388_600,Riglione Piastroni,43.696715,10.452531,bus,1,12,3
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI1518_600,Riglione Park 2,43.694337,10.450576,bus,1,12,3
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI1682_600,Riglione Marsala 2,43.695226,10.441434,bus,1,12,3
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI1794_600,Pietrasantina Cimitero Suburbano 2,43.733366,10.385007,bus,1,9,3
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI1807_600,Pierdicino,43.700975,10.448915,bus,1,12,3
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI2404_600,Garibaldi Matteotti,43.717815,10.417407,bus,1,1,0
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI2405_600,Carlini,43.720142,10.416335,bus,1,1,0
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI2691_600,Pietrasantina Cimitero Misericordia 2,43.73641,10.383099,bus,1,9,3
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4003_600,Agnelli,43.709633,10.412015,bus,1,9,9
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4005_600,Arginone 1,43.688834,10.427019,bus,1,1,0
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4006_600,Arginone 2,43.69005,10.428252,bus,1,1,0
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4007_600,Arginone 3,43.693183,10.427548,bus,1,1,0
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4008_600,Arginone 4,43.694802,10.427519,bus,1,1,0
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4010_600,Giovannetti,43.705076,10.439355,bus,1,12,3
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4011_600,Bargagna 1,43.708837,10.434587,bus,1,9,9
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4015_600,Battelli 4,43.719534,10.411044,bus,2,12,9
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4019_600,Bianchi 1,43.723548,10.402156,bus,1,6,6
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4020_600,Bianchi 2,43.724853,10.402496,bus,1,1,0
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4021_600,Bianchi 3,43.725275,10.402386,bus,1,6,6
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4022_600,Bonanno 1,43.719757,10.390582,bus,5,19,9
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4023_600,Torre Di Pisa 2,43.722669,10.392086,bus,4,15,9
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4024_600,Bonanno 3,43.72088,10.3911,bus,1,6,6
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4025_600,Bonanno 4,43.718639,10.389637,bus,4,15,9
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4026_600,Bonanno 5,43.720917,10.391339,bus,1,6,6
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4029_600,Montacchiello 1,43.657326,10.437246,bus,1,48,0
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4030_600,Montacchiello 2,43.655086,10.437641,bus,1,24,0
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4031_600,Rindi 3,43.726872,10.397487,bus,1,6,6
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4032_600,Rosselli 1,43.732142,10.403469,bus,1,6,6
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4033_600,Rosselli 2,43.73191,10.406852,bus,1,6,6
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4034_600,Ospedale Cisanello - Pinchera,43.705635,10.440841,bus,1,12,3
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4035_600,Gello 8,43.729891,10.406757,bus,1,6,6
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4041_600,Cocchi - Usl,43.68338,10.439041,bus,1,50,0
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4045_600,Frascani,43.712111,10.434861,bus,1,9,9
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4047_600,Cammeo,43.724243,10.391502,bus,1,6,6
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4052_600,Piagge 1,43.706208,10.415392,bus,1,9,9
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4053_600,Bonaini 2,43.709666,10.404408,bus,5,58,8
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4055_600,Cattaneo 1,43.707745,10.407192,bus,3,42,2
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4056_600,Cattaneo 2,43.707978,10.407233,bus,1,6,2
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4060_600,Cisanello 1,43.709996,10.426057,bus,1,12,3
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4061_600,Cisanello 2,43.708123,10.431117,bus,1,12,3
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4062_600,Pungilupo 3,43.713105,10.434495,bus,1,9,9
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4063_600,Cisanello 4,43.710177,10.426189,bus,1,12,3
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4064_600,Matteucci 5,43.711125,10.422579,bus,1,12,3
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4065_600,Collodi 1,43.729006,10.399579,bus,1,6,6
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4067_600,Coltano 1,43.638299,10.390254,bus,1,9,2
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4068_600,Coltano 2,43.639505,10.394033,bus,1,9,2
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4069_600,Coltano 3,43.644002,10.404028,bus,1,17,4
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4070_600,Coltano 4,43.639931,10.3949,bus,1,8,2
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4071_600,Emilia 23,43.693277,10.414065,bus,3,41,2
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4073_600,Conte Fazio 2,43.710393,10.387246,bus,1,4,4
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4074_600,Corridoni 1,43.707364,10.40374,bus,3,41,6
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4075_600,Corridoni 2,43.708279,10.401121,bus,3,41,6
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4076_600,Corridoni 3,43.70818,10.401171,bus,1,8,8
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4078_600,Crispi 1,43.711495,10.397245,bus,2,11,11
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4079_600,Crispi 2,43.713589,10.396328,bus,2,11,11
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4080_600,Bonaini 1,43.70991,10.400406,bus,4,54,5
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4083_600,Croce 1,43.710448,10.404579,bus,5,39,23
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4088_600,Pungilupo 4,43.715265,10.429538,bus,1,9,9
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4089_600,Da Morrona,43.705363,10.402478,bus,2,35,0
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4090_600,Da Sangallo 1,43.710068,10.407295,bus,1,12,3
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4091_600,Da Sangallo 2,43.710172,10.407209,bus,3,27,18
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4092_600,Luzzatto,43.715686,10.421829,bus,2,13,12
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4095_600,Cisanello 3,43.70886,10.429812,bus,1,12,3
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4098_600,De Ruggiero 1,43.713829,10.427392,bus,1,9,9
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4099_600,De Ruggiero 2,43.714803,10.423363,bus,1,9,9
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4103_600,Di Simone,43.718098,10.407277,bus,1,9,9
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4106_600,Dell'Aeroporto 1,43.702729,10.400652,bus,1,8,8
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4109_600,Dell'Aeroporto 2,43.702625,10.40078,bus,1,14,14
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4119_600,S.Giovanni Bosco 2,43.719182,10.415873,bus,1,3,0
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4124_600,Due Arni 2,43.714123,10.377323,bus,1,4,4
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4126_600,Emilia 1,43.697688,10.41389,bus,3,41,2
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4127_600,Emilia 2,43.699183,10.413249,bus,3,42,2
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4128_600,Emilia 3,43.706054,10.408547,bus,3,42,2
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4129_600,Emilia 4,43.704289,10.410204,bus,3,42,2
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4130_600,Emilia 5,43.697927,10.413665,bus,3,42,2
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4131_600,Emilia 6,43.693438,10.413887,bus,3,42,2
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4132_600,Emilia 7,43.689343,10.417217,bus,3,42,2
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4133_600,Emilia 8,43.68738,10.419471,bus,3,42,2
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4134_600,Emilia 9,43.685103,10.422274,bus,3,42,2
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4135_600,Emilia 10,43.685183,10.422336,bus,3,41,2
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4136_600,Emilia 11,43.687741,10.41935,bus,3,41,2
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4137_600,Emilia 12,43.68458,10.423585,bus,3,36,0
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4138_600,Emilia 13,43.683256,10.425194,bus,2,35,0
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4139_600,Emilia 14,43.680933,10.426936,bus,2,35,0
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4140_600,Emilia 15,43.680581,10.42741,bus,2,35,0
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4141_600,Emilia 16,43.682992,10.425567,bus,2,35,0
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4142_600,Emilia 17,43.67685,10.429535,bus,1,11,0
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4143_600,Emilia 18,43.670267,10.433179,bus,1,11,0
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4144_600,Emilia 19,43.670562,10.433236,bus,1,9,0
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4145_600,Emilia 20,43.675862,10.430398,bus,1,9,0
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4146_600,Emilia 21,43.689794,10.416698,bus,3,41,2
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4147_600,Emilia 22,43.699224,10.413363,bus,3,41,2
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4148_600,Fermi 1,43.716464,10.394184,bus,5,15,5
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4149_600,Fermi 2,43.716778,10.392302,bus,1,6,6
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4150_600,Fermi 3,43.716356,10.394424,bus,1,6,6
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4154_600,Fiore,43.70757,10.423057,bus,1,9,9
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4155_600,Fiorentina 1,43.704816,10.411903,bus,1,6,2
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4156_600,Fiorentina 2,43.706178,10.409029,bus,1,6,2
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4167_600,Garibaldi 1,43.717723,10.417488,bus,1,3,0
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4174_600,Gello 2,43.726276,10.404505,bus,1,6,6
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4182_600,Giusti 1,43.705019,10.401435,bus,1,8,8
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4183_600,Giusti 2,43.705076,10.401611,bus,1,6,6
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4184_600,Gobetti 1,43.728547,10.398363,bus,1,6,6
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4187_600,Battelli 1,43.721707,10.412878,bus,1,9,9
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4188_600,Idrovora 1,43.648394,10.38064,bus,1,9,2
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4189_600,Idrovora 2,43.644983,10.372427,bus,1,9,2
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4190_600,Immaginetta 1,43.696082,10.423515,bus,1,1,0
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4191_600,Immaginetta 2,43.693632,10.424397,bus,1,1,0
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4192_600,Immaginetta 3,43.690385,10.425349,bus,1,1,0
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4194_600,Le Rene 1,43.684494,10.42267,bus,1,8,2
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4195_600,Le Rene 2,43.682051,10.420728,bus,1,8,2
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4196_600,Le Rene 3,43.67788,10.416279,bus,1,8,2
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4197_600,Le Rene 4,43.677077,10.415266,bus,1,8,2
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4198_600,Le Rene 5,43.672979,10.40956,bus,1,8,2
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4199_600,Le Rene 6,43.668985,10.403756,bus,1,8,2
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4200_600,Le Rene 7,43.667745,10.401889,bus,1,8,2
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4201_600,Le Rene 8,43.665301,10.394081,bus,1,8,2
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4202_600,Le Rene 9,43.663522,10.388432,bus,1,8,2
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4203_600,Le Rene 10,43.658671,10.377843,bus,1,8,2
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4204_600,Le Rene 11,43.658697,10.378054,bus,1,8,2
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4205_600,Le Rene 12,43.663577,10.388801,bus,1,8,2
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4206_600,Le Rene 13,43.665351,10.394442,bus,1,8,2
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4207_600,Le Rene 14,43.667548,10.401661,bus,1,8,2
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4208_600,Le Rene 15,43.669139,10.404086,bus,1,8,2
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4209_600,Le Rene 16,43.672898,10.409652,bus,1,8,2
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4210_600,Le Rene 17,43.677017,10.415269,bus,1,8,2
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4211_600,Le Rene 18,43.681869,10.420692,bus,1,8,2
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4212_600,Le Rene 19,43.684257,10.422609,bus,1,8,2
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4213_600,Le Rene - Scepre 2,43.670713,10.406314,bus,1,8,2
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4214_600,Le Rene - Scepre 1,43.670729,10.406455,bus,1,8,2
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4241_600,Livornese 1,43.70855,10.384246,bus,1,4,4
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4244_600,Livornese 3,43.707363,10.377598,bus,1,4,4
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4249_600,Maccatella,43.706848,10.426239,bus,1,9,9
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4251_600,Le Rene 20,43.677832,10.416352,bus,1,8,2
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4252_600,Mariscoglio 1,43.704785,10.426624,bus,1,9,9
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4253_600,Mariscoglio 2,43.704112,10.430775,bus,1,9,9
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4254_600,Martin Lutero 4,43.707456,10.438492,bus,2,21,12
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4255_600,Martin Lutero 1,43.707219,10.43839,bus,1,12,3
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4258_600,Matteotti 1,43.710292,10.41406,bus,1,12,3
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4259_600,Matteotti 2,43.71001,10.41113,bus,2,18,6
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4260_600,Matteotti 3,43.709991,10.413046,bus,2,16,6
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4261_600,Matteucci 1,43.710642,10.417867,bus,1,12,3
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4262_600,Matteucci 2,43.710977,10.421918,bus,1,12,3
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4263_600,Matteucci 3,43.710811,10.417916,bus,1,12,3
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4266_600,Mediceo 1,43.716029,10.402982,bus,2,15,15
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4267_600,Mediceo 2,43.714436,10.40724,bus,2,24,24
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4268_600,Ospedale Cisanello,43.705695,10.441702,bus,2,30,21
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4278_600,Michelangelo 2,43.710765,10.372849,bus,1,4,4
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4279_600,Montanelli 1,43.702368,10.40572,bus,2,35,0
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4285_600,Torre Di Pisa 1,43.723057,10.392244,bus,5,19,9
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4286_600,Nievo,43.737801,10.400896,bus,1,12,12
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4290_600,Pacinotti 1,43.716303,10.397387,bus,2,15,15
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4291_600,Pacinotti 2,43.716602,10.40009,bus,2,15,15
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4301_600,Piagge 2,43.705667,10.418667,bus,1,9,9
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4304_600,Pietrasantina 1,43.727156,10.389716,bus,3,15,9
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4305_600,Cimiteri 2,43.734952,10.384115,bus,1,2,2
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4306_600,Pietrasantina 3,43.731548,10.386799,bus,1,2,2
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4307_600,Cimiteri 1,43.733774,10.384893,bus,2,10,5
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4310_600,Pietrasantina 5,43.726893,10.389761,bus,1,7,3
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4311_600,Cimiteri 3,43.736908,10.38285,bus,2,10,5
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4312_600,Andrea Pisano 1,43.715614,10.379863,bus,1,4,4
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4316_600,Andrea Pisano 5,43.717409,10.382672,bus,1,4,4
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4317_600,Andrea Pisano 6,43.719421,10.384877,bus,1,4,4
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4318_600,Pizzarello,43.703725,10.435047,bus,1,9,9
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4319_600,Pratale 1,43.721124,10.420334,bus,1,9,9
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4320_600,Pratale 2,43.722038,10.417113,bus,1,9,9
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4325_600,Putignano 1,43.696015,10.427519,bus,1,2,0
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4326_600,Putignano 2,43.696378,10.424046,bus,1,1,0
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4331_600,Rainaldo,43.707974,10.41287,bus,1,9,9
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4334_600,Rossini 1,43.712418,10.374188,bus,1,4,4
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4336_600,Rustichello 1,43.71733,10.391385,bus,1,2,2
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4337_600,Rustichello 2,43.718066,10.390063,bus,1,2,2
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4344_600,S.Biagio 1,43.704843,10.438927,bus,1,9,9
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4346_600,S.Bibbiana,43.716303,10.407114,bus,1,9,9
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4348_600,S.Ermete Ovest 2,43.70069,10.408604,bus,2,35,0
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4349_600,S.Francesco 1,43.718786,10.409691,bus,1,9,9
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4350_600,S.Francesco 2,43.718672,10.408212,bus,1,9,9
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4351_600,S.Jacopo 1,43.736362,10.391121,bus,1,2,2
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4353_600,S.Jacopo 2,43.732882,10.39211,bus,1,2,2
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4354_600,S.Marco,43.703446,10.404279,bus,2,35,0
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4364_600,S.Paolo A Ripa D'Arno,43.712557,10.392407,bus,1,4,4
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4366_600,Sofina 1,43.641039,10.376083,bus,1,9,2
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4367_600,Sofina 2,43.639665,10.380752,bus,1,9,2
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4369_600,Stampace,43.711687,10.39193,bus,3,9,3
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4376_600,Tealdi,43.703761,10.432331,bus,1,9,9
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4377_600,Torri 1,43.703375,10.436679,bus,1,9,9
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4378_600,Torri 2,43.703512,10.436556,bus,1,12,3
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4382_600,Viadotto 1,43.653876,10.381434,bus,1,8,2
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4383_600,Viadotto 2,43.650762,10.38427,bus,1,8,2
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4384_600,Viadotto 3,43.649814,10.385216,bus,1,8,2
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4385_600,Viadotto 4,43.653869,10.381534,bus,1,8,2
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4386_600,Croce 2,43.710722,10.400124,bus,5,39,23
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4389_600,Battisti,43.710135,10.398089,bus,2,15,15
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4390_600,Pellico,43.710463,10.397519,bus,2,15,15
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4392_600,Viviani,43.706896,10.421353,bus,1,9,9
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4393_600,Xxiv Maggio 1,43.730215,10.400147,bus,2,7,6
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4394_600,Xxiv Maggio 2,43.732731,10.400502,bus,1,6,6
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4395_600,Xxiv Maggio 3,43.73552,10.400798,bus,1,6,6
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4396_600,Xxiv Maggio 4,43.735486,10.400677,bus,1,6,6
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4397_600,Xxiv Maggio 5,43.732978,10.40037,bus,1,6,6
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4399_600,Zerboglio,43.711886,10.394352,bus,1,4,4
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4400_600,Contessa Matilde,43.723782,10.398147,bus,1,6,6
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4402_600,Park Paparelli 1,43.724004,10.412064,bus,1,1,0
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4403_600,Pietrasantina 2 - Park,43.728308,10.388991,bus,1,2,2
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4405_600,Park Pietrasantina,43.72952,10.389915,bus,1,4,0
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4407_600,Le Rene 22,43.680279,10.419224,bus,1,8,2
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4408_600,Le Rene 21,43.680289,10.419085,bus,1,8,2
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4410_600,Malpighi 2,43.682692,10.435133,bus,1,24,0
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4411_600,Meucci 2,43.679654,10.433998,bus,1,24,0
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4413_600,Meucci 4,43.678684,10.433309,bus,1,24,0
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4414_600,Righi 2,43.675751,10.434,bus,1,24,0
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4417_600,Righi 1,43.675927,10.433881,bus,1,26,0
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4418_600,Meucci 1,43.678771,10.433543,bus,1,26,0
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4420_600,Meucci 5,43.680204,10.434507,bus,1,26,0
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4421_600,Malpighi 1,43.682931,10.435173,bus,1,26,0
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4422_600,Ragghianti,43.67061,10.435387,bus,1,24,0
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4423_600,Ospedaletto Deposito 2,43.670168,10.436058,bus,1,11,0
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4424_600,Ospedaletto Deposito 1,43.670456,10.435407,bus,2,35,0
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4912_600,Gagno,43.731511,10.394501,bus,1,2,2
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4917_600,Mariscoglio 3,43.704157,10.428817,bus,1,9,9
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4919_600,Buozzi,43.711698,10.409413,bus,2,24,24
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,PI4937_600,Volpi - Cnr,43.719965,10.420917,bus,2,16,12
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,SGT003_600,Agnano,43.736665,10.488826,bus,1,17,6
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,SGT007_600,Asciano Condotti Possenti,43.747584,10.464391,bus,1,16,6
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,SGT008_600,Asciano Trieste Chiesa,43.750281,10.467813,bus,1,16,6
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,SGT009_600,Asciano Trieste La Valle,43.757253,10.462006,bus,1,16,6
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,SGT010_600,Sorgenti Duchessa 2,43.743222,10.4676,bus,1,8,3
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,SGT011_600,Sorgenti Cimitero 1,43.740413,10.471305,bus,1,9,3
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,SGT012_600,Sorgenti Tabaccaia 2,43.735264,10.476567,bus,1,8,3
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,SGT013_600,Xxv Aprile Sorgenti 1,43.733414,10.480834,bus,1,9,3
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,SGT014_600,Agnano Xxv Aprile Frantoio 1,43.734623,10.481491,bus,1,9,3
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,SGT015_600,Agnano Xxv Aprile Fattoria 1,43.736017,10.485127,bus,1,9,3
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,SGT041_600,Palanche 2,43.748138,10.377392,bus,1,2,2
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,SGT045_600,Che Guevara Fiume Morto,43.740999,10.389957,bus,1,3,0
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,SGT046_600,Che Guevara Palanche,43.750063,10.387643,bus,1,3,0
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,SGT048_600,Che Guevara Ex Cottolengo,43.754869,10.387835,bus,1,3,0
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,SGT049_600,Che Guevara Monastero,43.758428,10.388719,bus,1,3,0
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,SGT053_600,Pontasserchio Banca 2,43.77949,10.400406,bus,1,2,0
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,SGT061_600,Lenin Area Commerciale 1,43.765673,10.411923,bus,1,1,0
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,SGT064_600,Lenin Tre Ponti 2,43.756716,10.408378,bus,1,1,0
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,SGT154_600,Condotti Ghezzano 1,43.723729,10.427555,bus,1,7,3
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,SGT179_600,Condotti Sant'Elena 1,43.73956,10.45005,bus,1,7,3
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,SGT180_600,Condotti Alberaccio 2,43.741964,10.453511,bus,1,7,3
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,SGT181_600,Condotti Bellini 2,43.734931,10.444415,bus,1,7,3
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,SGT182_600,Condotti Ghezzano 2,43.723978,10.427597,bus,1,7,3
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,SGT234_600,Pappiana 2,43.779329,10.413393,bus,1,1,0
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,SGT242_600,Pontasserchio Che Guevara,43.776188,10.400873,bus,1,3,0
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,SGT260_600,Aldovrandi,43.764927,10.390426,bus,1,3,0
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,SGT262_600,Sant'Andrea In Pescaiola Cavallotti,43.774635,10.393258,bus,1,3,0
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,SGT264_600,Pontasserchio,43.779332,10.402574,bus,2,3,0
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,SGT277_600,Pontasserchio De Gasperi Fibonacci 1,43.7832,10.408754,bus,1,1,0
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,SGT286_600,Aurelia Madonna Dell'Acqua Murella 1,43.749006,10.36343,bus,1,8,3
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,SGT295_600,Palanche 1,43.744785,10.372126,bus,1,2,2
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,SGT296_600,Palanche 3,43.748825,10.380932,bus,1,2,2
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,SGT297_600,Palanche 5,43.749518,10.386346,bus,1,2,2
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,SGT298_600,Palanche 4,43.749234,10.383633,bus,1,2,2
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,SGT308_600,Pietrasantina 4,43.738663,10.381451,bus,2,10,5
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,SGT309_600,San Giuliano Terme Centro 2,43.762664,10.440349,bus,1,2,0
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,SGT410_600,Asciano Pancacci,43.754763,10.460575,bus,1,16,6
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,SGT412_600,Asciano San Rocco,43.753789,10.459628,bus,1,16,6
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,SGT413_600,Sant'Andrea In Pescaiola Aldovrandi,43.77047,10.390954,bus,1,3,0
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,SGT416_600,Sant'Andrea In Pescaiola Buozzi,43.776225,10.395791,bus,1,3,0
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,SGT417_600,Pontasserchio Buozzi,43.77623,10.399845,bus,1,3,0
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,SGT458_600,Che Guevara 1,43.747821,10.38803,bus,1,2,2
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,SGT459_600,Che Guevara 2,43.739711,10.390109,bus,1,2,2
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,SGT481_600,San Giuliano Terme Luther King,43.762671,10.437286,bus,1,1,0
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,SGT482_600,San Giuliano Terme Scuole,43.761887,10.438797,bus,1,3,0
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,SGT483_600,San Giuliano Terme Centro 1,43.762814,10.44034,bus,1,1,0
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,SGT487_600,Sant'Andrea In Pescaiola Chiesa,43.77304,10.391758,bus,1,3,0
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,SGT489_600,Lenin San Martino Ulmiano 1,43.771563,10.410826,bus,1,1,0
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,SGT490_600,Lenin Tre Ponti 1,43.75731,10.40908,bus,1,1,0
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,SGT515_600,Asciano Sorgenti Sud,43.746687,10.464474,bus,1,9,3
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,SGT539_600,Aurelia,43.741929,10.375287,bus,2,10,5
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,SGT541_600,Andrea Giordano B,43.767943,10.357854,bus,1,9,3
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,SGT580_600,Pappiana Argine 2,43.7822,10.415097,bus,1,1,0
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,SGT684_600,Pontasserchio Banca 1,43.779332,10.400468,bus,1,1,0
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,SGT704_600,Pappiana 1,43.77908,10.413657,bus,1,1,0
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,SGT735_600,Madonna Dell'Acqua Murella Chiesa,43.751322,10.366163,bus,1,9,3
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,SGT737_600,Metato San Giovanni,43.775378,10.372607,bus,1,9,3
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,SGT740_600,Ponte D'Oro Lago,43.763121,10.364059,bus,1,9,3
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,SGT742_600,Metato Argine,43.773012,10.355877,bus,1,9,3
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,SGT762_600,Aurelia Madonna Dell'Acqua Fossi 1,43.745859,10.368774,bus,1,8,3
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,SGT764_600,Aurelia Madonna Dell'Acqua Turati 1,43.750754,10.360524,bus,1,9,3
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,SGT774_600,Condotti Bellini 1,43.734943,10.444573,bus,1,7,3
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,SGT775_600,Condotti Alberaccio 1,43.742382,10.454322,bus,1,7,3
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,SGT781_600,Lenin San Martino Ulmiano 2,43.771107,10.410785,bus,1,1,0
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,SGT782_600,Lenin Area Commerciale 2,43.765113,10.41165,bus,1,1,0
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,SGT791_600,Aurelia Madonna Dell'Acqua Fossi 2,43.745454,10.369247,bus,1,9,3
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,SGT792_600,Pietrasantina Aurelia 2,43.741822,10.375185,bus,1,9,3
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,SGT793_600,Pietrasantina Martraverso,43.738636,10.381318,bus,1,9,3
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,SGT836_600,Cardeta Murella,43.757477,10.372973,bus,1,9,3
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,SGT842_600,Lenin Prata 1,43.746489,10.403539,bus,1,1,0
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,SGT843_600,Lenin Puntata 1,43.753724,10.406212,bus,1,1,0
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,SGT844_600,Sorgenti Cimitero 2,43.740694,10.471138,bus,1,8,3
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,SGT855_600,Asciano Sorgenti Campi,43.748379,10.461681,bus,1,15,6
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,SGT856_600,Sorgenti Palazzetto 1,43.755329,10.444003,bus,1,1,0
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,SGT857_600,San Giuliano Terme Sorgenti 1,43.759195,10.442348,bus,1,1,0
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,SGT869_600,Lenin Prata 2,43.74611,10.403296,bus,1,1,0
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,SGT872_600,Lenin Puntata 2,43.753398,10.405875,bus,1,1,0
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,SGT877_600,Sorgenti Duchessa 1,43.74327,10.467369,bus,1,9,3
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,SGT884_600,San Giuliano Terme Sorgenti 2,43.758964,10.442409,bus,1,2,0
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,SGT885_600,Sorgenti Palazzetto 2,43.753461,10.44446,bus,1,2,0
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,SGT887_600,Sorgenti Tabaccaia 1,43.734118,10.477673,bus,1,9,3
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,SGT888_600,Asciano Trieste Vecchio Frantoio,43.755539,10.464346,bus,1,16,6
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,SGT889_600,Asciano Trieste Parco,43.753168,10.466283,bus,1,16,6
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,SGT890_600,Agnano Xxv Aprile Fattoria 2,43.736081,10.485158,bus,1,8,3
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,SGT891_600,Agnano Xxv Aprile Frantoio 2,43.734648,10.4814,bus,1,8,3
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,SGT893_600,Pappiana Argine 1,43.782386,10.414444,bus,1,1,0
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,SGT894_600,Pontasserchio De Gasperi Fibonacci 2,43.783153,10.408975,bus,1,1,0
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,SGT895_600,Pontasserchio Teatro,43.782194,10.403029,bus,1,1,0
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,SGT896_600,Xxv Aprile Sorgenti 2,43.732796,10.479893,bus,1,8,3
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,SGT898_600,Condotti Sant'Elena 2,43.739213,10.449446,bus,1,7,3
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,SGT899_600,La Fontina 2,43.721722,10.423325,bus,1,7,3
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,SGT916_600,Metato Campo Sportivo,43.770027,10.373784,bus,1,9,3
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,SGT917_600,Cavour Santa Rosa,43.767677,10.380773,bus,1,9,3
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,SGT919_600,Arena Chiesa,43.777223,10.382508,bus,1,18,6
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,SGT922_600,Metato De Amicis,43.772776,10.369196,bus,1,9,3
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,SGT925_600,Metato Ho Chi Min,43.773723,10.372106,bus,1,9,3
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,SGT931_600,Castelnuovo Cimitero,43.761612,10.38127,bus,1,9,3
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,SGT932_600,Piaggia De Amicis Murella,43.765939,10.37631,bus,1,9,3
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,SGT933_600,Piaggia De Amicis,43.764623,10.379357,bus,1,9,3
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,SGT934_600,Andrea Giordano A,43.76803,10.361765,bus,1,9,3
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,SGT938_600,Turati Catene,43.754898,10.359832,bus,1,9,3
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,SGT939_600,Ponte D'Oro,43.760295,10.363176,bus,1,9,3
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,SGT943_600,Cafaggiareggi,43.773188,10.359059,bus,1,9,3
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,SGT944_600,Cafaggiareggi Poggio Nuovo,43.772262,10.361546,bus,1,9,3
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,SGT945_600,Metato Chiesa,43.771856,10.365489,bus,1,9,3
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,SGT946_600,Santa Rosa Buozzi,43.774389,10.381755,bus,1,9,3
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,SGT947_600,Ponte D'Oro Castelnuovo,43.765812,10.364695,bus,1,9,3
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,SGT948_600,Castelnuovo Murella,43.761368,10.376718,bus,1,9,3
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,SGT949_600,Madonna Dell'Acqua Murella,43.754045,10.370088,bus,1,9,3
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,SGT951_600,Madonna Dell'Acqua Murella Aurelia,43.749275,10.364012,bus,1,9,3
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,SGT996_600,Pontasserchio Ponte,43.780309,10.400074,bus,1,1,0
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,SGT999_600,Pontasserchio Chiesa,43.781409,10.40323,bus,1,1,0
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,VEC368_600,Vecchiano Centro 2,43.779723,10.387846,bus,1,2,0
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,VEC778_600,Vecchiano Cave 2,43.780331,10.392998,bus,1,2,0
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,VPI508_600,Caprona Ponte 2,43.706359,10.503405,bus,1,18,0
+tld-6985,Autolinee Toscane - Debole Urbano Pisa,VPI509_600,Caprona Ponte 1,43.706447,10.50376,bus,1,18,0

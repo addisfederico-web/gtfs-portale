@@ -1,0 +1,8 @@
+id_feed,gestore,id_fermata,nome,lat,lon,mezzi,linee,partenze_feriale,partenze_domenica
+mdb-1047,Delcomar,ITCLF,Carloforte (ITCLF),39.145269,8.308579,traghetto,4,58,56
+mdb-1047,Delcomar,ITCLS,Calasetta (ITCLS),39.111404,8.372098,traghetto,2,28,30
+mdb-1047,Delcomar,ITISN,Porto di Asinara,41.060957,8.294037,traghetto,1,0,4
+mdb-1047,Delcomar,ITMDA,La Maddalena (ITMDA),41.21198,9.406708,traghetto,2,68,68
+mdb-1047,Delcomar,ITPAU,Palau (ITPAU),41.182163,9.385992,traghetto,2,68,68
+mdb-1047,Delcomar,ITPTO,Porto Torres (ITPTO),40.838995,8.400984,traghetto,1,0,4
+mdb-1047,Delcomar,ITPVE,Porto Vesme (ITPVE),39.19803,8.391397,traghetto,2,30,26

@@ -1,0 +1,278 @@
+id_feed,gestore,id_fermata,nome,lat,lon,mezzi,linee,partenze_feriale,partenze_domenica
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC002_600,V. Roma Sottopassaggio,43.309529,10.515189,bus,5,27,10
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC003_600,"V. Ginori, V. Piave",43.310261,10.513368,bus,4,24,10
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC005_600,V. Ginori 12,43.310925,10.511844,bus,3,2,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC006_600,V. Ginori 29,43.310802,10.511811,bus,2,1,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC007_600,V. Ginori Suore,43.309706,10.509231,bus,3,2,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC008_600,V. Ginori 35,43.309635,10.509307,bus,2,1,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC009_600,V. Ginori 24 C,43.308356,10.506281,bus,3,2,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC010_600,V. Ginori Fronte 24 C,43.308247,10.506285,bus,2,1,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC011_600,V. Ginori 44 A,43.307904,10.505313,bus,3,2,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC012_600,"V. Ginori, V. Piemonte",43.307848,10.505433,bus,2,1,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC013_600,V. Ginori 48,43.30713,10.503618,bus,3,2,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC014_600,V. Ginori Fronte 48,43.30709,10.503768,bus,2,1,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC015_600,V. Ginori 50,43.306227,10.501635,bus,3,2,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC016_600,"V. Ginori, V. Gilching",43.306116,10.50165,bus,2,1,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC017_600,V. Ginori 58 C,43.30505,10.499146,bus,3,2,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC018_600,V. Ginori 51,43.304991,10.49922,bus,2,1,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC019_600,"V. Ginori,  V. Adige",43.303942,10.49671,bus,3,6,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC020_600,V. Ginori 61,43.303851,10.496741,bus,1,1,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC021_600,V. Ginori 68 C,43.303416,10.495558,bus,3,6,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC022_600,V. Ginori 89,43.303237,10.495423,bus,1,1,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC023_600,V. Ginori 82,43.301894,10.492431,bus,5,22,10
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC027_600,V.Le Galliano Hotel Tornese,43.299134,10.493926,bus,5,22,10
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC028_600,"V.Le Galliano, V. Baldissera",43.298208,10.495231,bus,5,22,10
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC029_600,V.Le Galliano Il Barrino,43.296758,10.497428,bus,5,22,10
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC030_600,"V.Le Galliano, V. Vivaldi",43.295732,10.499768,bus,5,22,10
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC031_600,"V.Le Galliano, Hotel Massimo",43.295017,10.501523,bus,5,22,10
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC032_600,V. Ferrucci 183,43.296362,10.50205,bus,5,22,10
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC033_600,"V. Ferrucci, V. Giulietti",43.297801,10.499788,bus,5,22,10
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC034_600,"V. Ferrucci, V. Montefeltro",43.299087,10.498419,bus,5,22,10
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC035_600,V. Ferrucci 7,43.300316,10.49716,bus,5,22,10
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC037_600,Acqua Village,43.301547,10.498357,bus,4,21,10
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC038_600,V.Le Della Repubblica 140 Acqua Village,43.301738,10.498188,bus,3,16,10
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC039_600,Viale Della Repubblica Ex Materna,43.302611,10.500579,bus,3,21,10
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC040_600,"V.Le Della Repubblica, V. Toscana",43.30256,10.49985,bus,3,16,10
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC041_600,Viale Della Repubblica 93,43.303997,10.503436,bus,3,21,10
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC042_600,V.Le Della Repubblica 78,43.304063,10.503051,bus,2,20,10
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC043_600,V.Le Della Repubblica 69,43.305013,10.5055,bus,3,21,10
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC044_600,V.Le Della Repubblica 56,43.305181,10.505328,bus,2,20,10
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC045_600,"V.Le Della Repubblica, V. Marzabotto",43.305685,10.506957,bus,3,21,10
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC046_600,V.Le Della Repubblica 38,43.305878,10.506782,bus,2,20,10
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC047_600,"V.Le Della Repubblica, V. Umbria",43.306537,10.508737,bus,3,21,10
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC048_600,V.Le Della Repubblica 20,43.306803,10.508755,bus,2,20,10
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC049_600,V.Le Della Repubblica Cimitero,43.308197,10.512207,bus,3,21,10
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC050_600,V.Le Della Repubblica 14 Fronte Cimitero,43.308575,10.512407,bus,3,22,10
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC051_600,V. Roma Corsia Preferenziale,43.309757,10.516281,bus,8,33,10
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC052_600,V. Matteotti 250,43.307421,10.519349,bus,3,8,3
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC055_600,Ambrogi 2,43.308008,10.529625,bus,2,9,5
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC056_600,"V. Matteotti, V. Matteucci",43.304337,10.520953,bus,2,7,3
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC057_600,V. Matteotti 321,43.304478,10.521035,bus,1,2,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC060_600,V. Montenevoso 18,43.302237,10.523038,bus,2,6,3
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC062_600,V. Montenevoso 44,43.303111,10.526268,bus,2,6,3
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC064_600,V. Montenevoso 66,43.303564,10.527865,bus,2,6,3
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC066_600,"V. Montenevoso, V. Ortigara",43.304113,10.529852,bus,2,6,3
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC068_600,V. Pasubio 43b,43.305636,10.529863,bus,1,5,3
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC069_600,"V. Pasubio, V. Monte S.Daniele",43.305654,10.52971,bus,3,4,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC070_600,"V. Corsini, Biblioteca",43.30774,10.528164,bus,3,10,5
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC078_600,V. Fucini Scuole Galilei,43.307021,10.522873,bus,3,11,5
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC079_600,V. Fucini Panificio,43.30697,10.522741,bus,1,6,5
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC080_600,V. Pasubio Coop,43.308551,10.528185,bus,2,2,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC081_600,"V. Vico, Scuole Galilei",43.306855,10.523626,bus,3,12,5
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC082_600,V. Napoli Corsia Preferenziale,43.309531,10.521508,bus,4,16,5
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC086_600,"V. Amendola, 36",43.310018,10.521496,bus,1,1,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC092_600,P.Zza  Xx Settembre,43.313933,10.516139,bus,2,3,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC093_600,"P.Zza  Xx Settembre, V. 24 Maggio",43.313656,10.515944,bus,3,5,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC094_600,V. Iv Novembre 53,43.314631,10.518268,bus,2,5,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC095_600,"V. Iv Novembre,  V. Cecchini",43.314575,10.518413,bus,3,5,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC096_600,V. Iv Novembre 77,43.315224,10.520228,bus,2,5,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC097_600,V. Iv Novembre 58,43.315153,10.520261,bus,3,4,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC100_600,V. Aurelia Sud 367,43.300547,10.523125,bus,2,7,3
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC101_600,V. Rossa 8,43.312866,10.528505,bus,2,3,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC106_600,"V. Brodolini, V. La Torre",43.312233,10.534162,bus,3,8,3
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC108_600,V. Brodolini 28,43.311858,10.532695,bus,3,8,3
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC110_600,V. Brodolini 4,43.311443,10.531364,bus,3,8,3
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC111_600,"V. Brodolini, V. Donizetti",43.31071,10.528169,bus,1,1,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC112_600,V. Brodolini 2,43.310628,10.528211,bus,1,5,3
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC113_600,V. Pasubio Piscina,43.309665,10.527547,bus,2,2,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC114_600,"V. Pasubio, V. Torres",43.309707,10.527741,bus,3,7,3
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC132_600,V. Pasubio 108,43.300973,10.532206,bus,3,4,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC133_600,V. Pasubio 116,43.298351,10.533567,bus,3,4,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC135_600,Ss1 Casa Maffi,43.327593,10.506419,bus,4,8,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC139_600,V. Cantini 112,43.327656,10.503005,bus,1,0,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC140_600,V. Cantini Scuole Medie,43.325928,10.504808,bus,2,1,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC141_600,V. Cantini 10,43.323554,10.507292,bus,2,1,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC142_600,V. Guerrazzi 20 S,43.322952,10.507402,bus,3,3,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC143_600,V. Guerrazzi  20 N,43.323035,10.507323,bus,4,4,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC144_600,V. Guerrazzi 48 S,43.320813,10.503293,bus,3,3,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC145_600,V. Guerrazzi  48 N,43.320871,10.503219,bus,4,4,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC146_600,V. Guerrazzi  54 S,43.319725,10.501162,bus,3,3,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC147_600,V. Guerrazzi  54 N,43.319775,10.501116,bus,4,4,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC148_600,V. Guerrazzi Podere Torelli,43.316446,10.495334,bus,2,2,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC149_600,V. Guerrazzi 90,43.316485,10.495243,bus,2,1,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC150_600,V. Guerrazzi  Ciarlo,43.313829,10.490895,bus,2,2,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC151_600,V. Guerrazzi 94,43.313896,10.490859,bus,2,1,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC152_600,V. Guerrazzi 102 S,43.31259,10.488769,bus,2,2,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC153_600,V. Guerrazzi  100,43.312645,10.488715,bus,2,1,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC154_600,"V. Guerrazzi, V. Del Porticciolo",43.311582,10.487057,bus,2,2,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC155_600,V. Guerrazzi 108,43.311648,10.487026,bus,2,1,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC159_600,V. Campilunghi Camping Gorette,43.312932,10.483887,bus,3,1,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC160_600,V. Campilunghi Camping Gorette,43.312888,10.483834,bus,3,2,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC161_600,V. Campilunghi Casa Vacanze,43.316571,10.478344,bus,3,1,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC162_600,V. Campilunghi Casa Vacanze,43.316498,10.478353,bus,3,2,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC163_600,V. Campilunghi  Camping Mare Blu,43.31782,10.476012,bus,3,1,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC164_600,V. Campilunghi  Camping Mare Blu,43.317736,10.476025,bus,3,2,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC165_600,"V. Campilunghi,  V. Della Fisica",43.318745,10.474314,bus,3,1,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC166_600,"V. Campilunghi,  V. Della Fisica",43.318488,10.474618,bus,4,2,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC168_600,"V. Della Mazzanta, V. Del Tripesce",43.320359,10.467345,bus,1,0,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC170_600,"V. Volterrana, Scuole Marconi",43.327477,10.508613,bus,3,5,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC171_600,V. Emilia Falegnameria,43.330821,10.506537,bus,3,6,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC172_600,S.R. 206 Falegnameria,43.330996,10.506447,bus,3,6,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC173_600,V. Emilia Distributore Eni,43.334002,10.506079,bus,3,6,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC174_600,V. Emilia Distributore,43.334019,10.505992,bus,3,6,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC175_600,"V. Emilia,  V. Metauro",43.339732,10.505153,bus,3,6,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC176_600,"V. Emilia,  V. Metauro",43.339715,10.505089,bus,3,6,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC178_600,V. Metauro 1,43.340373,10.509675,bus,3,6,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC180_600,V. Metauro 25,43.340685,10.513506,bus,3,6,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC182_600,V. Metauro 31,43.34099,10.517727,bus,3,6,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC184_600,V. Metauro Cavalcavia,43.3413,10.521506,bus,3,6,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC186_600,V. Metauro 45,43.341485,10.524036,bus,3,6,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC188_600,V. Metauro 53,43.341855,10.528827,bus,3,6,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC190_600,V. Gorizia 19,43.343955,10.528989,bus,3,6,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC192_600,V. Gorizia 16 Df,43.34574,10.529014,bus,3,6,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC194_600,V. Gorizia 18 B,43.348358,10.529003,bus,3,6,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC196_600,V. Gorizia 31h,43.34862,10.529021,bus,3,6,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC198_600,"V. Gorizia, V. Tronto",43.350357,10.529027,bus,3,6,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC200_600,V. Gorizia Chiesa,43.356518,10.52903,bus,3,6,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC202_600,V. Potenza 35,43.36006,10.528395,bus,3,6,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC204_600,V. Potenza 18,43.358243,10.521475,bus,3,6,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC206_600,V. Potenza 16,43.356932,10.517754,bus,3,6,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC208_600,V. Potenza 25 N Cavalcavia,43.356301,10.514649,bus,3,6,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC210_600,V. Potenza Circolo Arci,43.35548,10.511223,bus,3,6,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC212_600,V. Potenza Pacchione,43.354947,10.508175,bus,3,6,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC214_600,"V. Emilia, V. Tronto",43.348762,10.504021,bus,3,6,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC215_600,V. Vecchia Livornese 26,43.330279,10.487057,bus,3,3,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC216_600,"V. Vecchia Livornese, Podere Guadaccini",43.330266,10.487008,bus,1,1,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC218_600,Ss 206 40,43.342032,10.504807,bus,3,6,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC219_600,C.So Matteotti 352,43.300535,10.522973,bus,2,6,3
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC220_600,V. Vecchia Livornese 22,43.321126,10.496187,bus,3,3,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC221_600,V. Vecchia Livornese Podere Il Pozzo,43.321111,10.496145,bus,1,1,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC222_600,V. Aurelia Sud 26,43.292056,10.527459,bus,2,2,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC224_600,"V. Parmigiani, V. Aurelia",43.287275,10.530345,bus,2,2,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC225_600,V. Parmigiani Enopolio,43.287976,10.532952,bus,2,2,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC226_600,V. Parmigiani Ex Scuola Materna,43.288351,10.534277,bus,2,2,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC233_600,V. Paratino 25,43.294826,10.54958,bus,1,1,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC234_600,V. Paratino 17,43.297254,10.548311,bus,1,1,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC235_600,V. Paratino 13,43.300982,10.546287,bus,1,1,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC236_600,V. Paratino 7,43.305895,10.541777,bus,1,1,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC237_600,V. Paratino 5,43.307522,10.540224,bus,1,1,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC240_600,"V. Montegrappa,  V. Adamello",43.305166,10.53105,bus,1,2,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC253_600,V. Parmigiani Ex Scuola Materna,43.2884,10.534257,bus,2,3,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC254_600,Enopolio,43.288035,10.532915,bus,2,3,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC256_600,V. Del Tripesce 68b,43.324546,10.474139,bus,1,1,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC257_600,V. Aurelia Sud 35,43.292089,10.527537,bus,2,2,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC259_600,V. Del Tripesce Podere S. Giuseppe,43.328283,10.482513,bus,1,1,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC266_600,V. Moro Ex Ragioneria,43.309769,10.52331,bus,1,1,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC267_600,V. Medici Scuole Da Vinci,43.326302,10.504999,bus,2,7,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC270_600,V. Vico Scuole Galilei,43.30703,10.523886,bus,4,16,5
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC273_600,"V. Pasubio, V. Cimarosa",43.31265,10.526186,bus,1,1,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC275_600,V. Pegolotti 23,43.314727,10.519836,bus,1,1,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC279_600,V. Susa 5 Df,43.307858,10.516659,bus,2,4,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC284_600,V. Sforza Scuole Collodi,43.301457,10.495888,bus,4,17,10
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC286_600,Cimitero,43.307546,10.512758,bus,1,2,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC287_600,P.Zza Della Libertà - Bar Roma,43.3107,10.517172,bus,3,5,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC306_600,Stazione Ff.Ss.,43.310672,10.514814,bus,7,53,20
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC307_600,Cecina Mare,43.300719,10.491096,bus,5,41,20
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC310_600,Via Turati Telecom,43.308698,10.519685,bus,1,6,5
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC312_600,V.Montanara Ospedale,43.314014,10.532064,bus,3,7,3
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC313_600,V. Ginori 64b,43.304534,10.498008,bus,3,6,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC314_600,"V. Ginori,  V. Toscana",43.304518,10.49821,bus,1,1,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC316_600,V. Pasubio Coop,43.30822,10.528518,bus,3,7,3
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC318_600,Comune Vecchio,43.310997,10.516046,bus,6,31,10
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC321_600,Ambrogi 3,43.309292,10.533967,bus,4,16,5
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC322_600,Ambrogi 6,43.309241,10.534074,bus,3,10,5
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC323_600,"V. Bellini, V. Fucini",43.306668,10.522824,bus,2,3,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC324_600,V. Vico Nido,43.307202,10.525766,bus,3,10,5
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC325_600,"V. Vico ,  V. Rosmini",43.307086,10.525794,bus,3,12,5
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC326_600,Ambrogi 4 Istituti Scolastici,43.308549,10.531588,bus,3,11,5
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC328_600,Gorette,43.309548,10.478845,bus,1,0,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC329_600,V. Guerrazzi,43.309601,10.483614,bus,1,0,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC330_600,"V. Montanara, V. Pasubio",43.31326,10.525061,bus,2,4,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC331_600,"V. Montanara, V. De Nittis",43.313329,10.524605,bus,1,1,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC339_600,Portineria Ospedale,43.314978,10.531293,bus,3,22,13
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC342_600,"V. Pasubio, V. Bocci",43.3067,10.5293,bus,1,5,3
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC343_600,"V. Pasubio, V. Bocci",43.306604,10.529209,bus,3,4,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC348_600,Palazzi Ex Cantiere Catarsi,43.329547,10.502429,bus,1,2,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC349_600,Palazzi Istituto Maffi,43.328094,10.50396,bus,4,6,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC350_600,Palazzi,43.325816,10.506314,bus,4,12,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC351_600,Ponte Fiume Cecina,43.314305,10.514575,bus,5,12,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC352_600,Cecina P. Della Liberta,43.310431,10.517619,bus,9,77,23
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC352_A_600,Cecina P. Della Liberta (Arrivo),43.310431,10.517619,bus,4,14,3
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC354_600,Cecina Commissariato,43.306191,10.519982,bus,3,8,3
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC355_600,Cecina Palazzaccio,43.302749,10.521831,bus,2,7,3
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC356_600,V. Aurelia Sud Distributore,43.29413,10.526365,bus,2,2,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC357_600,V. Aurelia Sud Bar Cedrino,43.290277,10.528394,bus,2,2,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC366_600,"V. Brodolini, V. Mattei",43.311522,10.531316,bus,1,1,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC400_600,V. Corsini Coop,43.307658,10.528285,bus,3,12,5
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC409_600,Ambrogi 7  Coop Istituti Scolastici,43.308103,10.529577,bus,4,18,5
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC410_600,Palasport,43.308087,10.522296,bus,4,15,5
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC412_600,Ristorante Fiore,43.346433,10.504079,bus,3,6,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC427_600,V. Guerrazzi,43.309617,10.483569,bus,1,0,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC450_600,Palazzi,43.32676,10.507749,bus,4,7,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC451_600,V. Della Circonvallazione Inps,43.314034,10.514048,bus,4,10,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC454_600,V. Bianchi Banca,43.305851,10.519524,bus,1,1,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC455_600,Palazzaccio,43.302659,10.522033,bus,1,2,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC456_600,V. Aurelia Sud 15,43.294216,10.526447,bus,2,3,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC457_600,Cedrino,43.290336,10.528502,bus,2,3,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC463_600,V. Brodolini 27,43.312281,10.534138,bus,1,1,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC466_600,Palazzi Chiesa,43.326977,10.50684,bus,1,1,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC478_600,Palazzi Bar Roney,43.324503,10.507628,bus,4,12,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC479_600,Centro Commerciale Vallescaia,43.298322,10.524195,bus,2,6,3
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC500_600,V. Susa 50,43.30606,10.517726,bus,1,2,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC501_600,V. Bianchi,43.305492,10.518714,bus,1,2,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC502_600,V. Gorizia 56,43.358984,10.529045,bus,3,6,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC503_600,V. Metauro Vibrosolai,43.340828,10.515607,bus,3,6,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC509_600,Via Pasolini 19 W,43.330464,10.50177,bus,2,2,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC510_600,"V. Montanara, V. Rossa",43.313532,10.527797,bus,2,4,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC511_600,V.Le Marconi Stadio,43.312258,10.523072,bus,3,4,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC512_600,V. Pisana Livornese 23,43.328416,10.506802,bus,3,7,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC513_600,"V. Puccini, 6",43.311769,10.523911,bus,1,1,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC514_600,V. Moro Piscina,43.310591,10.526566,bus,1,1,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC519_600,V. Curtatone 12,43.316347,10.520508,bus,3,6,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC524_600,"V. Bocci, V. Berlinguer",43.308018,10.534673,bus,1,2,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC531_600,V. Aurelia - Il Gelso,43.320993,10.511403,bus,4,8,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC532_600,"V. Volterrana, V. Guerrazzi",43.310317,10.487493,bus,2,0,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC533_600,"V. Volterrana, V. Guerrazzi",43.310376,10.487632,bus,2,0,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC534_600,Camping Bocca Di Cecina,43.305233,10.492073,bus,2,0,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC535_600,Camping Bocca Di Cecina,43.30537,10.492081,bus,2,0,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC537_600,V. Carrà  16,43.315286,10.524574,bus,2,4,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC538_600,V. De Nittis 53,43.314194,10.523228,bus,2,4,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC543_600,Cecina Vill. Scuola Bar Jolly,43.308169,10.522093,bus,1,6,5
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC545_600,V. Sforza 30,43.302455,10.494618,bus,4,17,10
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC550_600,V. Monte S.Gabriele 4,43.3057,10.532149,bus,1,2,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC554_600,V. Diaz 58,43.311875,10.51506,bus,4,27,10
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC556_600,Via Potenza 31 N,43.358889,10.523498,bus,3,6,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC557_600,V. Giovanni Paolo Ii,43.308591,10.537145,bus,1,2,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC558_600,V. Caduti Di Nassiriya 9,43.309469,10.537318,bus,1,2,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC559_600,V. Dei Parmigiani 5,43.292226,10.548477,bus,1,1,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC562_600,V. Monte S. Gabrilele 16,43.306812,10.531565,bus,1,2,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC563_600,Ambrogi 1,43.309814,10.535818,bus,4,14,5
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC564_600,Ambrogi 8,43.309756,10.536018,bus,3,10,5
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC565_600,"V. Brodolini, V. Occorsio",43.311863,10.532497,bus,1,1,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC566_600,V. Pasubio 79,43.289818,10.538045,bus,3,4,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC568_600,V. Del Montanini 27a,43.317533,10.517522,bus,3,7,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC574_600,V. Pasubio 126,43.292786,10.536492,bus,3,4,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC578_600,V. Pascoli 19,43.312863,10.514363,bus,2,3,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC587_600,V. Rossa Pubblica Assistenza,43.312419,10.528749,bus,1,1,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC593_600,V. Pasolini 57 Df,43.329281,10.504539,bus,2,2,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC594_600,"V. Ugo Foscolo, 7",43.311174,10.521903,bus,1,1,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC596_600,V. Pasubio 118 B,43.293707,10.535974,bus,2,3,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC609_600,V.Montanara Ospedale Cecina,43.313903,10.532827,bus,1,1,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC610_600,V. Montanara Distributore,43.313703,10.528414,bus,3,7,3
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC611_600,V. Marconi Stadio,43.312953,10.525004,bus,3,7,3
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC612_600,"V.Le Marconi, P.Zza Carducci",43.311401,10.519718,bus,5,20,8
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC652_600,V. Aurelia Cedrino Cavalcavia,43.288708,10.52933,bus,2,3,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC678_600,Palazzi V. Aurelia 34,43.324521,10.509118,bus,4,7,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC679_600,Vallescaia,43.297461,10.524713,bus,2,3,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC712_600,V. Marconi 46 - Immobiliare,43.311562,10.520633,bus,1,1,0
+tld-6973,Autolinee Toscane - Urbano Cecina,CEC752_600,V. Aurelia Cedrino Cavalcavia,43.288626,10.529257,bus,2,2,0
+tld-6973,Autolinee Toscane - Urbano Cecina,RMA169_600,P.Za Toscana,43.321379,10.463875,bus,1,0,0
+tld-6973,Autolinee Toscane - Urbano Cecina,RMA190_600,V. Xx Giugno Asilo Ciari,43.350573,10.457211,bus,1,1,0
+tld-6973,Autolinee Toscane - Urbano Cecina,RMA216_600,V. Cavalleggeri 49,43.348613,10.45544,bus,1,1,0
+tld-6973,Autolinee Toscane - Urbano Cecina,RMA218_600,"V. Pozzuolo, V. Monte Cervino",43.327704,10.462999,bus,3,2,0
+tld-6973,Autolinee Toscane - Urbano Cecina,RMA219_600,V. Val D'Aosta,43.325643,10.462634,bus,2,1,0
+tld-6973,Autolinee Toscane - Urbano Cecina,RMA220_600,"V. Val D'Aosta, V.Sardegna",43.32571,10.462714,bus,2,1,0
+tld-6973,Autolinee Toscane - Urbano Cecina,RMA221_600,V. Lombardia Bowling,43.323569,10.46438,bus,1,0,0
+tld-6973,Autolinee Toscane - Urbano Cecina,RMA223_600,V. Del Tripesce 68a,43.324587,10.474122,bus,3,3,0
+tld-6973,Autolinee Toscane - Urbano Cecina,RMA347_600,"V.Pozzuolo, V.Lombardia",43.324628,10.46604,bus,1,0,0
+tld-6973,Autolinee Toscane - Urbano Cecina,RMA348_600,V. Pozzuolo Lunapark,43.324633,10.466248,bus,2,1,0
+tld-6973,Autolinee Toscane - Urbano Cecina,RMA397_600,V. Bandiera Edicola Df,43.349832,10.455985,bus,1,1,0
+tld-6973,Autolinee Toscane - Urbano Cecina,RMA402_600,"Località   Molino A Fuoco, Ponticello",43.3281,10.460533,bus,2,1,0
+tld-6973,Autolinee Toscane - Urbano Cecina,RMA405_600,V. Monte Cervino,43.326582,10.461881,bus,2,1,0
+tld-6973,Autolinee Toscane - Urbano Cecina,RMA539_600,Vada V. Aurelia 103,43.350579,10.45925,bus,1,1,0
+tld-6973,Autolinee Toscane - Urbano Cecina,RMA540_600,Savia,43.344964,10.470697,bus,1,1,0
+tld-6973,Autolinee Toscane - Urbano Cecina,RMA551_600,V. Del Tripesce 71,43.328311,10.482487,bus,3,3,0
+tld-6973,Autolinee Toscane - Urbano Cecina,RMA587_600,L'Approdo,43.343141,10.45904,bus,1,1,0
+tld-6973,Autolinee Toscane - Urbano Cecina,RMA588_600,Camping Rada Etrusca Df,43.338823,10.460152,bus,1,1,0
+tld-6973,Autolinee Toscane - Urbano Cecina,RMA590_600,La Ventola,43.335657,10.460545,bus,1,1,0
+tld-6973,Autolinee Toscane - Urbano Cecina,RMA591_600,La Racchetta,43.331518,10.460942,bus,1,1,0

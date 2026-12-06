@@ -1,0 +1,925 @@
+id_feed,gestore,id_fermata,nome,lat,lon,mezzi,linee,partenze_feriale,partenze_domenica
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,AGL678_600,Pistoiese 13,43.903832,11.016002,bus,1,3,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,AGL679_600,Provinciale 1,43.906639,11.012574,bus,1,3,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,AGL680_600,Provinciale 3,43.907763,11.011061,bus,1,3,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,AGL681_600,Roma 1,43.909747,11.007696,bus,1,4,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,AGL682_600,Roma 3,43.90793,11.006287,bus,1,4,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,AGL683_600,Roma 5,43.906737,11.005282,bus,1,2,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,AGL684_600,Agliana,43.904066,11.004555,bus,1,2,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,AGL685_600,Magni 2,43.902758,11.005542,bus,1,1,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,AGL687_600,Magni 4,43.901618,11.008203,bus,1,1,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,AGL688_600,Lavagnini 2,43.903234,11.011195,bus,1,1,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,AGL689_600,Lavagnini 4,43.905151,11.012477,bus,1,1,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,AGL690_600,Pistoiese 2,43.903589,11.016224,bus,1,4,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,AGL695_600,Istituto Tecnico Aldo Capitini,43.906631,11.000607,bus,1,5,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,AGL698_600,Roma 7,43.904822,11.003827,bus,1,2,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CAN035_600,Il Fabbro 1,43.977142,11.124137,bus,1,24,8
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CAN036_600,Il Fabbro 3,43.980072,11.125887,bus,1,24,8
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CAN037_600,Usella 1,43.985724,11.130414,bus,1,24,8
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CAN038_600,Usella 3,43.988487,11.135635,bus,1,23,8
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CAN039_600,Ponte Di Colle 1,43.991875,11.137473,bus,1,23,8
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CAN040_600,Carmignanello 1,43.995905,11.139119,bus,1,23,8
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CAN041_600,Carmignanello 3,43.999676,11.140962,bus,1,23,8
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CAN042_600,Carmignanello 5,44.002177,11.14022,bus,1,23,8
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CAN043_600,Carmignanello 7,44.004461,11.139659,bus,1,23,8
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CAN044_600,Rocca Cerbaia 1,44.009467,11.14295,bus,1,23,8
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CAN045_600,Il Pucci 1,44.017133,11.142381,bus,1,23,8
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CAN046_600,La Gaccia 1,44.020896,11.139888,bus,1,23,8
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CAN121_600,La Gaccia 2,44.020496,11.139847,bus,1,25,8
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CAN122_600,Il Pucci 2,44.016657,11.142712,bus,1,25,8
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CAN123_600,Rocca Cerbaia 2,44.009083,11.142574,bus,1,25,8
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CAN124_600,Carmignanello 2,44.004547,11.139511,bus,1,25,8
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CAN125_600,Carmignanello 4,44.002282,11.14013,bus,1,25,8
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CAN126_600,Carmignanello 6,43.999656,11.140873,bus,1,25,8
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CAN127_600,Carmignanello 8,43.996594,11.139303,bus,1,25,8
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CAN128_600,Ponte Di Colle 2,43.992175,11.137396,bus,1,25,8
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CAN129_600,Usella 2,43.988386,11.133983,bus,1,27,8
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CAN130_600,Usella 4,43.985638,11.130346,bus,1,26,8
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CAN131_600,Il Fabbro 2,43.979697,11.124971,bus,1,26,8
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CAN132_600,Il Fabbro 4,43.977004,11.123821,bus,1,26,8
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CAN182_600,Bivio Santo Stefano 2,44.025393,11.102281,bus,1,12,3
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CAN208_600,Carigiola 1,44.039688,11.132582,bus,1,12,3
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CAN209_600,Lago Verde 1,44.028324,11.119366,bus,1,12,3
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CAN210_600,Dagnana 1,44.025894,11.118437,bus,1,12,3
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CAN211_600,Luicciana Cimitero 1,44.029213,11.111375,bus,1,12,3
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CAN212_600,Luicciana,44.028194,11.107265,bus,1,12,3
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CAN213_600,Luogomano 1,44.022124,11.096589,bus,1,12,3
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CAN214_600,Cantagallo,44.021891,11.079907,bus,1,24,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CAN215_600,Luogomano 2,44.022137,11.096755,bus,1,12,3
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CAN216_600,Luicciana Cimitero 2,44.028958,11.110921,bus,1,12,3
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CAN217_600,Dagnana 2,44.026084,11.118578,bus,1,12,3
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CAN218_600,Lago Verde 2,44.028948,11.119689,bus,1,12,3
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CAN219_600,Carigiola 2,44.039726,11.132867,bus,1,12,3
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CAN247_600,Luicciana,44.028331,11.107528,bus,1,12,3
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CAN304_600,Bivio Santo Stefano 1,44.025434,11.102027,bus,1,12,3
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CAN306_600,Luicciana 2,44.02701,11.105507,bus,1,12,3
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CAN341_600,La Villa,44.031852,11.117279,bus,1,4,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CAN342_600,La Villa,44.031678,11.117091,bus,1,4,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CAN392_600,Localita' Santo Stefano,44.025207,11.100493,bus,1,2,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CAN393_600,Localita' Castello,44.030889,11.088668,bus,1,2,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CBI042_600,Villa Palagio,43.821715,11.128262,bus,1,2,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CBI096_600,Gelsomino,43.816367,11.144755,bus,1,1,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CBI100_600,Confini 10,43.849916,11.122879,bus,2,21,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CBI101_600,Confini 08,43.843469,11.126402,bus,2,21,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CBI102_600,Limite,43.826251,11.142882,bus,1,2,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CBI103_600,Capalle,43.836448,11.131914,bus,1,2,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CBI104_600,Orly,43.823428,11.142932,bus,1,37,19
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CBI106_600,Marzabotto,43.821966,11.144219,bus,1,66,38
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CBI112_600,Rossini,43.819606,11.142825,bus,1,37,19
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CBI120_600,Volta Prata,43.818672,11.122499,bus,1,2,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CBI124_600,Genova,43.822842,11.141327,bus,1,35,19
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CBI125_600,Campi B.Zio Vittorio Veneto,43.820639,11.138566,bus,1,35,19
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CBI141_600,Mammoli,43.817067,11.126059,bus,1,2,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CBI142_600,Campo La Villa,43.837105,11.129619,bus,1,19,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CBI172_600,Chiusa,43.825864,11.143244,bus,1,2,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CBI176_600,La Villa,43.829142,11.133275,bus,2,22,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CBI178_600,Confini 03,43.836712,11.132019,bus,2,21,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CBI179_600,Confini 05,43.843805,11.126488,bus,2,21,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CBI180_600,Confini 07,43.849888,11.123031,bus,2,21,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CBI181_600,Saliscendi,43.824186,11.143026,bus,1,35,19
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CBI185_600,Pantano,43.849896,11.132729,bus,1,33,19
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CBI186_600,Fratelli Cervi,43.848281,11.13392,bus,1,33,19
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CBI187_600,Gkn,43.845419,11.139953,bus,1,33,19
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CBI188_600,I Gigli,43.844912,11.141009,bus,1,35,19
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CBI189_600,Marinella,43.848491,11.13361,bus,1,35,19
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CBI190_600,Il Pecci,43.84999,11.132904,bus,1,35,19
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CBI213_600,Barberinese,43.823908,11.125804,bus,2,22,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CBI248_600,Paradiso,43.823995,11.126023,bus,2,22,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CBI264_600,Terracini,43.816498,11.128008,bus,1,2,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CBI309_600,Buozzi 06,43.820207,11.141608,bus,1,35,19
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CBI414_600,Pistoiese Crescia,43.802468,11.134017,bus,2,28,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CBI415_600,Pistoiese Del Santo,43.804533,11.125861,bus,2,28,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CBI416_600,Pistoiese Giuncheta,43.804967,11.123118,bus,2,28,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CBI417_600,Pistoiese Barberinese,43.805689,11.118682,bus,2,28,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CBI426_600,San Martino,43.818282,11.129474,bus,1,2,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CBI437_600,Piazza Togliatti 02,43.834401,11.131509,bus,1,19,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CBI450_600,Magenta,43.822007,11.12265,bus,1,19,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CBI471_600,Pistoiese Baccellina,43.801416,11.136581,bus,2,28,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CBI500_600,Gaetano Donizetti,43.818571,11.144033,bus,1,35,19
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CBI501_600,Oasi Wwf,43.815721,11.15257,bus,1,35,19
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CBI515_600,Einstein 2,43.843904,11.142987,bus,1,35,19
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CBI516_600,Einstein 1,43.843214,11.144119,bus,1,33,19
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CBI517_600,Einstein 06,43.840614,11.149922,bus,1,35,19
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CBI518_600,Einstein,43.840528,11.149861,bus,1,33,19
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CBI519_600,Tomerello,43.83501,11.153272,bus,1,35,19
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CBI520_600,Maestri Del Lavoro,43.835572,11.152997,bus,1,33,19
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CBI521_600,Allende,43.825624,11.14491,bus,1,35,19
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CBI527_600,Stagni Di Focognano,43.815836,11.152632,bus,1,36,19
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CBI528_600,Buozzi,43.817886,11.145063,bus,1,37,19
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CBI562_600,Fra' Guittone,43.807012,11.112029,bus,1,19,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CBI563_600,Indicatore,43.807309,11.115508,bus,1,38,12
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CBI565_600,Variante Sud,43.812791,11.119384,bus,1,19,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CBI566_600,Pertiche,43.81451,11.120252,bus,1,19,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CBI567_600,Via Gramignano,43.817898,11.12158,bus,1,19,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CBI664_600,Carraia,43.810027,11.118372,bus,1,19,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CBI741_600,Pistoiese Fra' Guittone,43.80658,11.111186,bus,2,28,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CBI742_600,Pistoiese Del Maggino,43.807394,11.104609,bus,2,28,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CBI743_600,Pistoiese Del Tegolare,43.808541,11.095519,bus,2,28,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CBI744_600,Pistoiese Bassa,43.810142,11.086085,bus,2,28,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CBI745_600,Pistoiese Crocicchio Dell'Oro,43.811232,11.080421,bus,2,28,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CBI746_600,Pistoiese Le Mosche,43.812223,11.074605,bus,2,28,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CBI747_600,Pistoiese Caiano,43.813319,11.068108,bus,2,28,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CBI748_600,Poggio Nuovo 1,43.814021,11.063842,bus,2,28,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CBI931_600,Buozzi 04,43.817159,11.146475,bus,1,35,19
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CBI932_600,Confini 02,43.831761,11.131869,bus,2,23,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CBI933_600,Barberinese 08,43.829835,11.130977,bus,2,23,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CBI934_600,Tosca Fiesoli,43.825551,11.128593,bus,2,22,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CBI935_600,Tosca Fiesoli 02,43.824494,11.130643,bus,2,22,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CBI936_600,Piazza Gramsci,43.824227,11.133799,bus,2,22,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CBI937_600,Santa Maria,43.826859,11.13583,bus,2,22,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CBI939_600,Confini Variante Nord,43.832622,11.132045,bus,2,23,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CGN619_600,Via Statale (Rio Barberoni),43.838971,11.022265,bus,1,23,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CGN620_600,Via Statale (Rio Barberoni),43.838942,11.022124,bus,1,23,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CGN664_600,Vergheretana 1,43.813789,11.018706,bus,1,14,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CGN750_600,Casa Rossa 3,43.83417,11.025422,bus,2,17,5
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CGN751_600,Quattro Strade 1,43.830913,11.021665,bus,2,17,5
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CGN814_600,Loretino 1,43.80282,11.060237,bus,1,43,20
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CGN815_600,Comeana Zona Industriale 1,43.799157,11.06294,bus,1,33,15
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CGN816_600,Comeana Cimitero 1,43.795978,11.065408,bus,1,33,15
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CGN817_600,Don Mazzoni,43.79402,11.059442,bus,1,57,27
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CGN818_600,Rossini,43.793428,11.056435,bus,1,57,27
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CGN819_600,Poggiorsoli,43.796049,11.052137,bus,1,17,7
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CGN820_600,Comeana,43.793953,11.054707,bus,1,55,27
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CGN821_600,Beethoven,43.795579,11.053805,bus,1,27,12
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CGN822_600,Le Corti 1,43.796347,11.04923,bus,1,17,7
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CGN823_600,Palazzino Delle Stelle 1,43.796955,11.043647,bus,1,17,7
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CGN824_600,Podere Macia 1,43.797594,11.038532,bus,1,17,7
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CGN825_600,Il Termine 1,43.797341,11.033737,bus,1,17,7
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CGN826_600,La Serra Parcheggio 1,43.803105,11.031827,bus,1,17,7
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CGN827_600,La Serra 1,43.805141,11.029078,bus,1,28,7
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CGN828_600,Il Bagno 1,43.81,11.021754,bus,1,28,7
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CGN829_600,Granaio 1,43.813255,11.022271,bus,1,28,7
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CGN830_600,Carmignano,43.814007,11.019072,bus,1,14,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CGN831_600,Piazza Della Chiesa 1,43.812396,11.01641,bus,1,13,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CGN832_600,Il Trenino 1,43.808996,11.01395,bus,1,13,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CGN833_600,Marcignano 1,43.805758,11.013215,bus,1,13,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CGN834_600,Carmignano Cimitero 1,43.804795,11.011528,bus,1,13,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CGN835_600,Santa Cristina A Mezzana,43.803666,11.007985,bus,1,26,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CGN836_600,Carmignano Cimitero 2,43.804714,11.011665,bus,1,13,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CGN837_600,Marcignano 2,43.805856,11.013291,bus,1,13,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CGN838_600,Il Trenino 2,43.809086,11.014087,bus,1,13,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CGN839_600,Carmignano Pucci E Verdini 1,43.81456,11.019278,bus,1,2,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CGN840_600,Carmignano,43.814023,11.018697,bus,2,35,14
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CGN841_600,Granaio 2,43.813116,11.022227,bus,1,27,7
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CGN842_600,Il Bagno 2,43.810013,11.021532,bus,1,27,7
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CGN843_600,La Serra 2,43.805032,11.029109,bus,1,27,7
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CGN844_600,La Serra Parcheggio 2,43.803179,11.031694,bus,1,15,7
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CGN845_600,Il Termine 2,43.797288,11.033951,bus,1,15,7
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CGN846_600,Podere Macia 2,43.797524,11.038373,bus,1,15,7
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CGN847_600,Palazzino Delle Stelle 2,43.796927,11.044009,bus,1,15,7
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CGN848_600,Le Corti 2,43.796069,11.050585,bus,1,15,7
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CGN850_600,Comeana,43.793615,11.054749,bus,1,57,27
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CGN852_600,Piazza Cesare Battisti,43.792717,11.059113,bus,1,55,27
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CGN853_600,Scuola Elementare,43.793721,11.062921,bus,1,55,27
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CGN854_600,Comeana Cimitero 2,43.796062,11.065607,bus,1,31,15
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CGN855_600,Comeana Zona Industriale 2,43.800868,11.060995,bus,1,41,20
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CGN856_600,Loretino 2,43.80314,11.060218,bus,1,41,20
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CGN869_600,Via Meucci,43.834144,11.035264,bus,1,1,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CGN877_600,Ficarello 1,43.831601,11.033776,bus,3,39,11
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CGN878_600,Ficarello 3,43.833745,11.030392,bus,3,40,11
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CGN879_600,Casa Rossa 1,43.835647,11.027429,bus,3,40,11
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CGN882_600,Seano Scuole Elementari 1,43.828105,11.020511,bus,2,17,5
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CGN884_600,Bivio Verrucola 1,43.824476,11.025173,bus,2,18,7
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CGN885_600,Seano Parco Museo,43.826615,11.021188,bus,2,62,24
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CGN886_600,Via Marconi 1,43.832689,11.035875,bus,1,1,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CGN890_600,Bivio Malinocci 1,43.820373,11.024748,bus,2,18,7
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CGN891_600,Castelvecchio 1,43.819329,11.020692,bus,2,18,7
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CGN892_600,Renacci 1,43.816971,11.020976,bus,2,18,7
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CGN895_600,Renacci 2,43.817157,11.020942,bus,2,18,7
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CGN896_600,Castelvecchio 2,43.819471,11.020687,bus,2,18,7
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CGN897_600,Bivio Malinocci 2,43.820514,11.024846,bus,2,18,7
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CGN898_600,Bivio Verrucola 2,43.824613,11.025149,bus,2,18,7
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CGN899_600,Seano Pistoiese,43.827861,11.020853,bus,2,17,5
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CGN900_600,Seano Scuole Elementari 2,43.828653,11.020131,bus,2,17,5
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CGN901_600,Quattro Strade 2,43.83113,11.022025,bus,2,17,5
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CGN902_600,Casa Rossa 2,43.833948,11.025355,bus,2,17,5
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CGN903_600,Casa Rossa 4,43.835636,11.027297,bus,3,41,11
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CGN904_600,Ficarello 2,43.833618,11.03044,bus,3,41,11
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CGN905_600,Ficarello 4,43.831455,11.033913,bus,3,41,11
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CGN952_600,Boschetti,43.795634,11.06169,bus,1,57,27
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CGN970_600,Leopardi 3,43.791815,11.067068,bus,1,4,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CGN971_600,Leopardi 2,43.790862,11.065186,bus,1,4,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CGN972_600,Leopardi 1,43.791587,11.062908,bus,1,4,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CGN980_600,Montefortini,43.792462,11.064886,bus,1,58,27
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CPP074_600,Ponte Di Rasora 1,44.11216,11.157874,bus,1,14,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CPP075_600,Le Rose 1,44.112912,11.160325,bus,1,14,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CPP076_600,Bivio Rasora 1,44.115126,11.165616,bus,1,14,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CPP077_600,Rio Secco 1,44.121488,11.167826,bus,1,14,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CPP078_600,Bivio Bagucci 1,44.129523,11.173835,bus,1,14,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CPP079_600,Toscana 1,44.136784,11.17061,bus,1,14,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CPP080_600,Toscana 3,44.141774,11.168226,bus,1,14,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CPP081_600,La Torretta 1,44.142727,11.159217,bus,1,14,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CPP082_600,Castiglione Dei Pepoli,44.141313,11.156862,bus,1,27,12
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CPP083_600,Toscana 5,44.141221,11.16466,bus,1,14,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CPP084_600,La Torretta 2,44.143102,11.160408,bus,1,13,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CPP085_600,Toscana 2,44.141107,11.164755,bus,1,13,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CPP086_600,Toscana 4,44.141897,11.168674,bus,1,13,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CPP087_600,Toscana 6,44.135909,11.169999,bus,1,13,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CPP088_600,Bivio Bagucci 2,44.129412,11.173629,bus,1,13,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CPP089_600,Rio Secco 2,44.121552,11.167979,bus,1,13,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CPP090_600,Bivio Rasora 2,44.115406,11.165553,bus,1,13,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,CPP091_600,Le Rose 2,44.113048,11.160444,bus,1,13,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,FI0283_600,Pistoiese Baracca,43.795723,11.203324,bus,2,30,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,FI0308_600,Pistoiese Bivio,43.79576,11.202801,bus,2,28,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,FI1004_600,Pratese Magrini,43.79879,11.195729,bus,1,5,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,FI1005_600,Pratese Palagio Degli Spini,43.799457,11.193805,bus,1,5,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,FI1007_600,Pratese Ponte A Giogoli,43.803544,11.186202,bus,1,5,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,FI1021_600,Pratese S.Piero A Quaracchi,43.803401,11.186246,bus,1,6,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,FI1022_600,Pratese Sede At,43.801407,11.190208,bus,1,6,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,FI1023_600,Pratese Ferrarin,43.799321,11.193694,bus,1,6,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,FI1024_600,Pratese Primo Settembre,43.798752,11.195454,bus,1,6,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,FI1149_600,Pistoiese San Biagio,43.794482,11.19227,bus,2,28,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,FI1150_600,Pistoiese Luccio,43.794116,11.186701,bus,2,28,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,FI1153_600,Pistoiese Osteria,43.793785,11.181109,bus,2,28,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,FI1155_600,Pistoiese Sala,43.793351,11.1743,bus,2,28,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,FI1158_600,Pistoiese Fossetto,43.793673,11.160533,bus,2,28,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,FI1180_600,Pistoiese Bargiacchi,43.793791,11.159071,bus,2,30,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,FI1182_600,Pistoiese Nave Di Brozzi,43.79278,11.167053,bus,2,30,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,FI1184_600,Pistoiese Umbria,43.793218,11.174661,bus,2,30,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,FI1187_600,Pistoiese Veneto,43.79355,11.179559,bus,2,30,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,FI1189_600,Pistoiese Pesciolino,43.793954,11.185773,bus,2,30,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,FI1190_600,Pistoiese Sardegna,43.7944,11.192777,bus,2,30,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,FI3411_600,Pistoiese Brozzi,43.792988,11.168508,bus,2,28,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,FI4001_600,Firenze T2 Guidoni P1,43.800007,11.208484,bus,3,69,12
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,FI8849_600,Geminiani Poste,43.79851,11.207501,bus,3,33,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,LSG386_600,Lastra A Signa Stazione Fs,43.769445,11.10254,bus,1,48,24
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,LSG723_600,Lastra A Signa 06,43.770798,11.099566,bus,1,24,12
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,LSG725_600,Livornese 07,43.771002,11.098868,bus,1,24,12
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,LSG726_600,Ponte A Signa 01,43.771667,11.096095,bus,1,24,12
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,MMU222_600,Alfieri,43.932087,11.029305,bus,1,0,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,MMU223_600,Montegrappa,43.930013,11.028366,bus,1,0,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,MMU224_600,Casini,43.928824,11.028588,bus,1,0,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,MMU230_600,Primo Maggio 2,43.903393,11.034855,bus,1,2,14
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,MMU406_600,Berlinguer,43.913133,11.060868,bus,2,40,14
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,MMU408_600,Montemurlo Scuola Media,43.930957,11.031482,bus,1,3,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,MMU410_600,Montemurlo Via Aldo Moro,43.924922,11.030506,bus,1,21,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,MMU489_600,Primo Maggio 4,43.902158,11.033435,bus,2,9,14
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,MMU496_600,Liceo Artistico Brunelleschi,43.907187,11.027006,bus,1,7,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,MMU500_600,Della Viaccia,43.904056,11.037383,bus,2,2,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,MMU501_600,Parugiano 3,43.907716,11.041417,bus,2,1,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,MMU502_600,Labriola 3,43.912209,11.056232,bus,2,1,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,MMU505_600,Verdi,43.929245,11.029765,bus,1,0,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,MMU506_600,Targetti,43.929426,11.031214,bus,1,0,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,MMU507_600,La Marmora,43.933483,11.030672,bus,1,0,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,MMU508_600,Carducci 3,43.925883,11.035836,bus,2,41,14
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,MMU509_600,Della Rocca,43.92782,11.041702,bus,1,0,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,MMU510_600,Montemurlo Cimitero,43.931359,11.045897,bus,1,0,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,MMU585_600,Mazzone 3,43.901766,11.030607,bus,1,5,15
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,MMU598_600,Udine 1,43.928812,11.031817,bus,1,20,14
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,MMU599_600,Udine 3,43.926169,11.02997,bus,1,20,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,MMU600_600,Di Oste 4,43.906536,11.03216,bus,2,7,14
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,MMU601_600,Di Oste 2,43.903414,11.029528,bus,1,6,15
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,MMU602_600,Oste Toti,43.904696,11.030601,bus,2,7,29
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,MMU603_600,Oste Amendola,43.90426,11.030131,bus,1,31,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,MMU604_600,Scarpettini 2,43.907876,11.031339,bus,1,6,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,MMU605_600,Scarpettini 4,43.909408,11.028167,bus,1,8,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,MMU606_600,Scarpettini 6,43.91055,11.02607,bus,1,22,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,MMU607_600,Scarpettini 8,43.912929,11.027885,bus,2,22,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,MMU608_600,Scarpettini 10,43.916276,11.03032,bus,2,22,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,MMU609_600,Scarpettini 12,43.919068,11.032352,bus,2,22,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,MMU611_600,Udine 2,43.926166,11.030048,bus,1,20,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,MMU612_600,Udine 4,43.929021,11.03208,bus,1,20,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,MMU613_600,Montemurlo,43.926652,11.036911,bus,2,42,28
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,MMU614_600,Montemurlo,43.924934,11.039817,bus,1,1,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,MMU615_600,Scarpettini 3,43.92271,11.037928,bus,1,2,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,MMU616_600,Trasimeno,43.921003,11.035804,bus,1,2,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,MMU617_600,Labriola 4,43.914033,11.056301,bus,1,2,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,MMU618_600,Como,43.921771,11.036972,bus,1,2,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,MMU619_600,Montalese 6,43.923398,11.050428,bus,1,40,14
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,MMU620_600,Alighieri,43.925515,11.037902,bus,1,1,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,MMU621_600,Fratelli Rosselli,43.924738,11.035242,bus,2,0,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,MMU622_600,Scarpettini 5,43.918514,11.031814,bus,2,20,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,MMU623_600,Scarpettini 7,43.915971,11.029986,bus,2,20,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,MMU624_600,Scarpettini 9,43.912282,11.027282,bus,2,20,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,MMU625_600,Scarpettini 11,43.910703,11.026074,bus,2,20,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,MMU626_600,Scarpettini 13,43.909523,11.027789,bus,2,20,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,MMU627_600,Scarpettini 15,43.908064,11.030917,bus,2,21,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,MMU628_600,Di Oste 1,43.906573,11.032058,bus,2,23,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,MMU629_600,Toti,43.905051,11.031908,bus,2,7,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,MMU630_600,Montalese 5,43.910604,11.066644,bus,1,35,14
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,MMU631_600,Montalese 7,43.913265,11.06444,bus,1,35,14
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,MMU632_600,Bagnolo 1,43.915977,11.060374,bus,2,36,14
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,MMU633_600,Bagnolo,43.917137,11.056624,bus,2,41,14
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,MMU634_600,Santorezzo 2,43.910142,11.054729,bus,1,2,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,MMU635_600,Labriola 6,43.907215,11.052553,bus,1,2,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,MMU639_600,Bisenzio 4,43.908175,11.044782,bus,1,2,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,MMU640_600,Parugiano 2,43.907069,11.040519,bus,1,2,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,MMU641_600,Parugiano 4,43.905285,11.038483,bus,1,2,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,MMU642_600,Palarciano 2,43.904963,11.037347,bus,2,3,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,MMU643_600,Strozzi,43.908099,11.037322,bus,2,3,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,MMU644_600,Venezia,43.908132,11.033447,bus,1,3,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,MMU645_600,Amendola,43.90482,11.029487,bus,2,1,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,MMU646_600,Palarciano 1,43.907225,11.033587,bus,2,2,14
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,MMU647_600,Palarciano 3,43.90645,11.034984,bus,2,2,14
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,MMU648_600,Parugiano 1,43.905554,11.038901,bus,1,1,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,MMU649_600,Bisenzio 1,43.908091,11.044838,bus,2,1,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,MMU653_600,Labriola 1,43.907209,11.052851,bus,2,1,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,MMU654_600,Santorezzo 1,43.910061,11.055089,bus,2,1,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,MMU655_600,Labriola 5,43.914818,11.056508,bus,2,1,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,MMU656_600,Montalese 2,43.930617,11.029787,bus,1,20,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,MMU657_600,Della Francesca,43.912778,11.062862,bus,2,40,14
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,MMU658_600,Montalese 10,43.912929,11.064632,bus,1,39,14
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,MMU659_600,Montalese 12,43.910174,11.066772,bus,1,39,14
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,MMU660_600,Bagnolo 3,43.91919,11.056805,bus,2,35,14
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,MMU661_600,Montalese 9,43.921574,11.054568,bus,2,35,14
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,MMU662_600,Montalese 11,43.923879,11.048489,bus,2,35,14
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,MMU663_600,Montemurlo 1,43.92478,11.041609,bus,2,35,14
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,MMU664_600,Montemurlo,43.926685,11.037803,bus,2,35,14
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,MMU665_600,Montemurlo 5,43.929751,11.031984,bus,2,19,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,MMU666_600,Montemurlo 7,43.930876,11.026874,bus,1,18,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,MMU672_600,Montalese 4,43.929592,11.032128,bus,1,23,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,MMU673_600,Montemurlo 4,43.924186,11.042928,bus,1,40,14
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,MMU674_600,Montalese 8,43.921652,11.054385,bus,1,40,14
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,MMU675_600,Bagnolo 2,43.919217,11.0566,bus,1,40,14
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,MMU676_600,Pistoiese 9,43.902272,11.026467,bus,1,3,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,MMU692_600,Pistoiese 6,43.902168,11.026769,bus,1,4,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,MMU693_600,Montemurlo 3,43.929041,11.033026,bus,2,37,14
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,MMU696_600,Montemurlo 2,43.928975,11.032969,bus,1,41,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,MMU697_600,Scarpettini 17,43.90733,11.032073,bus,2,24,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,MMU699_600,Milano,43.910616,11.032099,bus,1,0,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,MMU758_600,Scarpettini 14,43.922834,11.038177,bus,1,1,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,MMU765_600,Udine 5,43.924606,11.02876,bus,1,21,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,MMU766_600,Livorno 1,43.923002,11.03057,bus,1,21,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,MMU767_600,Livorno 3,43.922341,11.032404,bus,1,19,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,MMU768_600,Moro 2,43.92383,11.033602,bus,1,20,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,MMU770_600,Bagnolo Ponte,43.915423,11.056414,bus,2,41,14
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,MMU866_600,Puccini 2,43.904943,11.027436,bus,1,17,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,MMU870_600,Terni 4,43.909468,11.035183,bus,2,3,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,MMU873_600,Ferrara,43.927934,11.030639,bus,1,0,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,MMU874_600,Carducci 1,43.926676,11.033517,bus,2,0,14
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,MMU910_600,Puccini 4,43.90665,11.023883,bus,1,14,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,MMU911_600,Rossini,43.908577,11.024721,bus,1,14,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,MMU912_600,Bisenzio 2,43.905679,11.051121,bus,1,2,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,MMU913_600,Bisenzio 3,43.905692,11.050836,bus,2,1,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,MTL221_600,Gramsci 03,43.957318,11.041305,bus,1,2,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,MTL402_600,Gramsci 05,43.95129,11.035869,bus,1,2,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,MTL405_600,Gramsci 06,43.950133,11.034935,bus,1,2,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,MTL411_600,Gramsci 07,43.947594,11.033894,bus,1,2,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,MTL412_600,Gramsci 08,43.94425,11.030838,bus,1,2,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,MTL413_600,Gramsci 09,43.942181,11.029325,bus,1,2,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,MTL414_600,Gramsci 10,43.938604,11.027261,bus,1,2,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,MTL495_600,Montale/Agliana Stazione Fs,43.913658,11.008725,bus,1,1,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,MTL496_600,Garibaldi 1,43.915605,11.010681,bus,1,1,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,MTL497_600,Garibaldi 3,43.919939,11.014307,bus,1,1,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,MTL498_600,Garibaldi 5,43.926755,11.019165,bus,1,1,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,MTL499_600,Smilea 1,43.93103,11.023429,bus,1,1,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,MTL506_600,Sem Benelli 01,43.935464,11.025434,bus,1,2,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,MTL507_600,Sem Benelli 03,43.933021,11.024762,bus,1,2,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,MTL531_600,Tobbiana Di Montale,43.961962,11.040899,bus,1,2,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,MTL532_600,Tobbiana 01,43.960792,11.042628,bus,1,2,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,MTL533_600,Sem Benelli 02,43.933884,11.02516,bus,1,2,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,MTL534_600,Gramsci 01,43.960156,11.04364,bus,1,2,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,MTL535_600,Tobbiana 02,43.961674,11.044469,bus,1,2,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,MTL537_600,Gramsci 04,43.95333,11.037078,bus,1,2,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,MTL586_600,Via Antonio Gramsci (Via Betti),43.938619,11.027415,bus,1,1,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,MTL588_600,Via Antonio Gramsci (Filatura),43.94267,11.029711,bus,1,1,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,MTL590_600,Via Antonio Gramsci (Via Labriola),43.944414,11.031124,bus,1,1,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,MTL592_600,Via Antonio Gramsci 1,43.948137,11.034181,bus,1,1,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,MTL594_600,Fognano (Farmacia),43.950185,11.035181,bus,1,1,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,MTL596_600,Fognano (Monumento),43.952254,11.036582,bus,1,1,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,MTL598_600,Fognano,43.954287,11.037915,bus,1,1,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,MTL600_600,Bivio Striglianella,43.957451,11.041731,bus,1,1,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,MTL602_600,Via Antonio Gramsci 2,43.960985,11.045724,bus,1,1,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,MTL604_600,Via Antonio Gramsci 3,43.96024,11.043632,bus,1,1,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,MTL606_600,Tobbiana (Via F.Lli Cervi),43.961401,11.044381,bus,1,1,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,MTL608_600,Tobbiana (Margherita),43.960907,11.042557,bus,1,1,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,MTL609_600,Tobbiana (Capolinea),43.961906,11.040807,bus,1,1,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,MTL631_600,Boito,43.934116,11.017891,bus,1,19,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,MTL632_600,Rio,43.93385,11.020559,bus,1,19,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,MTL667_600,Montale 1,43.932209,11.022805,bus,1,19,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,MTL668_600,Montale 3,43.934041,11.020716,bus,1,19,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,MTL669_600,Montale,43.934819,11.015801,bus,1,36,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,MTL671_600,Montale 4,43.93205,11.022913,bus,1,19,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,MTL677_600,Pistoiese 11,43.90406,11.022269,bus,1,3,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,MTL691_600,Pistoiese 4,43.903692,11.022751,bus,1,4,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,MTL827_600,Gramsci 02,43.961159,11.045739,bus,1,2,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PCA158_600,Lombarda Cimitero 1,43.810521,11.05545,bus,1,10,5
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PCA244_600,Lombarda Cimitero 2,43.810415,11.055823,bus,1,10,5
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PCA701_600,Vittorio Emanuele,43.815353,11.058859,bus,2,28,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PCA749_600,Due Curve 1,43.806178,11.041216,bus,1,12,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PCA809_600,Scuderie Medicee,43.81647,11.058205,bus,1,38,15
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PCA811_600,Le Fornaci 1,43.812489,11.053097,bus,1,12,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PCA813_600,Lombarda Enel 1,43.807527,11.057658,bus,1,43,20
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PCA857_600,Lombarda Enel 2,43.807711,11.057678,bus,1,41,20
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PCA858_600,Garibaldi 1,43.812635,11.05541,bus,1,33,15
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PCA859_600,Garibaldi 2,43.81269,11.055272,bus,1,41,20
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PCA862_600,Poggiale 4,43.809273,11.04876,bus,1,13,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PCA863_600,Poggiale 3,43.808641,11.046288,bus,1,12,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PCA864_600,Due Curve 2,43.805908,11.041183,bus,1,13,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PCA865_600,Calcinaia 2,43.810949,11.052491,bus,1,13,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PCA866_600,Le Fornaci 2,43.812097,11.052846,bus,1,13,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PCA867_600,Villa Medicea,43.816652,11.055277,bus,3,76,26
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PCA871_600,Maccanti,43.813758,11.057409,bus,1,10,5
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PCA873_600,Il Bargo 1,43.820272,11.050267,bus,3,39,11
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PCA874_600,Poggetto Campo Sportivo 1,43.825963,11.042517,bus,3,39,11
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PCA875_600,Poggetto Centro 1,43.827931,11.039586,bus,3,39,11
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PCA876_600,Ponte La Furba 1,43.829552,11.037017,bus,3,40,11
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PCA906_600,Ponte La Furba 2,43.829151,11.03746,bus,3,41,11
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PCA907_600,Poggetto Centro 2,43.827696,11.039797,bus,3,41,11
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PCA908_600,Poggetto Campo Sportivo 2,43.825756,11.042656,bus,3,41,11
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PCA909_600,Il Bargo 2,43.819988,11.050521,bus,3,41,11
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PCA910_600,Poggio Regina Margherita,43.818684,11.052221,bus,3,93,26
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PCA914_600,Via Matteotti 2,43.816312,11.049762,bus,3,87,26
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PCA916_600,Via Aldo Moro,43.814004,11.052397,bus,3,87,26
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PCA983_600,Poggiale 2,43.808493,11.04648,bus,1,13,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PCA984_600,Cavour 1,43.812241,11.056537,bus,1,33,15
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PCA985_600,Artigianato 1,43.810927,11.057122,bus,1,33,15
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PCA986_600,Artigianato 3,43.809787,11.059159,bus,1,33,15
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PCA987_600,Brunelleschi 1,43.808481,11.058679,bus,1,33,15
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PCA988_600,Brunelleschi 2,43.808232,11.058177,bus,1,31,15
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PCA989_600,Artigianato 2,43.809864,11.058992,bus,1,31,15
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PCA990_600,Artigianato 4,43.811109,11.057027,bus,1,31,15
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PCA991_600,Cavour 2,43.812501,11.056585,bus,1,31,15
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PCA993_600,Calcinaia 1,43.809745,11.051973,bus,1,12,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PCA994_600,Poggiale 1,43.809752,11.049922,bus,1,12,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PCA997_600,Via Matteotti 1,43.818004,11.050635,bus,3,87,26
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PCA998_600,Poggio A Caiano,43.814504,11.057131,bus,3,91,26
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO0001_600,Villa Leonetti 1,43.910673,11.119484,bus,1,29,8
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO0002_600,Madonna Della Tosse 1,43.918241,11.126126,bus,1,29,8
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO0032_600,La Foresta 2,43.921009,11.12587,bus,1,30,8
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO0033_600,Madonna Della Tosse 2,43.917872,11.125649,bus,1,30,8
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO0116_600,Martini 1,43.878365,11.103057,bus,2,68,34
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO0117_600,Martini 2,43.878088,11.102779,bus,2,32,15
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO0327_600,Scuola Pier Cironi,43.86899,11.114301,bus,1,1,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO0722_600,Galcianese 14,43.880715,11.08857,bus,4,11,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO0781_600,Castelnuovo 3,43.821865,11.061426,bus,1,38,15
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO0800_600,Fontanelle 3,43.84287,11.071663,bus,1,38,15
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO0801_600,Fontanelle 4,43.842826,11.07181,bus,1,35,15
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO0802_600,Fontanelle 5,43.84099,11.069838,bus,1,38,15
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO0803_600,Fontanelle 2,43.840271,11.069323,bus,1,35,15
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO0804_600,Cascine Di Tavola 1,43.832679,11.062238,bus,1,38,15
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO0805_600,Cascine Di Tavola 2,43.831986,11.062722,bus,1,35,15
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO0806_600,Castelnuovo 1,43.826583,11.064767,bus,1,38,15
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO0807_600,Castelnuovo 4,43.826191,11.06472,bus,1,35,15
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO0808_600,Castelnuovo 2,43.821997,11.061658,bus,1,35,15
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO0950_600,Montegrappa 6,43.867552,11.113933,bus,2,3,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO0951_600,Montegrappa 3,43.867297,11.113919,bus,1,2,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO0961_600,Leopardi,43.859219,11.080306,bus,1,1,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO0965_600,Papi,43.857477,11.082582,bus,1,35,15
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO1119_600,Marconi 1,43.861907,11.119183,bus,1,2,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO1127_600,Marconi 3,43.856401,11.122793,bus,1,2,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO1129_600,Marconi 2,43.856826,11.122799,bus,1,2,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO1199_600,Marconi 4,43.862302,11.119167,bus,1,2,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO1303_600,Dossetti 1,43.88212,11.082227,bus,4,14,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO1404_600,Catani 1,43.863983,11.112014,bus,2,52,25
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO1406_600,Ferrucci 16,43.856467,11.121851,bus,1,37,19
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO1411_600,Europa 1,43.877179,11.106069,bus,4,98,55
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO1413_600,Ferrucci 13,43.861174,11.118232,bus,2,52,25
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO1414_600,Porta Leone 2,43.88019,11.089327,bus,1,1,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO1416_600,Ferrucci 2,43.866239,11.11175,bus,2,3,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO1423_600,Prato Stazione Fs 2,43.878565,11.108992,bus,1,2,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO1424_600,Ferrucci 15,43.859208,11.119297,bus,2,52,25
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO1439_600,Ippodromo,43.870047,11.084015,bus,2,6,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO1442_600,Centro Pecci 1,43.861211,11.107923,bus,1,2,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO1445_600,Centro Pecci 2,43.861617,11.108651,bus,1,36,12
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO1446_600,Repubblica 2,43.863695,11.110281,bus,1,17,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO1447_600,Di Gello 3,43.872939,11.076395,bus,2,6,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO1454_600,Ferrucci 17,43.856473,11.121737,bus,2,52,25
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO1459_600,Filzi 1,43.885134,11.090112,bus,1,2,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO1460_600,Filzi 3,43.886233,11.087415,bus,1,2,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO1461_600,Filzi 5,43.887225,11.084968,bus,1,2,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO1462_600,Filzi 7,43.888054,11.082923,bus,1,2,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO1463_600,Filzi 9,43.889479,11.079763,bus,1,2,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO1470_600,Borgonuovo 1,43.891446,11.073837,bus,1,2,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO1472_600,Pasubio,43.89488,11.068545,bus,1,3,14
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO1473_600,Di Maliseti 1,43.896785,11.06987,bus,1,1,14
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO1476_600,Di Maliseti 2,43.898103,11.071093,bus,1,3,15
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO1477_600,Di Maliseti 4,43.897067,11.070021,bus,1,2,15
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO1478_600,Di Maliseti 6,43.895455,11.067584,bus,1,2,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO1481_600,Borgonuovo 2,43.891567,11.073206,bus,1,3,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO1482_600,Mascagni 2,43.89019,11.07194,bus,1,2,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO1484_600,Alberaccio 4,43.88703,11.073234,bus,1,1,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO1485_600,Alberaccio 6,43.888645,11.075682,bus,1,2,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO1492_600,Curtatone 4,43.883298,11.091613,bus,2,5,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO1498_600,Mascagni 4,43.888253,11.070194,bus,1,1,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO1863_600,De Ruggiero 2,43.864017,11.065292,bus,1,5,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO1965_600,Melis,43.897019,11.077789,bus,1,37,28
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO1966_600,Piazza Marconi,43.858239,11.120649,bus,1,37,19
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2000_600,Mercatale 2,43.881417,11.101144,bus,2,57,37
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2001_600,Passerella,43.883873,11.099558,bus,2,57,37
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2002_600,Ciardi 1,43.885882,11.097406,bus,1,32,29
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2003_600,Ciardi 2,43.885636,11.097104,bus,4,43,28
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2005_600,Franchi,43.886565,11.095098,bus,1,32,29
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2007_600,San Marco 1,43.877516,11.102867,bus,3,63,36
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2009_600,San Vincenzo,43.882089,11.093506,bus,2,5,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2010_600,San Niccolo' 1,43.880542,11.09231,bus,2,5,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2011_600,Cavour 1,43.878767,11.089376,bus,3,4,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2012_600,Ospedale Vecchio 1,43.880077,11.091143,bus,2,5,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2015_600,Ceppo Vecchio,43.87835,11.098225,bus,1,31,15
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2016_600,Plesso Scolastico Via Dossetti,43.882061,11.082172,bus,4,15,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2021_600,Santa Margherita,43.882594,11.098927,bus,4,66,36
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2025_600,Cavour 3,43.882138,11.090637,bus,4,12,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2028_600,San Marco 2,43.877764,11.102543,bus,3,59,37
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2030_600,Mercatale 1,43.88038,11.100969,bus,4,66,36
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2031_600,Serraglio,43.884307,11.098569,bus,4,43,28
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2042_600,Curtatone 1,43.884953,11.093294,bus,4,11,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2048_600,Pomeria 1,43.876836,11.101269,bus,3,39,15
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2059_600,Cava 1,43.858765,11.078043,bus,1,1,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2060_600,Traversa Del Crocifisso 10,43.844346,11.072298,bus,1,38,15
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2086_600,De Ruggiero 4,43.861771,11.068857,bus,1,5,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2125_600,Ponte Alla Vittoria 1,43.877086,11.107166,bus,3,5,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2127_600,Ponte Alla Vittoria 2,43.877156,11.107237,bus,2,6,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2128_600,Stadio 2,43.87455,11.109508,bus,2,6,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2129_600,Stadio 1,43.874564,11.109372,bus,3,5,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2130_600,Firenze 1,43.873702,11.111955,bus,3,5,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2131_600,Firenze 12,43.873778,11.111921,bus,2,6,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2132_600,Ponte Petrino 1,43.873082,11.115471,bus,3,5,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2133_600,Ponte Petrino 2,43.873061,11.115739,bus,2,6,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2135_600,Istituto Buzzi,43.870131,11.114864,bus,2,6,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2136_600,Istituto Buzzi,43.869764,11.114563,bus,3,5,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2137_600,Montegrappa 16,43.876635,11.105016,bus,1,35,19
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2138_600,Montegrappa 14,43.87371,11.107814,bus,1,35,19
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2139_600,Montegrappa 12,43.872932,11.108559,bus,1,35,19
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2140_600,Montegrappa 10,43.870611,11.110777,bus,1,35,19
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2141_600,Montegrappa 8,43.868847,11.11258,bus,1,35,19
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2142_600,Montegrappa 4,43.86602,11.115389,bus,2,3,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2143_600,Montegrappa 5,43.86594,11.115351,bus,1,2,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2144_600,Montegrappa 2,43.863846,11.117585,bus,2,3,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2145_600,Montegrappa 7,43.863764,11.117499,bus,1,2,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2159_600,Repubblica 1,43.87186,11.115345,bus,3,5,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2172_600,Prato Stazione Fs 4,43.878703,11.108813,bus,2,133,87
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2179_600,Prato Stazione Fs 5,43.878745,11.10833,bus,2,121,54
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2199_600,Galilei 8,43.896598,11.106919,bus,1,30,8
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2200_600,Bologna 1,43.888442,11.09662,bus,2,38,29
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2201_600,Galilei 16,43.88773,11.100959,bus,1,23,8
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2202_600,Galilei 1,43.887958,11.101185,bus,1,25,8
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2203_600,Galilei 5,43.891322,11.10318,bus,1,25,8
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2204_600,Galilei 12,43.89176,11.103332,bus,1,23,8
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2205_600,Galilei 7,43.894693,11.105213,bus,1,25,8
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2206_600,Galilei 10,43.894203,11.104772,bus,1,23,8
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2207_600,Galilei 6,43.900106,11.109054,bus,1,30,8
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2209_600,Galilei 4,43.901452,11.109104,bus,1,30,8
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2211_600,Galilei 2,43.903816,11.109187,bus,1,30,8
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2216_600,Villa Filicaia 1,43.907437,11.112632,bus,1,29,8
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2217_600,Badiani 2,43.905374,11.107682,bus,1,30,8
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2219_600,Fratelli Cervi 1,43.906173,11.109197,bus,1,29,8
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2220_600,Moggi 4,43.894934,11.098567,bus,1,6,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2223_600,Bologna 9,43.903035,11.106627,bus,1,29,8
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2225_600,Bologna 7,43.901082,11.104942,bus,1,29,8
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2231_600,Gherardi,43.896672,11.105867,bus,1,32,8
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2233_600,Gherardi 2,43.898283,11.10318,bus,1,32,8
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2235_600,Coiano,43.898733,11.102827,bus,1,4,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2242_600,Ciliani 1,43.890059,11.096377,bus,1,34,29
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2243_600,Moggi 2,43.896351,11.100068,bus,1,6,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2244_600,Filicaia 4,43.887994,11.093253,bus,1,6,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2245_600,Filicaia 2,43.889147,11.094324,bus,1,6,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2246_600,Rubieri,43.893005,11.097174,bus,1,6,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2260_600,Ciliani 3,43.891194,11.093445,bus,1,34,29
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2262_600,Ciliani 5,43.892566,11.09042,bus,1,34,29
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2264_600,Taro,43.893977,11.087407,bus,1,34,29
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2265_600,Garigliano 1,43.894893,11.085298,bus,1,34,29
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2266_600,Garigliano 3,43.895596,11.083849,bus,1,34,29
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2270_600,Badiani 1,43.90535,11.107921,bus,1,29,8
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2303_600,Curtatone 2,43.885045,11.093271,bus,2,6,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2309_600,Filzi 11,43.890784,11.07658,bus,1,2,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2317_600,Maliseti 7,43.906798,11.070233,bus,1,35,14
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2323_600,Maliseti 2,43.906848,11.070013,bus,1,39,14
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2326_600,Strozzi 2,43.888532,11.089732,bus,1,37,28
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2327_600,Montalese 18,43.890928,11.087589,bus,1,37,28
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2328_600,Montalese 16,43.892834,11.085021,bus,1,37,28
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2329_600,Montalese 14,43.8939,11.083672,bus,1,37,28
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2330_600,Po,43.895004,11.081356,bus,1,37,28
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2331_600,Montalese 1,43.895349,11.081623,bus,1,34,29
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2332_600,Chiesanuova 2,43.896472,11.078856,bus,1,37,28
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2333_600,Chiesanuova 1,43.896706,11.078609,bus,1,34,29
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2334_600,Montalese 3,43.900501,11.077497,bus,1,34,29
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2335_600,Maliseti 8,43.901259,11.075538,bus,1,39,14
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2336_600,Maliseti 1,43.901378,11.075525,bus,1,35,14
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2337_600,Maliseti 6,43.903689,11.072635,bus,1,39,14
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2338_600,Maliseti 3,43.9037,11.072772,bus,1,35,14
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2339_600,Maliseti 4,43.905323,11.070918,bus,1,39,14
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2340_600,Maliseti 5,43.905483,11.070919,bus,1,35,14
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2342_600,Strozzi 4,43.886613,11.09302,bus,2,43,28
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2343_600,Maliseti 9,43.900455,11.0744,bus,1,39,29
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2350_600,Galilei 14,43.889619,11.102056,bus,1,23,8
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2351_600,Galilei 3,43.889936,11.102402,bus,1,25,8
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2355_600,Villa Filicaia 2,43.908045,11.113538,bus,1,30,8
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2356_600,Fratelli Cervi 2,43.906039,11.108362,bus,1,30,8
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2358_600,Colombo 2,43.881496,11.086688,bus,4,11,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2360_600,Ortigara,43.896187,11.064485,bus,1,2,15
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2364_600,Narnali 4,43.895148,11.065613,bus,1,4,14
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2365_600,Pistoiese 14,43.894343,11.067408,bus,1,6,14
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2369_600,Villa Leonetti 2,43.911785,11.121125,bus,1,30,8
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2376_600,Guado A Narnali 1,43.896956,11.067165,bus,1,2,15
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2394_600,Liceo Livi,43.884682,11.090251,bus,1,1,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2407_600,Roncioni 2,43.876882,11.081377,bus,1,2,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2414_600,Roncioni 3,43.873582,11.089794,bus,1,2,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2418_600,Roncioni 1,43.875088,11.085751,bus,1,2,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2420_600,Fiordaliso 1,43.871036,11.081965,bus,2,6,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2423_600,Cava 5,43.862846,11.069956,bus,1,1,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2425_600,Cava 7,43.863761,11.068155,bus,1,1,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2427_600,Cava 9,43.86482,11.065861,bus,1,1,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2429_600,Pomeria 3,43.876071,11.098793,bus,3,38,15
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2430_600,Di Gello 1,43.87168,11.08035,bus,2,6,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2434_600,Reggiana 1,43.873994,11.073317,bus,4,15,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2435_600,Galcianese 5,43.878255,11.078609,bus,4,14,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2436_600,Galcianese 6,43.878058,11.078876,bus,4,12,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2445_600,Corelli,43.891257,11.072018,bus,1,1,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2449_600,Pistoiese 1,43.893211,11.070047,bus,1,2,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2455_600,Alberaccio 2,43.885842,11.069393,bus,1,1,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2456_600,Mascagni 6,43.886957,11.068865,bus,1,1,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2466_600,Plesso Scolastico Via Reggiana,43.875924,11.068338,bus,4,15,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2467_600,Reggiana 3,43.874904,11.070858,bus,4,15,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2468_600,Plesso Scolastico Via Reggiana,43.87488,11.070726,bus,4,15,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2469_600,Di Pontalto 2,43.866713,11.066412,bus,1,5,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2470_600,Reggiana 10,43.873898,11.073305,bus,4,15,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2471_600,Di San Giusto 3,43.872932,11.073794,bus,1,5,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2472_600,Di San Giusto 6,43.873081,11.074127,bus,1,1,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2473_600,Di San Giusto 5,43.871642,11.072596,bus,1,5,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2474_600,Di San Giusto 4,43.87163,11.072704,bus,1,1,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2475_600,Di San Giusto 2,43.867679,11.068428,bus,1,1,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2476_600,Di San Giusto 7,43.86938,11.070192,bus,1,5,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2485_600,Pontalto,43.866557,11.066428,bus,1,1,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2498_600,Narnali 2,43.895762,11.063501,bus,1,4,14
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2499_600,Pistoiese 12,43.896043,11.062474,bus,1,4,14
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2501_600,Pistoiese 3,43.89627,11.061978,bus,1,2,15
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2502_600,Pistoiese 5,43.897063,11.05937,bus,1,2,15
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2503_600,Viaccia 6,43.897355,11.058133,bus,1,4,14
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2504_600,Viaccia 1,43.897929,11.056481,bus,1,2,15
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2506_600,Viaccia 3,43.898445,11.053833,bus,1,2,15
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2507_600,Viaccia 4,43.898638,11.051977,bus,1,4,14
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2511_600,Cava 3,43.861878,11.072203,bus,1,1,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2549_600,Viaccia 5,43.898955,11.049953,bus,1,2,15
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2550_600,Viaccia 2,43.898961,11.048776,bus,1,4,14
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2551_600,Pistoiese 7,43.899739,11.044552,bus,1,2,15
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2552_600,Pistoiese 10,43.89965,11.044679,bus,1,4,14
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2581_600,Mazzone 1,43.900274,11.039796,bus,1,3,15
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2582_600,Mazzone 4,43.90015,11.040222,bus,1,4,14
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2584_600,Mazzone 2,43.900696,11.035732,bus,1,4,14
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2591_600,Dossetti 2,43.88055,11.079335,bus,4,15,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2592_600,San Bartolomeo,43.861447,11.071479,bus,1,5,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2601_600,Cava 6,43.85986,11.075971,bus,1,5,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2610_600,Di San Giusto 1,43.876842,11.079783,bus,4,12,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2611_600,Di San Giusto 8,43.876585,11.07973,bus,4,16,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2618_600,Pistoiese 16,43.893097,11.070103,bus,1,5,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2620_600,Pistoiese 18,43.889891,11.076972,bus,1,4,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2621_600,Pistoiese 22,43.887459,11.082122,bus,1,4,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2622_600,San Paolo,43.886211,11.084881,bus,1,4,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2623_600,Pistoiese 24,43.884875,11.087502,bus,1,1,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2624_600,Pistoiese 20,43.888734,11.07938,bus,1,4,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2633_600,Galcianese 1,43.881133,11.087782,bus,4,9,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2636_600,Reggiana 6,43.875898,11.068209,bus,4,15,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2665_600,Colombo 1,43.882681,11.08426,bus,1,3,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2672_600,Vivaldi 2,43.888446,11.071561,bus,1,1,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2673_600,Vivaldi 4,43.88741,11.072934,bus,1,1,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2687_600,Plesso Scolastico Via Dossetti,43.880614,11.079173,bus,4,14,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2689_600,Pistoiese 26,43.883495,11.090435,bus,1,1,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2690_600,Orti Del Pero,43.88331,11.089601,bus,1,1,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2700_600,Roma 1,43.87589,11.092926,bus,2,34,15
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2701_600,Roma 3,43.87393,11.091179,bus,2,36,15
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2703_600,Zarini 1,43.872453,11.092871,bus,1,2,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2704_600,Soccorso,43.871224,11.088874,bus,2,36,15
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2705_600,Marx,43.870114,11.091727,bus,1,31,15
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2706_600,Roma 14,43.868966,11.086923,bus,1,31,15
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2707_600,Roma 5,43.868487,11.086361,bus,1,33,15
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2708_600,Roma 7,43.866547,11.084714,bus,1,33,15
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2709_600,Roma 12,43.866412,11.084718,bus,1,34,15
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2711_600,Grignano 1,43.86446,11.08348,bus,1,33,15
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2712_600,Grignano 2,43.863763,11.083711,bus,1,34,15
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2713_600,Roma 10,43.86183,11.081949,bus,1,34,15
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2714_600,Roma 9,43.86179,11.081779,bus,1,33,15
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2715_600,Roma 8,43.859927,11.081586,bus,1,35,15
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2716_600,Roma 11,43.859827,11.081495,bus,1,34,15
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2717_600,Roma 13,43.856937,11.080325,bus,1,38,15
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2721_600,Cafaggio 1,43.855383,11.079326,bus,1,38,15
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2722_600,Roma 15,43.853322,11.077484,bus,1,38,15
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2723_600,Cava 8,43.857862,11.079398,bus,1,5,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2737_600,Pomeria 5,43.875664,11.094773,bus,3,38,15
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2740_600,Arcangeli 4,43.874655,11.095215,bus,1,31,15
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2742_600,Arcangeli 2,43.87341,11.094278,bus,1,31,15
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2745_600,Zarini 3,43.871535,11.095451,bus,1,2,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2746_600,Del Romito 1,43.875249,11.098955,bus,1,1,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2747_600,Del Romito 3,43.873331,11.097223,bus,1,1,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2769_600,Maestri Del Lavoro,43.847819,11.074261,bus,1,38,15
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2770_600,Zarini 11,43.867087,11.107413,bus,1,2,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2771_600,Zarini 9,43.868279,11.104177,bus,1,2,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2772_600,Zarini 4,43.868549,11.103633,bus,1,2,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2773_600,Zarini 5,43.870383,11.098632,bus,1,2,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2774_600,Zarini 7,43.869133,11.101883,bus,1,2,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2775_600,Ferrucci 5,43.871923,11.10727,bus,2,35,19
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2776_600,Ferrucci 3,43.873101,11.105603,bus,2,35,19
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2777_600,Ferrucci 1,43.875019,11.103321,bus,2,35,19
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2778_600,Catani 2,43.863075,11.116934,bus,1,36,19
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2781_600,Ferrucci 7,43.869968,11.10904,bus,2,35,19
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2785_600,Ferrucci 9,43.868268,11.110103,bus,2,35,19
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2786_600,Repubblica 4,43.866807,11.112552,bus,2,37,19
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2788_600,Della Francesca,43.863005,11.1076,bus,1,1,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2796_600,Ferrucci 18,43.859741,11.118991,bus,1,37,19
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2800_600,Ferrucci 20,43.861582,11.118445,bus,1,37,19
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2803_600,Catani 5,43.863258,11.115528,bus,2,52,25
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2806_600,Catani 3,43.863595,11.11411,bus,2,52,25
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2808_600,Ferrucci 19,43.851881,11.122952,bus,2,21,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2809_600,Ferrucci 14,43.852363,11.123297,bus,2,21,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2821_600,Dell'Autostrada,43.869752,11.08913,bus,1,31,15
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2822_600,Valentini 10,43.875052,11.102329,bus,1,1,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2825_600,Valentini 6,43.871229,11.098931,bus,1,1,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2826_600,Boni,43.869785,11.102213,bus,1,2,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2827_600,Meoni,43.871453,11.10094,bus,1,2,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2841_600,Fontanelle 1,43.848112,11.07501,bus,1,38,15
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2847_600,Fontanelle 6,43.846826,11.074885,bus,1,35,15
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2848_600,Fontanelle 8,43.84949,11.075781,bus,1,35,15
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2849_600,Roma 4,43.851573,11.076499,bus,1,35,15
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2850_600,Roma 6,43.853521,11.077765,bus,1,35,15
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2851_600,Cafaggio 2,43.85521,11.079254,bus,1,35,15
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2860_600,Fontanelle,43.844674,11.073801,bus,1,35,15
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2869_600,Catani 4,43.863664,11.114078,bus,1,36,19
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2870_600,Catani 6,43.864138,11.111814,bus,1,36,19
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2872_600,Di Ponzano,43.866443,11.109692,bus,1,2,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2874_600,Catani 7,43.86276,11.117754,bus,2,52,25
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2877_600,Zarini 2,43.867415,11.106881,bus,1,2,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2879_600,Baldanzi,43.872682,11.098122,bus,1,2,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2880_600,Ferrucci 11,43.866194,11.111503,bus,2,39,19
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO2884_600,Roma 17,43.850185,11.076006,bus,1,38,15
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO3085_600,Di Maliseti 3,43.899215,11.073404,bus,1,1,14
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO5006_600,Valentini 8,43.873151,11.100524,bus,1,1,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO5007_600,Europa 2,43.877186,11.105709,bus,4,61,37
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO5011_600,Bologna 3,43.89207,11.097928,bus,1,4,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO5012_600,Bologna 5,43.894072,11.099344,bus,1,4,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO5022_600,San Martino 1,43.897212,11.101358,bus,1,4,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO5023_600,San Martino 2,43.896686,11.100997,bus,1,1,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO5024_600,Bologna 2,43.893594,11.098905,bus,1,1,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO5025_600,Bologna 4,43.89165,11.097532,bus,1,1,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,PO5026_600,Bologna 6,43.888547,11.096758,bus,1,1,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,QUA155_600,Catena (Pizzeria Stella),43.85016,11.010129,bus,1,23,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,QUA272_600,Quarrata (Terminal),43.845034,10.976793,bus,1,46,12
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,QUA274_600,Quarrata (Comune),43.847282,10.978488,bus,1,23,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,QUA282_600,Via Montalbano (Via Giotto),43.854569,10.982449,bus,1,23,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,QUA283_600,Via Montalbano (Via Giotto),43.854511,10.982184,bus,1,23,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,QUA284_600,Via Montalbano (Coop),43.856252,10.983548,bus,1,23,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,QUA285_600,Via Montalbano (Coop),43.855846,10.983071,bus,1,23,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,QUA286_600,Via Montalbano (Via Antonio Gramsci),43.857703,10.984495,bus,1,23,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,QUA287_600,Via Montalbano (Via Antonio Gramsci),43.858023,10.984456,bus,1,23,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,QUA288_600,Via Montalbano (Liceo Artistico),43.86008,10.986056,bus,1,23,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,QUA289_600,Via Montalbano (Liceo Artistico),43.860066,10.985832,bus,1,23,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,QUA290_600,Olmi (Via Del Casone),43.863222,10.988138,bus,1,23,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,QUA291_600,Olmi (Via Del Casone),43.863119,10.987856,bus,1,23,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,QUA292_600,Olmi (Via Montalbano),43.86656,10.99034,bus,1,23,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,QUA293_600,Olmi (Via Montalbano),43.866679,10.9902,bus,1,23,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,QUA415_600,Quarrata (Via Torino),43.851552,10.983302,bus,1,23,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,QUA416_600,Bivio Tizzana,43.849303,10.983602,bus,1,23,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,QUA454_600,Quarrata (Via Torino),43.85177,10.983197,bus,1,23,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,QUA455_600,Bivio Tizzana,43.848531,10.983082,bus,1,23,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,QUA456_600,Quarrata (Ex Cinema Moderno),43.846831,10.97804,bus,1,23,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,QUA478_600,Catena (Pizzeria Stella),43.850156,11.009847,bus,1,23,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,QUA514_600,Quarrata (Ex Cinema Moderno),43.846468,10.977957,bus,1,23,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,QUA605_600,Bivio Castello Biagini,43.863071,10.995481,bus,1,23,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,QUA606_600,Bivio Castello Biagini,43.862526,10.996001,bus,1,23,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,QUA607_600,Rotatoria Falcone E Borsellino,43.860187,10.999032,bus,1,23,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,QUA608_600,Rotatoria Falcone E Borsellino,43.859974,10.999097,bus,1,23,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,QUA609_600,Casini,43.85697,11.003031,bus,1,23,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,QUA610_600,Casini,43.85626,11.003694,bus,1,23,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,QUA611_600,Ponte Torto,43.852039,11.008499,bus,1,23,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,QUA612_600,Ponte Torto,43.851956,11.008382,bus,1,23,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,QUA613_600,Via Statale (Farmacia),43.848029,11.01202,bus,1,23,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,QUA614_600,Via Statale (Farmacia),43.848097,11.011728,bus,1,23,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,QUA615_600,Via Statale (Via Colzi),43.844285,11.015262,bus,1,23,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,QUA616_600,Via Statale (Via Colzi),43.844197,11.015172,bus,1,23,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,QUA617_600,Catena,43.841859,11.01779,bus,1,23,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,QUA618_600,Catena,43.841863,11.017581,bus,1,23,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,QUA625_600,Casa Della Salute,43.859432,10.985436,bus,1,23,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,QUA626_600,Casa Della Salute,43.859305,10.985522,bus,1,23,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,SFN502_600,Santa Croce All'Osmannoro,43.810512,11.165531,bus,1,6,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,SFN503_600,Casa Rossa,43.807345,11.175912,bus,1,6,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,SFN504_600,Lucchese Nobel,43.804704,11.18186,bus,1,6,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,SFN524_600,Lucchese Righi,43.805174,11.181262,bus,1,5,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,SFN525_600,Casa Rossa 01,43.806343,11.179109,bus,1,5,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,SFN526_600,Motorizzazione,43.81157,11.162718,bus,1,5,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,SFN541_600,Maccione,43.811984,11.158841,bus,1,5,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,SFN542_600,Lucchese Ponte Di Maccione,43.811953,11.158615,bus,1,6,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,SFN919_600,Lucchese,43.808327,11.173507,bus,1,5,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,SFN920_600,Lucchese Ingromarket,43.810248,11.168272,bus,1,5,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,SFN930_600,Casa Bianca,43.809457,11.170569,bus,1,6,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,SIG027_600,Signa Stazione Fs,43.77583,11.095992,bus,1,48,24
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,SIG074_600,Signa Scuole 2,43.785081,11.09375,bus,1,24,12
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,SIG126_600,Castelletti 2,43.792026,11.08121,bus,1,24,12
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,SIG355_600,Signa Scuole 1,43.784976,11.093953,bus,1,24,12
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,SIG418_600,Pistoiese Indicatorio,43.805743,11.117676,bus,2,30,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,SIG419_600,Pistoiese Xiii Martiri,43.805133,11.121507,bus,2,30,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,SIG420_600,Pistoiese Primo Maggio,43.804743,11.12392,bus,2,30,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,SIG421_600,Pistoiese San Piero,43.802593,11.133227,bus,2,30,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,SIG422_600,Pistoiese Bruno,43.801223,11.136789,bus,2,30,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,SIG511_600,Macelli,43.78609,11.097709,bus,1,24,12
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,SIG512_600,Argine Strada,43.785106,11.097748,bus,1,24,12
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,SIG702_600,Poggio Nuovo 4,43.813887,11.064098,bus,2,30,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,SIG703_600,Poggio Nuovo 2,43.813225,11.068028,bus,2,30,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,SIG704_600,Pistoiese Molino,43.812043,11.075156,bus,2,30,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,SIG705_600,Pistoiese Bardazzi,43.810447,11.083942,bus,2,30,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,SIG706_600,Pistoiese Mammoli,43.809971,11.086583,bus,2,30,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,SIG707_600,Pistoiese Dei Sodi,43.808364,11.096145,bus,2,30,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,SIG708_600,Pistoiese Tiziano,43.807374,11.104138,bus,2,30,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,SIG709_600,Pistoiese Dei Colli,43.806444,11.111724,bus,2,30,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,SIG716_600,Beata Giovanna,43.784787,11.097186,bus,1,24,12
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,SIG717_600,Repubblica 01,43.782075,11.097961,bus,1,24,12
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,SIG718_600,Ferron,43.779129,11.097806,bus,1,24,12
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,SIG719_600,Scalo,43.777182,11.096128,bus,1,24,12
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,SIG720_600,Cavallotti,43.775078,11.09299,bus,1,24,12
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,SIG721_600,Stadio 02,43.77373,11.094689,bus,1,24,12
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,SIG729_600,Dello Stadio 23,43.775416,11.094384,bus,1,24,12
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,SIG731_600,Nuova Stazione,43.777208,11.096249,bus,1,24,12
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,SIG732_600,Santelli,43.779259,11.097915,bus,1,24,12
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,SIG733_600,Repubblica 02,43.782373,11.098056,bus,1,24,12
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,SIG753_600,Signa Cimitero 2,43.783633,11.089267,bus,1,24,12
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,SIG754_600,Signa Cimitero 1,43.783533,11.089263,bus,1,24,12
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,SIG882_600,Castelletti 1,43.791954,11.081267,bus,1,24,12
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,VAI003_600,La Foresta 1,43.921631,11.126123,bus,1,29,8
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,VAI004_600,La Cartaia 1,43.926175,11.126597,bus,1,29,8
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,VAI005_600,La Briglia 1,43.932284,11.126234,bus,1,29,8
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,VAI006_600,La Briglia 3,43.936192,11.12578,bus,1,29,8
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,VAI007_600,La Briglia 5,43.938198,11.127466,bus,1,29,8
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,VAI008_600,Isola 1,43.940641,11.127995,bus,1,29,8
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,VAI009_600,La Tignamica 1,43.946496,11.12506,bus,1,29,8
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,VAI010_600,La Tignamica 3,43.948817,11.125757,bus,1,29,8
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,VAI015_600,Vaiano,43.963492,11.124981,bus,1,29,8
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,VAI021_600,Vaiano Stazione Fs 1,43.961385,11.1298,bus,1,1,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,VAI022_600,Borgonuovo 1,43.959858,11.130554,bus,1,1,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,VAI023_600,Di Sofignano 10,43.955233,11.128568,bus,1,1,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,VAI024_600,Gabolana 2,43.955805,11.126177,bus,1,29,8
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,VAI025_600,La Tignamica 2,43.948596,11.125404,bus,1,30,8
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,VAI026_600,La Tignamica 4,43.945536,11.124624,bus,1,30,8
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,VAI028_600,La Briglia 2,43.938051,11.127221,bus,1,30,8
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,VAI029_600,La Briglia 4,43.935798,11.125684,bus,1,30,8
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,VAI030_600,La Briglia 6,43.932373,11.126212,bus,1,30,8
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,VAI031_600,La Cartaia 2,43.925926,11.126907,bus,1,30,8
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,VAI034_600,Rilaio 1,43.97438,11.122774,bus,1,24,8
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,VAI133_600,Rilaio 2,43.974378,11.122643,bus,1,26,8
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,VAI134_600,Vaiano 2,43.970962,11.123698,bus,1,26,8
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,VAI135_600,Vaiano 4,43.968523,11.123026,bus,1,26,8
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,VAI136_600,Vaiano,43.963157,11.124664,bus,1,30,8
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,VAI137_600,Vaiano 6,43.958917,11.125142,bus,1,29,8
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,VAI139_600,Per Schignano 1,43.966458,11.123114,bus,1,2,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,VAI180_600,Vaiano Scuole Medie 2,43.965141,11.123076,bus,1,3,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,VAI181_600,Per Schignano 6,43.966646,11.123064,bus,1,1,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,VAI237_600,Gabolana 1,43.955826,11.126305,bus,1,29,8
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,VAI238_600,Vaiano 1,43.959008,11.125237,bus,1,30,8
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,VAI242_600,Vaiano Scuole Medie,43.966808,11.124178,bus,1,1,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,VAI256_600,Vaiano Sr 325,43.967353,11.124073,bus,1,23,8
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,VAI347_600,Vaiano 7,43.970438,11.123405,bus,1,24,8
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,VAI612_600,Di Vittorio,43.956277,11.129424,bus,1,1,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,VER027_600,Vernio-Montepiano-Cantagallo Fs,44.044014,11.152022,bus,1,16,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,VER047_600,Le Confina 1,44.023774,11.141259,bus,1,23,8
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,VER048_600,Le Confina 3,44.026069,11.144542,bus,1,23,8
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,VER049_600,Terrigoli 1,44.028308,11.149421,bus,1,23,8
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,VER050_600,Bisenzino 1,44.033898,11.154019,bus,1,23,8
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,VER051_600,Le Piana 1,44.03799,11.153814,bus,1,23,8
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,VER052_600,Vernio Scuola Mercatale,44.042644,11.149973,bus,1,23,8
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,VER053_600,Vernio 1,44.044021,11.149756,bus,1,23,8
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,VER054_600,Vernio Stazione Fs 1,44.045969,11.151261,bus,1,35,11
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,VER055_600,Vernio Bivio Costozze 1,44.047301,11.152997,bus,1,35,11
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,VER056_600,Vernio Serilli 1,44.048998,11.156432,bus,1,35,11
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,VER057_600,Vernio,44.051225,11.156434,bus,1,48,15
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,VER058_600,Vernio 3,44.052779,11.155836,bus,1,14,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,VER059_600,Costabellina 1,44.056301,11.152299,bus,1,14,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,VER060_600,Pucci 1,44.058679,11.151147,bus,1,14,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,VER061_600,Mulin Dei Fossi 1,44.065059,11.146576,bus,1,14,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,VER062_600,Sasseta 1,44.060337,11.154575,bus,1,14,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,VER063_600,Sasseta 3,44.06132,11.155004,bus,1,14,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,VER064_600,Sasseta 7,44.065606,11.152161,bus,1,14,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,VER065_600,Sasseta Bivio Luciana 1,44.071377,11.1497,bus,1,14,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,VER066_600,Appennino 1,44.080685,11.160568,bus,1,14,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,VER067_600,Montepiano,44.090568,11.160115,bus,1,15,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,VER068_600,Montepiano 3,44.092759,11.162555,bus,1,14,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,VER069_600,Montepiano 5,44.095043,11.163275,bus,1,14,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,VER070_600,Montepiano 7,44.098083,11.164022,bus,1,14,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,VER071_600,La Storaia 1,44.103402,11.161652,bus,1,14,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,VER072_600,Tavianella 1,44.105979,11.162844,bus,1,14,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,VER073_600,Case Nuove 1,44.111382,11.161614,bus,1,14,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,VER092_600,Ponte Di Rasora 2,44.111937,11.158352,bus,1,13,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,VER093_600,Case Nuove 2,44.110818,11.161828,bus,1,13,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,VER094_600,Tavianella 2,44.105814,11.162714,bus,1,13,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,VER095_600,La Storaia 2,44.10328,11.161532,bus,1,13,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,VER096_600,Montepiano 2,44.097925,11.163958,bus,1,13,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,VER097_600,Montepiano 4,44.094858,11.162989,bus,1,13,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,VER098_600,Montepiano 6,44.092709,11.16237,bus,1,13,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,VER099_600,Montepiano,44.091076,11.16045,bus,1,13,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,VER100_600,Appennino 2,44.08055,11.160615,bus,1,14,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,VER101_600,Sasseta Bivio Luciana 2,44.071332,11.149609,bus,1,14,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,VER102_600,Sasseta 2,44.065021,11.152256,bus,1,14,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,VER103_600,Sasseta 4,44.062741,11.153432,bus,1,14,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,VER104_600,Sasseta 6,44.061134,11.155245,bus,1,14,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,VER105_600,Sasseta 8,44.060397,11.154602,bus,1,14,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,VER106_600,Mulin Dei Fossi 2,44.065027,11.14645,bus,1,14,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,VER107_600,Pucci 2,44.058698,11.151011,bus,1,14,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,VER108_600,Costabellina 2,44.055827,11.152296,bus,1,14,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,VER109_600,Vernio 2,44.052487,11.155924,bus,1,14,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,VER110_600,Vernio,44.051076,11.156346,bus,1,27,8
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,VER111_600,Vernio Serilli 2,44.048941,11.156306,bus,1,38,11
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,VER112_600,Vernio Bivio Costozze 2,44.047846,11.153577,bus,1,38,11
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,VER113_600,Vernio Stazione Fs 2,44.046013,11.15117,bus,1,38,11
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,VER114_600,Vernio 4,44.043898,11.149582,bus,1,25,8
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,VER115_600,Vernio 6,44.041378,11.15083,bus,1,25,8
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,VER116_600,Le Piana 2,44.03766,11.154029,bus,1,25,8
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,VER117_600,Bisenzino 2,44.034215,11.153914,bus,1,25,8
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,VER118_600,Terrigoli 4,44.028136,11.147864,bus,1,25,8
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,VER119_600,Le Confina 2,44.026218,11.144598,bus,1,25,8
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,VER120_600,Le Confina 4,44.023087,11.140667,bus,1,25,8
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,VER197_600,Terrigoli 2,44.028787,11.151581,bus,1,25,8
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,VER207_600,Vernio Mercatale,44.044665,11.150311,bus,1,12,3
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,VER254_600,Montepiano 8,44.082557,11.159331,bus,1,14,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,VER255_600,Montepiano 1,44.085187,11.160599,bus,1,14,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,VER260_600,Vernio Sp 104 4,44.044411,11.149236,bus,1,12,3
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,VER275_600,Vernio Scuole Elementari,44.046569,11.155278,bus,1,3,0
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,VER315_600,Terrigoli 3,44.028681,11.151679,bus,1,23,8
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,VER348_600,Sasseta 5,44.062747,11.153716,bus,1,14,6
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,VER759_600,Vernio Sp 104 1,44.04487,11.141944,bus,1,12,3
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,VER760_600,Vernio Sp 104 2,44.044733,11.141944,bus,1,12,3
+tld-6989,Autolinee Toscane - ExtraUrbano Prato,VER905_600,Vernio Scuole Medie,44.045134,11.153739,bus,1,9,0

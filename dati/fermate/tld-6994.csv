@@ -1,0 +1,221 @@
+id_feed,gestore,id_fermata,nome,lat,lon,mezzi,linee,partenze_feriale,partenze_domenica
+tld-6994,Autolinee Toscane - Urbano Viareggio,CAM136_600,Ospedale Versilia,43.913374,10.225386,bus,1,57,57
+tld-6994,Autolinee Toscane - Urbano Viareggio,CAM158_600,Via Rosselli Civ.26,43.898154,10.236723,bus,1,28,28
+tld-6994,Autolinee Toscane - Urbano Viareggio,CAM217_600,Via Aurelia Ang.F.Lli Rosselli,43.896242,10.235895,bus,1,29,29
+tld-6994,Autolinee Toscane - Urbano Viareggio,CAM221_600,Via Aurelia Ang.Zona 167,43.895649,10.236643,bus,1,28,28
+tld-6994,Autolinee Toscane - Urbano Viareggio,CAM223_600,Via Italica Civ.84,43.90332,10.231231,bus,1,28,28
+tld-6994,Autolinee Toscane - Urbano Viareggio,CAM260_600,Via Tintoretto Chiesa,43.901744,10.233186,bus,1,29,29
+tld-6994,Autolinee Toscane - Urbano Viareggio,CAM263_600,Via Rosselli Civ.26,43.898229,10.236511,bus,1,29,29
+tld-6994,Autolinee Toscane - Urbano Viareggio,CAM266_600,Via Barbate Civ.28,43.899894,10.236921,bus,1,29,29
+tld-6994,Autolinee Toscane - Urbano Viareggio,CAM272_600,Via Barbate Ang.Rosselli,43.899879,10.237067,bus,1,28,28
+tld-6994,Autolinee Toscane - Urbano Viareggio,CAM275_600,Via Tintoretto Chiesa,43.9018,10.233464,bus,1,28,28
+tld-6994,Autolinee Toscane - Urbano Viareggio,CAM344_600,Magistrali Via Italica 1,43.901947,10.228181,bus,1,28,28
+tld-6994,Autolinee Toscane - Urbano Viareggio,CAM353_600,Magistrali Via Italica 2,43.901991,10.228509,bus,1,29,29
+tld-6994,Autolinee Toscane - Urbano Viareggio,CAM606_600,Via Italica 89,43.903095,10.231116,bus,1,29,29
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA007_600,Via Tobino Ang.Buon Consiglio,43.87049,10.263167,bus,2,28,30
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA008_600,V.Le Kennedy Lagomare I,43.819733,10.26513,bus,1,0,0
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA009_600,V.Le Kennedy Lagomare Ii,43.820735,10.268486,bus,1,0,0
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA010_600,V.Le Kennedy Lagomare Iii,43.821445,10.270675,bus,1,0,0
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA011_600,V.Le Kennedy Bosco Verde,43.822124,10.27276,bus,1,0,0
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA012_600,V.Le Marconi Burlamacco,43.823304,10.276359,bus,1,0,0
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA013_600,Torre Del Lago 1,43.828432,10.292705,bus,2,28,20
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA014_600,V.Le Puccini Ang.Gonzaga,43.829216,10.295464,bus,2,28,20
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA015_600,V.Le Puccini Ang.Paganini,43.830218,10.298387,bus,2,28,20
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA016_600,V.Le Puccini Ang.Bellini,43.831592,10.302409,bus,2,28,20
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA017_600,Torre Del Lago (Lago),43.832444,10.304503,bus,2,58,42
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA018_600,V.Le Puccini Civ.99,43.831549,10.301954,bus,2,30,22
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA019_600,V.Le Puccini Ang.Butterfly,43.830458,10.298633,bus,2,30,22
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA020_600,V.Le Puccini Ang.Tosca,43.829463,10.295477,bus,2,30,22
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA021_600,Torre Del Lago 2,43.828468,10.292287,bus,2,30,22
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA022_600,V.Le Marconi Civ.26,43.827259,10.288533,bus,1,0,0
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA023_600,V.Le Marconi Civ.92a,43.826444,10.285772,bus,1,0,0
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA024_600,V.Le Marconi Ang.Gramsci,43.825735,10.28361,bus,1,0,0
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA025_600,V.Le Marconi Civ.304,43.824544,10.279785,bus,1,0,0
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA026_600,Via Lecci Civ.200,43.83984,10.271781,bus,1,30,22
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA027_600,V.Le Marconi Hotel Giuly,43.823365,10.276129,bus,1,0,0
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA028_600,V.Le Kennedy Ang.Tigli,43.822121,10.272241,bus,1,0,0
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA029_600,V.Le Kennedy Lagomare Ii,43.821508,10.270296,bus,1,0,0
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA030_600,V.Le Europa Bar,43.818888,10.260103,bus,1,0,0
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA031_600,Cittadella Del Carnevale,43.892261,10.244168,bus,2,14,9
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA032_600,V.Le Europa Bagno Vittoria,43.849048,10.246466,bus,1,0,0
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA033_600,Via Venezia Ang.Pardini,43.825617,10.277994,bus,1,59,42
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA034_600,V.Le Marconi Civ.113,43.826206,10.285719,bus,1,0,0
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA035_600,V.Le Marconi Civ.39,43.827579,10.290082,bus,1,0,0
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA038_600,Via Venezia Camp.Tigli,43.82789,10.276858,bus,1,59,42
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA039_600,Via Venezia Camp.Italia,43.830049,10.2758,bus,1,59,42
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA040_600,Via Burlamacchi Ang. Machiavelli,43.871415,10.253161,bus,5,72,60
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA041_600,Via Lecci Civ.165,43.835185,10.274216,bus,1,30,22
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA042_600,Via Lecci Civ.157,43.838288,10.272571,bus,1,30,22
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA043_600,Via Lecci Scuole Elem.,43.842817,10.270123,bus,1,30,22
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA045_600,Via Lecci Civ.131,43.846219,10.268195,bus,1,30,22
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA046_600,Via Lecci Civ.117,43.849354,10.266357,bus,1,30,22
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA047_600,Via Lecci Ang.Comparini,43.852458,10.264544,bus,1,30,22
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA048_600,Via Vassalle Ang. Sole,43.854631,10.263888,bus,3,44,30
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA049_600,Via Vassalle Civ.195,43.856224,10.263917,bus,3,44,30
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA050_600,Viale Kennedy,43.818934,10.26259,bus,1,0,0
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA051_600,V.Le Filzi Ang.Volpi,43.857714,10.259461,bus,1,3,0
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA052_600,Via F.Filzi Ang.Rosselli,43.859132,10.258622,bus,1,3,0
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA053_600,Via F.Filzi Ang.Bosis,43.860912,10.257639,bus,1,3,0
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA054_600,Via Turati Ang.Baracca,43.861662,10.25616,bus,1,3,0
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA055_600,Via Indipendenza Civ.30,43.86176,10.254697,bus,1,3,0
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA056_600,Via Indipendenza Civ.22,43.864338,10.253553,bus,1,5,0
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA057_600,Via Coppino Civ.39,43.865558,10.254798,bus,2,5,0
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA059_600,Via Garibaldi Poste,43.868199,10.252458,bus,5,87,70
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA062_600,Piazza D'Azeglio Sud,43.866667,10.244337,bus,5,112,98
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA065_600,Mazzini 3,43.871661,10.246897,bus,2,29,20
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA066_600,Mazzini 5,43.872646,10.250174,bus,2,29,20
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA067_600,Stazione Fs Viareggio 1,43.873803,10.252301,bus,5,55,46
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA069_600,Via Maroncelli Cimiteri,43.88305,10.243873,bus,3,41,40
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA070_600,Via Maroncelli Ang.Pacinotti,43.876402,10.247884,bus,3,41,40
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA071_600,Via Maroncelli Osped.,43.8788,10.246358,bus,3,41,40
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA072_600,Via Maroncelli Ang.Bertini,43.880549,10.24531,bus,3,41,40
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA073_600,Via Maroncelli Don Bosco,43.887518,10.241129,bus,2,28,30
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA074_600,Via Maroncelli Ang.Palermo,43.885842,10.242131,bus,2,28,30
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA075_600,Via Maroncelli Ang.Fiume,43.889882,10.239854,bus,2,28,30
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA087_600,P.Za Mazzini,43.870608,10.241519,bus,1,13,8
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA088_600,Stazione Fs Viareggio 2,43.873925,10.251725,bus,4,43,40
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA089_600,Via Burlamacchi Civ.25,43.86836,10.255718,bus,3,29,22
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA090_600,Stazione Vecchia,43.86586,10.257603,bus,4,44,32
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA091_600,Via Coppino 41,43.865669,10.254612,bus,4,17,9
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA092_600,Via 24 Maggio Civ.41,43.863965,10.25266,bus,1,2,0
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA093_600,Via Indipendenza 39,43.862164,10.254372,bus,2,15,9
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA094_600,Via Baracca Ang. Bosis,43.860938,10.256135,bus,2,15,9
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA095_600,Via Baracca,43.85929,10.256945,bus,2,15,9
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA096_600,Via Baracca Ang. Volpi,43.85729,10.257878,bus,2,15,9
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA097_600,Via De Ambris Ang. Filzi,43.856767,10.259631,bus,2,15,9
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA098_600,Via Garibaldi Poste,43.868146,10.252681,bus,4,55,46
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA099_600,Via Vassalle Civ.195,43.856069,10.263671,bus,1,29,20
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA100_600,Via Vassalle Ang.Parri,43.85453,10.26364,bus,1,29,20
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA101_600,Via Lecci Ang.Comparini,43.852285,10.264356,bus,1,29,20
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA102_600,Via Lecci Civ.103,43.849593,10.265981,bus,1,29,20
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA103_600,Via Lecci Civ.131,43.846244,10.267961,bus,1,29,20
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA104_600,Via Burlamacchi,43.867708,10.256365,bus,4,44,32
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA105_600,Via Lecci Scuole Elem.,43.842567,10.269908,bus,1,29,20
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA106_600,Via Lecci Civ.159,43.839581,10.271618,bus,1,29,20
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA107_600,Via Lecci Civ.165,43.838055,10.272438,bus,1,29,20
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA108_600,Via Lecci Civ.195b,43.835125,10.274004,bus,1,29,20
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA110_600,Via Gramsci Ang.Ceragioli,43.831167,10.281293,bus,1,58,42
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA111_600,Via Gramsci Ang.Marconi,43.82616,10.283946,bus,1,59,42
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA114_600,Torre Del Lago 3,43.829382,10.290755,bus,1,30,22
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA115_600,Via Aurelia Sud Ang.S.Martino,43.831435,10.28947,bus,1,30,22
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA116_600,Via Aurelia Sud Ang.Guidicciona,43.833716,10.288081,bus,1,30,22
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA123_600,Via Pastore,43.863791,10.269651,bus,2,30,32
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA127_600,Via Querce,43.875259,10.274495,bus,1,13,8
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA128_600,Stazione Vecchia Coppino,43.866644,10.255956,bus,3,29,22
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA129_600,Via Venezia Ang.Guidicciona,43.831982,10.274826,bus,1,59,42
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA130_600,Via Aurelia Sud Fr.11b Dist. Shell,43.867206,10.260462,bus,1,28,28
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA133_600,Via Fratti,43.882512,10.24117,bus,2,42,37
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA134_600,L.Risorgimento 1,43.868529,10.258891,bus,1,0,2
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA137_600,Parcheggio Einaudi 1,43.891165,10.236104,bus,1,29,29
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA138_600,Via Fratti Ang. Piave,43.889135,10.237302,bus,2,29,31
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA139_600,Via Fratti Ang. Venezia,43.885962,10.239349,bus,2,29,31
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA140_600,Via Tobino Vigili Fuoco,43.869663,10.259716,bus,2,13,10
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA141_600,Via Fratti Ang. Bertini,43.880183,10.242594,bus,2,42,37
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA142_600,Via Fratti Ospedale,43.877401,10.244165,bus,2,42,37
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA143_600,Via Gramsci Ang. Guidicciona,43.832676,10.280391,bus,1,58,42
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA144_600,Via Pacinotti Ang. Rosmini,43.876653,10.250009,bus,1,29,29
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA146_600,Via Aurelia Nord,43.872101,10.25543,bus,1,13,8
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA147_600,Via Aurelia Nord Civ.10,43.869927,10.257001,bus,1,13,8
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA148_600,Via Terminetto Civ.12,43.871473,10.259774,bus,1,13,8
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA149_600,P.Za D'Azeglio Nord,43.866804,10.244151,bus,1,1,0
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA152_600,Via Della Foce,43.8663,10.253265,bus,3,43,38
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA153_600,L.Risorgimento 2,43.868285,10.259023,bus,2,29,31
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA154_600,Via Aurelia Sud Ang.Pecchi,43.866265,10.262169,bus,2,30,32
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA155_600,Via Aurelia De Sortis 1,43.864886,10.266351,bus,2,30,32
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA157_600,Stazione Vecchia,43.865577,10.256094,bus,1,29,20
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA159_600,Via Vespucci,43.873997,10.243397,bus,1,13,8
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA161_600,Via Resistenza,43.867655,10.273328,bus,2,30,32
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA167_600,Via Aurelia Sud Fr.3,43.833948,10.287821,bus,1,28,20
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA168_600,Via Aurelia Civ.74,43.831859,10.289027,bus,1,28,20
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA169_600,Torre Del Lago 4,43.82876,10.290831,bus,1,28,20
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA174_600,Via Gronda,43.877775,10.26057,bus,1,13,8
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA175_600,Via Gronda Ang.Consorziale,43.876575,10.260434,bus,1,13,8
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA176_600,Via Coppino Ang. Gorizia,43.86438,10.250153,bus,4,16,9
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA182_600,Via Resistenza,43.866219,10.27396,bus,2,30,32
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA183_600,Via Faggi Ang.Ginepri,43.87279,10.265208,bus,1,13,8
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA184_600,Via Larici Ang.Ontani,43.871898,10.264885,bus,1,13,8
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA185_600,Via Pacinotti Ang.Maroncelli,43.875692,10.247347,bus,1,29,29
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA186_600,Via Larici Ang.S.Agostino,43.871171,10.263046,bus,1,13,8
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA187_600,Via Farabola Est Civ.38,43.871231,10.261647,bus,1,13,8
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA188_600,Via M.Polo Ang.Bixio,43.885151,10.24767,bus,2,14,8
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA190_600,Via M.Polo Cimiteri,43.884035,10.244419,bus,2,13,13
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA192_600,Via Aurelia Nord Merc.Fiori,43.882632,10.247645,bus,3,27,19
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA194_600,Via Bartoletti,43.879616,10.256588,bus,1,13,8
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA195_600,Via Bartoletti Ang.Gronda,43.879769,10.257743,bus,1,13,8
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA196_600,Via N.Pisano Distr.Esso,43.85974,10.26152,bus,1,29,20
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA199_600,V.Le Europa Bagno Mergellina,43.851925,10.244904,bus,1,0,0
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA201_600,V.Le Europa Costa Barbari,43.854408,10.243553,bus,1,0,0
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA202_600,V.Le Europa Bagno Arizona,43.849428,10.246326,bus,1,0,0
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA203_600,Via Salvatori Ang.Europa,43.857899,10.24508,bus,2,1,0
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA204_600,Via Regia 100,43.866814,10.253154,bus,1,28,28
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA205_600,Darsena Scuole 1,43.860665,10.248141,bus,2,2,0
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA206_600,Via Virgilio,43.862667,10.2495,bus,2,15,9
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA207_600,Via N.Pisano Plus,43.862323,10.259565,bus,1,29,20
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA212_600,Via M.Polo Cimiteri,43.883956,10.243845,bus,1,13,8
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA213_600,Via Aurelia Nord,43.871978,10.255193,bus,1,13,8
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA214_600,V.Aurelia Ang Pascoli 1,43.879311,10.250299,bus,1,14,6
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA218_600,Via Aurelia Itis,43.890688,10.241498,bus,2,14,9
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA219_600,Via Aurelia Ang.Venezia,43.887134,10.244139,bus,2,14,9
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA220_600,Darsena Capolinea,43.846799,10.247927,bus,1,0,0
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA221_600,V.Le Kennedy Lagomare Ii,43.820952,10.268447,bus,1,0,0
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA225_600,V.Aurelia Ang Pascoli 2,43.879459,10.249913,bus,2,14,11
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA228_600,Via Portichina,43.873585,10.26623,bus,1,13,8
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA229_600,Via Aurelia Cimitero 1,43.884092,10.246528,bus,3,27,19
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA231_600,V.Le Marconi Ang.Sonnino,43.825096,10.281578,bus,1,0,0
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA233_600,V.Le Europa Rist. Angelo,43.821673,10.259044,bus,1,0,0
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA234_600,Via Menini Civ.15,43.862366,10.247042,bus,3,15,9
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA235_600,Darsena Scuole 2,43.860417,10.248125,bus,1,0,0
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA236_600,Via Salvatori Civ.20,43.858811,10.247685,bus,1,0,0
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA237_600,Via Salvatori Ang.Europa,43.858044,10.244921,bus,1,0,0
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA238_600,V.Le Europa Bagno Teresa,43.854003,10.243629,bus,1,0,0
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA239_600,V.Le Europa Bagno Caterina,43.851542,10.245044,bus,1,0,0
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA248_600,Via Pisana Zona Commerciale,43.866473,10.259007,bus,1,58,58
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA256_600,V.Le Europa Rist.Veliero,43.824345,10.25799,bus,1,0,0
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA257_600,Marina Torre Del Lago  Capolinea,43.827846,10.256315,bus,1,0,0
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA258_600,V.Le Europa Bagno Le Dune,43.823839,10.257765,bus,1,0,0
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA259_600,V.Le Europa Rist.Angelo,43.820787,10.258927,bus,1,0,0
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA264_600,Via Gronda Civ.15,43.870906,10.257665,bus,1,13,8
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA268_600,Via Gramsci Ang.Battisti,43.828468,10.282781,bus,1,58,42
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA306_600,Via Monte Sella Civ.145d,43.875598,10.2584,bus,1,13,8
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA307_600,Via F.Lli Cervi,43.874643,10.255572,bus,1,13,8
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA308_600,Via Portichina Ang.Olivi,43.87387,10.268488,bus,1,13,8
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA310_600,Via Olivi,43.874632,10.268312,bus,1,13,8
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA311_600,Via Terminetto Civ.20,43.873173,10.264359,bus,1,13,8
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA312_600,V.Le Marconi Civ.295,43.82431,10.27943,bus,2,59,42
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA313_600,V.Le Marconi Civ.245,43.824994,10.281629,bus,2,59,42
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA315_600,V.Le Marconi Civ.187,43.825528,10.283557,bus,2,59,42
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA382_600,Parcheggio Einaudi 2,43.89114,10.236371,bus,1,28,28
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA449_600,Via Garibaldi Comune,43.867185,10.249688,bus,4,55,46
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA494_600,Via Filzi Supermercato,43.852299,10.262204,bus,2,29,17
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA504_600,Via Udine Civ.50,43.890874,10.237221,bus,2,28,30
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA506_600,P.Za D'Azeglio,43.86634,10.244208,bus,4,85,57
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA511_600,Via Coppino Ang. Via Trieste,43.864114,10.249756,bus,2,1,0
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA512_600,Via Menini Civ. 40-44,43.861686,10.247554,bus,2,1,0
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA516_600,Via Nicola Pisano Fr. 851,43.860917,10.260902,bus,3,41,30
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA518_600,Via S.Francesco Comune,43.866786,10.249924,bus,5,87,70
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA520_600,Via Comparini Civ. 10,43.852484,10.263452,bus,2,14,8
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA523_600,Via M.Te Matanna 2,43.879709,10.25376,bus,1,13,8
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA524_600,Via Monte Matanna Lidl,43.87947,10.254167,bus,1,13,8
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA527_600,Via Della Resistenza Fronte Civ. 37,43.869243,10.272462,bus,2,30,32
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA534_600,Via S. Francesco Civ. 12,43.865994,10.247484,bus,5,87,70
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA535_600,Via Del Terminetto P.Te Fossa Farabola,43.872399,10.26204,bus,1,13,8
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA602_600,Piazza Mazzini,43.870296,10.242217,bus,2,29,20
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA605_600,Via N.Pisano,43.859815,10.261636,bus,3,41,30
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA606_600,Via Nicola Pisano,43.862186,10.260083,bus,3,41,30
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA630_600,Tobino 2,43.871046,10.268086,bus,2,58,62
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA644_600,Brentino Capolinea,43.877662,10.272171,bus,1,26,16
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA647_600,Via Nicola Pisano,43.863759,10.258727,bus,3,41,30
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA676_600,Via Filzi Ang. Paolini,43.855276,10.260499,bus,2,15,9
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA700_600,V.Le Marconi Sottovia,43.827127,10.288675,bus,1,0,0
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA750_600,Via Ciabattini,43.8782,10.255885,bus,1,13,8
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA751_600,Via Ciabattini,43.878804,10.258277,bus,1,13,8
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA753_600,V.Le Marconi Sottovia,43.827811,10.290311,bus,1,0,0
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA766_600,Via Gronda,43.87756,10.260491,bus,1,13,8
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA767_600,Via Gronda Consorziale,43.876712,10.260274,bus,1,13,8
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA768_600,Via Monte Sella Fr. 145,43.875789,10.258226,bus,1,13,8
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA769_600,Via F.Lli Cervi,43.874537,10.255179,bus,1,13,8
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA851_600,Via N.Pisano Ang.Ximenes,43.860856,10.260738,bus,1,29,20
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA917_600,Via Nicola Pisano Ang. Volpi,43.858027,10.262874,bus,3,44,30
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA918_600,Via N.Pisano Ang.De Ambris,43.857562,10.26304,bus,1,29,20
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA936_600,Strada Della Cittadella,43.890088,10.245901,bus,2,28,17
+tld-6994,Autolinee Toscane - Urbano Viareggio,VIA973_600,Via Aurelia Cimitero 2,43.883786,10.24698,bus,2,27,14

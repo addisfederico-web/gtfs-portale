@@ -1,0 +1,207 @@
+id_feed,gestore,id_fermata,nome,lat,lon,mezzi,linee,partenze_feriale,partenze_domenica
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR0001_600,Via Gino Bartali,42.759447,11.091194,bus,1,41,41
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR0002_600,Via Costante Girardengo,42.757853,11.092761,bus,1,41,41
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR0003_600,Via Carlo Zecchini,42.75935,11.09265,bus,1,41,41
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR0004_600,Via Antonio Segni,42.759353,11.093823,bus,1,41,41
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR0010_600,F.S. Via Mameli,42.766971,11.107884,bus,5,150,99
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR0010_A_600,F.S. Via Mameli (Arrivo),42.766971,11.107884,bus,3,107,69
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR0011_600,Grosseto F.S.,42.768451,11.107224,bus,5,25,0
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR0012_600,Stazione Fs Fermata Urbana,42.768451,11.107235,bus,4,109,60
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR0013_600,Grosseto F.S.,42.768451,11.107248,bus,1,9,0
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR0014_600,Via Ambra,42.781982,11.099623,bus,1,8,0
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR0019_600,Manetti Garibaldi,42.762825,11.112217,bus,5,84,30
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR0020_600,Corridoni,42.764721,11.116834,bus,1,28,28
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR0021_600,Manetti,42.761708,11.110378,bus,5,84,30
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR0022_600,Gramsci,42.758845,11.111503,bus,5,47,30
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR0023_600,De Maria,42.757617,11.115024,bus,1,3,3
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR0025_600,Porciatti,42.76367,11.113801,bus,3,78,27
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR0026_600,Sonnino Bonghi,42.763101,11.10844,bus,4,21,3
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR0027_600,Roma Prefettura,42.764478,11.111856,bus,3,80,30
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR0028_600,Roma,42.767257,11.109828,bus,3,80,30
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR0029_600,Matteotti,42.764456,11.109608,bus,5,114,61
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR0031_600,Battisti Ponchielli,42.760254,11.118752,bus,1,3,3
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR0032_600,Fossombroni,42.758892,11.117,bus,2,42,30
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR0033_600,Alfieri,42.75777,11.113626,bus,3,83,57
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR0034_600,Ferrucci,42.756813,11.112615,bus,3,43,30
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR0035_600,Dei Mille Farmacia,42.756072,11.114079,bus,6,56,29
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR0036_600,Ponchielli,42.760782,11.11959,bus,1,3,3
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR0037_600,Dei Mille,42.754339,11.113344,bus,6,56,29
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR0038_600,Brigate Partigiane,42.753387,11.114009,bus,6,99,70
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR0039_600,Brigate Partigiane Scuole,42.755267,11.11631,bus,6,99,70
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR0040_600,Mascagni Primaria,42.756785,11.118146,bus,5,47,43
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR0041_600,Mascagni Primaria,42.756668,11.117749,bus,4,3,2
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR0042_600,Mascagni Materna,42.75872,11.120409,bus,5,47,43
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR0043_600,Mascagni Materna,42.758822,11.120266,bus,4,3,2
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR0044_600,Mascagni Grieg,42.760079,11.123603,bus,5,47,43
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR0045_600,Mascagni Grieg,42.760236,11.123531,bus,4,3,2
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR0046_600,Liri Scuole,42.763195,11.122546,bus,4,47,41
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR0047_600,Liri Scuole,42.763054,11.122421,bus,3,3,0
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR0048_600,Liri Tribunale,42.764146,11.120837,bus,4,47,41
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR0049_600,Liri Tribunale,42.76412,11.120587,bus,3,3,0
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR0050_600,Ombrone Tribunale,42.765571,11.118297,bus,4,47,41
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR0051_600,Ombrone Tribunale,42.765165,11.11879,bus,3,3,0
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR0052_600,Senese Airone,42.767644,11.11847,bus,3,70,69
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR0053_600,Senese Airone,42.766558,11.117664,bus,1,2,0
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR0054_600,Senese Villaggio,42.769889,11.11958,bus,3,70,69
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR0055_600,Senese Villaggio,42.770295,11.11973,bus,2,43,41
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR0056_600,Ospedale Urbana,42.77721,11.123865,bus,3,148,123
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR0058_600,Senese Ospedale,42.777464,11.124072,bus,1,1,0
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR0059_600,Unione Sovietica,42.776846,11.119437,bus,2,81,54
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR0060_600,Inghilterra,42.777028,11.120068,bus,2,80,54
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR0061_600,Bulgaria Monumento,42.777712,11.116626,bus,2,40,27
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR0062_600,Bulgaria Monumento,42.777793,11.116409,bus,2,68,55
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR0063_600,Bulgaria Parco,42.776002,11.115756,bus,2,41,27
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR0064_600,Canada,42.776981,11.114859,bus,1,1,0
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR0065_600,Bulgaria Uisp,42.773366,11.114587,bus,2,41,27
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR0066_600,Bulgaria Uisp,42.773349,11.114366,bus,2,41,27
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR0067_600,Stati Uniti,42.786837,11.108581,bus,1,2,0
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR0068_600,Repubblica Dominicana,42.781513,11.110743,bus,1,1,0
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR0069_600,Australia,42.779782,11.115116,bus,2,41,27
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR0070_600,Abruzzo,42.770795,11.113502,bus,2,41,27
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR0071_600,Abruzzo,42.771079,11.113605,bus,3,42,27
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR0072_600,Bulgaria Parco,42.776052,11.115483,bus,2,41,27
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR0073_600,Australia,42.78204,11.114669,bus,2,41,27
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR0074_600,Repubblica Dominicana,42.781437,11.110577,bus,1,1,0
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR0075_600,Emilia Coop,42.769399,11.113007,bus,3,42,27
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR0076_600,Australia,42.779792,11.115362,bus,2,40,27
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR0077_600,Pace Sacro Cuore,42.76697,11.115487,bus,2,2,0
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR0078_600,Pace Emilia,42.769646,11.110584,bus,4,87,68
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR0079_600,Pace Emilia,42.769411,11.110786,bus,3,41,27
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR0080_600,Pace Cimitero,42.770578,11.108202,bus,4,87,68
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR0081_600,Pace Cimitero,42.770433,11.107928,bus,3,41,27
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR0082_600,Aurelia Nord,42.771633,11.106665,bus,2,14,0
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR0083_600,Aurelia Nord,42.771536,11.106475,bus,5,43,28
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR0085_600,Aurelia Nord,42.773847,11.104838,bus,5,43,28
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR0086_600,Monte Labro,42.775543,11.104467,bus,2,14,0
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR0087_600,Porciatti,42.762838,11.116698,bus,2,77,27
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR0088_600,Uranio Verde Maremma,42.777751,11.099934,bus,3,30,28
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR0089_600,Uranio Verde Maremma,42.777451,11.100107,bus,1,1,0
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR0090_600,Uranio Edicola,42.775717,11.098395,bus,3,30,28
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR0091_600,Uranio Edicola,42.775948,11.098744,bus,1,1,0
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR0092_600,Uranio Vico,42.772567,11.097016,bus,3,30,28
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR0093_600,Uranio Vico,42.772823,11.097347,bus,1,1,0
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR0094_600,Uranio Castiglionese,42.77052,11.096176,bus,3,30,28
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR0095_600,Uranio Castiglionese,42.770502,11.096347,bus,1,1,0
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR0096_600,Castiglionese Giusti,42.767961,11.100504,bus,2,45,41
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR0097_600,Castiglionese Giusti,42.767818,11.100348,bus,3,32,28
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR0098_600,Castiglionese Uranio,42.768879,11.097885,bus,2,47,41
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR0099_600,Castiglionese Uranio,42.76884,11.097715,bus,2,30,28
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR0100_600,Fossombroni,42.760845,11.118379,bus,2,42,30
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR0101_600,Sonnino 4 Strade,42.753001,11.111965,bus,4,6,0
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR0102_600,Giusti Barbanella,42.774029,11.101619,bus,3,31,28
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR0103_600,Giusti Barbanella,42.773764,11.101341,bus,2,2,4
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR0104_600,Giusti Portici,42.771383,11.100986,bus,4,31,30
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR0105_600,Giusti Portici,42.770803,11.100928,bus,2,2,2
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR0106_600,Giusti Settembrini,42.768535,11.101871,bus,4,31,30
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR0107_600,Giusti Settembrini,42.76922,11.10117,bus,2,2,2
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR0108_600,Giulio Cesare Scuola Guida,42.766828,11.102336,bus,4,46,43
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR0109_600,Giulio Cesare Scuola Guida,42.766713,11.102067,bus,2,4,2
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR0110_600,Fabio Massimo,42.764287,11.103544,bus,4,46,43
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR0111_600,Giulio Cesare Bnl,42.763879,11.102681,bus,2,4,2
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR0113_600,Bianciardi,42.763246,11.096393,bus,1,41,41
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR0114_600,Fabio Massimo Parioli,42.762395,11.107418,bus,3,42,43
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR0115_600,Sonnino Lamarmora,42.758116,11.110323,bus,3,18,3
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR0116_600,Caravaggio Stadio,42.758637,11.109115,bus,3,5,2
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR0118_600,Tarquinia Stadio,42.761139,11.10818,bus,3,5,2
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR0119_600,Stati Uniti,42.784142,11.109239,bus,1,2,0
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR0121_600,Andrea Mantegna,42.758237,11.096364,bus,1,41,41
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR0125_600,Aldi,42.756412,11.107614,bus,3,3,2
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR0126_600,Aldi,42.756575,11.107509,bus,3,5,2
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR0127_600,De Nicola,42.754899,11.107792,bus,2,2,2
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR0128_600,De Nicola,42.754988,11.10742,bus,3,7,2
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR0129_600,Canova,42.752982,11.11001,bus,3,80,70
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR0130_600,Canova,42.753262,11.110121,bus,4,42,29
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR0131_600,De Nicola Gorarella,42.752617,11.108531,bus,6,100,68
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR0132_600,De Nicola Gorarella,42.752591,11.108212,bus,1,40,27
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR0133_600,De Nicola Del Sarto,42.75067,11.107861,bus,1,39,27
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR0134_600,De Nicola Del Sarto,42.750361,11.107601,bus,1,40,27
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR0135_600,Einaudi Turati,42.75181,11.106506,bus,1,41,41
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR0137_600,Einaudi Gorarella,42.751795,11.10416,bus,1,41,41
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR0139_600,Einaudi Parco,42.75219,11.101514,bus,1,41,41
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR0144_600,Grosseto Cimabue Pizzetti,42.755877,11.100273,bus,1,41,41
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR0148_600,Grosseto Orcagna,42.761048,11.098072,bus,1,1,0
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR0150_600,Roccastrada Sansalone,42.762104,11.096092,bus,1,41,41
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR0152_600,Orcagna Kennedy,42.761928,11.088064,bus,1,1,0
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR0153_600,Orcagna  Aeroporto,42.7624,11.083223,bus,1,1,0
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR0154_600,Canada,42.777516,11.114586,bus,2,29,28
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR0155_600,Repubblica Dominicana Marocco,42.778821,11.112267,bus,1,1,0
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR0156_600,Scansanese,42.761317,11.120249,bus,1,3,3
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR0157_600,Repubblica Dominicana Marocco,42.779101,11.112336,bus,1,1,0
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR0158_600,Scansanese Cottolengo,42.761816,11.122716,bus,1,3,3
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR0159_600,Scansanese Cottolengo,42.761729,11.122951,bus,1,3,3
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR0160_600,Scansanese Zona Artigianale,42.762194,11.12747,bus,2,3,5
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR0161_600,Scansanese Zona Artigianale,42.762034,11.127056,bus,2,3,5
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR0162_600,Cimitero Sterpeto,42.765618,11.132561,bus,2,6,10
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR0163_600,Pace Sacro Cuore,42.7676,11.114676,bus,2,6,0
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR0174_600,Smeraldo Gea,42.789581,11.093553,bus,1,12,0
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR0175_600,Smeraldo Gea,42.789851,11.093552,bus,1,10,0
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR0176_600,Smeraldo,42.787401,11.095698,bus,1,12,0
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR0177_600,Smeraldo,42.787623,11.095691,bus,1,10,0
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR0178_600,Rubino,42.790332,11.095977,bus,1,12,0
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR0179_600,Rubino,42.789969,11.095994,bus,1,10,0
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR0181_600,Deposito At Topazio,42.791233,11.093805,bus,1,22,0
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR0300_600,Cittadella Ex Forestale,42.751837,11.113167,bus,4,29,0
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR0393_600,Lazzeretti,42.748258,11.111585,bus,1,39,27
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR0395_600,Ippodromo,42.74554,11.108623,bus,1,39,27
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR0397_600,Aurelia  Antica,42.741658,11.10567,bus,1,79,54
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR0465_600,Rubino Vesalio,42.790807,11.095678,bus,1,10,0
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR0466_600,Rubino Vesalio,42.79116,11.095647,bus,1,12,0
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR0467_600,Aurelia Nord Altezza Via Giada,42.785349,11.095207,bus,1,10,0
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR0468_600,Aurelia Nord Altezza Via Giada,42.786399,11.094493,bus,1,12,0
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR0469_600,Aurelia Nord Altezza Via Topazio,42.788926,11.091793,bus,1,10,0
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR0470_600,Aurelia Nord Altezza Via Topazio,42.789423,11.091555,bus,1,12,0
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR0481_600,Giordania,42.791427,11.100237,bus,1,7,0
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR0482_600,Giordania Rabagli,42.780987,11.103758,bus,1,6,0
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR0483_600,Giordania Vannuccini,42.780875,11.103779,bus,1,7,0
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR0711_600,Sordi Fellini,42.740115,11.111199,bus,1,40,27
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR0730_600,Oberdan,42.764592,11.114343,bus,1,1,0
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR1025_600,Grosseto Senese Zona Industriale,42.783968,11.126764,bus,1,28,28
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR1026_600,Grosseto Senese Zona Industriale,42.784098,11.127166,bus,1,28,28
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR1027_600,Grosseto Senese Poggione,42.788559,11.129297,bus,1,28,28
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR1028_600,Grosseto Senese Poggione,42.788448,11.12943,bus,1,28,28
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR1029_600,Grosseto Poggione Molla,42.792456,11.131295,bus,1,28,28
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR1030_600,Grosseto Poggione Molla,42.79267,11.13171,bus,1,28,28
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR1031_600,Romea,42.796641,11.133562,bus,1,28,28
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR1032_600,Romea,42.796553,11.133369,bus,1,28,28
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR1033_600,Roselle T. Brancaleta,42.802488,11.136392,bus,1,28,28
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR1034_600,Roselle T. Brancaleta,42.802464,11.136513,bus,1,28,28
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR1035_600,Roselle T. Rosellana,42.805387,11.137285,bus,1,28,28
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR1036_600,Roselle T. Rosellana,42.805154,11.137349,bus,1,28,28
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR1038_600,Roselle T. Terme,42.807683,11.138102,bus,1,28,28
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR1072_600,Roselle Chiesa,42.808907,11.139105,bus,1,28,28
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR1073_600,Roselline,42.808168,11.135673,bus,1,28,28
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR1074_600,Roselline 2,42.806479,11.136356,bus,1,28,28
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR1075_600,Porta Corsica,42.759545,11.11232,bus,1,38,0
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR1076_600,Chelliana,42.760869,11.112085,bus,1,38,0
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR1077_600,Corso Carducci,42.762379,11.113105,bus,1,38,0
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR1078_600,Cassero,42.761429,11.116205,bus,1,38,0
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR1079_600,Piazza Nassirya,42.761099,11.118155,bus,1,38,0
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR3000_600,Marema',42.787479,11.115401,bus,1,79,54
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR3001_600,Senegal Enegan,42.78314,11.108211,bus,1,40,27
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR3002_600,Senegal Enegan,42.783204,11.108622,bus,2,67,55
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR3004_600,Emilia Scuole,42.769883,11.116715,bus,1,41,41
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR3005_600,Argentina,42.781648,11.125114,bus,1,28,28
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR3006_600,Marocco,42.779003,11.111308,bus,1,28,28
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR3007_600,Borneo Marretti,42.782554,11.106983,bus,1,28,28
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR3008_600,India  Athlon,42.779354,11.108896,bus,1,28,28
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR3009_600,Europa Roadhouse,42.77727,11.105215,bus,1,28,28
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR3010_600,Sonnino Anmil,42.762849,11.108251,bus,1,41,41
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR3011_600,Preselle,42.766177,11.096051,bus,1,41,41
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR3012_600,Estonia,42.78569,11.110374,bus,2,42,27
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR3013_600,Estonia,42.785447,11.110803,bus,1,39,27
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR3014_600,Slovenia,42.784359,11.108681,bus,1,40,27
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR3015_600,Slovenia,42.784048,11.108754,bus,1,39,27
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR3016_600,Svizzera,42.782181,11.110607,bus,1,40,27
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR3017_600,Svizzera,42.782591,11.110504,bus,2,40,27
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR3018_600,Senegal Conad,42.781321,11.109269,bus,1,28,28
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR3019_600,De Maria,42.757943,11.115456,bus,1,0,0
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR3020_600,Argentina,42.78316,11.121722,bus,1,28,28
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR3021_600,Emilia Coop,42.769576,11.112582,bus,2,81,68
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR3022_600,Questura Lato Vvff,42.777989,11.110063,bus,1,28,28
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR3900_600,Via Tripoli (Edicola),42.764052,11.114702,bus,1,28,28
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR3904_600,Sordi,42.747508,11.113225,bus,1,40,27
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR4220_600,Svizzera,42.783019,11.114375,bus,2,40,27
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR4224_600,Monterosa Procura,42.771542,11.116777,bus,1,1,0
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR4230_600,Mozambico,42.779593,11.117919,bus,1,28,28
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR4231_600,Mozambico,42.781935,11.119889,bus,1,28,28
+tld-6979,Autolinee Toscane - Urbano Grosseto,GR4236_600,Grosseto Stati Uniti Lidl,42.782679,11.110036,bus,1,2,0

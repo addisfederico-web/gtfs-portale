@@ -1,0 +1,438 @@
+id_feed,gestore,id_fermata,nome,lat,lon,mezzi,linee,partenze_feriale,partenze_domenica
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,LI4026_600,Chioma,43.449728,10.379196,bus,1,3,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,LI5026_600,Chioma,43.449752,10.379265,bus,1,3,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA001_600,P.Zza Musselburgh,43.395274,10.431879,bus,10,102,17
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA001_A_600,P.Zza Musselburgh (Arrivo),43.395274,10.431879,bus,1,13,5
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA002_600,Località Pel Di Lupo,43.403093,10.434434,bus,1,0,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA003_600,"V. Champigny,  P.Zza Monte Alla Rena",43.391563,10.431912,bus,4,19,5
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA009_600,"V.Veneto,  V.Gigli",43.383952,10.437798,bus,4,19,5
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA010_600,"V.Veneto, V.Garibaldi",43.382697,10.438791,bus,4,19,5
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA011_600,"V.Garibaldi, V.Carducci",43.382872,10.439857,bus,4,19,5
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA012_600,V. Berti Mantellassi,43.397232,10.429234,bus,6,39,6
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA013_600,"V.Allende, V.Amendola",43.395973,10.436183,bus,7,36,6
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA014_600,V. Cairoli Scuole Fattori,43.395611,10.437845,bus,5,17,3
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA015_600,"V.Cairoli, V.Mameli",43.396739,10.44052,bus,5,17,3
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA016_600,"V.Cairoli, V.Di Crocetta",43.398049,10.443617,bus,5,17,3
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA017_600,"V.Cava, V.Dei Mille",43.398163,10.445338,bus,5,20,3
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA018_600,V. Pescine 5 Strade,43.395871,10.448414,bus,5,17,3
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA019_600,"V.Repubblica, V.Belli",43.395723,10.450233,bus,2,16,3
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA020_600,"V. Repubblica, V. Belli",43.395781,10.450226,bus,2,16,3
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA021_600,V. Allende Scuole Dante,43.391129,10.440073,bus,4,17,3
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA022_600,"V.Forl , V. E.Solvay",43.387746,10.441401,bus,2,5,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA024_600,"V.Moro, V.Dante",43.388156,10.438883,bus,3,31,8
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA026_600,"V.Costituzione, V.Pisacane",43.392242,10.436062,bus,2,14,5
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA027_600,V. Costituzione Poste,43.393871,10.434774,bus,2,14,5
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA028_600,V. Berti Mantellassi Coop,43.397133,10.429338,bus,8,53,6
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA029_600,V. Gramsci 3,43.405862,10.474002,bus,3,0,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA030_600,"V.Allende, V.Pisacane",43.392357,10.439091,bus,9,30,3
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA031_600,"V.Allende, V. Buccari",43.393086,10.438617,bus,6,15,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA032_600,"V.Costituzione, Rotatoria Ina Casa",43.395785,10.432788,bus,2,14,5
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA033_600,Castiglioncello 698 Df,43.408479,10.407783,bus,1,3,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA034_600,Castiglioncello P.Zza Della Vittoria,43.405607,10.410022,bus,2,9,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA035_600,Castiglioncello Stazione Fs,43.404372,10.414388,bus,2,3,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA036_600,"V.Cava, V.Milazzo",43.398315,10.440676,bus,1,1,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA037_600,"V.Agazzi, V.Cava",43.3985,10.447029,bus,1,4,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA038_600,"V.Agazzi, V.Radice",43.399828,10.447517,bus,1,4,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA039_600,"V.Cotone, V. Serragrande",43.400885,10.446854,bus,1,4,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA040_600,"V.Lago Di Garda, V.Serragrande",43.401753,10.446094,bus,1,4,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA041_600,"V.Lago Di Garda, V.Lago Maggiore",43.402018,10.444053,bus,1,4,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA042_600,"V.Lungomonte, V.Pel Di Lupo",43.402509,10.433359,bus,2,6,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA043_600,"V. Cipressi,  V. Dei Platani",43.402919,10.430625,bus,1,6,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA044_600,V.Ulivi,43.402797,10.429028,bus,1,6,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA045_600,"V.Olmi, V. Ulivi",43.403355,10.428079,bus,1,6,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA046_600,"V. Lungomonte, V. Mare Adriatico",43.404622,10.426783,bus,2,6,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA047_600,"V. Macchiaioli,  V.Gordigiani",43.405055,10.424752,bus,2,7,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA048_600,"V. Macchiaioli,  V.Sernesi",43.405911,10.421896,bus,2,7,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA049_600,"V. Macchiaioli,  V. Poggio Allegro",43.406486,10.418797,bus,2,7,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA050_600,V. Macchiaioli Castello Pasquini,43.407,10.413752,bus,1,7,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA051_600,"V. Generale Lorenzini, V. Asmara",43.407752,10.411526,bus,1,12,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA052_600,"V. Generale Lorenzini,  V. Pirandello",43.409008,10.411721,bus,1,12,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA053_600,"V.Spianate, V. Ombrone",43.408713,10.414428,bus,1,12,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA054_600,"V. Brenta,  V. Spianate",43.409461,10.41601,bus,1,6,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA055_600,"V. Brenta,  V. Macchiaioli",43.407258,10.417929,bus,1,6,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA056_600,"V. Macchiaioli,  V.Brenta",43.406406,10.418777,bus,1,6,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA057_600,"V. Macchiaioli,  V. Borrani",43.405855,10.421798,bus,1,6,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA058_600,"V.Macchiaioli,  V. Lungomonte",43.404978,10.4247,bus,1,6,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA059_600,"V.Lungomonte,  V.Mare Ionio",43.404568,10.42679,bus,2,6,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA060_600,"V.Olmi,  V. Lungomonte",43.403371,10.427946,bus,1,6,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA061_600,V. Ulivi Poste,43.402713,10.428978,bus,1,6,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA062_600,"V. Dei Cipressi, V. Delle Querce",43.402862,10.430741,bus,1,6,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA063_600,"V. Lungomonte,  V. Pel Di Lupo",43.402438,10.43331,bus,2,6,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA064_600,"V . Lago Garda,  V. Lago Maggiore",43.401965,10.444022,bus,2,6,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA065_600,"V.Lago Di Garda,  V. Serragrande",43.401687,10.446077,bus,2,6,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA066_600,"V.Di Serragrande,  V. Rosmini",43.401045,10.446602,bus,2,6,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA067_600,"V.Di Serragrande,  V. Pestalozzi",43.399211,10.444646,bus,2,6,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA068_600,"V. Cava,  V. Lungomonte",43.398354,10.440639,bus,3,13,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA071_600,"V. Cava, V. Caprera",43.397746,10.438774,bus,2,2,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA072_600,"V. Cava, V. Mentana",43.397814,10.43874,bus,4,12,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA073_600,"V. Lago Di Como, V. Trasimeno",43.402715,10.44294,bus,1,4,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA074_600,"V. Lago Di Como, V. Trasimeno",43.402657,10.442874,bus,1,2,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA076_600,"V.Le Dei Medici, Localit  Cotone",43.401445,10.438534,bus,2,14,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA077_600,"V. Buccari, V. Bartelloni",43.393062,10.439299,bus,4,14,3
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA078_600,"V. Buccari, V. Cortellazzo",43.394966,10.443676,bus,3,12,3
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA079_600,"V .Buccari, V. Verga",43.39637,10.446699,bus,3,12,3
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA081_600,"V. Della Villana, V. Croce",43.398057,10.449505,bus,2,12,3
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA082_600,"V. Della Villana, V. Lambruschini",43.397438,10.45166,bus,2,12,3
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA083_600,"V. Della Villana, V. Poggi Paoli",43.397117,10.452771,bus,2,12,3
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA084_600,V. Di Giacomo,43.394979,10.452382,bus,1,10,3
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA085_600,"V. Pascarella, V. Gozzano",43.393832,10.451716,bus,1,10,3
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA086_600,"V .Pescine, V. Pasolini",43.392886,10.450428,bus,4,15,3
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA087_600,"V. Pescine, V. Galvani",43.391124,10.451971,bus,5,19,3
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA088_600,"V. Pescine,  V.Fermi",43.390815,10.452934,bus,5,19,3
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA089_600,"V. Pescine,  V. Oriani",43.389021,10.456514,bus,4,17,3
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA090_600,"V. Pescine,  V. Mondiglio",43.388259,10.458411,bus,4,17,3
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA091_600,"V. Pescine, Siticem",43.387362,10.460309,bus,4,17,3
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA095_600,V. G.Rossa 40c,43.391352,10.4659,bus,1,13,3
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA096_600,"V. G. Rossa, Deposito At",43.388655,10.465044,bus,2,14,3
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA097_600,"V. G.Rossa, Nuova Futuro",43.387402,10.464605,bus,2,14,3
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA098_600,"V. G. Rossa, I Salci",43.385477,10.464145,bus,2,14,3
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA099_600,V. Pescine Siticem,43.38739,10.460374,bus,2,17,3
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA100_600,"V. Pescine, V. Mondiglio",43.388318,10.45844,bus,2,17,3
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA101_600,"V. Pescine, V. Oriani",43.388904,10.457024,bus,3,18,3
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA102_600,V. Pescine Circolo Arci,43.390876,10.452969,bus,5,20,3
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA103_600,"V. Pescine,  V. Galvani",43.391181,10.452007,bus,5,20,3
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA104_600,"V. Pescine,  V. Pascarella",43.392914,10.450503,bus,5,16,3
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA111_600,"V. Buccari,  V. Fiume",43.396431,10.446658,bus,2,12,3
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA112_600,V. Buccari Chiesa,43.395106,10.443779,bus,2,12,3
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA113_600,"V.Buccari, V. Allende",43.393121,10.439266,bus,3,13,3
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA114_600,"V. Buccari, V. Bartelloni",43.394342,10.442165,bus,2,12,3
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA115_600,V. Chiappino Spartitraffico,43.442377,10.452618,bus,1,6,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA117_600,V. Chiappino Cimitero,43.443861,10.454538,bus,1,2,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA118_600,V. Chiappino Cimitero,43.443885,10.454495,bus,1,3,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA119_600,V. Chiappino 17,43.445509,10.45853,bus,1,2,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA120_600,V. Chiappino 26,43.445545,10.458487,bus,1,3,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA121_600,Podere Collina,43.449137,10.467715,bus,1,3,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA122_600,Podere Collina Df,43.449095,10.467695,bus,1,2,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA123_600,"V. Vaiolo, V. Aurelia Sud",43.44809,10.381471,bus,1,3,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA124_600,"V. Vaiolo, V. Aurelia Nord",43.448138,10.381426,bus,1,3,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA125_600,V. Vaiolo Villa,43.451493,10.390232,bus,1,3,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA126_600,V. Vaiolo 6,43.451497,10.390289,bus,1,3,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA127_600,V. Vaiolo Loc. Aia Vecchia,43.454779,10.403273,bus,1,3,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA128_600,V. Vaiolo Aia Vecchia,43.454818,10.40323,bus,1,3,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA129_600,V. Vaiolo Villa Ferrante,43.460038,10.409025,bus,1,3,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA130_600,V. Vaiolo Villa Ferrante,43.460048,10.408969,bus,1,3,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA131_600,V. Vaiolo Loc. Sasso Grosso,43.462498,10.411992,bus,1,3,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA132_600,V. Vaiolo Sasso Grosso,43.462534,10.411988,bus,1,3,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA133_600,Nibbiaia Capolinea,43.464308,10.416496,bus,1,3,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA134_600,Nibbiaia,43.464417,10.416537,bus,1,3,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA135_600,"V. Capanne, V. Emilia",43.485018,10.46573,bus,1,2,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA136_600,V. Capanne Localit  Fornace,43.482222,10.458293,bus,1,2,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA137_600,V. Capanne Fattoria Gabbro,43.481034,10.445548,bus,1,2,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA138_600,V. Capanne 16,43.481695,10.443629,bus,1,2,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA139_600,Località   Rietta,43.47109,10.468338,bus,1,2,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA140_600,Ss 206 Aione Df,43.471109,10.468255,bus,1,3,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA141_600,V. Capanne 19,43.481642,10.443694,bus,1,3,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA142_600,V. Capanne Fattoria Gabbro,43.480991,10.445571,bus,1,3,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA143_600,V. Capanne Localit  Fornace,43.482147,10.458346,bus,1,3,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA144_600,Rosignano M.Mo V. Gramsci 71,43.407341,10.472863,bus,1,13,6
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA145_600,"V. Gramsci, V.Mayer",43.409357,10.471814,bus,1,13,6
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA146_600,V. Gramsci Localit  Molino A Vento,43.410438,10.471013,bus,1,13,6
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA147_600,"V. Gramsci,  V.Della Giunca",43.411457,10.469153,bus,1,13,6
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA148_600,Località   Col Di Leccio,43.412019,10.46709,bus,1,13,6
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA149_600,Località  La Maestà,43.414502,10.465195,bus,1,13,6
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA150_600,V. Trav. Livornese 28,43.418948,10.459477,bus,1,13,6
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA151_600,V. Trav. Livornese 32,43.425609,10.458723,bus,1,13,6
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA152_600,Località   Enolaio,43.429531,10.455271,bus,1,13,6
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA153_600,V. Trav. Livornese 46,43.432146,10.45718,bus,1,13,6
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA154_600,Località  La Croce,43.433455,10.456825,bus,1,13,6
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA155_600,V. Trav. Livornese Bonannini 96,43.435177,10.45226,bus,1,13,6
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA156_600,Località  Le Capannacce,43.439486,10.451216,bus,1,13,6
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA157_600,V. Traversa Livornese Loc. Le Capannacce,43.439469,10.451168,bus,1,13,6
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA158_600,V. Trav. Livornese Bonannini 96 Df,43.435147,10.452245,bus,1,13,6
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA159_600,V. Traversa Livornese Loc. La Croce,43.433396,10.456764,bus,1,13,6
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA160_600,V. Trav. Livornese Franchi,43.432146,10.457121,bus,1,13,6
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA161_600,V. Traversa Livornese Loc. Enolaio,43.429528,10.455205,bus,1,13,6
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA162_600,V. Trav. Livornese  32 Df,43.425598,10.458648,bus,1,13,6
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA163_600,V. Trav. Livornese  27 Df,43.418856,10.459407,bus,1,13,6
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA164_600,"V.Traversa Livornese,  V. Serragrande",43.414464,10.465122,bus,1,13,6
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA165_600,V. Traversa Livornese Loc. Col Di Leccio,43.411982,10.467051,bus,1,13,6
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA166_600,"V. Gramsci, V.Delle Giunca",43.411382,10.469125,bus,1,13,6
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA167_600,V. Gramsci Loc. Molino A Vento,43.410412,10.470948,bus,1,13,6
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA168_600,"V. Gramsci, V. Mayer",43.409361,10.471718,bus,1,13,6
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA170_600,V. Pescine 5 Strade,43.395998,10.448414,bus,7,34,6
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA171_600,"V. Cava,  V. Cotone",43.398168,10.445779,bus,7,25,3
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA172_600,"V. Cairoli,  V.Di Crocetta",43.398102,10.443563,bus,6,21,3
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA173_600,"V. Cairoli, V. Mameli",43.396778,10.440493,bus,7,23,3
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA174_600,V. Cairoli Scuole Fattori,43.395653,10.437879,bus,8,24,3
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA175_600,"Ss1 Aurelia, V. Garibaldi",43.383316,10.441422,bus,1,4,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA177_600,"V. Forli',  V. Moro",43.387111,10.440345,bus,1,12,5
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA178_600,"V. Moro,  V. Dante",43.388234,10.43872,bus,2,2,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA180_600,V. Solvay Scuole Dante,43.391157,10.440143,bus,4,29,8
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA181_600,"V. Allende, V.Pastrengo",43.396907,10.435569,bus,7,38,6
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA182_600,"V. Pisacane,  V. Nievo",43.39233,10.437368,bus,2,14,5
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA186_600,"V. Telesio,  V. Del Porto",43.354841,10.452231,bus,1,1,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA187_600,V. Telesio 15,43.3531,10.452131,bus,1,1,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA188_600,V. Telesio Faro,43.350718,10.453653,bus,1,1,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA189_600,V. Cavalleggeri - Punto Azzurro,43.348599,10.455258,bus,1,3,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA190_600,V. Xx Giugno Asilo Ciari,43.350573,10.457211,bus,1,4,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA193_600,V.Le Italia 116,43.353521,10.462569,bus,1,2,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA194_600,V.Le Italia Passaggio A Livello Stazione,43.354777,10.466933,bus,1,2,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA195_600,Vada Stazione Fs,43.352499,10.469657,bus,1,2,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA196_600,V.Le Italia Passaggio A Livello,43.354817,10.466908,bus,1,2,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA197_600,V.Le Italia Poggetto,43.353599,10.462523,bus,1,2,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA198_600,V.Le Italia Bar Italia,43.352823,10.459862,bus,2,7,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA199_600,V.Le Italia Scuole,43.352243,10.457709,bus,2,7,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA206_600,"V. Aurelia,  V. Garibaldi",43.383369,10.441542,bus,1,4,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA208_600,"V. Caduti Di Nassirya, V. Braccini",43.391877,10.4673,bus,1,11,3
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA209_600,V. Caduti Di Nassirya - V. Per Rosignano,43.393874,10.468639,bus,1,11,3
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA210_600,Il Giardino,43.396919,10.468192,bus,1,11,3
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA211_600,Mazzanta Piscina Comunale,43.327839,10.459846,bus,1,6,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA212_600,"V. Pescine, V. Repubblica",43.395271,10.448939,bus,3,14,3
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA213_600,V. Per Rosignano Loc. Il Giardino,43.396893,10.468137,bus,1,13,3
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA214_600,"V. Caduti Di Nassirya, V. Per Rosignano",43.392806,10.46779,bus,1,13,3
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA215_600,V. Caduti Di Nassirya - Braccini,43.391954,10.467263,bus,1,13,3
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA216_600,V. Cavalleggeri 49,43.348613,10.45544,bus,1,3,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA218_600,"V. Pozzuolo, V. Monte Cervino",43.327704,10.462999,bus,1,3,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA224_600,"V.Poggipaoli,  V. Cava",43.399168,10.453955,bus,2,6,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA227_600,"V. Cava,  V. Ciari",43.398504,10.451148,bus,1,4,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA228_600,V. Cava 195,43.398155,10.447791,bus,1,4,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA230_600,"V. Buccari, V. Zeffiro",43.394285,10.44221,bus,3,12,3
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA231_600,Piazzale Scuole Dante,43.391542,10.439526,bus,9,35,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA233_600,"Ss1 Aurelia, V. Petrarca",43.398344,10.429013,bus,1,3,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA234_600,"Statale  Aurelia, V. Petrarca",43.398307,10.42894,bus,1,3,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA237_600,"V. Trasimeno, V. Lago Di Garda",43.402685,10.443754,bus,1,4,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA238_600,"V. Cava,  V. Mameli",43.398119,10.440064,bus,1,1,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA241_600,"V. Cava,  V. Mameli",43.3982,10.44012,bus,3,13,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA242_600,V. Cava 112,43.39805,10.447796,bus,2,12,3
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA245_600,"V. Lizzadri, V. Cava",43.398188,10.437514,bus,2,7,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA246_600,V. Lungomonte Cavalcavia,43.401092,10.435751,bus,1,6,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA248_600,V. Lungomonte Cavalcavia,43.401059,10.435622,bus,1,6,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA249_600,"V. Lungomonte, V. Cava",43.398929,10.441559,bus,1,6,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA250_600,"V. Lungomonte,  V. Siciliani",43.399018,10.441575,bus,1,1,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA252_600,"V. Pescine,  V. Galilei",43.389472,10.455474,bus,3,18,3
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA253_600,"V. Pescine,  V.Galilei",43.389422,10.455426,bus,4,17,3
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA254_600,"V. Quarnaro,  V. Fiume",43.396714,10.445589,bus,1,1,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA255_600,Fonte Giomo,43.485204,10.436148,bus,2,6,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA256_600,"V. Quarnaro,  V. Di Crocetta",43.396097,10.444244,bus,1,1,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA257_600,"V. Quarnaro,  V. Parenzo",43.396025,10.444282,bus,1,1,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA258_600,"V. Quarnaro,  V. Zeffiro",43.395306,10.442509,bus,1,1,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA259_600,V. Quarnaro Chiesa,43.395261,10.442517,bus,1,1,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA260_600,"V. Quarnaro,  V. Bartelloni",43.394167,10.439827,bus,1,1,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA261_600,"V. Quarnaro,  V. Bartelloni",43.39413,10.439876,bus,1,1,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA262_600,V. Paltratico Km.30,43.451514,10.441689,bus,1,3,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA263_600,Cafaggio Km. 25,43.449473,10.447283,bus,1,3,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA264_600,"V. Dei Mille,  V. Zeffiro",43.39597,10.441148,bus,1,1,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA265_600,"V. Allende,  V. Cairoli",43.39548,10.436686,bus,7,37,6
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA266_600,Bivio Paltratico,43.443597,10.448133,bus,1,4,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA267_600,"V.Pescine,  V.Buccari",43.396657,10.447794,bus,5,17,3
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA268_600,Ginepreto,43.475526,10.429845,bus,1,3,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA269_600,Ginepreto Bivio Poggio D?Arco,43.476054,10.424617,bus,1,3,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA270_600,"V. Dei Mille,  V. Zeffiro",43.395935,10.441168,bus,1,1,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA272_600,"V.Pescine,  V. Croce",43.396692,10.447874,bus,6,32,6
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA273_600,"V.Catalani,  P.Zza  Pardubice",43.393868,10.432554,bus,1,1,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA275_600,"V.Catalani,  V. Champigny",43.393377,10.431369,bus,1,1,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA279_600,"V. Allende, V. Bandiera",43.394553,10.43742,bus,7,27,3
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA282_600,V. Rimembranza Df 29,43.443447,10.448671,bus,1,6,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA283_600,Porta A Castiglioncello,43.387111,10.443242,bus,3,26,8
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA287_600,Scuola Europa V. Del Popolo,43.38947,10.433188,bus,2,3,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA288_600,Park Infantino,43.411259,10.416358,bus,2,12,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA288_A_600,Park Infantino (Arrivo),43.411259,10.416358,bus,1,0,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA297_600,"V. Divisione Garibaldi, V. Aurelia",43.353827,10.456591,bus,2,7,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA298_600,"V. Divisione Garibaldi, V. Per Rosignano",43.353136,10.459793,bus,2,7,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA299_600,V. Telesio Piazzetta,43.354911,10.453633,bus,1,1,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA303_600,Rosignano M.Mo - Poste,43.408192,10.473717,bus,4,40,12
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA308_600,Park  Infantino,43.411247,10.416417,bus,2,12,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA312_600,"V. Dei Mille, V. Bartelloni",43.394906,10.438719,bus,1,1,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA313_600,"V. Lizzadri,  V. Gori",43.399375,10.438341,bus,2,8,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA314_600,"V. Lungomonte, V. Lizzadri",43.399689,10.439062,bus,1,6,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA315_600,"V.Dei Mille, V. Bartelloni",43.394948,10.438674,bus,1,1,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA316_600,V. Collodi  Parcheggio,43.393742,10.44908,bus,4,5,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA319_600,"V.Veneto, V. Maestri Del Lavoro",43.387274,10.435134,bus,4,19,5
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA320_600,"V.Veneto, V. Gigli",43.384535,10.437351,bus,1,1,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA321_600,"V.Terracini, 36",43.389748,10.433346,bus,2,17,5
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA322_600,V.Repubblica Loc. Cerbonche,43.402124,10.461479,bus,2,15,3
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA323_600,Località   Cerbonche,43.402049,10.461528,bus,2,16,3
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA324_600,V. Per Rosignano Cimitero Nuovo,43.399538,10.469649,bus,1,13,3
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA325_600,"V. Per Rosignano, Cimitero Nuovo",43.399485,10.46979,bus,1,11,3
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA326_600,V. De Nicola 45,43.402952,10.473593,bus,3,27,6
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA327_600,V.Traversa Livornese  Loc. Grotti,43.401002,10.476827,bus,3,27,6
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA328_600,V. Dei Goracci Lavatoi,43.405579,10.476884,bus,3,27,6
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA329_600,V. E. De Filippo Case Popolari,43.408241,10.475584,bus,4,40,12
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA330_600,V. De Filippo  Case Popolari,43.408196,10.475558,bus,2,0,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA331_600,V. Dei Goracci Lavatoi,43.405588,10.476791,bus,3,29,6
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA332_600,Località  Grotti,43.401048,10.476785,bus,3,29,6
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA333_600,V. De Nicola 32,43.402939,10.473729,bus,3,29,6
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA334_600,"Rosignano M.Mo,  Vignone",43.407962,10.473695,bus,3,80,24
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA335_600,P.Zza Carducci Scuole Elementari,43.406791,10.473769,bus,2,1,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA336_600,Rosignano M.Mo V.Gramsci Chiesa,43.407347,10.472745,bus,1,13,6
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA337_600,V. Sorbetto Parco Giochi,43.443255,10.450474,bus,1,7,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA338_600,Castelnuovo,43.442418,10.449941,bus,1,14,6
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA340_600,V.G.Rossa,43.391296,10.466055,bus,1,11,3
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA341_600,P.Zza Carducci,43.406616,10.473819,bus,4,42,12
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA343_600,V. Xx Giugno Asilo Ciari,43.350521,10.457044,bus,1,3,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA344_600,"V. Bandiera,  V. Quartini",43.349899,10.455968,bus,1,3,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA353_600,"V. Bachelet, V. Saracine",43.353939,10.453396,bus,1,2,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA355_600,V. Cava Discount,43.397521,10.437087,bus,3,7,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA356_600,V. Divisione Garibaldi Park,43.353623,10.457947,bus,2,7,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA359_600,"V. Parenzo, V.Guerrazzi",43.396685,10.444206,bus,1,1,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA364_600,"V. Costituzione,  V. Cava",43.397151,10.433626,bus,1,13,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA365_600,V. Russo,43.399699,10.453646,bus,2,6,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA368_600,"V. Spianate, V. Adda",43.409401,10.415096,bus,1,12,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA373_600,"V. Brenta, V. Serchio",43.408717,10.417402,bus,1,1,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA375_600,"V. Spianate, V. Tagliamento",43.40918,10.414691,bus,1,6,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA376_600,V. Dei Lavoratori Per Solvay,43.403714,10.46989,bus,3,29,6
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA377_600,Cimitero Di Rosignano Marittimo,43.401542,10.470006,bus,2,16,3
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA378_600,Località  Gallina,43.402848,10.464278,bus,2,16,3
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA379_600,V. Generale Lorenzini,43.409063,10.411644,bus,2,6,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA380_600,V. Generale Lorenzini 3,43.407656,10.411413,bus,2,6,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA381_600,V. Bengasi 13,43.407239,10.410165,bus,2,6,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA382_600,V. Repubblica Iti,43.394121,10.445377,bus,2,2,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA383_600,V. Repubblica Stadio,43.391947,10.44082,bus,2,2,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA397_600,V. Bandiera Edicola Df,43.349832,10.455985,bus,1,4,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA398_600,Camping Tripesce,43.343364,10.458856,bus,1,3,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA399_600,Camping Rada Etrusca,43.338817,10.460055,bus,1,3,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA400_600,V. Moro Distretto Asl,43.385874,10.440611,bus,3,26,8
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA401_600,"V. Dei Cavalleggeri, La Racchetta",43.331573,10.460832,bus,1,3,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA402_600,"Località   Molino A Fuoco, Ponticello",43.3281,10.460533,bus,1,3,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA405_600,V. Monte Cervino,43.326582,10.461881,bus,1,3,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA408_600,V. Della Resistenza,43.350676,10.464515,bus,1,2,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA409_600,Vada Capolinea,43.349881,10.46191,bus,1,4,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA411_600,"V. Forlì,  V. Bologna",43.389944,10.446865,bus,1,2,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA412_600,"V.Forlì,  V.Volontariato",43.390007,10.446812,bus,3,17,5
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA414_600,V. Rossa Deposito At,43.388755,10.465244,bus,4,14,3
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA416_600,Chiappino Bivio Castelnuovo,43.451407,10.4764,bus,1,2,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA417_600,Scapigliato,43.466875,10.467617,bus,1,2,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA418_600,Bivio Per Gabbro,43.484771,10.466339,bus,1,3,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA433_600,"V. Della Resistenza, V. Pessagno",43.350786,10.464411,bus,1,2,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA434_600,V. Della Resistenza Orti,43.352782,10.464827,bus,1,2,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA435_600,V. X Rosignano Conad,43.353605,10.460577,bus,2,5,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA447_600,V. X Rosignano Conad,43.353663,10.460448,bus,2,5,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA448_600,V. Della Resistenza,43.352647,10.464721,bus,1,2,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA453_600,V. Per Rosignano,43.368947,10.462949,bus,2,5,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA454_600,"V. Per Rosignano, 11",43.366264,10.462445,bus,2,5,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA455_600,"V. Per Rosignano, 3",43.359225,10.461126,bus,2,5,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA456_600,"V. Forlì,  V. Solvay",43.388362,10.443191,bus,1,2,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA460_600,"V. Dante, V. Roma",43.390129,10.443347,bus,2,15,5
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA461_600,"V. Dante,  V. Volontariato",43.391765,10.447219,bus,2,15,5
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA462_600,"V. Forlì, V. Roma",43.388432,10.443161,bus,3,17,5
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA463_600,V. G. Rossa 61,43.385445,10.464313,bus,4,14,3
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA464_600,V. G. Rossa Nuovo Futuro,43.387358,10.464801,bus,4,14,3
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA465_600,V. Cava 37,43.397621,10.437066,bus,3,10,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA471_600,Campo Lecciano 1163,43.43708,10.387557,bus,1,3,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA472_600,V. Capanne 121 N,43.481915,10.454788,bus,1,2,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA473_600,V. Capanne 121 S,43.481757,10.454946,bus,1,3,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA474_600,"V.Delle Pescine, V.  Rossa",43.385212,10.463037,bus,2,17,3
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA475_600,"V.Delle Pescine, V. Guido Rossa",43.385074,10.463102,bus,3,15,3
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA476_600,Localit  Fanfani,43.357135,10.454616,bus,1,4,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA477_600,Località   Torricelle,43.480225,10.466915,bus,1,3,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA478_600,"V. Per Rosignano, 26",43.368915,10.463049,bus,2,5,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA479_600,"V. Per Rosignano, 22",43.366216,10.46254,bus,2,5,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA480_600,"V. Per Rosignano, Villa Graziani",43.359166,10.461232,bus,2,5,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA481_600,"V. Per Rosignano, V. Polveroni",43.371497,10.463527,bus,2,5,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA482_600,V. Per Rosignano Rotatoria,43.371778,10.463487,bus,2,5,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA484_600,"V. Champigny, Croce Rossa",43.393756,10.430193,bus,3,18,5
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA486_600,V. De Amicis (Scuole),43.403301,10.423369,bus,1,0,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA489_600,V. Brenta 11 Df,43.407414,10.418093,bus,1,0,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA490_600,V. Brenta Inc. V. Reno,43.408617,10.417674,bus,1,0,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA491_600,V. Ticino,43.410004,10.415149,bus,1,0,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA492_600,V. Tagliamento 57,43.410851,10.414097,bus,1,0,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA493_600,V. Tagliamento 23,43.409788,10.413332,bus,1,0,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA494_600,V. Fucini 47,43.405923,10.408938,bus,1,0,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA495_600,V. G. Biagi,43.405302,10.407255,bus,1,0,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA496_600,V. Trento 17,43.404836,10.407231,bus,1,0,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA497_600,V. Torino Hotel,43.405119,10.409208,bus,1,0,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA498_600,V. Fellini,43.404815,10.410419,bus,2,5,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA499_600,V. Marconi 9,43.403931,10.410574,bus,2,5,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA500_600,V. Marconi 27,43.402799,10.409841,bus,1,0,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA501_600,V. Marconi 69,43.401895,10.407202,bus,1,0,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA505_600,V. Solferino,43.413831,10.421949,bus,2,12,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA507_600,V. Solferino Inc. V. Dora Baltea,43.416022,10.421214,bus,2,12,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA508_600,Distributore Api Df,43.443933,10.383368,bus,1,3,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA509_600,V. Aurelia 163 Distributore,43.443876,10.383263,bus,1,3,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA510_600,Campo Lecciano 1135,43.433015,10.390183,bus,1,3,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA511_600,Campo Lecciano 1135 Df,43.433032,10.390264,bus,1,3,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA512_600,Fortullino,43.429657,10.395399,bus,1,3,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA513_600,Fortullino,43.4297,10.395442,bus,1,3,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA514_600,S.Lucia,43.425834,10.400493,bus,1,3,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA515_600,"Localit  S. Lucia, V. Vecchia Aurelia 11",43.42589,10.400559,bus,1,3,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA516_600,Le Forbici,43.41813,10.401625,bus,1,3,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA517_600,Le Forbici,43.418134,10.401708,bus,1,3,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA518_600,Poggetto,43.411527,10.403824,bus,1,3,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA519_600,Poggetto,43.412226,10.404156,bus,1,3,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA520_600,Officina V. Aurelia 700,43.408521,10.407899,bus,1,3,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA521_600,Castiglioncello P.Zza Della Vittoria,43.405647,10.41007,bus,2,13,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA522_600,Castiglioncello Stazione Ff.Ss.,43.404447,10.414401,bus,1,3,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA523_600,Porto Vecchio,43.404255,10.420424,bus,2,3,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA524_600,Porto Vecchio,43.40431,10.420444,bus,1,3,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA525_600,Caletta - Banca,43.400132,10.426523,bus,1,3,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA526_600,Caletta,43.400142,10.426594,bus,1,3,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA527_600,Rosignano Solvay Coop,43.396595,10.430864,bus,8,58,6
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA528_600,Rosignano Solvay Coop,43.39695,10.430692,bus,7,42,6
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA529_600,Rosignano Solvay Stazione Ff.Ss,43.387732,10.438134,bus,4,7,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA530_600,Rosignano Solvay Passerella,43.385272,10.440001,bus,4,19,5
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA531_600,Rosignano Solvay Porta A Vada,43.380936,10.443308,bus,1,4,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA532_600,Porta A Vada,43.380917,10.443459,bus,1,4,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA533_600,Ponte Fine,43.370729,10.449904,bus,1,4,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA534_600,Ponte Fine,43.371288,10.450028,bus,1,4,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA535_600,Podere Solvay,43.365974,10.451421,bus,1,4,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA537_600,Vada,43.353283,10.456057,bus,1,3,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA538_600,Vada Centro - Ordigno,43.353294,10.456119,bus,2,15,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA541_600,"V. Pescine, V.Repubblica",43.395246,10.448847,bus,4,5,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA542_600,Gabbro,43.482571,10.441002,bus,1,3,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA543_600,Gabbro Capolinea,43.48234,10.441714,bus,1,12,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA544_600,V. Rimembranza,43.483758,10.439295,bus,2,6,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA545_600,V. Rimembranza 217,43.483684,10.439372,bus,2,7,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA546_600,Fonte Giomo,43.485173,10.43623,bus,2,7,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA547_600,Stregonie,43.481772,10.432001,bus,2,6,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA548_600,Stregonie,43.481735,10.432069,bus,2,7,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA549_600,Bivio Nibbiaia,43.479168,10.430805,bus,2,6,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA550_600,Bivio Nibbiaia,43.479677,10.430726,bus,2,7,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA552_600,V. Paltratico - Le Pinete,43.467229,10.441497,bus,1,3,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA553_600,V. Paltratico - Le Pinete,43.467253,10.441569,bus,1,4,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA554_600,V. Paltratico Km. 5,43.462078,10.438348,bus,1,3,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA555_600,V. Paltratico Km. 5,43.462106,10.43837,bus,1,4,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA556_600,Paltratico,43.45998,10.439963,bus,1,3,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA557_600,Paltratico,43.459963,10.440005,bus,1,4,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA558_600,V. Paltratico Km.38,43.45462,10.442133,bus,1,3,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA559_600,Bivio Querciolo,43.45465,10.442176,bus,1,4,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA560_600,V. Paltratico Km 3,43.451554,10.44172,bus,1,4,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA561_600,Cafaggio,43.449522,10.447293,bus,1,4,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA562_600,Gabbro N.50 Df,43.483175,10.440102,bus,2,6,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA563_600,Podere Solvay,43.365973,10.451545,bus,1,4,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA564_600,Bivio Per Cafaggio,43.446937,10.447957,bus,1,4,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA565_600,Cafaggio Km. 13,43.445358,10.446815,bus,1,3,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA566_600,Sassogrosso N. 3,43.445342,10.446878,bus,1,4,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA567_600,Castelnuovo,43.442317,10.450171,bus,1,13,6
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA568_600,Ginepreto 2,43.475486,10.42984,bus,1,3,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA569_600,Poggio D'Arco,43.475946,10.424448,bus,1,3,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA570_600,Nibbiaia Alta,43.467596,10.419115,bus,1,3,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA571_600,Nibbiaia Alta,43.46758,10.419175,bus,1,3,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA572_600,"V. Allende, V. Bandiera",43.394539,10.437287,bus,10,31,3
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA573_600,V. Rimembranza Bivio Nibbiaia,43.443606,10.448684,bus,1,4,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA574_600,Comune Di Rosignano Marittimo,43.405246,10.472506,bus,3,29,6
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA575_600,Comune Di Rosignano Marittimo,43.405215,10.472528,bus,3,27,6
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA576_600,"V. Lavoratori, V. Baldasseroni",43.404538,10.471192,bus,3,27,6
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA577_600,Cimitero Di Rosignano M.Mo,43.401445,10.47054,bus,3,27,6
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA578_600,V. Repubblica Loc. Gallina,43.402758,10.464313,bus,2,16,3
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA579_600,"V. Repubblica, V. Cava",43.399078,10.456686,bus,2,16,3
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA580_600,"V. Repubblica, V. Cava",43.399027,10.456723,bus,2,16,3
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA581_600,V. Repubblica 35,43.397191,10.453942,bus,2,16,3
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA582_600,V. Repubblica 126,43.397247,10.454204,bus,3,18,3
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA583_600,V. Repubblica 5 Strade,43.395387,10.448346,bus,2,2,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA584_600,V. Repubblica 5 Strade,43.395304,10.448288,bus,4,8,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA585_600,V. Repubblica Iti,43.394072,10.445429,bus,5,9,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA586_600,V. Repubblica Stadio,43.391875,10.440878,bus,5,9,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA587_600,L'Approdo,43.343141,10.45904,bus,1,3,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA588_600,Camping Rada Etrusca Df,43.338823,10.460152,bus,1,3,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA589_600,"V. Dei Cavalleggeri, La Ventola",43.335604,10.460451,bus,1,3,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA590_600,La Ventola,43.335657,10.460545,bus,1,3,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA591_600,La Racchetta,43.331518,10.460942,bus,1,3,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA592_600,Bivio Cimitero Rosignano,43.400453,10.47063,bus,1,13,3
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA593_600,Cimitero M.Mo Fioraio,43.40037,10.470647,bus,1,11,3
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA594_600,Chiappino Bivio Castelnuovo,43.451391,10.476307,bus,1,3,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA595_600,Scapigliato Df,43.466911,10.46755,bus,1,3,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA596_600,Campo Lecciano 862,43.437176,10.387577,bus,1,3,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA597_600,"Castiglioncello, V. Aurelia 807",43.403184,10.422424,bus,2,3,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA598_600,V. Aurelia 494,43.403208,10.422549,bus,1,3,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA599_600,Rosignano Solvay Capolinea Ss1,43.394864,10.43244,bus,3,6,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA600_600,Rosignano Solvay Passaggio A Livello,43.391106,10.435424,bus,4,7,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA601_600,V. Aurelia Az. Agricola Biricoccole,43.362916,10.452512,bus,1,4,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA602_600,V. Aurelia Azienda Agricola Biricoccole,43.362902,10.452655,bus,1,4,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA603_600,V. Aurelia - Cambusa,43.357163,10.454717,bus,1,4,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA604_600,Gabbro Sp. N. 50,43.483147,10.440057,bus,2,7,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA605_600,Loc. La Piantata,43.474227,10.422889,bus,1,3,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA606_600,Cafaggio Km. 19,43.446902,10.447881,bus,1,3,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA608_600,V. Arno Inc. V. Adda,43.412766,10.414383,bus,1,0,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA609_600,V. Adda 1,43.412745,10.416113,bus,1,0,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA766_600,Caletta Parco Pasi,43.401277,10.424986,bus,1,3,0
+tld-6976,Autolinee Toscane - Urbano Rosignano Marittimo,RMA767_600,Località   Piantata,43.474333,10.42285,bus,1,3,0

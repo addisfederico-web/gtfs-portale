@@ -1,0 +1,97 @@
+id_feed,gestore,id_fermata,nome,lat,lon,mezzi,linee,partenze_feriale,partenze_domenica
+tld-6980,Autolinee Toscane - Urbano Follonica,FOL001_600,Follonica Chirici,42.929334,10.764398,bus,2,11,10
+tld-6980,Autolinee Toscane - Urbano Follonica,FOL016_600,Follonica Fs,42.926234,10.755437,bus,1,1,0
+tld-6980,Autolinee Toscane - Urbano Follonica,FOL038_600,Follonica Cassarello Praga,42.920482,10.773669,bus,1,1,0
+tld-6980,Autolinee Toscane - Urbano Follonica,FOL039_600,Follonica Cassarello Praga,42.920392,10.77388,bus,1,3,0
+tld-6980,Autolinee Toscane - Urbano Follonica,FOL165_600,Follonica De Gasperi,42.931147,10.755569,bus,1,5,5
+tld-6980,Autolinee Toscane - Urbano Follonica,FOL281_600,Follonica Delle Collacchie Cif,42.912139,10.772049,bus,1,3,0
+tld-6980,Autolinee Toscane - Urbano Follonica,FOL283_600,Follonica Delle Collacchie,42.915163,10.76851,bus,2,9,5
+tld-6980,Autolinee Toscane - Urbano Follonica,FOL286_600,Follonica Lago Di Bracciano,42.912641,10.773438,bus,2,9,5
+tld-6980,Autolinee Toscane - Urbano Follonica,FOL290_600,Follonica Lago Di Bracciano Cassarello,42.916045,10.769717,bus,1,3,0
+tld-6980,Autolinee Toscane - Urbano Follonica,FOL293_600,Follonica Cassarello,42.917366,10.770362,bus,2,9,5
+tld-6980,Autolinee Toscane - Urbano Follonica,FOL294_600,Follonica Cassarello,42.917563,10.770326,bus,1,1,0
+tld-6980,Autolinee Toscane - Urbano Follonica,FOL295_600,Follonica Cassarello Berlino,42.91871,10.771876,bus,1,3,0
+tld-6980,Autolinee Toscane - Urbano Follonica,FOL296_600,Follonica Cassarello Berlino,42.918774,10.771683,bus,1,1,0
+tld-6980,Autolinee Toscane - Urbano Follonica,FOL300_600,Follonica Europa Salceta,42.919743,10.765675,bus,2,7,5
+tld-6980,Autolinee Toscane - Urbano Follonica,FOL302_600,Follonica Europa,42.918098,10.767263,bus,2,7,5
+tld-6980,Autolinee Toscane - Urbano Follonica,FOL303_600,Follonica Sanzio Acqua Village,42.927469,10.775189,bus,3,9,5
+tld-6980,Autolinee Toscane - Urbano Follonica,FOL304_600,Follonica Palermo Parco,42.917685,10.766343,bus,3,8,5
+tld-6980,Autolinee Toscane - Urbano Follonica,FOL305_600,Follonica Palermo Senzuno,42.919146,10.761714,bus,3,8,5
+tld-6980,Autolinee Toscane - Urbano Follonica,FOL306_600,Follonica Repubblica Senzuno,42.918546,10.761791,bus,2,9,5
+tld-6980,Autolinee Toscane - Urbano Follonica,FOL307_600,Follonica Bicocchi  C.F.S.,42.920532,10.760573,bus,4,19,14
+tld-6980,Autolinee Toscane - Urbano Follonica,FOL308_600,Follonica Bicocchi Ilva,42.921866,10.759925,bus,4,19,14
+tld-6980,Autolinee Toscane - Urbano Follonica,FOL309_600,Follonica Bicocchi,42.924349,10.757753,bus,1,1,0
+tld-6980,Autolinee Toscane - Urbano Follonica,FOL311_600,Follonica Fs,42.926181,10.755429,bus,4,19,14
+tld-6980,Autolinee Toscane - Urbano Follonica,FOL311_A_600,Follonica Fs (Arrivo),42.926181,10.755429,bus,3,16,14
+tld-6980,Autolinee Toscane - Urbano Follonica,FOL313_600,Follonica Sanzio,42.926247,10.771468,bus,3,8,5
+tld-6980,Autolinee Toscane - Urbano Follonica,FOL315_600,Zara Pinacoteca,42.921099,10.756722,bus,4,20,14
+tld-6980,Autolinee Toscane - Urbano Follonica,FOL316_600,Follonica Sanzio,42.926443,10.77114,bus,2,1,0
+tld-6980,Autolinee Toscane - Urbano Follonica,FOL319_600,Follonica Carducci Lungomare,42.919459,10.758448,bus,4,20,14
+tld-6980,Autolinee Toscane - Urbano Follonica,FOL320_600,Follonica Amendola 167,42.928238,10.754533,bus,1,3,0
+tld-6980,Autolinee Toscane - Urbano Follonica,FOL321_600,Follonica De Gasperi,42.929923,10.754206,bus,2,10,5
+tld-6980,Autolinee Toscane - Urbano Follonica,FOL322_600,Follonica Togliatti,42.929064,10.756243,bus,3,12,10
+tld-6980,Autolinee Toscane - Urbano Follonica,FOL323_600,Follonica 1 Maggio,42.930769,10.756596,bus,3,12,10
+tld-6980,Autolinee Toscane - Urbano Follonica,FOL324_600,Follonica De Gasperi Scuole,42.930722,10.754841,bus,3,15,10
+tld-6980,Autolinee Toscane - Urbano Follonica,FOL325_600,Follonica Roma San Leopoldo,42.92317,10.76057,bus,4,18,14
+tld-6980,Autolinee Toscane - Urbano Follonica,FOL326_600,Follonica Amendola 167,42.928227,10.754223,bus,2,6,5
+tld-6980,Autolinee Toscane - Urbano Follonica,FOL327_600,Follonica Massetana Ippodromo,42.925591,10.765942,bus,3,9,5
+tld-6980,Autolinee Toscane - Urbano Follonica,FOL328_600,Follonica Massetana Ippodromo,42.925607,10.765725,bus,3,10,5
+tld-6980,Autolinee Toscane - Urbano Follonica,FOL329_600,Follonica Leopardi Telecom,42.925856,10.764278,bus,3,14,10
+tld-6980,Autolinee Toscane - Urbano Follonica,FOL330_600,Follonica Cimitero,42.929337,10.763466,bus,1,3,0
+tld-6980,Autolinee Toscane - Urbano Follonica,FOL332_600,Follonica Sanzio Impianti Sportivi,42.926656,10.768741,bus,2,1,0
+tld-6980,Autolinee Toscane - Urbano Follonica,FOL333_600,Follonica Massetana,42.928867,10.769443,bus,2,9,5
+tld-6980,Autolinee Toscane - Urbano Follonica,FOL334_600,Follonica Massetana,42.928655,10.769118,bus,2,9,5
+tld-6980,Autolinee Toscane - Urbano Follonica,FOL336_600,Follonica Monte Rosa,42.931008,10.770538,bus,2,9,5
+tld-6980,Autolinee Toscane - Urbano Follonica,FOL337_600,Follonica Monte Rosa,42.933543,10.76957,bus,2,9,5
+tld-6980,Autolinee Toscane - Urbano Follonica,FOL338_600,Follonica Monte Grappa,42.93255,10.771032,bus,2,9,5
+tld-6980,Autolinee Toscane - Urbano Follonica,FOL339_600,Follonica Monte Capanne,42.934217,10.771141,bus,2,9,5
+tld-6980,Autolinee Toscane - Urbano Follonica,FOL342_600,Follonica Industria 3,42.933584,10.785929,bus,1,5,5
+tld-6980,Autolinee Toscane - Urbano Follonica,FOL343_600,Follonica Turismo,42.935276,10.791353,bus,2,10,5
+tld-6980,Autolinee Toscane - Urbano Follonica,FOL344_600,Follonica Fonditore Snam,42.936383,10.787297,bus,2,10,5
+tld-6980,Autolinee Toscane - Urbano Follonica,FOL345_600,Follonica Fonditore,42.935784,10.78346,bus,2,9,5
+tld-6980,Autolinee Toscane - Urbano Follonica,FOL346_600,Follonica Sugheraio,42.934029,10.780709,bus,2,9,5
+tld-6980,Autolinee Toscane - Urbano Follonica,FOL347_600,Follonica Industria Dep.At,42.933045,10.783284,bus,2,9,5
+tld-6980,Autolinee Toscane - Urbano Follonica,FOL349_600,Follonica Pace A.S.L.,42.92205,10.765611,bus,2,9,5
+tld-6980,Autolinee Toscane - Urbano Follonica,FOL350_600,Follonica Centro Commerciale,42.933593,10.775758,bus,2,10,5
+tld-6980,Autolinee Toscane - Urbano Follonica,FOL351_600,Follonica Centro Commerciale,42.933375,10.775761,bus,2,9,5
+tld-6980,Autolinee Toscane - Urbano Follonica,FOL353_600,Follonica Santini,42.925473,10.754257,bus,4,22,14
+tld-6980,Autolinee Toscane - Urbano Follonica,FOL354_600,Follonica Litoranea Pineta Di Ponente,42.926273,10.751887,bus,2,8,4
+tld-6980,Autolinee Toscane - Urbano Follonica,FOL355_600,Follonica Litoranea Pineta Di Ponente,42.926142,10.751738,bus,1,5,4
+tld-6980,Autolinee Toscane - Urbano Follonica,FOL356_600,Follonica Litoranea Donizetti,42.926716,10.750113,bus,2,8,4
+tld-6980,Autolinee Toscane - Urbano Follonica,FOL357_600,Follonica Litoranea Donizetti,42.92659,10.75005,bus,1,5,4
+tld-6980,Autolinee Toscane - Urbano Follonica,FOL358_600,Follonica Litoranea Cimarosa,42.927634,10.747523,bus,2,8,4
+tld-6980,Autolinee Toscane - Urbano Follonica,FOL359_600,Follonica Litoranea Cimarosa,42.927363,10.747671,bus,1,5,4
+tld-6980,Autolinee Toscane - Urbano Follonica,FOL362_600,Follonica Caprera,42.930136,10.743551,bus,2,8,4
+tld-6980,Autolinee Toscane - Urbano Follonica,FOL363_600,Follonica Caprera,42.929986,10.743564,bus,2,7,4
+tld-6980,Autolinee Toscane - Urbano Follonica,FOL364_600,Follonica Caprera Meloria,42.931022,10.741132,bus,2,8,4
+tld-6980,Autolinee Toscane - Urbano Follonica,FOL365_600,Follonica Litoranea Meloria,42.930115,10.740853,bus,1,5,4
+tld-6980,Autolinee Toscane - Urbano Follonica,FOL366_600,Follonica Caprera Pantelleria,42.93315,10.735793,bus,2,8,4
+tld-6980,Autolinee Toscane - Urbano Follonica,FOL368_600,Follonica Industria 1,42.932355,10.780314,bus,2,9,5
+tld-6980,Autolinee Toscane - Urbano Follonica,FOL369_600,Follonica Industria 1,42.932456,10.779918,bus,2,9,5
+tld-6980,Autolinee Toscane - Urbano Follonica,FOL372_600,Follonica Leone Campeggio,42.936349,10.727443,bus,1,5,4
+tld-6980,Autolinee Toscane - Urbano Follonica,FOL373_600,Follonica Leone Campeggio,42.936145,10.727677,bus,1,5,4
+tld-6980,Autolinee Toscane - Urbano Follonica,FOL374_600,Follonica Leone Villaggio Svizzero,42.937582,10.724235,bus,1,5,4
+tld-6980,Autolinee Toscane - Urbano Follonica,FOL375_600,Follonica Leone Villaggio Svizzero,42.937108,10.724721,bus,1,5,4
+tld-6980,Autolinee Toscane - Urbano Follonica,FOL378_600,Follonica Casse Lombarde,42.940619,10.713911,bus,1,5,4
+tld-6980,Autolinee Toscane - Urbano Follonica,FOL379_600,Follonica Leopardi Centro Comm.,42.928183,10.763628,bus,3,14,10
+tld-6980,Autolinee Toscane - Urbano Follonica,FOL380_600,Follonica Leopardi Centro Comm.,42.928077,10.763421,bus,1,5,5
+tld-6980,Autolinee Toscane - Urbano Follonica,FOL381_600,Follonica Pace Cassarello,42.923041,10.775651,bus,2,9,5
+tld-6980,Autolinee Toscane - Urbano Follonica,FOL382_600,Follonica Pace Cassarello,42.922962,10.77553,bus,1,1,0
+tld-6980,Autolinee Toscane - Urbano Follonica,FOL383_600,Follonica Pace Le Rose,42.923104,10.772387,bus,2,9,5
+tld-6980,Autolinee Toscane - Urbano Follonica,FOL384_600,Follonica Pace Le Rose,42.922997,10.772504,bus,1,1,0
+tld-6980,Autolinee Toscane - Urbano Follonica,FOL388_600,Follonica Litoranea Tremiti,42.932649,10.734298,bus,2,10,4
+tld-6980,Autolinee Toscane - Urbano Follonica,FOL389_600,Follonica Pace Romagna,42.922424,10.768039,bus,2,9,5
+tld-6980,Autolinee Toscane - Urbano Follonica,FOL390_600,Follonica Pace Romagna,42.922341,10.768206,bus,1,1,0
+tld-6980,Autolinee Toscane - Urbano Follonica,FOL391_600,Follonica Pace A.S.L.,42.921848,10.765384,bus,1,1,0
+tld-6980,Autolinee Toscane - Urbano Follonica,FOL394_600,Follonica Leopardi,42.925467,10.764228,bus,1,5,5
+tld-6980,Autolinee Toscane - Urbano Follonica,FOL395_600,Follonica Litoranea Pantelleria,42.932162,10.735508,bus,1,5,4
+tld-6980,Autolinee Toscane - Urbano Follonica,FOL422_600,Follonica Amendola,42.927974,10.757162,bus,3,14,10
+tld-6980,Autolinee Toscane - Urbano Follonica,FOL423_600,Amendola,42.927711,10.756555,bus,1,5,5
+tld-6980,Autolinee Toscane - Urbano Follonica,FOL481_600,Follonica Amendola Centro Comm.,42.928211,10.759396,bus,3,14,10
+tld-6980,Autolinee Toscane - Urbano Follonica,FOL482_600,Follonica  Amendola Penny,42.928092,10.759084,bus,1,5,5
+tld-6980,Autolinee Toscane - Urbano Follonica,FOL483_600,Follonica Matteotti,42.923366,10.754105,bus,4,20,14
+tld-6980,Autolinee Toscane - Urbano Follonica,FOL533_600,Follonica Europa Ippodromo,42.922725,10.764836,bus,1,3,0
+tld-6980,Autolinee Toscane - Urbano Follonica,FOL534_600,Follonica Europa Ippodromo,42.922626,10.764647,bus,1,1,0
+tld-6980,Autolinee Toscane - Urbano Follonica,FOL573_600,Follonica Massetana Centro Comm.,42.933516,10.774403,bus,2,9,5
+tld-6980,Autolinee Toscane - Urbano Follonica,FOL730_600,San Luigi,42.931261,10.770761,bus,2,9,5
+tld-6980,Autolinee Toscane - Urbano Follonica,FOL779_600,Follonica Golino,42.925737,10.761793,bus,2,11,9

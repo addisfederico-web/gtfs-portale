@@ -1,0 +1,1034 @@
+id_feed,gestore,id_fermata,nome,lat,lon,mezzi,linee,partenze_feriale,partenze_domenica
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,ARC040_613,Carrozieri,42.853609,11.559384,bus,1,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,ARC041_613,Carrozieri,42.853449,11.55943,bus,1,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,ARC042_613,Bv. Termini,42.855389,11.556329,bus,1,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,ARC043_613,Bv. Termini,42.855313,11.556418,bus,1,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,ARC044_613,Capenti,42.862839,11.549434,bus,1,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,ARC045_613,Capenti,42.86259,11.54955,bus,1,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,ARC046_613,Arcidosso Scoiattolo,42.870105,11.542463,bus,1,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,ARC047_613,Arcidosso Scoiattolo,42.86975,11.542875,bus,1,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,ARC048_613,Arcidosso Centrale,42.871172,11.540021,bus,3,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,ARC049_613,Arcidosso Autostazione,42.868096,11.542479,bus,3,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,ARC050_613,Arcidosso Cimitero,42.872722,11.541024,bus,3,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,ARC051_613,Arcidosso Cimitero,42.872767,11.540861,bus,2,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,ARC052_613,Arcidosso Ponti,42.874706,11.540091,bus,3,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,ARC053_613,Arcidosso Ponti,42.874631,11.540142,bus,2,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,ARC054_613,Montoto,42.87764,11.535507,bus,3,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,ARC055_613,Montoto,42.877437,11.535376,bus,2,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,ARC056_613,Arcidosso S.Lorenzo,42.882064,11.537861,bus,3,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,ARC057_613,Arcidosso S.Lorenzo,42.88194,11.537823,bus,2,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,ASS048_613,Podere Stiaccione,42.909717,11.677926,bus,3,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,ASS049_613,Podere Stiaccione,42.909637,11.678077,bus,3,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,ASS149_613,Abbadia S.S. - I.T.I.S.,42.879394,11.670497,bus,4,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,ASS150_613,V.Gorizia,42.878642,11.676916,bus,5,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,ASS401_613,Abbadia S.S.-Esasseta (Off. Nocci),42.89176,11.667109,bus,2,1,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,ASS503_613,Abbadia S.S.-Via Hamman Nc.43 I Villini,42.88203,11.669381,bus,6,1,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,ASS504_613,Abbadia S.S.-Via Esasseta Nc.35,42.888494,11.666805,bus,5,1,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,ASS505_613,Abbadia S.S.-Bv Vivo D'Orcia Pod. Rigale,42.90041,11.667367,bus,4,1,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,ASS506_613,Abbadia S.S.-Podere Zaccaria,42.909372,11.672714,bus,4,1,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,ASS512_613,Abbadia S.S.-Podere Zaccaria,42.909293,11.672578,bus,4,1,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,ASS535_613,Spedaletto,42.908249,11.668182,bus,3,1,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,ASS536_613,Spedaletto,42.908271,11.66794,bus,4,1,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,ASS537_613,Abbadia S.S.-Casa Nocci,42.892928,11.667836,bus,4,1,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,ASS540_613,Abbadia S.S.-Via Hamman Colonia,42.882287,11.668999,bus,6,1,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,ASS542_613,Abbadia S.S. Via Hamman Usl,42.881992,11.671036,bus,5,1,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,ASS543_613,Abbadia S.S.-Ospedale,42.882519,11.672959,bus,6,1,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,ASS544_613,Abbadia S.S. - Largo Verdi,42.881675,11.673503,bus,7,2,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,ASS549_613,Abbadia S.S.-Esasseta,42.88865,11.666902,bus,5,1,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,ASS689_613,Abbadia S.S. Via Remedi,42.876255,11.683411,bus,5,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,ASS690_613,Abbadia S.Salvatore Remedi,42.876268,11.683246,bus,5,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,ASS699_613,Abbadia S.S.-Via 28 Giugno,42.884324,11.668375,bus,6,1,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,ASS700_613,Abbadia S.S.-Via 17 Giugno Per Enel,42.88489,11.669109,bus,5,1,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,ASS701_613,Abbadia S.S. - Via Trento Enel,42.885549,11.670082,bus,1,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,ASS702_613,V.Gorizia,42.877922,11.678073,bus,5,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,ASS706_613,Casa Nocci,42.89302,11.667677,bus,3,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,ASS707_613,Alvineta,42.895756,11.668407,bus,4,1,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,ASS708_613,Alvineta,42.895722,11.668288,bus,5,1,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,ASS709_613,Bv. Vivo,42.900469,11.667497,bus,3,1,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CDO152_613,Bv. Vivo,42.948439,11.64159,bus,3,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CDO507_613,Bagni S.Filippo-Bv. Campiglia,42.9266,11.700216,bus,4,1,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CDO508_613,Bagni S.Filippo,42.931087,11.699372,bus,4,1,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CDO509_613,Bisarca-Bivio Bagni San Filippo,42.939552,11.711781,bus,2,4,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CDO513_613,Bagni S.Filippo-Bv. Campiglia,42.926583,11.700522,bus,4,1,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CDO515_613,Bagni S.Filippo,42.931185,11.699827,bus,4,1,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CDO519_613,Gallina Centro,43.000551,11.683046,bus,1,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CDO520_613,Bv. Poderina,43.026107,11.627446,bus,3,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CDO521_613,Bv. Poderina,43.02601,11.627539,bus,3,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CDO522_613,Castiglione D'Orcia Carabinieri,43.007474,11.616915,bus,3,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CDO523_613,Castiglione D'Orcia Proloco,43.003599,11.616203,bus,3,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CDO524_613,Castiglione D'Orcia - Mondo Nuovo,42.999437,11.609789,bus,3,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CDO525_613,Vivo D'Orcia Centro,42.933195,11.640643,bus,3,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CDO526_613,Vivo D'Orcia Centro,42.933106,11.640512,bus,3,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CDO527_613,Agriturismo I Lecci,42.956866,11.630125,bus,3,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CDO528_613,Bv. Vivo,42.94898,11.641259,bus,3,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CDO529_613,Bv. Vivo,42.949407,11.641104,bus,3,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CDO530_613,Belvedere - Capanne,42.948461,11.652263,bus,3,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CDO531_613,Bv. Madonna Della Querce,42.977625,11.599502,bus,3,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CDO532_613,Bv. Vivo,42.948512,11.641651,bus,3,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CDO533_613,Campiglia Centro,42.947877,11.666356,bus,3,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CDO535_613,Madonna Della Querce,42.971201,11.60408,bus,3,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CDO536_613,Madonna Della Querce,42.97111,11.604031,bus,3,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CDO537_613,Bv. Madonna Della Querce,42.977742,11.599647,bus,3,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CDO538_613,Belvedere - Capanne,42.948497,11.652083,bus,3,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CDO539_613,Agriturismo I Lecci,42.95706,11.630024,bus,3,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CDO540_613,Controcurva,43.020891,11.623897,bus,3,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CDO541_613,Controcurva,43.021179,11.624046,bus,3,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CDO542_613,Poderino,43.01874,11.621232,bus,3,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CDO543_613,Poderino,43.018503,11.621196,bus,3,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CDO544_613,Frantoio,43.012087,11.617456,bus,3,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CDO545_613,Frantoio,43.012255,11.617625,bus,3,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CDO546_613,Castiglione D'Orcia Casetta,43.007946,11.621878,bus,3,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CDO547_613,Castiglione D'Orcia Casetta,43.007791,11.621625,bus,3,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CDO548_613,Castiglione D'Orcia Carabinieri,43.007274,11.616945,bus,3,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CDO550_613,Castiglione D'Orcia Variante,43.005009,11.617089,bus,2,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CDO551_613,Castiglione D'Orcia Variante,43.004951,11.616976,bus,3,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CDO553_613,Castiglione D'Orcia Proloco,43.003881,11.61638,bus,3,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CDO554_613,Castiglione D'Orcia Cimitero Per Castigl,43.00242,11.614092,bus,2,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CDO555_613,Castiglione D'Orcia Cimitero Per Amiata,43.002334,11.613847,bus,2,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CDO557_613,Castiglione D'Orcia - Mondo Nuovo,42.999542,11.609458,bus,3,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CDO558_613,Castiglione D'Orcia - Zona Artig.,42.996144,11.605625,bus,3,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CDO559_613,Castiglione D'Orcia - Zona Artig.,42.995991,11.605496,bus,3,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CDO570_613,Osteria Ansedonia,42.969947,11.57377,bus,1,1,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CDO571_613,Osteria Ansedonia,42.969918,11.573909,bus,1,1,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CDO572_613,Gallina Dir.Sud,42.997483,11.683476,bus,1,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CDO573_613,Stazione Amiata,42.975723,11.547473,bus,1,1,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CDO574_613,Stazione Amiata,42.975819,11.547524,bus,1,1,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CDO575_613,Agriturismo Grossola,42.97463,11.558619,bus,1,1,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CDO576_613,Agriturismo Grossola,42.974475,11.558985,bus,1,1,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CDO577_613,Agriturismo Aiole,42.972084,11.569322,bus,1,1,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CDO578_613,Agriturismo Aiole,42.971933,11.569699,bus,1,1,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CDO579_613,Gallina Dir.Nord,42.998223,11.683672,bus,1,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CDO582_613,Gallina Centro,43.000358,11.683015,bus,1,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CDO583_613,Consorzio Agrario,43.019533,11.651159,bus,1,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CDO584_613,Consorzio Agrario,43.019442,11.651159,bus,1,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CDO585_613,Bv. Poderina,43.027347,11.627651,bus,1,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CDO626_613,Casottino Provincia,42.921141,11.695593,bus,3,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CDO627_613,Casottino Provincia,42.921218,11.695555,bus,3,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CDO642_613,Bv. Traversa Amiata,42.980704,11.70711,bus,2,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CDO643_613,Bv. Traversa Amiata,42.980849,11.707279,bus,2,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CET251_613,Cetona-Campagna S.P. 21,42.973733,11.8902,bus,1,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CET252_613,Cetona-Loc. Pietreto,42.969549,11.890789,bus,1,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CET253_613,Cetona-Impianti Sportivi,42.96674,11.896654,bus,1,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CET254_613,Cetona-V.Risorgimento Ang Pzza Garibaldi,42.965347,11.900474,bus,2,8,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CET255_613,Cetona-Consorzio Agrario (Ang. V.Piazze),42.966622,11.902178,bus,2,7,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CET256_613,Cetona-Officina Renault,42.967011,11.90443,bus,2,4,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CET257_613,Cetona-Frantoio,42.966537,11.90889,bus,2,4,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CET258_613,Cetona-Loc. Piscinale,42.967355,11.9148,bus,2,4,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CET259_613,Cetona-Ang. Strada S.Giuseppe,42.96941,11.918415,bus,2,4,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CET260_613,Bv. Palazzo Tosoni,42.975632,11.926781,bus,2,4,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CET266_613,Cetona-Loc.Campagna S.S. 321,42.9764,11.938536,bus,1,4,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CET267_613,Cetona-V.Del Polacco (Fattoria Sgarroni),42.977918,11.931028,bus,1,4,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CET273_613,Cetona-Loc.Campagna Trav. Cassia Aurelia,42.969124,11.917977,bus,2,6,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CET274_613,Cetona-Loc. Piscinale,42.967185,11.91388,bus,2,6,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CET275_613,Cetona-Villette,42.966485,11.91041,bus,2,6,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CET276_613,Cetona-Distributore Fina,42.967062,11.905067,bus,2,6,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CET277_613,"Cetona-Via Risorgimento, 41",42.966571,11.901903,bus,2,3,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CET278_613,Cetona-Impianti Sportivi,42.966404,11.897644,bus,1,2,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CET279_613,Cetona-Loc. Pietreto,42.969746,11.890462,bus,1,2,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CET280_613,Cetona-Loc.Campagna S.P. 21,42.973643,11.889488,bus,1,2,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CET393_613,S.P. Montagna Cetona (N.89),42.937925,11.888708,bus,1,1,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CET425_613,S.Casciano B. Area Attrezzata Cancelli,42.904418,11.877472,bus,1,1,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CET426_613,S.Casciano B.-Bv Camporsevoli,42.922899,11.888248,bus,1,1,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CET427_613,S.Casciano B.-Bv Belvedere,42.950815,11.885952,bus,1,1,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CET428_613,Bv. Cetona,42.962454,11.879633,bus,1,1,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CET495_613,Bv. Palazzo Tosoni,42.975212,11.926223,bus,2,6,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CET496_613,Bv. Ponticelli,42.957773,11.911046,bus,1,3,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CET497_613,"Cetona-Ss 321 Direzione S.Casciano Km 9,",42.955492,11.914247,bus,1,3,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CET498_613,Cetona-Ss 321 Direzione S.Casciano Km 10,42.950134,11.919061,bus,1,3,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CET499_613,"Cetona-Loc. Casale Del Pino Km. 11,35",42.948583,11.920542,bus,1,3,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CET500_613,Cetona-Ss 321 Direzione S.Casciano Km 11,42.941608,11.925011,bus,1,3,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CET501_613,"Cetona-Poggio Lumacchioni Km. 14,6",42.917656,11.916908,bus,1,3,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CET502_613,Cetona-Ss 321 Direzione S.Casciano Km 15,42.913966,11.91809,bus,1,3,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CET503_613,Piazze-Ss 321 Direzione S.Casciano Km 16,42.908584,11.91693,bus,1,3,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CET504_613,Piazze-Via Prov.Le (P.Zza Del Mercato),42.907326,11.916661,bus,1,3,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CET505_613,Piazze-Via Provinciale Nc.203,42.90723,11.91388,bus,1,3,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CET506_613,Piazze-Bv. Via Dell'Olivo,42.906493,11.911341,bus,1,3,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CET507_613,"Macchiarelle - Ss 321 Km 18,3",42.904647,11.90298,bus,1,3,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CET508_613,Piazze-Ss 321 Direzione S.Casciano Km 18,42.901168,11.897478,bus,1,3,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CET530_613,"Piazze-Ss 321 Direzione Chiusi Km 18,8",42.901333,11.897709,bus,1,5,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CET531_613,"Macchiarelle -Ss 321 Km 18,2",42.904478,11.903108,bus,1,5,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CET532_613,Piazze-Bv. Via Dell'Olivo,42.906475,11.91152,bus,1,5,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CET533_613,Piazze-Via Provinciale Nc.197,42.907151,11.913938,bus,1,5,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CET534_613,Piazze-Via Provinciale Nc.36 (Bar),42.907238,11.91726,bus,1,5,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CET535_613,Piazze-Via Del Tamburino Nc.130,42.905805,11.924776,bus,1,5,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CET547_613,Piazze-Via Del Tamburino Nc.113,42.905844,11.924576,bus,1,4,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CET548_613,Piazze-Via Del Tamburino,42.906616,11.921015,bus,1,4,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CET549_613,"Piazze-Ss 321 Direzione Chiusi Km 16,5",42.90873,11.916661,bus,1,4,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CET550_613,"Cetona-Ss 321 Direzione Chiusi Km 14,6",42.917783,11.916718,bus,1,4,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CET551_613,"Cetona-Ss 321 Direzione Chiusi Km 11,9",42.941835,11.924918,bus,1,4,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CET552_613,Cetona-Loc. Az. Agr. Casasardi,42.948729,11.920492,bus,1,4,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CET553_613,"Cetona-Ss 321 Direzione Chiusi Km 9,4",42.955731,11.913967,bus,1,4,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CET554_613,Bv. Ponticelli Ang. Via Delle Gore,42.957961,11.910878,bus,1,4,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CET555_613,"Cetona-Ss 321 Direzione Chiusi Km 3,9",42.976031,11.937815,bus,2,4,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CET619_613,Cetona-Via Risorgimento N. 1,42.965512,11.900515,bus,2,3,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CET640_613,"Piazze-Loc. Villa Emma Km 0,070",42.904517,11.931442,bus,1,6,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CET641_613,"Piazze-Loc. Villa Emma Km 0,040",42.904739,11.931199,bus,1,6,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CET648_613,"Cetona-S.P. 89 Montagna Km 7,10",42.929734,11.889718,bus,1,1,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CET651_613,Cetona-V.Del Polacco (Fattoria Sgarroni),42.977439,11.932171,bus,2,4,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CHI001_613,Chiusi Stazione-P.Zza Dante,43.00178,11.956999,bus,4,24,6
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CHI002_613,"Via Cassia Aurelia, 71",43.004234,11.956727,bus,4,8,3
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CHI003_613,"Via Cassia Aurelia, 55",43.005828,11.954167,bus,4,8,3
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CHI004_613,Fontina,43.007287,11.950172,bus,4,8,3
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CHI005_613,Bv. Nenni,43.008989,11.949282,bus,4,8,3
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CHI006_613,Pozzarelli,43.010626,11.948799,bus,4,8,3
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CHI007_613,Cassia Aurelia (Rione Carducci),43.013747,11.946344,bus,4,8,3
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CHI008_613,"Chiusi-Via Cassia Aurelia Ii, 67",43.015272,11.945858,bus,4,8,3
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CHI009_613,Chiusi Citta'-Via C.Aurelia (Leon D'Oro),43.015718,11.942861,bus,3,8,3
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CHI010_613,Bv. Montallese,43.017811,11.937818,bus,3,5,3
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CHI011_613,Bv. Palazzo Tosoni (Distr. Fina),43.016659,11.929875,bus,3,3,3
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CHI012_613,Chiusi-Loc Peraio,43.016838,11.916971,bus,3,3,3
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CHI013_613,Querce Al Pino-Hotel Il Pino,43.015954,11.908761,bus,2,1,3
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CHI014_613,Poggio Olivo,43.021722,11.895461,bus,2,1,3
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CHI015_613,Macciano-(Ex Scuole),43.024298,11.890296,bus,1,0,3
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CHI016_613,Garden House,43.028183,11.881407,bus,1,0,3
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CHI017_613,Chiusi-Loc.Casaccia-(La Bussola Inn),43.027753,11.870575,bus,1,0,3
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CHI018_613,Chiusi-Palazzo Di Piero,43.02933,11.862606,bus,1,0,3
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CHI020_613,Ristorante Patriarca,43.019554,11.903817,bus,2,1,3
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CHI089_613,Chiusi-Palazzo Di Piero,43.029295,11.862408,bus,1,0,3
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CHI090_613,Chiusi-Loc. Casaccia (Ceramiche Nasorri),43.027639,11.870988,bus,1,0,3
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CHI091_613,Officina Feri,43.028136,11.880591,bus,1,0,3
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CHI092_613,Macciano-(Distributore Erg),43.024138,11.890413,bus,1,0,3
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CHI093_613,Ristorante Patriarca,43.019527,11.903685,bus,1,0,3
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CHI094_613,Querce Al Pino (Ingr. A1),43.016351,11.907762,bus,1,0,3
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CHI095_613,Chiusi-Loc Peraio,43.016727,11.917193,bus,2,1,3
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CHI096_613,Bv. Palazzo Tosoni,43.016661,11.930094,bus,2,1,3
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CHI097_613,Bv. Montallese,43.017908,11.938222,bus,2,1,3
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CHI098_613,Chiusi-Via Cassia Aurelia Nc.32,43.015542,11.943423,bus,3,6,3
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CHI099_613,Cassia Aurelia (Rione Carducci),43.013087,11.946073,bus,4,8,3
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CHI100_613,Pozzarelli,43.011027,11.948622,bus,4,8,3
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CHI101_613,Bv. Nenni,43.009273,11.949085,bus,4,8,3
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CHI102_613,Fontina,43.006961,11.950291,bus,4,8,3
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CHI105_613,Chiusi Scalo-(Edilcentro)S.S.321,42.993179,11.953927,bus,1,5,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CHI262_613,Chiusi-Via Mazzini (Molitoria Nigi),42.98814,11.950994,bus,2,4,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CHI263_613,Chiusi-Via Mazzini (Distributore Tamoil),42.991423,11.952904,bus,2,4,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CHI264_613,Chiusi-Via Mazzini (Molitoria Nigi),42.988625,11.951131,bus,1,4,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CHI271_613,Chiusi-Sp20 Trav.Cassia Aurelia,43.009325,11.927279,bus,1,2,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CHI272_613,Chiusi-Sp20 Ang Str.Del Mulinaccio,43.004072,11.921588,bus,1,2,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CHI310_613,Bv. Acquaviva,43.066345,11.903878,bus,1,2,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CHI311_613,Montallese Ss 326,43.06604,11.906172,bus,1,9,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CHI312_613,Montallese-Incr. V.Osteriaccia/V.Fioren.,43.062058,11.911438,bus,1,9,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CHI313_613,Montallese-Via Fiorentina,43.057468,11.915349,bus,1,9,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CHI314_613,Montallese (Distributore Api),43.055568,11.917675,bus,1,9,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CHI315_613,Montallese S.S.326,43.051437,11.921647,bus,1,5,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CHI316_613,Montallese-Zona Quattro Poderi,43.047399,11.925053,bus,1,5,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CHI317_613,Montallese-Loc.Dolciano,43.035491,11.928309,bus,1,5,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CHI318_613,Montallese-Ang. Via Fonterotella,43.028747,11.929556,bus,1,5,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CHI319_613,Chiusi-Giovancorso 1,43.020858,11.935554,bus,1,5,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CHI320_613,Chiusi-Giovancorso 2,43.018295,11.937024,bus,1,5,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CHI322_613,"Chiusi-Via Mazzini, 50",43.000912,11.956271,bus,1,5,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CHI323_613,Chiusi-Portovecchio-Via Trieste,42.998162,11.953101,bus,1,1,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CHI324_613,Chiusi-Portovecchio-Via Trento,42.998543,11.952451,bus,1,1,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CHI325_613,"Chiusi-Portovecchio-Via Trieste, 77",42.999118,11.954073,bus,1,1,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CHI326_613,Chiusi-Via Mazzini (Consorzio),42.997634,11.956114,bus,1,5,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CHI327_613,"Chiusi-Via Mazzini, 112",42.995096,11.955204,bus,1,5,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CHI328_613,Le Biffe-Via Fondovalle (Capolinea),42.991539,11.953995,bus,2,2,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CHI329_613,Chiusi Scalo-Via Mazzini,42.992876,11.953823,bus,2,6,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CHI330_613,"Chiusi-Via Mazzini, 55",42.995562,11.955628,bus,2,6,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CHI331_613,Chiusi-Via Mazzini (Consorzio),42.998271,11.956199,bus,2,6,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CHI349_613,Chiusi Citta'-La Pesa,43.014792,11.947364,bus,2,6,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CHI351_613,Chiusi Citta'-Scuola Media,43.014465,11.950317,bus,2,7,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CHI361_613,"Chiusi Citta'-Via Garibaldi, 9",43.015318,11.946671,bus,2,7,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CHI362_613,Chiusi Citta'-V.Carbone Ang V. C.Aurelia,43.015606,11.945281,bus,2,7,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CHI373_613,Chiusi-Giovancorso 1,43.018855,11.936443,bus,1,3,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CHI374_613,Chiusi-Giovancorso 92,43.021406,11.935618,bus,1,3,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CHI378_613,"Montallese-Via Fonteregina, 168",43.029378,11.929331,bus,1,3,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CHI379_613,Montallese-Loc.Dolciano,43.035925,11.928602,bus,1,3,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CHI380_613,Montallese-Zona Quattro Poderi,43.047769,11.924928,bus,1,4,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CHI381_613,Montallese Capolinea,43.053292,11.920231,bus,1,9,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CHI382_613,Montallese (Distributore Api),43.056054,11.917153,bus,1,8,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CHI383_613,"Montallese-Via Fiorentina,54",43.058177,11.915091,bus,1,8,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CHI384_613,"Montallese-Via Fiorentina,148",43.06065,11.912893,bus,1,8,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CHI385_613,Montallese Stazione F.S.,43.064686,11.908795,bus,1,12,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CHI386_613,Bv. Per Chianciano,43.066534,11.905506,bus,1,8,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CHI448_613,"Montallese-Via Case Nuove, 5",43.066568,11.903968,bus,1,2,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CHI494_613,Chiusi-Via Mazzini (Mobilificio Salima),42.990922,11.952505,bus,1,4,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CHI638_613,"Querce Al Pino Km. 0,115",43.01501,11.906797,bus,1,2,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CHI639_613,"Querce Al Pino Km. 0,020",43.015108,11.908468,bus,1,1,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CHI652_613,Chiusi-Via Oslavia (Mini Centro Comm.Le),43.003053,11.953176,bus,4,8,3
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CHI655_613,Macciano-(Officina Bernardini),43.021555,11.895601,bus,1,0,3
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CHO019_613,Chianciano-Loc.Maglianella,43.034871,11.841554,bus,1,0,3
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CHO020_613,Chianciano-Loc.La Pedata,43.035689,11.835617,bus,1,0,3
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CHO022_613,P.Za Indipendenza,43.037088,11.823835,bus,3,5,3
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CHO024_613,V.Le Baccelli 92,43.038729,11.820082,bus,3,5,3
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CHO027_613,"Via Roma, 15",43.043347,11.815381,bus,3,5,3
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CHO028_613,Via Roma Ang. P.Za Italia,43.044447,11.814638,bus,3,5,3
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CHO030_613,Chianciano-V.Le Liberta' (Eurofrutta),43.048498,11.819194,bus,3,5,3
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CHO031_613,Chianciano-V.Le Liberta' (Mezzomiglio),43.050205,11.820285,bus,4,5,3
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CHO032_613,Chianciano-V.Le Liberta' (Distr. Api),43.052211,11.821624,bus,3,5,3
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CHO033_613,Chianciano-V.Le Liberta' (H.Miralaghi),43.054478,11.823226,bus,3,5,3
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CHO034_613,V.Le Liberta' Bv Imp.Sportivi,43.055234,11.822821,bus,3,5,3
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CHO067_613,Viale Liberta' N.36,43.057196,11.823938,bus,3,4,3
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CHO070_613,Chianciano-Loc. La Casina,43.05888,11.820467,bus,2,3,3
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CHO073_613,Sant'Elena (Esterno),43.056386,11.821912,bus,3,4,3
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CHO074_613,V.Le Liberta' 166 (Ang. V.Piave),43.054579,11.823081,bus,3,4,3
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CHO075_613,V.Le Liberta' (Consorzio Agrario),43.052127,11.821385,bus,3,4,3
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CHO076_613,V.Le Liberta',43.050674,11.820312,bus,3,4,3
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CHO077_613,V.Le Liberta' 356 (Hotel Rossana),43.048276,11.818899,bus,3,4,3
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CHO078_613,V.Le Liberta' (Bar Florida),43.046768,11.817772,bus,4,4,3
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CHO079_613,V.Le Roma Ang. P.Za Italia,43.044418,11.814318,bus,4,4,3
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CHO080_613,V.Le Roma Ang. Largo Siena,43.042747,11.815449,bus,3,4,3
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CHO083_613,V.Le Baccelli (Farmacia),43.038358,11.82053,bus,3,4,3
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CHO084_613,V.Le Baccelli (Pensione Elena),43.03724,11.822241,bus,3,4,3
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CHO085_613,V.Le Baccelli Ang. Via Giusti,43.037019,11.82372,bus,3,4,3
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CHO086_613,Maglianella,43.034712,11.842128,bus,1,0,3
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CHO087_613,Chianciano-Loc.La Pedata,43.035393,11.837187,bus,1,0,3
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CHO110_613,Viale Liberta' N.65,43.056864,11.823433,bus,3,5,3
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CHO147_613,Via Abetone (Impianti Sportivi),43.056295,11.824743,bus,1,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CHO148_613,Via Abetone (Stadio),43.057179,11.825283,bus,1,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CHO153_613,Chianciano-P.Zza Italia (Taxi),43.044622,11.813824,bus,1,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CHO162_613,Le Piane (Casa Cantoniera),43.040357,11.806138,bus,1,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CHO163_613,Via Le Piane Ang. Galilei,43.039151,11.81228,bus,1,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CHO167_613,Chianciano - Strada Della Vittoria,43.038895,11.798553,bus,1,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CHO241_613,Chianciano-P.Za M.Ri Perugini Acquasanta,43.041467,11.817092,bus,3,4,3
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CHO291_613,Chianciano-P.Zza Italia,43.045024,11.814849,bus,1,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CHO294_613,Chianciano-Autostazione,43.037007,11.826037,bus,4,10,6
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CHO306_613,Chianciano-Loc.Scopetello,43.067949,11.851235,bus,1,2,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CHO307_613,Chianciano-Loc.Poggio Alla Sala,43.069155,11.862979,bus,1,2,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CHO308_613,Chianciano-Loc.Poggio Alla Sala Sp 30,43.067265,11.871765,bus,1,2,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CHO388_613,Chianciano-Loc. Cerretelli(Carrozzeria),43.065162,11.839421,bus,1,2,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CHO390_613,Parco Dei Fucoli,43.039562,11.818414,bus,3,4,3
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CHO393_613,Parco Dei Fucoli,43.039793,11.818723,bus,3,5,3
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CHO445_613,"Chianciano-Casotto Anas Km. 11,28",43.027515,11.793293,bus,1,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CHO446_613,"Chianciano-Loc. Cerretelli Sp 30 Km 5,8",43.064852,11.839674,bus,1,2,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CHO450_613,"Chianciano-Poggio Alla Sala Sp 30 Km 2,9",43.067494,11.871581,bus,1,2,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CHO452_613,"Chianciano-Loc.Scopetello Sp 30 Km 4,65",43.067872,11.850916,bus,1,2,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CHO460_613,Chianciano-V.Baccelli,43.037626,11.821762,bus,3,5,3
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CHO492_613,Viale Roma Opp. Acquasanta,43.041598,11.816834,bus,3,5,3
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CHO516_613,Chianciano-Loc. La Foce,43.025124,11.7796,bus,1,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CHO517_613,Chianciano-Loc. La Foce,43.024973,11.779415,bus,2,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CHO528_613,Chianciano-Loc. Casina Ang V. Del Poggio,43.058971,11.820068,bus,3,3,3
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CHO614_613,Chianciano-V.Trasimeno Ang. V.Risorgim.,43.058483,11.828338,bus,1,2,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CHO646_613,Chianciano-Loc.Poggio Alla Sala,43.068311,11.867757,bus,1,2,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CHO805_613,Chianciano-P.Za Gramsci,43.058193,11.828611,bus,4,10,6
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CLZ141_613,Castell'Azzara Centro,42.77331,11.697937,bus,1,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CLZ144_613,Sforzesca,42.783079,11.744438,bus,1,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CPI058_613,Castel Del Piano Campeggio,42.884751,11.536647,bus,3,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CPI059_613,Castel Del Piano Campeggio,42.884619,11.536574,bus,2,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CPI060_613,Castel Del Piano Hotel Impero,42.887234,11.535766,bus,3,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CPI061_613,Castel Del Piano Hotel Impero,42.887138,11.535663,bus,2,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CPI062_613,Castel Del Piano Centrale,42.891569,11.536263,bus,3,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CPI063_613,Castel Del Piano Ospedale,42.890355,11.535357,bus,3,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CPI064_613,Castel Del Piano Santucci,42.892603,11.541564,bus,3,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CPI065_613,Castel Del Piano Santucci,42.892858,11.542365,bus,2,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CPI066_613,Castel Del Piano Liceo,42.892114,11.542118,bus,3,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CPI067_613,Castel Del Piano Cimitero,42.89424,11.546519,bus,2,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CPI068_613,Castel Del Piano Cimitero,42.894228,11.546736,bus,2,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CPI069_613,Castel Del Piano - Bv. Casella,42.895223,11.550018,bus,2,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CPI070_613,Castel Del Piano Bivio Casella,42.895015,11.549851,bus,2,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CPI071_613,Leccio,42.899174,11.555893,bus,2,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CPI072_613,Leccio,42.899245,11.556141,bus,2,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CPI073_613,Pian Di Ballo,42.904906,11.553716,bus,1,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CPI075_613,Tepolini,42.909551,11.553817,bus,1,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CPI093_613,Pian Di Ballo Bivio,42.9031,11.555982,bus,2,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CPI094_613,Bv. Pian Di Ballo,42.903583,11.555821,bus,2,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CPI181_613,Pescina Bivio Sud,42.902036,11.555901,bus,1,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CPI505_613,Castel Del Piano Vittorio Veneto,42.889866,11.536462,bus,3,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CPI517_613,Castel Del Piano Santucci,42.892206,11.539445,bus,3,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CPV064_613,Ponticelli - P.Za Di Vittorio,42.931915,11.971228,bus,1,2,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CRT353_613,Capezzine (Via Riccio Barullo),43.180387,11.930422,bus,1,5,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CRT354_613,Capezzine (Via Riccio Barullo),43.180285,11.930102,bus,1,6,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,CRT359_613,Capezzine (Istituto Agrario),43.18231,11.931643,bus,1,11,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU001_613,S.P. 10/B Lauretana Dir. Capezzine,43.149735,11.90488,bus,1,5,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU002_613,S.P. 10/B Lauretana Dir. Valiano,43.149874,11.904908,bus,1,6,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU038_613,S.Albino-Hotel S.Gallo (Confine Mp/Ch),43.063707,11.81805,bus,3,3,3
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU039_613,S.Albino-Angolo Via Trifoglio,43.065319,11.814387,bus,2,3,3
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU040_613,S.Albino-Hotel Tre Stelle,43.067486,11.809397,bus,3,3,3
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU041_613,"S.Albino-Via Terme Sud, 61",43.069288,11.80807,bus,2,3,3
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU044_613,Sant'Albino Terme,43.073172,11.802227,bus,2,2,3
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU047_613,Montepulciano-Ristorante Pulcino,43.077114,11.783518,bus,2,3,3
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU049_613,Montepulciano-Ristorante Nc 5,43.085319,11.777874,bus,3,3,3
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU058_613,Montepulciano-Ang. Via Del Poggio,43.084964,11.778023,bus,2,3,3
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU060_613,Montepulciano-Ristorante Pulcino,43.07716,11.783278,bus,2,3,3
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU066_613,"S.Albino-Via Terme Sud, 67",43.069098,11.808102,bus,2,3,3
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU067_613,S.Albino-Via Terme Sud (Ang. V. Mimosa),43.067212,11.80938,bus,2,3,3
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU068_613,S.Albino-Villa Ambra,43.064616,11.815698,bus,2,3,3
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU069_613,S.Albino-Ang. V.Castagni (Confine Mp/Ch),43.062765,11.81738,bus,2,3,3
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU173_613,"Via Calamandrei, 30",43.105016,11.786003,bus,5,22,3
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU174_613,Montepulciano-Le Corolle (Esterno),43.109837,11.789151,bus,5,22,3
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU175_613,Montepulciano-Le Caggiole,43.115695,11.800746,bus,5,22,3
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU176_613,Montepulciano-Le Caggiole,43.117011,11.810949,bus,5,22,3
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU177_613,Gracciano Sp 326 Km 38+090,43.126127,11.824898,bus,4,17,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU178_613,Gracciano-Via Lazio Nc 43,43.12881,11.826884,bus,3,16,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU179_613,"Gracciano, Sp326 Km 38+170",43.125622,11.824729,bus,4,16,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU180_613,Gracciano-Zona Artigianale,43.135216,11.826181,bus,3,15,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU181_613,Abbadia Di Mp-Via 2 Giugno,43.139837,11.821148,bus,3,15,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU183_613,Abbadia Di Mp-V.Resisten. Ang V.Cagnacci,43.143025,11.819306,bus,2,6,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU184_613,Abbadia Di Mp-V.Resistenza (Asilo),43.145453,11.822744,bus,2,6,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU185_613,Abbadia Di Mp-V.Resisten. (Parco Giochi),43.149387,11.830214,bus,2,6,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU186_613,Via Milano,43.139161,11.859285,bus,2,7,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU187_613,Montepulciano Stazione F.S.,43.135376,11.856307,bus,4,30,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU188_613,"Montepulciano Sc-Via Cagliari,16",43.133524,11.855832,bus,2,6,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU189_613,"Montepulciano Sc-Via Cagliari,54",43.13179,11.857488,bus,2,6,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU190_613,"Montepulciano Sc-Via Rovisci, 32",43.127906,11.857804,bus,2,6,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU191_613,"Acquaviva-S.S.326, 54",43.115176,11.861887,bus,2,8,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU192_613,"Acquaviva-Via Dei Mori, 48",43.116436,11.865301,bus,2,3,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU193_613,"Acquaviva-Via Dei Mori, 29",43.121498,11.86903,bus,1,2,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU194_613,"Acquaviva-Via Dei Mori, 40",43.12892,11.879288,bus,1,2,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU195_613,"Acquaviva-Via Dei Mori, 9",43.135708,11.883967,bus,1,2,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU196_613,Acquaviva-Via Dei Mori (Dep.Carbur.),43.141952,11.888258,bus,1,2,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU197_613,Bv. Chianacce,43.145087,11.896408,bus,1,7,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU198_613,"Valiano-Via Lauretana Sud, 78",43.147325,11.900626,bus,1,7,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU201_613,Valiano-P.Zza Della Torre,43.148123,11.901985,bus,1,19,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU202_613,"Valiano-Via Lauretana Sud, 26",43.147669,11.900983,bus,1,8,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU203_613,"Acquaviva-Via Dei Mori,9",43.135879,11.883986,bus,1,7,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU204_613,"Acquaviva-Via Vittorino,9 (Capolinea)",43.114041,11.864782,bus,2,12,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU205_613,Acquaviva-Ang. Via Virgilio,43.115367,11.861799,bus,2,12,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU206_613,Acquaviva-Fratelli Braschi,43.11633,11.859848,bus,2,12,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU207_613,"Acquaviva-V. Del Buonviaggio,4",43.116998,11.859237,bus,2,10,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU208_613,"Acquaviva-V. Del Buonviaggio,16",43.118315,11.859312,bus,2,10,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU209_613,"Montepulciano Sc-Via Rovisci, 34",43.127829,11.858007,bus,2,10,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU210_613,Montepulciano Sc-Via Cagliari (Sim),43.131994,11.857431,bus,2,10,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU211_613,"Montepulciano Sc-Via Cagliari,18",43.133437,11.856083,bus,2,10,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU212_613,"Montepulciano Sc-Via Firenze, 95",43.137479,11.854299,bus,4,14,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU213_613,"Abbadia Di Mp-V. Lauret. Ovest, 43",43.148154,11.844905,bus,1,7,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU214_613,"Montepulciano Sc-V.Lauret.Ovest, 29",43.145999,11.851361,bus,1,7,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU215_613,Montepulciano Sc-Ang V. Caselle,43.142588,11.855788,bus,1,7,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU216_613,"Abbadia Di Mp-V. Lauret. Ovest, 405",43.151485,11.838952,bus,1,7,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU217_613,"Abbadia Di Mp-V.Della Resistenza, 313",43.151096,11.835368,bus,1,7,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU218_613,Abbadia Di Mp-Via Della Resistenza,43.148347,11.827123,bus,1,7,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU219_613,Abbadia Di Mp-V.Resistenza (Scuola),43.145476,11.822531,bus,1,7,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU220_613,"Abbadia Di Mp-Via Della Resistenza, 23",43.142969,11.818865,bus,1,7,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU222_613,Abbadia Di Mp-Via 2 Giugno,43.139729,11.82118,bus,2,15,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU223_613,Gracciano-Zona Artigianale,43.135728,11.82566,bus,2,15,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU224_613,Gracciano Dir Az.Agr,43.135317,11.842661,bus,3,1,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU225_613,Gracciano  Az Agrpoliz,43.135299,11.842753,bus,3,2,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU226_613,"Montepulciano-Le Caggiole, 18 Sp 17",43.120896,11.817536,bus,6,22,3
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU227_613,Montepulciano-Le Caggiole,43.116766,11.811013,bus,6,22,3
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU228_613,"Montepulciano-Le Caggiole, 31",43.116162,11.805014,bus,6,22,3
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU229_613,Le Grazie,43.106865,11.786059,bus,6,22,3
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU230_613,"Montepulciano-Via Calamandrei, 26",43.104947,11.78586,bus,5,22,3
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU232_613,Gracciano-Az Agr. Poliziano,43.136256,11.844699,bus,3,2,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU233_613,Gracciano-Arred. Falciani,43.136872,11.84578,bus,3,1,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU234_613,Gracciano-Scaccini,43.136768,11.849253,bus,3,2,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU285_613,Bv. Abbadia Di Montepulciano,43.141605,11.818848,bus,2,15,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU286_613,Gracciano,43.131968,11.827566,bus,4,16,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU287_613,Bv. Nottola,43.121056,11.823124,bus,6,22,3
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU288_613,S.Albino Terme,43.072944,11.801324,bus,2,1,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU289_613,S.Albino Centro,43.071157,11.806317,bus,2,3,3
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU293_613,Montepulciano Ospedale,43.101518,11.785566,bus,6,22,3
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU297_613,S.Albino Centro,43.071273,11.806336,bus,3,3,3
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU298_613,S.Albino Terme,43.073073,11.801206,bus,3,1,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU299_613,Montepulciano Ospedale,43.101599,11.785667,bus,5,22,3
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU300_613,Bv. Nottola,43.121374,11.824381,bus,4,21,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU301_613,Gracciano,43.131936,11.827733,bus,4,17,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU302_613,Bv. Abbadia Di Montepulciano,43.141748,11.818805,bus,3,15,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU309_613,Montepulciano-Bv.Argiano,43.064449,11.877212,bus,1,2,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU338_613,Montepulciano-Autojolly,43.081645,11.779675,bus,2,3,3
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU351_613,Montepulciano-Autojolly,43.081704,11.779738,bus,2,3,3
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU368_613,Montepulciano-V.Le I Maggio Opp. Scuole,43.095182,11.78421,bus,4,4,3
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU369_613,P.Ta Delle Farine,43.091532,11.782243,bus,4,4,3
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU370_613,Opposta S.Biagio,43.087498,11.776335,bus,4,4,3
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU371_613,Str.Pienza Il Villino,43.087013,11.76275,bus,1,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU372_613,Str.Pienza Le Fornaci,43.090443,11.754265,bus,1,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU373_613,Str.Pienza La Buca,43.100149,11.742368,bus,1,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU387_613,Montepulciano-S.Polo,43.063611,11.885818,bus,1,2,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU430_613,Montepulciano-S.Biagio,43.087682,11.776983,bus,3,3,3
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU431_613,P.Ta Delle Farine Opp.,43.091695,11.782632,bus,3,3,3
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU432_613,Viale I Maggio (Bar Cacciatore),43.095122,11.78445,bus,3,3,3
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU443_613,V.Montic.Llo V.Montagnola,43.073726,11.783791,bus,1,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU444_613,V.Montic.Llo Pod.Casalone,43.069192,11.782807,bus,1,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU445_613,Montepulciano-Loc. Villa Bianca,43.07563,11.786763,bus,3,3,3
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU447_613,"Montepulciano-Bv S.Polo Km 1,65",43.063557,11.886005,bus,1,2,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU448_613,Villa Bianca,43.075709,11.78645,bus,3,3,3
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU449_613,V.Montic.Llo Pod.Casalone,43.069118,11.782728,bus,1,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU450_613,V.Montic.Llo V.Montagnola,43.073779,11.783767,bus,1,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU451_613,Montepulciano-Loc.Argiano,43.064369,11.877881,bus,1,2,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU453_613,Bv. Spinella,43.106494,11.78613,bus,5,22,3
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU454_613,Bv. Corolle,43.109689,11.788789,bus,6,22,3
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU455_613,Montepulciano-Le Caggiole,43.115831,11.800315,bus,6,22,3
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU456_613,Montepulciano-Le Caggiole Sp 17,43.116093,11.805248,bus,5,22,3
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU457_613,Montepulciano-Le Caggiole Sp 17,43.120836,11.817081,bus,5,22,3
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU458_613,Gracciano-Via Lazio Nc 98,43.129187,11.826759,bus,4,16,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU459_613,Abbadia Di Mp-V. Lauretana Ovest,43.151262,11.836304,bus,2,6,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU460_613,Abbadia Di Mp-V. Lauretana Ovest,43.151323,11.83929,bus,2,6,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU461_613,"Abbadia Di Mp-V. Lauret. Ovest,",43.147986,11.845145,bus,2,6,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU462_613,Montepulciano Sc-V.Lauret.Ovest,43.145804,11.851396,bus,2,6,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU463_613,Montepulciano Sc-V.Lauret.Ovest,43.142339,11.856044,bus,2,6,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU464_613,Montepulciano Sc-V.Lauret.Ovest,43.141193,11.857943,bus,1,7,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU465_613,Gracciano-Scaccini,43.136859,11.849405,bus,3,1,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU466_613,"Montepulciano Sc-Via Firenze, 83",43.137152,11.854439,bus,3,10,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU467_613,"Acquaviva-V. Del Buonviaggio,16",43.119926,11.859651,bus,2,6,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU468_613,Acquaviva-Ss 326,43.116821,11.855342,bus,2,2,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU469_613,"Acquaviva-Loc Casalte,23",43.117564,11.848281,bus,2,2,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU470_613,"Acquaviva-Ss 326 Al Km 40,3",43.11994,11.842332,bus,2,2,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU471_613,Nottola-Bv Montepulciano Scalo,43.12271,11.829395,bus,4,3,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU472_613,Nottola-Bv Montepulciano Scalo,43.122569,11.828726,bus,3,3,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU473_613,"Acquaviva-Ss 326 Al Km 40,2",43.119837,11.842874,bus,1,1,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU474_613,"Acquaviva-Loc Casalte,13",43.117481,11.848729,bus,1,1,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU475_613,Acquaviva-Via Senese,43.116685,11.855914,bus,1,1,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU476_613,Bv. Chianacce,43.144948,11.896022,bus,1,8,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU477_613,"Acquaviva-Via Dei Mori Km. 0,0",43.142087,11.888262,bus,1,7,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU478_613,"Acquaviva-Via Dei Mori,75",43.128608,11.878995,bus,1,7,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU479_613,"Acquaviva-Via Dei Mori,19",43.121216,11.86858,bus,1,7,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU480_613,"Acquaviva-Via F.Lli Braschi, 188",43.113149,11.866072,bus,1,7,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU481_613,"Acquaviva-Via Luteraia,1",43.111966,11.875677,bus,1,7,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU482_613,"Montepulciano-Loc.Salcheto, 86",43.109061,11.883085,bus,2,7,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU483_613,"Montepulciano-Loc.Salcheto, 92",43.105559,11.885009,bus,1,7,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU484_613,"Montepulciano-Loc.Tre Berte,100",43.099257,11.889262,bus,1,7,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU485_613,Montepulciano-Loc.Tre Berte (Ristorante),43.09493,11.891595,bus,1,7,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU486_613,"Montepulciano-Tre Berte Al Km 47,8",43.079189,11.895584,bus,1,7,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU487_613,"Montepulciano-Tre Berte Al Km 47,75",43.079635,11.895581,bus,1,6,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU488_613,Montepulciano-Loc.Tre Berte,43.095466,11.891594,bus,1,6,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU489_613,Montepulciano-Bv Cervognano,43.099402,11.8892,bus,1,6,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU490_613,"Montepulciano-Loc.Salcheto, 77",43.105827,11.884899,bus,1,6,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU491_613,"Montepulciano-Loc.Salcheto, 55",43.109542,11.88292,bus,1,6,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU492_613,"Acquaviva-Via Luteraia,9",43.11195,11.875264,bus,2,6,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU493_613,"Acquaviva-Via F.Lli Braschi, 149",43.113206,11.866302,bus,2,6,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU551_613,"Chianciano-Poggio Alla Sala Sp 30 Km 3,5",43.069215,11.862409,bus,1,2,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU605_613,Abbadia Di Mp-Via Della Resistenza,43.148443,11.827448,bus,2,6,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU606_613,Abbadia Di Mp-Via Della Resistenza,43.149581,11.830558,bus,1,7,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU607_613,Sant'Albino Terme,43.073197,11.801908,bus,2,2,3
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU613_613,Ospedale Di Nottola,43.118359,11.824748,bus,3,8,6
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU647_613,Chianciano-Loc.Poggio Alla Sala,43.068443,11.866956,bus,1,2,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU701_613,"Abbadia Di Mp-S.Maria, 56",43.143143,11.813239,bus,1,9,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU702_613,"Abbadia Di Mp-Loc. Botteghino,40",43.143411,11.811522,bus,1,9,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU703_613,"Abbadia Di Mp-Loc. Botteghino,50",43.145781,11.807387,bus,1,9,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU796_613,Abbadia Di Mp-Loc. Poggio Saragio,43.153885,11.793602,bus,1,8,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU797_613,"Abbadia Di Mp-Loc. Botteghino,44",43.145856,11.806528,bus,1,8,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU798_613,"Abbadia Di Mp-Loc. Botteghino,15",43.143274,11.81176,bus,1,8,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU799_613,Abbadia Di Mp-N.C. 35,43.143025,11.813644,bus,1,8,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU860_613,"Via Calamandrei,21",43.098588,11.785404,bus,5,22,3
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU867_613,Stadio,43.096704,11.791209,bus,4,7,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU868_613,Via Martiena,43.09929,11.792232,bus,4,7,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU869_613,Montepulciano Autostazione,43.096413,11.787382,bus,8,47,6
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU869_A_613,Montepulciano Autostazione (Arrivo),43.096413,11.787382,bus,1,2,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU870_613,Croce Di Febo,43.054663,11.782233,bus,1,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU871_613,Villa Pianoia,43.053683,11.776557,bus,1,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU876_613,Villa Pianoia,43.053675,11.776642,bus,1,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU877_613,Croce Di Febo,43.054678,11.782379,bus,1,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MPU975_613,Montepulciano-Via Calamandrei,43.098404,11.785291,bus,5,22,3
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MTC003_613,Castelnuovo Abate,42.994813,11.519775,bus,1,8,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MTC004_613,Torrente Ribusuoli,43.021795,11.517476,bus,1,7,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MTC005_613,Bivio Podernuovi,43.035195,11.504369,bus,1,7,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MTC006_613,La Croce,43.039765,11.501512,bus,1,7,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MTC007_613,Bivio Greppo,43.04364,11.496515,bus,1,7,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MTC008_613,Poggio Martelli,43.050045,11.497014,bus,1,7,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MTC014_613,Poggio Martelli,43.050005,11.496909,bus,1,8,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MTC015_613,Bivio Greppo,43.043656,11.496382,bus,1,8,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MTC016_613,La Croce,43.039741,11.501395,bus,1,8,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MTC017_613,Bivio Podernuovi,43.035203,11.504205,bus,1,8,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MTC018_613,Torrente Ribusuoli,43.021756,11.517371,bus,1,8,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MTC019_613,Castelnuovo Abate,42.994831,11.51987,bus,1,7,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MTC020_613,Crocino,42.988896,11.531977,bus,1,7,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MTC022_613,Macchiarelle,43.010954,11.526682,bus,1,8,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MTC023_613,Macchiarelle,43.011344,11.527136,bus,1,7,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MTC024_613,Monte Amiata Scalo,42.976544,11.545827,bus,1,16,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MTC025_613,Crocino,42.988862,11.531866,bus,1,8,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MTC029_613,Torrenieri Scuole,43.087654,11.54552,bus,1,6,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MTC109_613,Biv.Ex Polveriera,43.02691,11.511066,bus,1,8,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MTC110_613,Bv.Vergelle,43.094043,11.558608,bus,1,7,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MTC111_613,Torrenieri Stadio,43.08699,11.545342,bus,2,6,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MTC112_613,Consorzio Agrario,43.151658,11.589198,bus,1,4,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MTC113_613,San Giovanni D'Asso,43.153489,11.589996,bus,1,8,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MTC115_613,Montisi-Via Umberto 1 N.C. 45,43.156614,11.651979,bus,1,3,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MTC116_613,Bv.Montisi,43.153933,11.647411,bus,1,4,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MTC117_613,Montisi-Via Umberto 1 N.C. 42,43.156641,11.652165,bus,1,4,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MTC118_613,Montisi-Via Umberto 1 N.C. 170,43.15935,11.655906,bus,1,5,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MTC209_613,Torrenieri Stadio,43.086969,11.545184,bus,2,6,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MTC211_613,Consorzio Agrario,43.105661,11.567528,bus,1,7,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MTC213_613,Centrale Elettrica,43.084397,11.548286,bus,2,3,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MTC214_613,Torrenieri C.Elettrica,43.084417,11.548371,bus,2,4,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MTC215_613,Bv. Montechiari,43.117607,11.571499,bus,1,7,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MTC216_613,Bivio Lucignano,43.130641,11.575154,bus,1,7,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MTC223_613,Bv.Pieve A Salti,43.137654,11.578846,bus,1,7,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MTC225_613,Bv.Monterongrifoli,43.14518,11.583145,bus,1,7,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MTC226_613,Bv.Ferrano,43.147485,11.583619,bus,1,7,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MTC227_613,Traversa Dei Monti,43.151445,11.588013,bus,1,7,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MTC228_613,S.Giovanni D'Asso F.S.,43.153411,11.593493,bus,1,6,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MTC230_613,Scuole,43.155172,11.58853,bus,1,8,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MTC231_613,Podere Lo Spedale,43.149536,11.593553,bus,1,4,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MTC232_613,Podere Fornace,43.154665,11.640017,bus,1,4,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MTC259_613,Podere Fornace,43.154839,11.639985,bus,1,4,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MTC260_613,Podere Lo Spedale,43.149607,11.593537,bus,1,4,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MTC261_613,Traversa Dei Monti 6,43.151518,11.587951,bus,1,7,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MTC262_613,Bv.Ferrano,43.147444,11.583527,bus,1,7,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MTC263_613,Bv. Monterongriffoli,43.145126,11.583013,bus,1,7,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MTC264_613,Bv.Pieve A Salti,43.137562,11.578673,bus,1,7,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MTC266_613,St.S.G.D'Asso Op.Bivio Mulinello,43.13035,11.574892,bus,1,7,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MTC267_613,Bv. Montechiari,43.117619,11.571409,bus,1,7,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MTC268_613,Consorzio Agrario,43.105453,11.567324,bus,1,7,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MTC269_613,Consorzio Agrario,43.151734,11.589047,bus,1,5,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MTC270_613,Terrecotte Artistiche,43.150279,11.602767,bus,1,4,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MTC271_613,Montisi-V.Umberto 1 N.10,43.155591,11.65008,bus,1,4,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MTC272_613,Montisi-Via Umberto 1 N.C. 137,43.157504,11.653565,bus,1,4,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MTC273_613,Montisi-Via Umberto 1 N.C. 131/B,43.157421,11.653434,bus,1,3,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MTC274_613,Montisi-Via Umberto 1 N.C.21,43.155402,11.649692,bus,1,3,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MTC275_613,Terrecotte Artistiche,43.150342,11.602737,bus,1,4,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MTC321_613,B.V Vergelle Opp,43.09408,11.558768,bus,1,7,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MTC453_613,Montalcino Stazione Es,43.056873,11.488613,bus,4,17,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MTC454_613,Montalcino Fortezza,43.055422,11.488951,bus,4,17,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MTC455_613,P:Ta Cerbara,43.055257,11.491662,bus,3,3,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MTC456_613,M0ntalcino Op.Vigili Del,43.053089,11.497922,bus,3,3,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MTC457_613,14 Traversa Dei Monti,43.052052,11.505648,bus,3,3,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MTC458_613,Bv. S.Filippo,43.04873,11.51301,bus,3,3,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MTC459_613,Bv. La Rasina,43.052525,11.52024,bus,3,3,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MTC460_613,Bivio Dell'Asso,43.06606,11.546733,bus,3,3,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MTC470_613,Bivio Dell'Asso,43.066165,11.546665,bus,3,3,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MTC471_613,Bv. La Rasina,43.052618,11.520223,bus,3,3,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MTC472_613,Bv. S.Filippo,43.048944,11.513521,bus,3,3,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MTC473_613,I Colli,43.052172,11.505545,bus,3,3,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MTC474_613,Montalcino Vigili Del Fuo,43.053168,11.497888,bus,3,3,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MTC475_613,Porta Cerbara,43.055469,11.491985,bus,3,3,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MTC476_613,Montalcino     Fortezza,43.055512,11.489036,bus,4,16,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MTC477_613,Montalcino Stazione Di Servizo,43.056933,11.488648,bus,4,16,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MTC789_613,S G.D'Asso Scuole,43.154952,11.588989,bus,1,8,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MTC797_613,Traversa Dei Monti (Km 26+270),43.090124,11.553221,bus,1,7,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MTC798_613,Traversa Dei Monti (Km 26+170),43.09037,11.553872,bus,1,7,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MTC831_613,Torrenieri,43.086354,11.548133,bus,2,10,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MTC841_613,Torrenieri Fs.,43.087002,11.552112,bus,2,10,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MTC842_613,Montisi-Via Umberto 1,43.159484,11.655937,bus,1,3,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MTC844_613,Via Pascoli,43.085147,11.546907,bus,2,10,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MTC845_613,S.Giovanni D'Asso,43.153418,11.590031,bus,1,11,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MTC846_613,Bv.Montisi,43.153938,11.647184,bus,1,3,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MTC860_613,Pod. Pascena,42.978018,11.430705,bus,1,6,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MTC861_613,Pod.Mandrielle,42.969075,11.433032,bus,1,6,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MTC862_613,Pod. San Giacomo,42.968411,11.429741,bus,1,6,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MTC863_613,S. Angelo Scalo,42.965917,11.426801,bus,1,12,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MTC864_613,Osticcio,43.051456,11.48982,bus,1,6,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MTC865_613,Bergheta,43.046465,11.488521,bus,1,6,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MTC866_613,Bellaria,43.044701,11.485261,bus,1,6,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MTC867_613,Poggio Tagliatone,43.037043,11.479887,bus,1,6,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MTC868_613,B.Villa Tolli,43.033809,11.480589,bus,1,6,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MTC869_613,Lume Spento,43.030343,11.481096,bus,1,6,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MTC871_613,Pian Di Conte,42.998847,11.457879,bus,1,6,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MTC872_613,Campo Giovanni,42.9926,11.441545,bus,1,6,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MTC873_613,B. Argiano,42.985244,11.434565,bus,1,6,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MTC874_613,Pod Pascena,42.977973,11.430566,bus,1,6,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MTC875_613,Pod. Mandrielle,42.96911,11.432967,bus,1,6,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MTC876_613,Pod. San Giacomo,42.968395,11.429518,bus,1,6,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MTC877_613,Villa Banfi,42.96626,11.42364,bus,1,2,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MTC878_613,Montalcino,43.060828,11.489673,bus,4,33,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MTC882_613,Biv. Argiano,42.985254,11.43482,bus,1,6,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MTC883_613,Campo Giovanni,42.99266,11.441769,bus,1,6,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MTC884_613,Pian Di Conte,42.998886,11.458012,bus,1,6,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MTC886_613,Lume Spento,43.03036,11.481218,bus,1,6,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MTC887_613,Bv. Villa Tolli,43.033904,11.480634,bus,1,6,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MTC888_613,Poggio Tagliatone,43.037063,11.480085,bus,1,6,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MTC889_613,Bellaria,43.044814,11.485921,bus,1,6,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MTC890_613,Bergheta,43.04638,11.488591,bus,1,6,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MTC891_613,Osticcio,43.051384,11.489938,bus,1,6,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MTC892_613,Marrucheto,42.966957,11.42763,bus,1,6,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MTC895_613,S. Angelo Colle,42.995611,11.461086,bus,1,12,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MTC896_613,Viale Strozzi,43.059951,11.486478,bus,4,17,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MTC897_613,Viale Strozzi [P],43.060129,11.486609,bus,4,16,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MTC918_613,S.Giovanni D'Asso Coop,43.15624,11.589104,bus,1,12,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MTC919_613,Ferrano,43.149016,11.577776,bus,1,3,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MTC927_613,Casanova Di Neri,43.057142,11.521904,bus,3,3,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MTC928_613,Casanova Di Neri,43.05709,11.522033,bus,3,3,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MTC937_613,"Str.P.Dei Monti Km 29,600",43.06661,11.538314,bus,3,3,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,MTC938_613,Str.P.Dei Monti Km 29.600,43.066663,11.538717,bus,3,3,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,PNC002_613,Podere Santa Maria,42.799536,11.752419,bus,1,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,PNC628_613,Piancastagnaio Bv Centrale,42.847187,11.69512,bus,2,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,PNC629_613,Piancastagnaio Bv Centrale,42.847169,11.695263,bus,1,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,PNC630_613,Pelletteria Giglioni,42.845055,11.692179,bus,2,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,PNC631_613,Pelletteria Giglioni,42.845379,11.691544,bus,1,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,PNC632_613,Mondoconvenienza,42.825432,11.724413,bus,2,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,PNC633_613,Mondoconvenienza,42.825079,11.725076,bus,1,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,PNC634_613,Casa Del Corto Chiesa,42.820907,11.731369,bus,2,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,PNC635_613,Casa Del Corto Chiesa,42.820732,11.731748,bus,1,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,PNC636_613,Floramiata - Sbarra,42.818312,11.73317,bus,1,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,PNC637_613,Floramiata 1,42.817467,11.72777,bus,1,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,PNC638_613,Floramiata 2,42.813935,11.732543,bus,1,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,PNC639_613,Bv. Sforzesca,42.820483,11.763168,bus,1,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,PNC656_613,Ponte Di Valle Gelata,42.840555,11.635774,bus,1,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,PNC657_613,Ponte Di Valle Gelata,42.84036,11.636422,bus,1,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,PNC658_613,Saragiolo Zona Industriale,42.838999,11.63923,bus,1,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,PNC659_613,Saragiolo Zona Industriale,42.83887,11.639225,bus,1,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,PNC660_613,Saragiolo La Valle,42.836747,11.640088,bus,1,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,PNC661_613,Saragiolo La Valle,42.836683,11.640014,bus,1,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,PNC662_613,Saragiolo Centro,42.834952,11.643282,bus,1,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,PNC663_613,Saragiolo Centro,42.834852,11.643251,bus,1,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,PNC664_613,Saragiolo Pinzuti,42.833205,11.647417,bus,1,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,PNC665_613,Saragiolo Pinzuti,42.833141,11.647477,bus,2,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,PNC666_613,Pietralunga,42.833582,11.648849,bus,1,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,PNC667_613,Pietralunga,42.83389,11.649284,bus,2,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,PNC668_613,Capannucce,42.835529,11.655147,bus,1,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,PNC669_613,Capannucce,42.835578,11.65526,bus,2,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,PNC670_613,Tre Case,42.839361,11.655821,bus,1,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,PNC671_613,Tre Case,42.839119,11.655816,bus,2,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,PNC672_613,Piancastagnaio Casa Eufemia,42.849699,11.672523,bus,1,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,PNC673_613,Piancastagnaio Casa Eufemia,42.84962,11.672426,bus,2,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,PNC674_613,Piancastagnaio Bv. Quaranta,42.850291,11.676304,bus,1,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,PNC675_613,Piancastagnaio Bv. Quaranta,42.850138,11.675973,bus,2,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,PNC676_613,Piancastagnaio Via Grossetana,42.850866,11.680263,bus,1,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,PNC677_613,Piancastagnaio Via Grossetana,42.850779,11.680374,bus,2,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,PNC678_613,Piancastagnaio Caprilolo,42.851264,11.679881,bus,2,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,PNC679_613,Piancastagnaio Panade,42.851784,11.674381,bus,2,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,PNC680_613,Piancastagnaio Madonna S.Pietro,42.85107,11.683342,bus,2,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,PNC681_613,Piancastagnaio Madonna S.Pietro,42.850979,11.683389,bus,2,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,PNC682_613,Piancastagnaio Parco,42.851436,11.687113,bus,2,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,PNC683_613,Piancastagnaio Parco,42.851334,11.686975,bus,2,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,PNC684_613,Piancastagnaio Vecchio Cimitero,42.851218,11.689561,bus,6,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,PNC685_613,Piancastagnaio Vecchio Cimitero,42.851046,11.689709,bus,5,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,PNC686_613,Piancastagnaio Centro,42.849698,11.692274,bus,6,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,PNC686_A_613,Piancastagnaio Centro (Arrivo),42.849698,11.692274,bus,1,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,PNC687_613,Piancastagnaio Furzi,42.852593,11.68654,bus,5,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,PNC688_613,Piancastagnaio Furzi,42.852474,11.686557,bus,5,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,PNC689_613,Bv. Sforzesca,42.820409,11.762998,bus,1,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,PNC721_613,Quaranta Albergo,42.848174,11.65567,bus,1,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,PNC722_613,Quaranta Albergo,42.848258,11.655716,bus,2,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,PNZ201_613,Svincolo Sp40 Sp53 Direzione Chianciano,43.006837,11.743046,bus,1,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,PNZ202_613,Svincolo Sp40 Sp53 Direzione Monteamiata,43.007723,11.743048,bus,1,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,PNZ339_613,Olmio,43.054136,11.696907,bus,1,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,PNZ346_613,S.Giuseppe,43.076966,11.673192,bus,1,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,PNZ347_613,Casa Rossa,43.072181,11.680222,bus,1,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,PNZ348_613,Prugnano,43.064783,11.681214,bus,1,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,PNZ349_613,Ponte Dresa,43.043536,11.686009,bus,1,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,PNZ350_613,Olmio,43.054063,11.696955,bus,1,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,PNZ356_613,Rondino,43.083316,11.676466,bus,1,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,PNZ376_613,St.Pienza P.Zo Massaini,43.10378,11.703225,bus,1,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,PNZ377_613,St.Pienza La Croce,43.097896,11.694288,bus,1,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,PNZ378_613,St.Pienza Casa Al Prato,43.092797,11.688422,bus,1,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,PNZ379_613,St.Pienza Le Fornaci,43.087957,11.681741,bus,1,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,PNZ380_613,Pienza Calzaturificio,43.085533,11.677926,bus,1,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,PNZ435_613,Le Fontanelle,43.059934,11.709058,bus,1,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,PNZ437_613,V.Montic.Llo Montelaro Pi,43.061972,11.736475,bus,1,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,PNZ440_613,Montelaro,43.061952,11.73639,bus,1,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,PNZ442_613,V.Montic.Llo Pianoina,43.050496,11.764576,bus,1,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,PNZ446_613,Le Fontanelle,43.059977,11.70902,bus,1,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,PNZ447_613,V.Montic.Llo Pianoina,43.050562,11.764586,bus,1,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,PNZ637_613,"Loc. Pian Di Biliardo Km. 6,400",43.011,11.762567,bus,1,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,PNZ661_613,Monticchiello,43.064545,11.722595,bus,1,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,PNZ662_613,Monticchiello,43.064358,11.722596,bus,1,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,PNZ865_613,Pienza,43.078847,11.677515,bus,1,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,PRO003_613,Podere Santa Maria,42.799563,11.752477,bus,1,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,RDF392_613,Radicofani-Loc. Calcinaio,42.917725,11.828279,bus,2,3,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,RDF393_613,Bv. Celle Sul Rigo,42.899893,11.799317,bus,2,3,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,RDF394_613,Matteotti,42.894835,11.774838,bus,2,3,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,RDF395_613,Radicofani - Luchini 14,42.896034,11.771121,bus,2,4,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,RDF417_613,"Via Luchini, 8",42.897389,11.764939,bus,2,2,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,RDF418_613,Radicofani - Luchini 1,42.89594,11.771135,bus,2,3,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,RDF419_613,Radicofani-La Mossa,42.894706,11.774775,bus,2,2,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,RDF420_613,Bv. Celle Sul Rigo,42.899633,11.7991,bus,2,2,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,RDF421_613,Radicofani-Loc. Calcinaio,42.917603,11.828123,bus,2,2,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SAR086_613,"Sarteano-Campagna S.P. 21 Km. 3,95",42.982232,11.885609,bus,1,2,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SAR090_613,Sarteano-Traversa Del Saracino,42.987671,11.869246,bus,3,6,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SAR091_613,Sarteano - V.Del Turismo,42.989119,11.865923,bus,2,4,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SAR106_613,Sarteano-Di Fronte Ang. V. Valverde,42.991031,11.880363,bus,1,2,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SAR107_613,"Sarteano-Campagna S.P. 21 Km. 3,9",42.982119,11.885807,bus,1,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SAR110_613,Sarteano-Loc.Astrone Ss 478,43.006668,11.903256,bus,1,1,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SAR200_613,Sarteano-Viale Umbria,42.989597,11.875047,bus,1,2,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SAR201_613,Sarteano-Viale Umbria,42.989695,11.876104,bus,1,1,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SAR243_613,Sarteano-Loc. Miralaghi,42.997311,11.86117,bus,2,4,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SAR244_613,Sarteano-V.Le Europa (Onpi),42.995157,11.862507,bus,2,4,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SAR245_613,Sarteano-V.Le Europa Angolo V. Po,42.993336,11.863674,bus,2,4,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SAR246_613,Sarteano-Bar I Diavoli,42.990475,11.86468,bus,2,4,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SAR248_613,Sarteano-P.Za Liberta',42.989093,11.872339,bus,2,3,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SAR249_613,Sarteano-Angolo Via Trento,42.987712,11.874653,bus,1,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SAR250_613,Sarteano-Campagna S.P. 21,42.981247,11.878794,bus,1,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SAR282_613,Sarteano-Campagna S.P. 21,42.981503,11.879522,bus,1,2,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SAR283_613,Sarteano-Angolo Via Trieste,42.986556,11.876208,bus,1,2,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SAR284_613,Sarteano-Angolo Via Valverde,42.991136,11.880755,bus,1,1,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SAR285_613,Sarteano-Podere Fonte Pico,42.994348,11.887539,bus,1,1,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SAR286_613,Sarteano-P.Gentile Ss 478,43.000923,11.892463,bus,1,1,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SAR287_613,Sarteano-Palazzo Di Pirro,43.004361,11.894282,bus,1,1,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SAR288_613,Sarteano-Loc.Astrone,43.006554,11.902814,bus,1,2,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SAR289_613,Sarteano-Palazzo Di Pirro,43.003932,11.893644,bus,1,2,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SAR290_613,Sarteano-P.Gentile Ss 478,43.000711,11.891912,bus,1,2,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SAR291_613,Sarteano-Podere Fonte Pico Ss 478,42.994517,11.887778,bus,1,2,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SAR292_613,Sarteano-P.Za Liberta',42.989308,11.872929,bus,2,7,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SAR293_613,Sarteano-Bar I Diavoli,42.990829,11.864388,bus,2,6,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SAR294_613,Sarteano-V.Le Europa Ang V. Adige,42.99372,11.863512,bus,2,6,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SAR295_613,Sarteano-V.Le Europa (Onpi),42.995354,11.862544,bus,2,6,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SAR296_613,Sarteano-Loc. Miralaghi,42.997204,11.861323,bus,2,6,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SAR297_613,Sarteano Miralaghi-Frantoio Tistarelli,42.998619,11.860182,bus,2,7,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SAR389_613,"Sarteano-Campagna Ss. 478 Km. 10,35",42.956769,11.853081,bus,2,3,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SAR390_613,Sarteano-Loc. Spineta Ss 478 Vs Radicof.,42.948545,11.851755,bus,2,3,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SAR391_613,"Sarteano-Bv Fontevetriana (Km. 13,2)",42.93975,11.848619,bus,2,3,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SAR422_613,Sarteano-Bv Fontevetriana,42.939838,11.849026,bus,2,2,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SAR423_613,Sarteano-Loc. Spineta Ss 478 Vs Sarteano,42.948342,11.851783,bus,2,2,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SAR424_613,"Sarteano-Campagna Ss. 478 Km. 10,3",42.957281,11.852945,bus,2,2,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SAR429_613,Bv. Palazzo Tosoni,42.975216,11.869376,bus,1,1,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SAR615_613,Sarteano-Ss 478 Km 9,42.971068,11.860092,bus,2,3,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SAR616_613,Sarteano-Ss 478 Km 8.9,42.970635,11.861048,bus,2,2,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SAR621_613,Sarteano-Piazza Bargagli,42.989392,11.869401,bus,3,8,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SBA509_613,Podere Casanova,42.872844,11.866593,bus,1,3,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SBA511_613,"Celle Sul Rigo-Loc. Palombaio Km. 9,5",42.864242,11.830377,bus,1,3,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SBA512_613,Celle Sul Rigo-Loc. Pianetto,42.862228,11.822459,bus,1,3,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SBA513_613,Celle Sul Rigo,42.863257,11.822406,bus,1,8,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SBA514_613,Celle Sul Rigo-Loc. Pianetto,42.862174,11.822568,bus,1,5,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SBA515_613,"Celle Sul Rigo-Loc. Palombaio Km. 9,5",42.864379,11.830838,bus,1,5,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SBA517_613,Ponte A Rigo - Consorzio,42.824851,11.775069,bus,1,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SBA518_613,Ponte A Rigo,42.824982,11.775824,bus,1,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SBA520_613,Podere Casa Del Piano,42.872845,11.866689,bus,1,5,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SBA521_613,San Casciano-Bivio Fighine,42.871877,11.876772,bus,1,9,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SBA522_613,S.Casciano Bagni-V.Le Gramsci (Bv Terme),42.870372,11.876865,bus,1,9,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SBA523_613,S. Casciano Bagni-Viale Roma,42.867743,11.876835,bus,1,9,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SBA524_613,"S. Casciano Bagni-Viale Roma, 23 (Banca)",42.866737,11.875642,bus,1,9,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SBA525_613,San Casciano Bagni Capolinea,42.864285,11.877293,bus,1,10,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SBA526_613,"S. Casciano Bagni-Viale Roma, 13",42.866899,11.875827,bus,1,9,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SBA527_613,S.Casciano Bagni-V.Le Roma Ang V.Allende,42.867856,11.87768,bus,1,9,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SBA528_613,S.Casciano Bagni-Piazzale Del Ponte,42.870374,11.877197,bus,1,9,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SBA529_613,San Casciano-Bivio Fighine,42.872136,11.876874,bus,1,9,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SBA536_613,Palazzone-Loc. Podernuovo,42.897189,11.936976,bus,1,6,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SBA537_613,"Palazzone-Loc. Il Sasso Km. 1,6",42.894535,11.938476,bus,1,6,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SBA538_613,"Palazzone Al Km 1,8 Sp 82",42.891574,11.937905,bus,1,6,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SBA539_613,"Palazzone-Via Piana, 3",42.891199,11.936883,bus,1,6,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SBA540_613,Palazzone-Via Della Sala (Ang. V. Piana),42.886064,11.933119,bus,1,6,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SBA541_613,Stabbiano-Piazzale Capolinea,42.880106,11.937944,bus,1,5,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SBA542_613,Stabbiano (2 Fermata),42.881351,11.937126,bus,1,4,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SBA543_613,Stabbiano-Ang. Inizio Circonvallazione,42.882009,11.934128,bus,1,4,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SBA544_613,"Palazzone Al Km 1,8 Sp 82",42.891706,11.938201,bus,1,6,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SBA545_613,"Palazzone-Loc. Il Sasso Km. 1,5",42.894595,11.939632,bus,1,6,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SBA546_613,Palazzone-Loc. Podernuovo,42.897417,11.936877,bus,1,6,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SBA617_613,S.Casciano-Dir Celle Sul Rigo Ss 321,42.866238,11.840102,bus,1,3,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SBA618_613,S.Casciano-Dir Chiusi Dd 321,42.866166,11.840278,bus,1,5,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SEG077_613,Podere La Lama,42.911746,11.561415,bus,1,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SEG079_613,Bv. Pescina,42.922788,11.564201,bus,1,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SEG081_613,Seggiano Cimitero,42.926788,11.564712,bus,1,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SEG082_613,Seggiano Cimitero,42.92655,11.564947,bus,1,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SEG084_613,Seggiano La Fonte,42.928544,11.560835,bus,1,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SEG085_613,Seggiano Comune,42.928403,11.558911,bus,1,2,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SEG088_613,Potentino,42.933043,11.555175,bus,1,1,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SEG089_613,Potentino,42.932283,11.555169,bus,1,1,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SEG090_613,Poggio Ferro Di Seggiano,42.939365,11.54926,bus,1,1,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SEG091_613,Poggio Di Seggiano,42.951531,11.565845,bus,1,1,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SEG092_613,Poggio Di Seggiano,42.951578,11.566209,bus,1,1,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SEG095_613,Case Capraia,42.910941,11.584427,bus,2,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SEG096_613,Case Capraia,42.910885,11.584165,bus,2,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SEG097_613,Pescina Bv. Montagna,42.914872,11.584963,bus,2,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SEG098_613,Pescina Bv. Montagna,42.915032,11.584863,bus,2,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SEG099_613,Pescina Hotel,42.917034,11.5861,bus,2,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SEG100_613,Pescina Hotel,42.91682,11.585996,bus,2,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SEG101_613,Pescina,42.919183,11.587718,bus,2,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SEG102_613,Pescina,42.91926,11.587631,bus,2,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SEG103_613,Pizzeria Luca,42.921461,11.589091,bus,2,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SEG104_613,Pizzeria Luca,42.921407,11.589014,bus,2,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SEG105_613,Case Del Beppacciolo,42.927004,11.5948,bus,2,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SEG106_613,Case Del Beppacciolo,42.926978,11.594696,bus,2,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SEG107_613,Trefonti,42.930225,11.597427,bus,2,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SEG108_613,Trefonti,42.930332,11.597387,bus,2,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SEG109_613,Altori,42.927516,11.620276,bus,2,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SEG110_613,Altori,42.928022,11.620493,bus,2,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SFI001_613,Casa Fioravanti,42.842171,11.628355,bus,1,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SFI002_613,C. Fioravanti - H. Fungo,42.842203,11.628168,bus,1,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SFI003_613,Faggia,42.842099,11.625248,bus,1,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SFI004_613,Faggia,42.841982,11.624972,bus,1,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SFI005_613,Bagnolo Bianchi,42.840321,11.619957,bus,1,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SFI006_613,Bagnolo Bianchi,42.840248,11.619771,bus,1,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SFI007_613,Bagnolo,42.840624,11.615656,bus,1,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SFI008_613,Bagnolo,42.840818,11.615532,bus,1,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SFI009_613,Fonte Spilli,42.842776,11.608508,bus,1,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SFI010_613,Fonte Spilli,42.842863,11.608912,bus,1,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SFI011_613,Marroneto Rettilineo,42.839084,11.602662,bus,1,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SFI012_613,Marroneto Rettilineo,42.838844,11.601962,bus,1,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SFI013_613,Marroneto,42.838011,11.59927,bus,1,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SFI014_613,Marroneto,42.838143,11.598817,bus,1,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SFI015_613,Marroneto Pacini,42.837623,11.597076,bus,1,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SFI016_613,Marroneto Pacini,42.837289,11.596211,bus,1,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SFI017_613,Marroneto Adorno,42.835807,11.593941,bus,1,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SFI018_613,Marroneto Adorno,42.835758,11.593462,bus,1,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SFI019_613,S.Fiora San Rocco,42.835887,11.589459,bus,1,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SFI020_613,S.Fiora San Rocco,42.835835,11.589719,bus,1,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SFI021_613,Santa Fiora Scuole Medie,42.835847,11.587582,bus,1,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SFI022_613,Santa Fiora Scuole Medie,42.835861,11.587013,bus,1,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SFI023_613,S.Fiora Stadio,42.834853,11.585784,bus,1,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SFI024_613,Santa Fiora Martiri Niccioleta,42.834378,11.584107,bus,1,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SFI025_613,Santa Fiora Centrale,42.832521,11.585014,bus,1,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SFI026_613,S.Fiora Cimitero,42.833384,11.581773,bus,1,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SFI027_613,S.Fiora Cimitero,42.83324,11.581822,bus,1,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SFI028_613,San Bastiano,42.838055,11.577708,bus,1,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SFI029_613,San Bastiano,42.837902,11.577811,bus,1,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SFI030_613,San Bastiano Pascoli,42.842126,11.574887,bus,1,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SFI031_613,San Bastiano Marconi,42.843226,11.573838,bus,1,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SFI032_613,Meleto,42.845543,11.573215,bus,1,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SFI033_613,Marconi,42.846503,11.572423,bus,1,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SFI034_613,Bagnore,42.846941,11.567103,bus,1,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SFI035_613,Bagnore,42.846832,11.567258,bus,1,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SFI036_613,Unibon,42.848864,11.563421,bus,1,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SFI037_613,Unibon,42.848631,11.563568,bus,1,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SFI038_613,Libero,42.851749,11.561414,bus,1,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SFI039_613,Libero,42.851377,11.561602,bus,1,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SIN009_613,Sinalunga Paese,43.212684,11.73504,bus,3,31,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SIN010_613,Bettolle Piazza Del Popolo,43.208521,11.801997,bus,2,47,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SIN023_613,Via Voltella,43.211983,11.760961,bus,1,2,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SIN074_613,Via Gramsci (Ex Inam),43.214088,11.741272,bus,3,18,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SIN075_613,"Via Gramsci, N.C. 39",43.214313,11.741818,bus,3,18,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SIN076_613,"Via Matteotti, N.C. 34",43.21103,11.738128,bus,3,18,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SIN077_613,"Via Matteotti, N.C. 32",43.21107,11.738335,bus,3,18,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SIN085_613,Via Piave N.C. 12,43.21689,11.747196,bus,1,2,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SIN086_613,Via Piave N.C. 70,43.219015,11.750739,bus,1,2,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SIN087_613,Via Piave N.C. 112,43.220657,11.754152,bus,1,2,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SIN088_613,Via Piave N.C. 81,43.220593,11.753806,bus,1,1,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SIN089_613,Via Piave N.C. 43,43.219003,11.750482,bus,1,1,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SIN090_613,Via Piave N.C. 11,43.216581,11.746918,bus,1,1,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SIN121_613,Sinalunga Bivio Lucignano,43.222652,11.742687,bus,1,2,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SIN189_613,Rigomagno Stazione,43.256959,11.70676,bus,1,2,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SIN208_613,Rigomagno,43.257103,11.706559,bus,1,2,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SIN322_613,Sinalunga Op.B.Lucignano,43.222769,11.742746,bus,1,2,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SIN503_613,Scrofiano,43.231116,11.715072,bus,1,4,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SIN718_613,Bv. Petriolo (Fratta),43.188644,11.75954,bus,1,7,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SIN719_613,Bv. Amorosa,43.194434,11.747914,bus,1,7,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SIN720_613,"Bv. Rigaiolo, 241",43.201118,11.743435,bus,1,7,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SIN721_613,Sinalunga-Loc. Capacciola N.C. 186,43.207869,11.744352,bus,1,7,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SIN722_613,Sinalunga-Via Trieste Incr. Via S.Elena,43.21285,11.744083,bus,1,7,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SIN727_613,Sinalunga-Via Trento N.C. 85,43.214908,11.746853,bus,2,13,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SIN728_613,Sinalunga-Via Trento N.C. 59,43.214796,11.749835,bus,2,13,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SIN729_613,Sinalunga-Via Trento N.C. 2,43.214281,11.754378,bus,2,13,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SIN730_613,Sinalunga-Via Trento Incr. V. Voltella,43.213467,11.758651,bus,3,14,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SIN731_613,Sinalunga-Via Puso N.C. 96,43.212768,11.764484,bus,2,13,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SIN732_613,Sinalunga-Via Puso N.C. 54 Fornace,43.212157,11.767771,bus,2,13,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SIN733_613,Guazzino-Via Boito N.C. 33,43.209891,11.777313,bus,2,13,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SIN734_613,Guazzino-Via Boito Incr. Fornaci Tempora,43.211311,11.779624,bus,2,13,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SIN735_613,"Guazzino-V. Trasimeno, 15 Scuole",43.211385,11.785858,bus,2,13,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SIN736_613,Guazzino-Via Gramsci Nc 38,43.21045,11.788252,bus,2,13,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SIN737_613,Guazzino-Via Gramsci Nc 17,43.209365,11.790566,bus,2,13,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SIN738_613,Bettolle-Via Siena Cimitero,43.207982,11.795218,bus,2,13,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SIN739_613,"Bettolle-Via Siena, 23",43.206997,11.800352,bus,2,13,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SIN740_613,Bettolle-Via Siena N.C. 2 Stadio,43.206551,11.802477,bus,2,13,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SIN742_613,"Bettolle-V. Rimembranza, 4 Ingr. Stadio",43.20576,11.803021,bus,2,11,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SIN743_613,Bettolle-V. Togliatti N.C. 50 (Casato),43.200985,11.807003,bus,2,11,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SIN744_613,Bettolle-V. Togliatti N.C. 72,43.198203,11.807555,bus,2,11,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SIN764_613,Bettolle-V. Togliatti N.C. 51,43.198326,11.807684,bus,2,10,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SIN765_613,Bettolle-Via Togliatti Ang. Via Serrati,43.201184,11.806981,bus,2,10,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SIN766_613,"Bettolle-V. Togliatti, 5 Davanti Scuole",43.205925,11.803031,bus,2,10,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SIN767_613,Bettolle-Via Siena N.C. 2 Stadio,43.206609,11.802267,bus,2,15,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SIN768_613,Bettolle-Via Siena Incr V. Modena,43.207102,11.800272,bus,2,15,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SIN769_613,Bettolle-Via Siena Cimitero,43.208137,11.794852,bus,2,15,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SIN770_613,Guazzino-Via Gramsci,43.209229,11.790979,bus,2,15,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SIN771_613,"Guazzino-Via Gramsci, 31",43.210648,11.787992,bus,2,15,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SIN772_613,"Guazzino-V. Trasimeno, 12 Scuole",43.21157,11.785652,bus,2,15,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SIN773_613,Guazzino-Via Boito Incr. Fornaci Tempora,43.211154,11.779261,bus,2,15,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SIN774_613,Guazzino-Via Boito N.C 78,43.20981,11.777117,bus,2,15,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SIN775_613,Sinalunga-Via Puso N.C. 86 Fornace,43.212601,11.766735,bus,2,15,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SIN776_613,Sinalunga-Via Puso N.C. 80,43.21282,11.764389,bus,2,15,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SIN777_613,"Sinalunga-Via Trento, 155 Bar Ciombe",43.213605,11.75835,bus,3,16,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SIN778_613,Sinalunga-Via Trento Dep.Sip,43.214399,11.75416,bus,2,15,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SIN779_613,Sinalunga-Via Trento N.C. 155,43.214858,11.749501,bus,2,15,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SIN780_613,Sinalunga-Via Trento N.C. 59,43.214974,11.746541,bus,2,15,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SIN783_613,"Sinalunga-V. Trieste, 236",43.212686,11.743985,bus,1,5,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SIN784_613,Sinalunga-Loc. Capacciola N.C. 200,43.207717,11.744204,bus,1,5,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SIN785_613,Bv. Rigaiolo,43.201211,11.743203,bus,1,4,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SIN786_613,Bv. Amorosa,43.194473,11.747617,bus,1,5,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SIN796_613,Bv. Scrofiano,43.237278,11.726242,bus,1,2,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SIN797_613,Bv. Farnetella,43.248105,11.71759,bus,1,2,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SIN798_613,Rigomagno Bivio,43.252331,11.710463,bus,1,2,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SIN813_613,Rigomagno Bivio,43.2523,11.710507,bus,1,2,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SIN814_613,Bv. Farnetella,43.247935,11.717675,bus,1,2,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SIN815_613,Bv. Scrofiano,43.237364,11.726097,bus,1,2,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SIN816_613,Sinalunga F.S.,43.21604,11.744354,bus,3,50,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SIN824_613,Fontecieca,43.23087,11.73035,bus,1,2,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SIN825_613,Fontecieca Verso Siena,43.232048,11.729871,bus,1,2,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SIN830_613,Rigaiolo-Loc. Le Moricce,43.201794,11.741387,bus,1,1,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SIN831_613,Rigaiolo,43.200631,11.736,bus,1,1,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SIN833_613,Sinalunga V. Turati,43.217969,11.755264,bus,1,1,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SIN834_613,V.Casalpiano,43.21528,11.757049,bus,1,1,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SIN835_613,V.Casalpiano,43.215446,11.75706,bus,1,1,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SIN912_613,Bv. Scrofiano,43.235353,11.727368,bus,1,4,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SIN913_613,Scrofiano-Podere S. Pietro N.C. 37,43.235243,11.722228,bus,1,4,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SIN914_613,Scrofiano-La Casina N.C. 12,43.233192,11.717596,bus,1,4,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SIN916_613,Farnetella-Loc. Palazzo N.C. 49,43.247853,11.716939,bus,1,4,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SIN917_613,Farnetella N.C. 40,43.246277,11.712398,bus,1,4,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SIN918_613,Farnetella-(Madonnina),43.244264,11.709941,bus,1,4,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SIN919_613,Farnetella,43.243474,11.706825,bus,1,4,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SIN920_613,Farnetella-Via Del Sole (Capolinea),43.243406,11.702656,bus,1,4,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SIN923_613,"Rigomagno St. Km 0,85 Sp 11/A",43.259607,11.71147,bus,1,2,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SIN924_613,Rigomagno-Via S. Martino,43.262447,11.713005,bus,1,2,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SIN925_613,Rigomagno-V. S.Martino Casa Salvadori,43.262402,11.709415,bus,1,2,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SIN926_613,Rigomagno-Via S. Martino,43.262701,11.708592,bus,1,2,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SIN927_613,"Rigomagno-V. S.Martino Loc.Boschetto,65",43.263575,11.705868,bus,1,2,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SIN928_613,Rigomagno-V. S.Martino Loc. La Doccia,43.265546,11.700965,bus,1,2,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SIN929_613,Rigomagno-V. S.Martino Loc. Cimitero,43.265095,11.695078,bus,1,2,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SIN930_613,Rigomagno (Capolinea),43.262687,11.695838,bus,1,4,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SIN931_613,Sinalunga Via Trieste,43.219465,11.744162,bus,1,2,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SIN932_613,Sinalunga Via Trieste,43.219532,11.744331,bus,1,2,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SIN943_613,Rigomagno-V. S.Martino Loc. Cimitero,43.265206,11.695162,bus,1,2,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SIN944_613,Rigomagno-V. S.Martino Loc. La Doccia,43.265479,11.701142,bus,1,2,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SIN945_613,"Rigomagno-V. S.Martino Loc.Boschetto,65",43.263526,11.706058,bus,1,2,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SIN946_613,Rigomagno-Via S. Martino,43.262392,11.708315,bus,1,2,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SIN947_613,Rigomagno-V. S.Martino Casa Salvadori,43.26233,11.709589,bus,1,2,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SIN948_613,Rigomagno-Via S.Martino Incr. Lucignano,43.262398,11.713197,bus,1,2,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SIN949_613,"Rigomagno St. Km 0,80 Sp 11/A",43.259584,11.711303,bus,1,2,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SIN952_613,Farnetella-Podere Caselle,43.243376,11.706981,bus,1,4,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SIN953_613,Farnetella-Podere Vignoli,43.244304,11.710164,bus,1,4,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SIN954_613,Farnetella-Nc 41,43.246263,11.712619,bus,1,4,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SIN955_613,Farnetella-Loc. Palazzo N.C. 51,43.247912,11.717288,bus,1,2,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SIN956_613,Scrofiano,43.23306,11.717667,bus,1,4,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SIN957_613,"Scrofiano-Podere S. Giovanni, 41",43.235159,11.722363,bus,1,4,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SIN958_613,Bv. Scrofiano-Podere S.Giovannii,43.234654,11.726715,bus,1,4,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SQO020_613,Bv. Fornaci,43.049384,11.622597,bus,1,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SQO216_613,Via Matteotti,43.057558,11.605932,bus,1,1,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SQO387_613,S.Quirico Via Dei Fossi,43.058799,11.60648,bus,1,1,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SQO519_613,Bagno Vignoni Centro,43.028434,11.619257,bus,2,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SQO587_613,Bagno Vignoni Bivio,43.028864,11.625843,bus,2,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SQO590_613,San Quirico D'Orcia - Didtr. Ip,43.054553,11.608986,bus,2,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SQO591_613,San Quirico D'Orcia - Didtr. Ip,43.054955,11.609221,bus,1,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SQO802_613,Scuole,43.057013,11.607571,bus,1,1,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SQO803_613,S.Quirico V.S.Di Pietro,43.058795,11.60122,bus,2,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SQO804_613,S.Quirico V.S.Di Pietro,43.057065,11.602578,bus,2,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SQO805_613,S.Quirico V.S.Di Pietro,43.057238,11.602096,bus,1,1,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SQO806_613,Via Matteotti,43.057504,11.606088,bus,2,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SQO807_613,S.Quirico V.Dei Fossi,43.059047,11.606364,bus,2,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SQO842_613,San Quirico D'Orcia Opp. Rist. Garibaldi,43.059213,11.608664,bus,1,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SQO866_613,S Quirico,43.058672,11.601377,bus,1,1,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,SQO992_613,San Quirico D'Orcia Ristorante Garibaldi,43.059607,11.608221,bus,2,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,TRT155_613,Str.Pienza Pod. Poggio Colombo,43.106789,11.723951,bus,1,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,TRT190_613,Torrita V.Lauretana Sud,43.167533,11.78395,bus,1,8,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,TRT192_613,Torrita V.Lauretana Sud,43.167718,11.784045,bus,1,9,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,TRT283_613,Torrita,43.169232,11.776057,bus,2,17,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,TRT284_613,Torrita P.Za Del Cadia,43.170034,11.782937,bus,2,19,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,TRT303_613,Torrita-P.Zza Del Cadia,43.170116,11.783,bus,1,8,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,TRT304_613,Torrita-V.Mazzini N.C. 47 (Carabinieri),43.16934,11.776062,bus,2,19,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,TRT374_613,Str.Pienza Borghetto,43.101851,11.724201,bus,1,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,TRT375_613,Str.Pienza Biv.Montefollon,43.108107,11.720276,bus,1,0,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,TRT704_613,Abbadia Di Mp-Loc. Poggio Saragio,43.154123,11.793624,bus,1,9,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,TRT705_613,Torrita-Loc. Confino,43.158149,11.791375,bus,1,9,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,TRT706_613,"Torrita-V.Laur.Sud, Refenero",43.165462,11.785188,bus,1,9,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,TRT709_613,Torrita-Stadio Incr. Via I Maggio,43.170156,11.780648,bus,2,19,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,TRT711_613,La Marmora,43.167569,11.774266,bus,2,16,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,TRT712_613,Torrita-Via Gioco Del Pallone,43.165648,11.771382,bus,2,16,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,TRT713_613,Torrita-Loc. Il Cavone (Capolinea),43.162629,11.76624,bus,1,1,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,TRT714_613,Torrita-Via Lauretana Nord Nc 2,43.168823,11.774937,bus,1,5,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,TRT715_613,Torrita-Via Lauretana Nord Nc 78,43.171762,11.774206,bus,1,7,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,TRT716_613,Torrita-Bv. Caselle,43.180519,11.771023,bus,1,7,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,TRT717_613,Torrita-Loc. Guardavalle Nc.101,43.184556,11.767535,bus,1,7,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,TRT745_613,Bettolle-Trav. Vald.Est La Foenna,43.193262,11.805806,bus,2,11,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,TRT746_613,"Torrita-Trav. Vald. Est, N.C. 156",43.188675,11.802162,bus,2,11,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,TRT747_613,"Torrita-Trav. Vald. Est, N.C. 99",43.18199,11.794397,bus,2,11,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,TRT748_613,"Torrita-Trav. Vald. Est, N.C. 81",43.180276,11.790994,bus,2,11,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,TRT749_613,"Torrita-Trav. Vald. Est, N.C. 43",43.178856,11.788685,bus,2,11,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,TRT750_613,"Torrita-Via Mazzini, 241",43.174369,11.785657,bus,2,13,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,TRT751_613,"Torrita-Via Mazzini, 183 P.Zza Chiesa",43.171929,11.783629,bus,2,13,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,TRT752_613,Il Cavone,43.16278,11.766809,bus,2,23,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,TRT753_613,"Torrita-Trav. Vald. Ovest, N.C.35 Rist",43.16482,11.77031,bus,2,16,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,TRT754_613,La Marmora,43.167698,11.774579,bus,2,16,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,TRT756_613,"Torrita-Via Mazzini, 75 Campo Sportivo",43.170098,11.781049,bus,2,17,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,TRT757_613,Torrita-Via Grosseto,43.169773,11.783972,bus,2,12,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,TRT759_613,"Torrita-Trav. Vald. Est, N.C. 54",43.179065,11.788999,bus,2,10,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,TRT760_613,"Torrita-Trav. Vald. Est, N.C. 63",43.180192,11.791147,bus,2,10,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,TRT761_613,Torrita-Trav. Vald. Est,43.182067,11.794736,bus,2,10,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,TRT762_613,Torrita-Trav. Vald. Est Loc. La Quercia,43.188826,11.802404,bus,2,10,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,TRT763_613,Bettolle-Trav. Vald.Est La Foenna,43.193307,11.805998,bus,2,10,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,TRT787_613,Bv. Petriolo (Fratta),43.189192,11.75828,bus,1,5,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,TRT788_613,Torrita-Loc. Guardavalle Nc.108,43.184342,11.767668,bus,1,5,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,TRT789_613,Torrita-Bv. Caselle,43.180267,11.771023,bus,1,5,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,TRT790_613,"Torrita-Via Lauretana Nord, 33 Le Fonti",43.171557,11.774127,bus,1,5,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,TRT791_613,"Torrita-Via Lauretana Nord, 43",43.168759,11.774771,bus,1,3,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,TRT794_613,Torrita-Via Lauretana Sud (Curvone),43.163817,11.784547,bus,1,8,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,TRT795_613,Torrita-Loc. Confino,43.157949,11.791451,bus,1,8,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,TRT800_613,Torrita F.S.,43.174174,11.787405,bus,2,13,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,TRT803_613,Torrita-Podere La Croce Sp 15,43.162326,11.759859,bus,1,1,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,TRT804_613,Torrita-Podere La Casella Sp 15,43.162881,11.757598,bus,1,1,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,TRT805_613,Torrita-Podere Il Maggiolino Sp 15,43.157508,11.752822,bus,1,1,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,TRT806_613,Torrita-Podere Palazzeta Sp 15,43.147506,11.7387,bus,1,1,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,TRT807_613,Torrita-Agriturismo Vigna Sp 15,43.145546,11.737713,bus,1,1,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,TRT808_613,Torrita-Scuole Campoccoli Sp 15,43.139702,11.736135,bus,1,1,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,TRT809_613,Botteghino Di Montefollonico Sp 15,43.134632,11.729766,bus,1,1,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,TRT810_613,Bv. Montepulciano-Podere Palazzolo,43.129729,11.727896,bus,1,1,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,TRT811_613,Montefollonico-V.Del Giglio Pod. Paolino,43.130081,11.733348,bus,1,1,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,TRT812_613,"Montefollonico-V. Del Giglio,25",43.125604,11.742436,bus,1,1,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,TRT813_613,"Montefollonico-V. Del Giglio,5",43.126986,11.742807,bus,1,1,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,TRT814_613,"Montefollonico-V. Del Giglio,17",43.1273,11.7451,bus,1,1,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,TRT815_613,Montefollonico-Via Della Madonna,43.125744,11.744102,bus,1,1,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,TRT816_613,Montefollonico-V. Del Giglio,43.127437,11.745015,bus,1,1,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,TRT817_613,"Montefollonico-V. Del Giglio, 7",43.126931,11.742668,bus,1,1,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,TRT818_613,"Montefollonico-V. Del Giglio, 29",43.125553,11.742311,bus,1,1,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,TRT819_613,Montefollonico-V.Del Giglio Pod. Paolino,43.130168,11.73327,bus,1,1,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,TRT820_613,Bv. Montefollonico,43.12982,11.728022,bus,1,1,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,TRT821_613,Botteghino Di Montefollonico Sp 15,43.134749,11.729959,bus,1,1,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,TRT822_613,Torrita-Scuole Campoccoli Sp 15,43.13955,11.736093,bus,1,1,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,TRT823_613,Torrita-Podere Palazzeta Sp 15,43.146554,11.738767,bus,1,1,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,TRT824_613,Torrita-Ex Discarica Sp 15,43.154629,11.748026,bus,1,1,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,TRT825_613,Torrita-Podere Il Maggiolino Sp 15,43.157484,11.75307,bus,1,1,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,TRT826_613,Torrita-Podere La Casella Sp 15,43.162899,11.757786,bus,1,1,0
+tld-7009,Autolinee Toscane - Emg Extraurbano Siena,TRT827_613,Torrita-Podere La Croce Sp 15,43.162211,11.759958,bus,1,1,0

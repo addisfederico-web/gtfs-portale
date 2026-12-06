@@ -1,0 +1,968 @@
+id_feed,gestore,id_fermata,nome,lat,lon,mezzi,linee,partenze_feriale,partenze_domenica
+tld-576,CTM SpA Cagliari,AB0109,Abruzzi (angolo Campeda),39.240553,9.100725,bus,7,439,195
+tld-576,CTM SpA Cagliari,AB0110,Abruzzi (fronte Campeda),39.240581,9.100533,bus,8,407,196
+tld-576,CTM SpA Cagliari,AB0894,Abruzzi (chiesa),39.238221,9.09976,bus,10,396,198
+tld-576,CTM SpA Cagliari,AD0183,Diaz (Hotel),39.205005,9.13419,bus,4,83,64
+tld-576,CTM SpA Cagliari,AD0241,Diaz (angolo Siracusa),39.205306,9.133015,bus,4,84,62
+tld-576,CTM SpA Cagliari,AD0274,Diaz (Hotel Mediterraneo),39.207704,9.123942,bus,4,83,64
+tld-576,CTM SpA Cagliari,AD0275,Diaz (angolo Bottego),39.208119,9.123551,bus,4,84,62
+tld-576,CTM SpA Cagliari,AD0278,Diaz (angolo Caboto),39.206188,9.125935,bus,4,83,64
+tld-576,CTM SpA Cagliari,AD0279,Diaz (angolo Ancona),39.206589,9.125702,bus,4,84,62
+tld-576,CTM SpA Cagliari,AD0282,Diaz (fronte Fiera),39.205653,9.12956,bus,4,84,62
+tld-576,CTM SpA Cagliari,AD0283,Diaz (Fiera),39.205272,9.131187,bus,4,83,64
+tld-576,CTM SpA Cagliari,AD0298,Diaz (fronte Amsicora),39.204735,9.13801,bus,4,83,64
+tld-576,CTM SpA Cagliari,AD0917,Diaz (parcheggi Fiera),39.205677,9.12749,bus,4,83,64
+tld-576,CTM SpA Cagliari,AF0613,Africa (fronte Manin),39.294361,8.9914,bus,6,144,40
+tld-576,CTM SpA Cagliari,AF1166,Africa (fronte Iglesias),39.297546,8.998911,bus,7,98,39
+tld-576,CTM SpA Cagliari,AF1170,Africa (angolo Porto Torres),39.298006,8.995356,bus,6,144,40
+tld-576,CTM SpA Cagliari,AF1176,Africa (angolo Iglesias),39.297413,8.998885,bus,6,144,40
+tld-576,CTM SpA Cagliari,AF1177,Africa (angolo Cipro),39.297758,8.994889,bus,7,98,39
+tld-576,CTM SpA Cagliari,AG0583,Istituto Agrario,39.266377,9.066573,bus,1,5,0
+tld-576,CTM SpA Cagliari,AG0720,Autonomia Regionale (prima fermata),39.242773,9.275197,bus,2,33,32
+tld-576,CTM SpA Cagliari,AG0721,Autonomia Regionale (angolo delle Camelie),39.235873,9.278,bus,2,33,32
+tld-576,CTM SpA Cagliari,AG0722,Autonomia Regionale (angolo Pittori Europei),39.238777,9.27663,bus,2,33,32
+tld-576,CTM SpA Cagliari,AG0723,Autonomia Regionale (angolo Palma Fiorita),39.239142,9.276603,bus,2,33,32
+tld-576,CTM SpA Cagliari,AG0724,Autonomia Regionale (quarta fermata),39.232616,9.27952,bus,2,33,32
+tld-576,CTM SpA Cagliari,AG0725,Autonomia Regionale (Cava),39.232904,9.279488,bus,2,33,32
+tld-576,CTM SpA Cagliari,AG0726,Autonomia Regionale (angolo Cixerri),39.228281,9.281548,bus,2,33,32
+tld-576,CTM SpA Cagliari,AG0727,Autonomia Regionale (civico 46),39.228621,9.28157,bus,2,33,32
+tld-576,CTM SpA Cagliari,AG0736,Autonomia Regionale (angolo Menta Fiorita),39.236008,9.27804,bus,2,33,32
+tld-576,CTM SpA Cagliari,AG0770,Autonomia Regionale (fronte civico 30),39.224165,9.28348,bus,2,33,32
+tld-576,CTM SpA Cagliari,AG0771,Autonomia Regionale (civico 30),39.224179,9.283655,bus,2,33,32
+tld-576,CTM SpA Cagliari,AG0819,Argentina (scuola),39.262939,9.134305,bus,2,138,73
+tld-576,CTM SpA Cagliari,AG0820,Argentina (angolo San Fulgenzio),39.261631,9.131709,bus,2,138,73
+tld-576,CTM SpA Cagliari,AG0852,Autonomia Regionale (settima fermata),39.242538,9.275389,bus,2,33,32
+tld-576,CTM SpA Cagliari,AG1129,Segni (fronte Torre delle Stelle),39.256005,9.126334,bus,1,61,22
+tld-576,CTM SpA Cagliari,AG1130,Argiolas (angolo Biancamano),39.252371,9.128271,bus,1,61,22
+tld-576,CTM SpA Cagliari,AG1154,Segni (fronte Putzolu),39.258327,9.124436,bus,1,61,22
+tld-576,CTM SpA Cagliari,AG1155,Argiolas (angolo Principe di Napoli),39.249659,9.128566,bus,1,61,22
+tld-576,CTM SpA Cagliari,AG2075,delle Agavi (civico 63B),39.259695,9.11734,bus,2,102,56
+tld-576,CTM SpA Cagliari,AG2162,Segni (ang. via dei Fiori),39.260993,9.121103,bus,1,61,22
+tld-576,CTM SpA Cagliari,AH1133,Archimede (angolo Avogadro),39.235712,9.130751,bus,1,6,0
+tld-576,CTM SpA Cagliari,AH1145,Archimede (fronte Avogadro),39.235703,9.130891,bus,1,7,0
+tld-576,CTM SpA Cagliari,AI1127,Agavi (fronte Pioppi),39.25808,9.120028,bus,2,102,56
+tld-576,CTM SpA Cagliari,AL0017,Alghero (angolo Sonnino),39.217794,9.122057,bus,3,99,68
+tld-576,CTM SpA Cagliari,AL0018,Alghero (angolo Satta),39.217708,9.121993,bus,2,64,35
+tld-576,CTM SpA Cagliari,AL0184,Alghero (Repubblica),39.216769,9.12405,bus,2,67,36
+tld-576,CTM SpA Cagliari,AL0185,Alghero (angolo Dante),39.216751,9.124414,bus,3,99,68
+tld-576,CTM SpA Cagliari,AM0112,Marongiu (fronte Cimitero San Michele),39.243328,9.102049,bus,2,127,89
+tld-576,CTM SpA Cagliari,AM0170,d'Armi (Ingegneria),39.227853,9.110397,bus,7,255,133
+tld-576,CTM SpA Cagliari,AM0810,Marongiu (Cimitero San Michele),39.243738,9.102234,bus,2,126,89
+tld-576,CTM SpA Cagliari,AM2117,Ampere (angolo Sinnai),39.249323,9.134489,bus,11,317,143
+tld-576,CTM SpA Cagliari,AN0451,Sant'Antonio (angolo Fadda),39.240614,9.194943,bus,4,71,114
+tld-576,CTM SpA Cagliari,AN0682,Sant'Antonio (angolo San Francesco),39.256557,9.173745,bus,1,13,0
+tld-576,CTM SpA Cagliari,AN0700,Sant'Antonio (angolo Liguria),39.241623,9.197943,bus,5,135,156
+tld-576,CTM SpA Cagliari,AN0904,Andorra,39.229381,9.135411,bus,1,176,106
+tld-576,CTM SpA Cagliari,AQ0313,Aquilone (fronte Ostro),39.203717,9.144633,bus,3,106,68
+tld-576,CTM SpA Cagliari,AR0515,S'Arrulloni (Campi Sportivi),39.230853,9.179312,bus,2,35,74
+tld-576,CTM SpA Cagliari,AR0971,S'Arrulloni (angolo Silesu),39.233139,9.184274,bus,1,64,42
+tld-576,CTM SpA Cagliari,AR0973,S'Arrulloni (fronte Silesu),39.233256,9.18419,bus,1,57,0
+tld-576,CTM SpA Cagliari,AR0974,S'Arrulloni (fronte campi sportivi),39.231074,9.179411,bus,2,35,32
+tld-576,CTM SpA Cagliari,AR2041,Is Arenas (angolo Pizzetti),39.232737,9.17885,bus,2,71,32
+tld-576,CTM SpA Cagliari,AS2163,Astri (ang. via delle Felci),39.263255,9.118789,bus,1,61,22
+tld-576,CTM SpA Cagliari,AU0355,Ausonia (angolo Lungo Saline),39.204503,9.16218,bus,4,102,96
+tld-576,CTM SpA Cagliari,AU1142,Binaghi (angolo Aresu),39.254251,9.100433,bus,1,53,36
+tld-576,CTM SpA Cagliari,AU2005,Italia (angolo Dalla Chiesa),39.236511,9.209678,bus,1,64,42
+tld-576,CTM SpA Cagliari,AU2007,Dalla Chiesa (fronte Austria),39.235023,9.21041,bus,1,57,0
+tld-576,CTM SpA Cagliari,AV0144,Sant'Avendrace (fronte Montello),39.232577,9.097618,bus,7,241,129
+tld-576,CTM SpA Cagliari,AV0145,Sant'Avendrace (angolo Montello),39.2325,9.097788,bus,6,229,128
+tld-576,CTM SpA Cagliari,AV0146,Sant'Avendrace (angolo Tirso),39.229607,9.098851,bus,6,239,129
+tld-576,CTM SpA Cagliari,AV0147,Sant'Avendrace (angolo Flumendosa),39.229972,9.098862,bus,6,229,128
+tld-576,CTM SpA Cagliari,AV0148,Sant'Avendrace (angolo Coghinas),39.22738,9.099868,bus,6,239,129
+tld-576,CTM SpA Cagliari,AV0149,Sant'Avendrace (fronte Coghinas),39.227316,9.100055,bus,6,229,128
+tld-576,CTM SpA Cagliari,AX2157,Alenixedda (civico 101),39.225959,9.123785,bus,2,38,32
+tld-576,CTM SpA Cagliari,AZ0209,dell'Abbazia (angolo Conversi),39.221281,9.134159,bus,1,88,53
+tld-576,CTM SpA Cagliari,AZ0210,dell'Abbazia (fronte Conversi),39.221372,9.133989,bus,1,88,53
+tld-576,CTM SpA Cagliari,AZ0211,dell'Abbazia  (angolo Francoforte),39.222915,9.135416,bus,1,88,53
+tld-576,CTM SpA Cagliari,AZ0212,dell'Abbazia (angolo Stoccolma),39.223393,9.135579,bus,1,88,53
+tld-576,CTM SpA Cagliari,AZ2045,delle Azalee (civico 9),39.259819,9.147258,bus,1,14,0
+tld-576,CTM SpA Cagliari,AZ2046,delle Azalee (civico 79),39.261448,9.14906,bus,1,14,0
+tld-576,CTM SpA Cagliari,AZ2137,delle Azalee (fronte civico 79),39.261555,9.149001,bus,6,288,122
+tld-576,CTM SpA Cagliari,AZ2138,delle Azalee (fronte civico 9),39.259879,9.147201,bus,6,288,122
+tld-576,CTM SpA Cagliari,BA0008,Bacaredda (angolo Benedetta),39.227641,9.119975,bus,2,226,125
+tld-576,CTM SpA Cagliari,BA0009,Bacaredda (fronte Benedetta),39.227205,9.119815,bus,4,233,125
+tld-576,CTM SpA Cagliari,BA0010,Bacaredda (San Giovanni),39.226068,9.120362,bus,4,233,125
+tld-576,CTM SpA Cagliari,BA0011,Bacaredda (Conservatorio),39.225279,9.120983,bus,2,226,125
+tld-576,CTM SpA Cagliari,BA0014,Bacaredda (Mercato Civico),39.223328,9.121728,bus,1,138,72
+tld-576,CTM SpA Cagliari,BA0015,Bacaredda (Agenzia delle Entrate),39.221916,9.121482,bus,1,138,72
+tld-576,CTM SpA Cagliari,BA0016,Bacaredda (fronte Gioberti),39.220637,9.12161,bus,2,139,72
+tld-576,CTM SpA Cagliari,BA0813,Bacaredda (angolo Garibaldi),39.219841,9.121886,bus,1,138,72
+tld-576,CTM SpA Cagliari,BA1178,Baronia (angolo Edison),39.295203,9.002769,bus,6,146,40
+tld-576,CTM SpA Cagliari,BC0565,Bosco Cappuccio (San Michele),39.237655,9.098553,bus,1,2,0
+tld-576,CTM SpA Cagliari,BD0846,San Benedetto (piscina),39.231426,9.190219,bus,4,136,52
+tld-576,CTM SpA Cagliari,BD0847,San Benedetto (angolo Atene),39.233051,9.193938,bus,4,136,52
+tld-576,CTM SpA Cagliari,BD0848,San Benedetto (angolo Bonn),39.234569,9.19701,bus,5,200,94
+tld-576,CTM SpA Cagliari,BD0935,San Benedetto (scuole),39.235804,9.199064,bus,4,136,51
+tld-576,CTM SpA Cagliari,BD0936,San Benedetto (angolo Dublino),39.234843,9.197255,bus,4,136,51
+tld-576,CTM SpA Cagliari,BD0937,San Benedetto (angolo Pindemonte),39.233312,9.194156,bus,4,136,51
+tld-576,CTM SpA Cagliari,BD0938,San Benedetto (angolo Parigi),39.231822,9.190766,bus,4,136,51
+tld-576,CTM SpA Cagliari,BD2024,San Benedetto (angolo Fiume),39.235831,9.199472,bus,2,113,76
+tld-576,CTM SpA Cagliari,BE0195,San Benedetto (fronte Buon Pastore),39.221849,9.125861,bus,8,421,174
+tld-576,CTM SpA Cagliari,BE0207,San Benedetto (fronte Poste),39.224437,9.128647,bus,5,218,80
+tld-576,CTM SpA Cagliari,BE0208,San Benedetto (Poste),39.224509,9.12893,bus,5,216,80
+tld-576,CTM SpA Cagliari,BE0217,San Benedetto (Buon Pastore),39.221836,9.126103,bus,7,342,172
+tld-576,CTM SpA Cagliari,BE0678,Bellini (scuole),39.261937,9.167103,bus,1,13,0
+tld-576,CTM SpA Cagliari,BE0679,Bellini (angolo San Martino),39.259838,9.163147,bus,1,13,0
+tld-576,CTM SpA Cagliari,BE2047,delle Begonie (fronte Palestra),39.259241,9.151488,bus,1,14,0
+tld-576,CTM SpA Cagliari,BE2135,delle Begonie (ingresso Parco),39.257653,9.15539,bus,6,288,122
+tld-576,CTM SpA Cagliari,BE2136,delle Begonie (Palestra),39.25928,9.151542,bus,6,288,122
+tld-576,CTM SpA Cagliari,BI0858,Is Guadazzonis (Ospedale),39.209551,9.136754,bus,1,128,72
+tld-576,CTM SpA Cagliari,BI1131,Biasi (fronte ANAS),39.232927,9.126703,bus,1,7,0
+tld-576,CTM SpA Cagliari,BI1192,Biasi (ANAS),39.232914,9.126431,bus,1,6,0
+tld-576,CTM SpA Cagliari,BL1115,Balilla (angolo Bragadin),39.246699,9.124088,bus,1,61,22
+tld-576,CTM SpA Cagliari,BL1122,Balilla (angolo Marmilla),39.24817,9.121612,bus,1,61,22
+tld-576,CTM SpA Cagliari,BM1152,Barracca Manna (fronte Saba),39.255731,9.1173,bus,2,102,56
+tld-576,CTM SpA Cagliari,BM1153,Barracca Manna (angolo Ungaretti),39.254427,9.118459,bus,2,102,56
+tld-576,CTM SpA Cagliari,BM1190,Bembo (fronte chiesa),39.232986,9.130797,bus,1,7,0
+tld-576,CTM SpA Cagliari,BM1191,Bembo (chiesa),39.232928,9.130635,bus,1,6,0
+tld-576,CTM SpA Cagliari,BN0345,Berna (fronte scuola),39.226192,9.134883,bus,1,88,53
+tld-576,CTM SpA Cagliari,BO0266,Bonaria (Banco di Sardegna),39.210841,9.120077,bus,12,485,266
+tld-576,CTM SpA Cagliari,BO0267,Bonaria (fronte Banco di Sardegna),39.211028,9.119543,bus,13,496,264
+tld-576,CTM SpA Cagliari,BO0268,Bonaria (Banca CIS),39.210093,9.12244,bus,12,485,266
+tld-576,CTM SpA Cagliari,BO0269,Bonaria (RAI),39.210247,9.122268,bus,13,496,264
+tld-576,CTM SpA Cagliari,BO0276,Bonaria (Basilica),39.208045,9.12531,bus,2,94,66
+tld-576,CTM SpA Cagliari,BO0277,Bonaria (fronte Basilica),39.207837,9.125314,bus,2,94,66
+tld-576,CTM SpA Cagliari,BO2158,Bonaria (ex Cariplo),39.211584,9.117875,bus,13,492,262
+tld-576,CTM SpA Cagliari,BO2159,Bonaria (fronte ex Cariplo),39.211557,9.117862,bus,12,481,264
+tld-576,CTM SpA Cagliari,BR0466,Brigata Sassari (CTM Point),39.242479,9.181065,bus,14,745,256
+tld-576,CTM SpA Cagliari,BR0503,Brigata Sassari (fronte ex Fornaci),39.246365,9.176917,bus,6,213,104
+tld-576,CTM SpA Cagliari,BR0509,Brigata Sassari (Banca),39.242868,9.180173,bus,6,321,104
+tld-576,CTM SpA Cagliari,BR0914,Brigata Sassari (angolo Lombardia),39.243726,9.179182,bus,7,214,52
+tld-576,CTM SpA Cagliari,BR0916,Brigata Sassari (angolo Milano),39.242926,9.180385,bus,1,0,52
+tld-576,CTM SpA Cagliari,BS0074,Borgo Sant'Elia (fronte Ferrara),39.197202,9.143621,bus,3,91,53
+tld-576,CTM SpA Cagliari,BS0215,San Bartolomeo (Parcheggi),39.200641,9.142239,bus,5,185,119
+tld-576,CTM SpA Cagliari,BS0323,Borgo Sant'Elia (angolo Callas),39.194802,9.142034,bus,3,91,53
+tld-576,CTM SpA Cagliari,BS0324,Borgo Sant'Elia (angolo Ferrara),39.197071,9.143374,bus,3,91,53
+tld-576,CTM SpA Cagliari,BS0325,San Bartolomeo (caserma carabinieri),39.197261,9.144703,bus,5,185,119
+tld-576,CTM SpA Cagliari,BS0326,San Bartolomeo (fronte piazza),39.196041,9.145756,bus,1,0,66
+tld-576,CTM SpA Cagliari,BS0341,Borgo Sant'Elia (fronte Livingstone),39.193181,9.141218,bus,3,91,53
+tld-576,CTM SpA Cagliari,BS0342,Borgo Sant'Elia (fronte Callas),39.194757,9.142193,bus,3,91,53
+tld-576,CTM SpA Cagliari,BS0906,Borgo Sant'Elia (angolo Livingstone),39.192898,9.1409,bus,3,91,53
+tld-576,CTM SpA Cagliari,BT0874,Basilicata (Magistero),39.229742,9.113454,bus,1,41,34
+tld-576,CTM SpA Cagliari,BT0875,Basilicata (scuole),39.22838,9.115402,bus,1,41,34
+tld-576,CTM SpA Cagliari,BU0065,Buoncammino (Polizia),39.222693,9.115906,bus,3,167,68
+tld-576,CTM SpA Cagliari,BU0068,Buoncammino (Anfiteatro Romano),39.224379,9.11479,bus,3,157,69
+tld-576,CTM SpA Cagliari,BU0069,Buoncammino (angolo Belvedere),39.224992,9.114492,bus,4,273,140
+tld-576,CTM SpA Cagliari,BU0070,Buoncammino (fronte Carcere),39.225832,9.112789,bus,4,220,104
+tld-576,CTM SpA Cagliari,BU2000,Italia (portici),39.236379,9.20808,bus,1,57,0
+tld-576,CTM SpA Cagliari,BU2001,Bulgaria (fronte Italia),39.236865,9.208248,bus,1,64,42
+tld-576,CTM SpA Cagliari,BU2025,Buoncammino (ex carcere),39.226779,9.112196,bus,4,220,104
+tld-576,CTM SpA Cagliari,BV0672,Bonorva (angolo Calasetta),39.254812,9.174435,bus,1,13,0
+tld-576,CTM SpA Cagliari,CA0082,Campania (angolo Mattei),39.232521,9.113795,bus,2,108,67
+tld-576,CTM SpA Cagliari,CA0083,Campania (fronte Mattei),39.232319,9.11394,bus,4,158,101
+tld-576,CTM SpA Cagliari,CA0085,Campania (angolo Capitanata),39.233596,9.111774,bus,4,158,101
+tld-576,CTM SpA Cagliari,CA1111,Cagliari (angolo Firenze),39.244544,9.183243,bus,2,64,94
+tld-576,CTM SpA Cagliari,CA1112,Cagliari (angolo Livorno),39.246823,9.186445,bus,2,64,94
+tld-576,CTM SpA Cagliari,CA1187,Caracalla (angolo San Giuliano),39.258317,9.133596,bus,2,35,0
+tld-576,CTM SpA Cagliari,CA1188,Caracalla (angolo Capo d'Orso),39.254534,9.132576,bus,2,35,0
+tld-576,CTM SpA Cagliari,CA1198,Caracalla (fermata Metro),39.252419,9.134278,bus,12,414,165
+tld-576,CTM SpA Cagliari,CA2063,Castelli (civico 19),39.23298,9.106429,bus,1,53,36
+tld-576,CTM SpA Cagliari,CA2064,Castelli (fronte civico 11),39.232635,9.106554,bus,1,53,36
+tld-576,CTM SpA Cagliari,CA2070,Carbonia (civico 7),39.214418,9.119293,bus,1,63,35
+tld-576,CTM SpA Cagliari,CA607,Cagliari (fronte Principe di Piemonte),39.288472,9.003379,bus,1,39,0
+tld-576,CTM SpA Cagliari,CA609,Cagliari (angolo dei Mille),39.29087,8.999425,bus,1,39,0
+tld-576,CTM SpA Cagliari,CA611,Cagliari (angolo Gorizia),39.292168,8.995924,bus,1,39,0
+tld-576,CTM SpA Cagliari,CB0467,Cabras (cantina sociale),39.252605,9.136757,bus,13,353,143
+tld-576,CTM SpA Cagliari,CB0479,Cabras (angolo Italia),39.252461,9.136572,bus,11,354,143
+tld-576,CTM SpA Cagliari,CB0481,Cabras (angolo Monte Marganai),39.250386,9.142123,bus,11,317,143
+tld-576,CTM SpA Cagliari,CB0547,Cabras (Crusaders),39.250217,9.141953,bus,10,321,143
+tld-576,CTM SpA Cagliari,CB0654,Cabras (campi sportivi),39.251037,9.144736,bus,8,317,143
+tld-576,CTM SpA Cagliari,CB0823,Cabras (fronte Polizia Municipale),39.251746,9.139551,bus,11,317,143
+tld-576,CTM SpA Cagliari,CB1251,Cimabue (angolo Diaz),39.247708,9.188384,bus,1,64,42
+tld-576,CTM SpA Cagliari,CB1252,Cimabue (scuole),39.245483,9.190508,bus,1,64,42
+tld-576,CTM SpA Cagliari,CC0012,Cocco Ortu (fronte Mercato),39.223493,9.122321,bus,2,120,85
+tld-576,CTM SpA Cagliari,CC0202,Cocco Ortu (angolo Foscolo),39.223365,9.124492,bus,2,120,85
+tld-576,CTM SpA Cagliari,CD0084,Cadello (angolo dei Falletti),39.234416,9.111591,bus,7,201,101
+tld-576,CTM SpA Cagliari,CD0089,Cadello (fronte parco),39.23582,9.113255,bus,5,146,67
+tld-576,CTM SpA Cagliari,CD0090,Cadello (parco),39.235811,9.113421,bus,3,106,33
+tld-576,CTM SpA Cagliari,CD0091,Cadello (fronte uffici Città Metropolitana),39.23794,9.115903,bus,5,146,67
+tld-576,CTM SpA Cagliari,CD0092,Cadello (uffici Città Metropolitana),39.238484,9.11728,bus,3,106,33
+tld-576,CTM SpA Cagliari,CD0566,Cadello (angolo Monsignor Botto),39.238956,9.117708,bus,5,147,68
+tld-576,CTM SpA Cagliari,CE0863,Curie (angolo Corsica),39.208835,9.136392,bus,1,64,36
+tld-576,CTM SpA Cagliari,CF0042,Carlo Felice (Rinascente),39.215001,9.11099,bus,4,165,94
+tld-576,CTM SpA Cagliari,CF0043,Carlo Felice (Palazzo Civico),39.215498,9.111335,bus,5,262,154
+tld-576,CTM SpA Cagliari,CG0905,Cettigne (angolo Costantinopoli),39.226807,9.136073,bus,1,88,53
+tld-576,CTM SpA Cagliari,CG2132,Cettigne (parcheggi),39.226849,9.136532,bus,1,88,53
+tld-576,CTM SpA Cagliari,CH0955,Chiaramonti,39.257062,9.184715,bus,1,32,0
+tld-576,CTM SpA Cagliari,CH1101,Chiabrera (angolo Stampa),39.232479,9.128825,bus,2,36,0
+tld-576,CTM SpA Cagliari,CH1103,Chiabrera (angolo Rosa),39.232713,9.128753,bus,2,35,0
+tld-576,CTM SpA Cagliari,CI0002,Ciusa (deposito CTM),39.232113,9.121566,bus,3,138,73
+tld-576,CTM SpA Cagliari,CI0003,Ciusa (angolo dei Donoratico),39.231811,9.121566,bus,3,187,107
+tld-576,CTM SpA Cagliari,CI0006,Ciusa (Uffici Città Metropolitana),39.230114,9.120248,bus,4,255,139
+tld-576,CTM SpA Cagliari,CI0007,Ciusa (scuola),39.229434,9.119926,bus,5,253,139
+tld-576,CTM SpA Cagliari,CI0233,Ciusa (fronte San Carlo),39.233351,9.122634,bus,2,137,73
+tld-576,CTM SpA Cagliari,CI0234,Ciusa (angolo San Carlo),39.233112,9.12266,bus,3,187,107
+tld-576,CTM SpA Cagliari,CI0235,Ciusa (angolo Biasi),39.234719,9.123821,bus,3,187,107
+tld-576,CTM SpA Cagliari,CI0236,Ciusa (fronte Biasi),39.235197,9.123823,bus,2,137,73
+tld-576,CTM SpA Cagliari,CI1253,Cimitero (angolo Marconi),39.245253,9.193196,bus,1,64,42
+tld-576,CTM SpA Cagliari,CI1254,Cimitero,39.245258,9.193031,bus,1,0,52
+tld-576,CTM SpA Cagliari,CL0216,Calamattia (angolo Santa Maria Chiara),39.239962,9.120783,bus,2,32,0
+tld-576,CTM SpA Cagliari,CL0337,Calamosca (seconda fermata ),39.19397,9.147989,bus,1,0,66
+tld-576,CTM SpA Cagliari,CL0338,Calamosca (Strada per il Faro),39.189746,9.15011,bus,1,0,66
+tld-576,CTM SpA Cagliari,CL0339,Calamosca (fronte Strada Faro),39.189918,9.150056,bus,1,0,66
+tld-576,CTM SpA Cagliari,CL0340,Calamosca,39.186883,9.151672,bus,1,0,132
+tld-576,CTM SpA Cagliari,CL0370,Calamosca (prima fermata),39.193713,9.148026,bus,1,0,66
+tld-576,CTM SpA Cagliari,CL2169,Calamattia civ.23,39.239982,9.120903,bus,1,41,34
+tld-576,CTM SpA Cagliari,CM0334,Cimitero (cimitero di Bonaria),39.210606,9.123259,bus,4,308,108
+tld-576,CTM SpA Cagliari,CM0597,Carmine (angolo De Sanctis),39.279608,9.021364,bus,7,137,39
+tld-576,CTM SpA Cagliari,CM0598,Carmine (fronte distributore),39.279311,9.021786,bus,6,146,40
+tld-576,CTM SpA Cagliari,CM0599,Carmine (angolo Montale),39.281183,9.017663,bus,7,137,39
+tld-576,CTM SpA Cagliari,CM0600,Carmine (fronte Montale),39.280753,9.018327,bus,6,146,40
+tld-576,CTM SpA Cagliari,CM0601,Carmine (fronte Chiesa),39.282804,9.013704,bus,7,137,39
+tld-576,CTM SpA Cagliari,CM0602,Carmine (Chiesa),39.282637,9.013879,bus,6,146,40
+tld-576,CTM SpA Cagliari,CM0603,Carmine (angolo Manno),39.284531,9.009682,bus,7,137,39
+tld-576,CTM SpA Cagliari,CM0604,Carmine (pressi Hotel Grillo),39.284246,9.010031,bus,6,146,40
+tld-576,CTM SpA Cagliari,CM0605,Carmine (angolo Sardegna),39.286116,9.006804,bus,7,137,39
+tld-576,CTM SpA Cagliari,CM0606,Carmine (prima fermata),39.286143,9.006571,bus,6,146,40
+tld-576,CTM SpA Cagliari,CM0878,Cao di San Marco (Cittadella della Musica),39.226229,9.12143,bus,1,41,34
+tld-576,CTM SpA Cagliari,CM1174,Centro commerciale,39.230887,9.092626,bus,1,19,0
+tld-576,CTM SpA Cagliari,CM2139,Centro Commerciale (direzione Matteotti),39.230909,9.092676,bus,1,19,0
+tld-576,CTM SpA Cagliari,CO0188,dei Conversi (Padre Pio),39.219961,9.13099,bus,1,88,53
+tld-576,CTM SpA Cagliari,CO0189,dei Conversi  (fermata Metro),39.220181,9.131307,bus,1,88,53
+tld-576,CTM SpA Cagliari,CO0458,Colombo (angolo Foscolo),39.234843,9.183627,bus,7,141,84
+tld-576,CTM SpA Cagliari,CO0459,Colombo (angolo Paganini),39.234577,9.183755,bus,7,141,84
+tld-576,CTM SpA Cagliari,CO0460,Colombo (scuole),39.23825,9.180351,bus,8,184,52
+tld-576,CTM SpA Cagliari,CO0461,Colombo (angolo Rossini),39.237415,9.180936,bus,8,205,126
+tld-576,CTM SpA Cagliari,CO0462,Colombo (angolo Meucci),39.240537,9.178261,bus,8,198,84
+tld-576,CTM SpA Cagliari,CO0463,Colombo (angolo Gramsci),39.241025,9.177619,bus,8,205,126
+tld-576,CTM SpA Cagliari,CO0522,Colombo (angolo San Benedetto),39.231411,9.188667,bus,5,104,52
+tld-576,CTM SpA Cagliari,CO0523,Colombo (angolo Salieri),39.231294,9.188504,bus,2,18,34
+tld-576,CTM SpA Cagliari,CO0524,Colombo (Polizia Municipale),39.233542,9.18567,bus,5,104,52
+tld-576,CTM SpA Cagliari,CO0525,Colombo (fronte Polizia Municipale),39.233258,9.185856,bus,5,105,52
+tld-576,CTM SpA Cagliari,CO1141,Ciociaria (fronte Nebida),39.238288,9.105027,bus,5,147,104
+tld-576,CTM SpA Cagliari,CO1999,Colombo,39.230608,9.189154,bus,1,0,0
+tld-576,CTM SpA Cagliari,CP0139,Carpaccio (fronte Circoscrizione),39.251162,9.098276,bus,3,57,38
+tld-576,CTM SpA Cagliari,CP0644,Costantinopoli (angolo Atene),39.225353,9.135786,bus,1,88,53
+tld-576,CTM SpA Cagliari,CP0883,Carpaccio (Circoscrizione),39.25104,9.097993,bus,1,53,36
+tld-576,CTM SpA Cagliari,CP1139,Circonvallazione Pirri (angolo Timo),39.253221,9.113273,bus,1,10,0
+tld-576,CTM SpA Cagliari,CP2035,Capula (angolo Belgrano),39.231409,9.122649,bus,1,6,0
+tld-576,CTM SpA Cagliari,CQ1140,Cinquini (parco San Michele),39.24207,9.110835,bus,3,188,136
+tld-576,CTM SpA Cagliari,CQ1148,Cinquini (fronte da Paganello),39.241286,9.107909,bus,3,94,68
+tld-576,CTM SpA Cagliari,CR0113,Cornalias (angolo Cinquini),39.240227,9.107835,bus,2,53,36
+tld-576,CTM SpA Cagliari,CR0114,Cornalias (chiesa),39.242415,9.10555,bus,3,57,38
+tld-576,CTM SpA Cagliari,CR0115,Cornalias (angolo Sulcis),39.242703,9.105614,bus,3,53,36
+tld-576,CTM SpA Cagliari,CR0133,Cornalias (angolo Giotto),39.248787,9.10332,bus,6,234,127
+tld-576,CTM SpA Cagliari,CR0803,Cornalias (acquedotto),39.247313,9.103996,bus,5,180,125
+tld-576,CTM SpA Cagliari,CR0804,Cornalias (angolo Perugino),39.248918,9.103538,bus,6,231,125
+tld-576,CTM SpA Cagliari,CR0809,Cornalias (fronte acquedotto),39.24703,9.103886,bus,5,183,127
+tld-576,CTM SpA Cagliari,CR0890,Cornalias (angolo Brianza),39.240219,9.107554,bus,5,151,106
+tld-576,CTM SpA Cagliari,CS0136,Crespellani (angolo Cimabue),39.257634,9.10077,bus,3,57,38
+tld-576,CTM SpA Cagliari,CS0137,Crespellani (angolo Masaccio),39.255536,9.098837,bus,3,57,38
+tld-576,CTM SpA Cagliari,CS0885,Crespellani (polizia municipale),39.2564,9.09992,bus,1,53,36
+tld-576,CTM SpA Cagliari,CS0886,Crespellani (fronte Tintoretto),39.25744,9.10068,bus,1,53,36
+tld-576,CTM SpA Cagliari,CS2022,Crespellani (fronte oratorio),39.255024,9.096379,bus,3,57,38
+tld-576,CTM SpA Cagliari,CS2023,Crespellani (oratorio),39.254956,9.097068,bus,1,53,36
+tld-576,CTM SpA Cagliari,CT0227,Castiglione (angolo Grandi),39.229145,9.128564,bus,2,127,89
+tld-576,CTM SpA Cagliari,CT0228,Castiglione (angolo Sarpi),39.229037,9.128658,bus,2,126,89
+tld-576,CTM SpA Cagliari,CT0231,Castiglione (campi sportivi),39.231139,9.131036,bus,2,126,89
+tld-576,CTM SpA Cagliari,CT0232,Castiglione (angolo Serra),39.231305,9.130944,bus,2,127,89
+tld-576,CTM SpA Cagliari,CU0741,Cittadella Universitaria,39.268759,9.122958,bus,6,223,49
+tld-576,CTM SpA Cagliari,CU0900,Cugia (angolo Scano),39.215589,9.129719,bus,1,64,36
+tld-576,CTM SpA Cagliari,CU0918,Cugia (Dettori),39.21585,9.127802,bus,1,64,36
+tld-576,CTM SpA Cagliari,CU0919,Cugia (angolo Randaccio),39.215785,9.129587,bus,1,64,36
+tld-576,CTM SpA Cagliari,CU2087,Cittadella Universitaria (Neuroscienze),39.269089,9.122558,bus,1,51,0
+tld-576,CTM SpA Cagliari,CU2088,Cittadella Univeritaria (Fisica),39.270408,9.121415,bus,1,51,0
+tld-576,CTM SpA Cagliari,CU2089,Cittadella Universitaria,39.271419,9.122519,bus,1,51,0
+tld-576,CTM SpA Cagliari,CU2090,Cittadella Universitaria (Biblioteca),39.271434,9.123935,bus,1,51,0
+tld-576,CTM SpA Cagliari,CU2091,Cittadella Universitaria (Segreteria),39.269269,9.12585,bus,1,51,0
+tld-576,CTM SpA Cagliari,CU2100,Cittadella Universitaria,39.268772,9.122751,bus,5,173,49
+tld-576,CTM SpA Cagliari,DA0196,Dante (Stazione metro),39.216926,9.125005,bus,5,217,83
+tld-576,CTM SpA Cagliari,DA0197,Dante (angolo Farina),39.21839,9.124841,bus,7,259,115
+tld-576,CTM SpA Cagliari,DA0206,Dante (angolo Todde),39.225319,9.125329,bus,6,268,157
+tld-576,CTM SpA Cagliari,DA0270,Dante (fronte San Saturnino),39.213714,9.124013,bus,6,308,136
+tld-576,CTM SpA Cagliari,DA0271,Dante (angolo San Lucifero),39.213787,9.123761,bus,7,318,136
+tld-576,CTM SpA Cagliari,DA0272,Dante (Tribunale Minori),39.215369,9.12491,bus,5,308,108
+tld-576,CTM SpA Cagliari,DA0273,Dante (angolo Deledda),39.216038,9.124753,bus,7,318,136
+tld-576,CTM SpA Cagliari,DA0925,Danimarca (angolo Pitz'e Serra),39.239775,9.207668,bus,1,57,0
+tld-576,CTM SpA Cagliari,DA0984,Danimarca (angolo Bulgaria),39.238544,9.206813,bus,1,64,42
+tld-576,CTM SpA Cagliari,DA1147,Dante (angolo Cino da Pistoia),39.222616,9.125212,bus,2,36,0
+tld-576,CTM SpA Cagliari,DA2104,Aie (Casa di Cura),39.310749,8.975528,bus,1,62,0
+tld-576,CTM SpA Cagliari,DA2156,Dante (fronte via Pais),39.224502,9.12513,bus,2,38,32
+tld-576,CTM SpA Cagliari,DC0248,Canneto (angolo Vesalio),39.23856,9.130344,bus,2,126,89
+tld-576,CTM SpA Cagliari,DC2141,Dolcetta (fronte civico 4),39.240899,9.093066,bus,3,113,40
+tld-576,CTM SpA Cagliari,DD0766,Deliperi (fronte Beato Angelico),39.25052,9.100372,bus,4,200,159
+tld-576,CTM SpA Cagliari,DD0806,Deliperi (fronte scuola),39.251827,9.100132,bus,3,180,125
+tld-576,CTM SpA Cagliari,DD0807,Deliperi (scuola),39.251611,9.09993,bus,5,183,127
+tld-576,CTM SpA Cagliari,DE0920,Dessy (fronte Comune),39.240665,9.185649,bus,1,57,0
+tld-576,CTM SpA Cagliari,DG1132,Duca di Genova (angolo Conte Verde),39.248901,9.129646,bus,1,61,22
+tld-576,CTM SpA Cagliari,DG2116,Duca di Genova (fronte civico 52),39.25068,9.13123,bus,10,379,165
+tld-576,CTM SpA Cagliari,DM0500,Don Minzoni (angolo Nazionale),39.250703,9.17426,bus,8,214,104
+tld-576,CTM SpA Cagliari,DM0501,Don Minzoni (angolo delle Serre),39.250631,9.174128,bus,6,213,104
+tld-576,CTM SpA Cagliari,DM0502,Don Minzoni (scuole),39.249031,9.175079,bus,9,230,104
+tld-576,CTM SpA Cagliari,DM0504,Brigata Sassari (ex Fornaci),39.246599,9.176832,bus,8,214,104
+tld-576,CTM SpA Cagliari,DM0505,Don Minzoni (fronte Scuole),39.248904,9.174982,bus,6,213,104
+tld-576,CTM SpA Cagliari,DM0743,Decio Mure (Istituto Alberghiero),39.260384,9.127389,bus,1,3,0
+tld-576,CTM SpA Cagliari,DO0004,Donoratico (angolo Capula),39.231324,9.121885,bus,5,158,102
+tld-576,CTM SpA Cagliari,DO0005,Donoratico (angolo Ciusa),39.231334,9.121493,bus,3,119,68
+tld-576,CTM SpA Cagliari,DO0225,Donoratico (fronte parco),39.230051,9.124133,bus,3,119,68
+tld-576,CTM SpA Cagliari,DO0226,Donoratico (parco),39.230263,9.124096,bus,4,161,102
+tld-576,CTM SpA Cagliari,DP0288,della Pineta (angolo Milano),39.207711,9.13384,bus,3,197,121
+tld-576,CTM SpA Cagliari,DP0289,della Pineta (angolo dei Passeri),39.208099,9.133627,bus,3,197,121
+tld-576,CTM SpA Cagliari,DP0290,della Pineta (angolo dei Colombi),39.209447,9.132442,bus,3,197,121
+tld-576,CTM SpA Cagliari,DP0291,della Pineta (fronte dei Colombi),39.2102,9.131919,bus,3,197,121
+tld-576,CTM SpA Cagliari,DP0292,della Pineta (fronte Dexart),39.211229,9.131154,bus,3,197,121
+tld-576,CTM SpA Cagliari,DP0293,della Pineta (angolo Dexart),39.211161,9.131348,bus,3,197,121
+tld-576,CTM SpA Cagliari,DP0294,della Pineta (angolo Firenze),39.206705,9.134908,bus,5,291,187
+tld-576,CTM SpA Cagliari,DP0295,della Pineta (angolo Venezia),39.20666,9.135194,bus,5,291,187
+tld-576,CTM SpA Cagliari,DP0296,della Pineta (fronte Chiesa),39.205379,9.136697,bus,5,291,187
+tld-576,CTM SpA Cagliari,DP0297,della Pineta (Chiesa),39.205283,9.137401,bus,5,291,187
+tld-576,CTM SpA Cagliari,DP0989,De Petris (fronte campo Rosas),39.234188,9.187706,bus,1,57,0
+tld-576,CTM SpA Cagliari,DP1102,De Petris (angolo Manara),39.234039,9.187575,bus,1,64,42
+tld-576,CTM SpA Cagliari,DQ1158,D'Aquino (angolo Bacone),39.248188,9.11783,bus,1,24,0
+tld-576,CTM SpA Cagliari,DQ1159,D'Aquino (fronte carabinieri),39.247237,9.117689,bus,1,24,0
+tld-576,CTM SpA Cagliari,DR2127,Delle Rondini (angolo Dei Cigni),39.20115,9.151276,bus,1,106,68
+tld-576,CTM SpA Cagliari,DS0318,del Sole (fronte del Sestante),39.200114,9.149754,bus,1,106,68
+tld-576,CTM SpA Cagliari,DS0336,del Sole,39.198628,9.152403,bus,1,212,136
+tld-576,CTM SpA Cagliari,DS0959,delle Serre (fronte Siliqua),39.250907,9.173583,bus,1,16,0
+tld-576,CTM SpA Cagliari,DS0960,delle Serre (angolo Verdi),39.248974,9.170702,bus,1,16,0
+tld-576,CTM SpA Cagliari,DS2164,De Sica,39.2618,9.115726,bus,1,61,22
+tld-576,CTM SpA Cagliari,DT0884,Tiepolo (fronte piazza),39.254155,9.095638,bus,1,53,36
+tld-576,CTM SpA Cagliari,DT0896,Sini (angolo Gherardo delle Notti),39.253489,9.094659,bus,4,87,38
+tld-576,CTM SpA Cagliari,DV0414,Leonardo da Vinci (fronte Hotel Califfo),39.22322,9.248749,bus,3,51,33
+tld-576,CTM SpA Cagliari,DV0415,Leonardo da Vinci (Hotel Califfo),39.223202,9.248423,bus,3,50,34
+tld-576,CTM SpA Cagliari,DV0416,Leonardo da Vinci (fronte Hotel Setar),39.22134,9.253565,bus,3,51,33
+tld-576,CTM SpA Cagliari,DV0417,Leonardo da Vinci (Hotel Setar),39.221155,9.253532,bus,3,50,34
+tld-576,CTM SpA Cagliari,DV0419,Leonardo da Vinci (fronte Rio Solanas),39.219614,9.279293,bus,3,50,34
+tld-576,CTM SpA Cagliari,DV0420,Leonardo da Vinci (angolo San Giovanni),39.220256,9.268602,bus,3,51,33
+tld-576,CTM SpA Cagliari,DV0421,Leonardo da Vinci (Su Meriagu),39.220067,9.268478,bus,3,50,34
+tld-576,CTM SpA Cagliari,DV0422,Leonardo da Vinci (fronte Taormina),39.219313,9.273207,bus,3,51,33
+tld-576,CTM SpA Cagliari,DV0423,Leonardo da Vinci (angolo Taormina),39.219119,9.273148,bus,3,50,34
+tld-576,CTM SpA Cagliari,DV0424,Leonardo da Vinci (fronte scuole),39.219273,9.28233,bus,3,51,33
+tld-576,CTM SpA Cagliari,DV0425,L. da Vinci (scuole),39.219088,9.28227,bus,3,50,34
+tld-576,CTM SpA Cagliari,DV0643,Leonardo da Vinci (angolo Buonarroti),39.260609,9.175478,bus,1,13,0
+tld-576,CTM SpA Cagliari,DV0728,Leonardo da Vinci  (angolo Anglona),39.220718,9.263688,bus,3,51,33
+tld-576,CTM SpA Cagliari,DV0729,Leonardo da Vinci (Località Sa Tiacca),39.220515,9.263646,bus,3,50,34
+tld-576,CTM SpA Cagliari,DV0754,Leonardo da Vinci (angolo Is Pardinas),39.225023,9.246042,bus,3,51,33
+tld-576,CTM SpA Cagliari,DV0940,Leonardo da Vinci (angolo Rio Solanas),39.219815,9.279764,bus,3,51,33
+tld-576,CTM SpA Cagliari,EC0553,S'Ecca S'Arrideli (seconda fermata),39.242684,9.25248,bus,2,33,32
+tld-576,CTM SpA Cagliari,EC0712,Sa Funtanedda,39.241574,9.236033,bus,2,33,32
+tld-576,CTM SpA Cagliari,EC0713,S'Ecca S'Arrideli  (angolo Lungolago Simbirizzi),39.241727,9.236172,bus,2,33,32
+tld-576,CTM SpA Cagliari,EC0714,S'Ecca S'Arrideli (prima fermata),39.242492,9.243515,bus,2,33,32
+tld-576,CTM SpA Cagliari,EC0715,S'Ecca s'Arrideli (terza fermata),39.242793,9.252232,bus,2,33,32
+tld-576,CTM SpA Cagliari,EC0716,S'Ecca S'Arrideli (seconda fermata),39.241756,9.260877,bus,2,33,32
+tld-576,CTM SpA Cagliari,EC0717,S'Ecca S'Arrideli (terza fermata),39.241714,9.261231,bus,2,33,32
+tld-576,CTM SpA Cagliari,EC0718,S'Ecca S'Arrideli (angolo Van Dick),39.243397,9.268072,bus,2,33,32
+tld-576,CTM SpA Cagliari,EC0719,S'Ecca S'Arrideli (fronte Van Dick),39.243358,9.26773,bus,2,33,32
+tld-576,CTM SpA Cagliari,EC0853,S'Ecca S'Arrideli (quarta fermata),39.242564,9.243205,bus,2,33,32
+tld-576,CTM SpA Cagliari,EL0117,Elmas (seconda fermata),39.245411,9.088558,bus,3,102,39
+tld-576,CTM SpA Cagliari,EL0124,Elmas (distributore),39.242954,9.090431,bus,3,102,39
+tld-576,CTM SpA Cagliari,EL0125,Elmas (fronte del Fangario),39.242166,9.09082,bus,3,113,40
+tld-576,CTM SpA Cagliari,EL0127,Elmas (terza fermata),39.249838,9.084959,bus,3,113,40
+tld-576,CTM SpA Cagliari,EL0128,Elmas (quarta fermata),39.250055,9.084985,bus,3,102,39
+tld-576,CTM SpA Cagliari,EL0129,Elmas (angolo dell'Autonomia),39.252278,9.082486,bus,3,113,40
+tld-576,CTM SpA Cagliari,EL0130,Elmas (fronte dell'Autonomia),39.25249,9.082395,bus,3,102,39
+tld-576,CTM SpA Cagliari,EL0361,Elmas (fronte Infante Alfonso),39.245028,9.088655,bus,3,113,40
+tld-576,CTM SpA Cagliari,EL0362,Elmas (angolo dell'Artigianato),39.248522,9.086183,bus,3,102,39
+tld-576,CTM SpA Cagliari,EL0363,Elmas (angolo dell'Industria),39.247859,9.08649,bus,3,113,40
+tld-576,CTM SpA Cagliari,EL0577,Elmas (angolo delle Miniere),39.257961,9.072996,bus,5,132,39
+tld-576,CTM SpA Cagliari,EL0578,Elmas (centro commerciale),39.257799,9.072695,bus,5,145,40
+tld-576,CTM SpA Cagliari,EL0581,Elmas (Istituto Agrario),39.26286,9.06259,bus,5,132,39
+tld-576,CTM SpA Cagliari,EL0582,Cagliari (fronte Provveditorato Elmas),39.262838,9.061034,bus,6,147,40
+tld-576,CTM SpA Cagliari,EL0680,Lussu (angolo Romagnino),39.259322,9.161664,bus,1,13,0
+tld-576,CTM SpA Cagliari,EL0681,Lussu (angolo Zucca),39.257446,9.15983,bus,1,13,0
+tld-576,CTM SpA Cagliari,EL0691,Lussu (fronte Carabinieri),39.254959,9.159804,bus,1,13,0
+tld-576,CTM SpA Cagliari,EM0104,Emilia (angolo Mandrolisai),39.238295,9.101874,bus,6,265,136
+tld-576,CTM SpA Cagliari,ET1124,Toti (fronte scuole),39.251463,9.122145,bus,2,102,56
+tld-576,CTM SpA Cagliari,EU0913,Europa (parco),39.289243,9.007192,bus,6,146,40
+tld-576,CTM SpA Cagliari,EU1163,Europa (fronte parco),39.289067,9.007427,bus,7,98,39
+tld-576,CTM SpA Cagliari,EU1164,Europa (Centro Giovani),39.291486,9.007661,bus,7,98,39
+tld-576,CTM SpA Cagliari,EU1179,Europa (scuole),39.290765,9.007341,bus,6,146,40
+tld-576,CTM SpA Cagliari,FA0314,Favonio (fronte chiesa),39.202359,9.144691,bus,1,106,68
+tld-576,CTM SpA Cagliari,FA0320,Favonio (fronte Garbino),39.200419,9.146949,bus,1,106,68
+tld-576,CTM SpA Cagliari,FA1109,Fadda (fronte Questura),39.243384,9.192657,bus,1,0,52
+tld-576,CTM SpA Cagliari,FA1114,Fadda (angolo Angioni),39.243303,9.19259,bus,1,0,52
+tld-576,CTM SpA Cagliari,FA2015,Sole (fronte giardini ex Vetreria),39.24692,9.131982,bus,12,439,187
+tld-576,CTM SpA Cagliari,FA2128,Favonio (civico 69),39.199308,9.148415,bus,1,106,68
+tld-576,CTM SpA Cagliari,FB0452,Bratelli Bandiera (fronte Baylle),39.2373,9.193712,bus,3,36,32
+tld-576,CTM SpA Cagliari,FB0453,Fratelli Bandiera (angolo Baylle),39.237112,9.19315,bus,3,37,32
+tld-576,CTM SpA Cagliari,FE0223,28 Febbraio (fronte Assessorato Regionale),39.229215,9.126263,bus,5,158,68
+tld-576,CTM SpA Cagliari,FE0224,28 Febbraio (Assessorato Regionale),39.229373,9.126523,bus,6,200,102
+tld-576,CTM SpA Cagliari,FG0214,San Fulgenzio (angolo Marconi),39.261731,9.131139,bus,4,140,33
+tld-576,CTM SpA Cagliari,FG0737,San Fulgenzio (angolo Mure),39.260219,9.132934,bus,6,278,106
+tld-576,CTM SpA Cagliari,FI0443,Fiume (fronte canneto),39.233199,9.2148,bus,2,50,33
+tld-576,CTM SpA Cagliari,FI0445,Fiume (angolo Umbria),39.236434,9.19955,bus,5,144,18
+tld-576,CTM SpA Cagliari,FI0446,Fiume (angolo San Benedetto),39.236254,9.199662,bus,4,86,18
+tld-576,CTM SpA Cagliari,FI0447,Fiume (angolo San Salvatore),39.237303,9.197569,bus,4,87,18
+tld-576,CTM SpA Cagliari,FI0448,Fiume (angolo Fieramosca),39.237136,9.197604,bus,4,86,18
+tld-576,CTM SpA Cagliari,FI0449,Fiume (fronte parco),39.233707,9.210742,bus,2,49,34
+tld-576,CTM SpA Cagliari,FI0941,Fiume (canneto),39.232923,9.215503,bus,2,49,34
+tld-576,CTM SpA Cagliari,FI0942,Fiume (angolo Dalla Chiesa),39.234078,9.209658,bus,2,50,33
+tld-576,CTM SpA Cagliari,FI1120,Filzi (angolo Antonietti),39.244942,9.123845,bus,1,61,22
+tld-576,CTM SpA Cagliari,FI2018,Fiume (angolo Novergia),39.234776,9.205001,bus,2,107,33
+tld-576,CTM SpA Cagliari,FI2019,Fiume (fronte Norvegia),39.234596,9.204875,bus,2,49,34
+tld-576,CTM SpA Cagliari,FI2020,Fiume (angolo Borsellino),39.235448,9.201996,bus,2,107,33
+tld-576,CTM SpA Cagliari,FI2021,Fiume (fronte Borsellino),39.235073,9.202604,bus,3,113,76
+tld-576,CTM SpA Cagliari,FL0413,Flumini,39.221403,9.28625,bus,2,102,67
+tld-576,CTM SpA Cagliari,FL0494,Flumini (Circonvallazione),39.217745,9.288882,bus,4,82,66
+tld-576,CTM SpA Cagliari,FL0516,Flumini (cantoniera),39.218963,9.287596,bus,4,85,66
+tld-576,CTM SpA Cagliari,FL0558,Autonomia Regionale (fronte Mulinu Coccu),39.219061,9.285897,bus,4,83,65
+tld-576,CTM SpA Cagliari,FL0633,Autonomia Regionale (angolo Mulinu Coccu),39.219341,9.285899,bus,3,84,66
+tld-576,CTM SpA Cagliari,FM0986,Fieramosca (parco),39.236255,9.196155,bus,1,57,0
+tld-576,CTM SpA Cagliari,FM0987,Fieramosca (angolo Trieste),39.234868,9.193466,bus,1,57,0
+tld-576,CTM SpA Cagliari,FN0123,del Fangario (angolo Elmas),39.243028,9.094002,bus,3,102,39
+tld-576,CTM SpA Cagliari,FU0710,Sa Funtanedda (angolo Tibula),39.240262,9.229907,bus,2,33,32
+tld-576,CTM SpA Cagliari,FU0711,Sa Funtanedda (angolo Carbia),39.240231,9.229511,bus,2,33,32
+tld-576,CTM SpA Cagliari,GA0496,Gallus (Torre),39.253592,9.170581,bus,8,214,104
+tld-576,CTM SpA Cagliari,GA0497,Gallus (fronte Torre),39.253647,9.170218,bus,7,239,104
+tld-576,CTM SpA Cagliari,GA2078,Gallura (Chiesa),39.259113,9.110715,bus,1,82,68
+tld-576,CTM SpA Cagliari,GC0301,Cagna (angolo Curie),39.206994,9.138731,bus,1,64,36
+tld-576,CTM SpA Cagliari,GC0814,Giulio Cesare (angolo Clelia),39.261842,9.140196,bus,1,32,16
+tld-576,CTM SpA Cagliari,GC0816,Giulio Cesare (angolo Sant'Angelo),39.263059,9.139756,bus,3,170,89
+tld-576,CTM SpA Cagliari,GC0826,Giulio Cesare (fronte cimitero),39.264952,9.139149,bus,1,32,16
+tld-576,CTM SpA Cagliari,GC0829,Giulio Cesare (cimitero),39.265114,9.139225,bus,3,137,49
+tld-576,CTM SpA Cagliari,GC0836,Giulio Cesare (angolo del Redentore),39.258637,9.141206,bus,1,32,16
+tld-576,CTM SpA Cagliari,GC0861,Cagna (angolo Is Guadazzonis),39.210276,9.140717,bus,1,64,36
+tld-576,CTM SpA Cagliari,GC0862,Cagna (angolo Malpighi),39.208876,9.13954,bus,1,64,36
+tld-576,CTM SpA Cagliari,GD0676,Deledda (angolo Giovanni XXIII),39.247601,9.157197,bus,1,13,0
+tld-576,CTM SpA Cagliari,GH0732,Gherardo delle Notti (scuole),39.252739,9.097963,bus,5,89,38
+tld-576,CTM SpA Cagliari,GH0833,Gherardo delle Notti (angolo De Martis),39.252991,9.097805,bus,3,83,36
+tld-576,CTM SpA Cagliari,GH2016,Gherardo delle Notti (fronte Laconi),39.253292,9.093507,bus,1,2,0
+tld-576,CTM SpA Cagliari,GH2017,Gherardo delle Notti (angolo Laconi),39.25336,9.093751,bus,2,30,0
+tld-576,CTM SpA Cagliari,GI0249,Flavio Gioia (fronte Chiesa),39.236246,9.132911,bus,2,127,89
+tld-576,CTM SpA Cagliari,GI0250,Flavio Gioia (Chiesa),39.236538,9.132925,bus,2,126,89
+tld-576,CTM SpA Cagliari,GI0251,Flavio Gioia (fronte portici),39.23412,9.132428,bus,3,134,89
+tld-576,CTM SpA Cagliari,GI0252,Flavio Gioia (portici),39.234209,9.132655,bus,3,132,89
+tld-576,CTM SpA Cagliari,GI0640,Flavio Gioia (fronte scuola),39.237594,9.131522,bus,2,253,178
+tld-576,CTM SpA Cagliari,GN0080,Giorgino (villaggio pescatori),39.212267,9.091509,bus,2,23,33
+tld-576,CTM SpA Cagliari,GN0118,Angioni (giardini),39.241999,9.194092,bus,1,0,52
+tld-576,CTM SpA Cagliari,GN0395,Giorgino (Villaggio Pescatori),39.212109,9.090875,bus,2,23,33
+tld-576,CTM SpA Cagliari,GN0564,Giorgino (ex fabbrica),39.211277,9.088939,bus,2,23,33
+tld-576,CTM SpA Cagliari,GN0569,Giorgino (fronte ex fabbrica),39.211088,9.088808,bus,2,23,33
+tld-576,CTM SpA Cagliari,GN1108,Angioni (centro commerciale),39.242713,9.195338,bus,2,64,94
+tld-576,CTM SpA Cagliari,GN2098,Giorgino (traversa Porto Canale),39.208302,9.084478,bus,2,23,33
+tld-576,CTM SpA Cagliari,GN2099,Giorgino (fronte traversa Porto Canale),39.208295,9.084655,bus,2,23,33
+tld-576,CTM SpA Cagliari,GO2077,Goceano (fronte supermertato),39.259948,9.112716,bus,1,41,34
+tld-576,CTM SpA Cagliari,GP0760,Peretti (uffici INPS),39.24999,9.113475,bus,5,108,69
+tld-576,CTM SpA Cagliari,GP0761,Peretti (fronte uffici INPS),39.249805,9.113509,bus,5,110,69
+tld-576,CTM SpA Cagliari,GP0762,Peretti (fronte ospedale Brotzu),39.251233,9.108807,bus,5,118,35
+tld-576,CTM SpA Cagliari,GP0763,Peretti (ospedale Brotzu),39.251099,9.108748,bus,7,120,35
+tld-576,CTM SpA Cagliari,GP0764,Peretti (uffici ASL),39.251814,9.103948,bus,8,193,124
+tld-576,CTM SpA Cagliari,GP0765,Peretti (Hotel Quadrifoglio),39.251648,9.104096,bus,9,247,124
+tld-576,CTM SpA Cagliari,GQ0380,Saline (fronte AIAS),39.216259,9.176837,bus,4,102,96
+tld-576,CTM SpA Cagliari,GQ0383,Golfo di Quartu (lido Finanza),39.220847,9.187683,bus,4,101,98
+tld-576,CTM SpA Cagliari,GQ0384,Golfo di Quartu (fronte lido Carabinieri),39.218427,9.182198,bus,4,102,96
+tld-576,CTM SpA Cagliari,GQ0385,Golfo di Quartu (La Bussola),39.22287,9.193163,bus,4,101,98
+tld-576,CTM SpA Cagliari,GQ0386,Golfo di Quartu (fronte lido Vigili del fuoco),39.220641,9.186765,bus,4,102,96
+tld-576,CTM SpA Cagliari,GQ0387,Golfo di Quartu (Lido Mediterraneo),39.225438,9.200987,bus,1,34,30
+tld-576,CTM SpA Cagliari,GQ0388,Golfo di Quartu (fronte Bussola),39.222872,9.192271,bus,4,102,96
+tld-576,CTM SpA Cagliari,GQ0389,Golfo di Quartu (Torre),39.227338,9.207102,bus,1,34,30
+tld-576,CTM SpA Cagliari,GQ0392,Golfo di Quartu (fronte Torre),39.227335,9.206155,bus,1,34,29
+tld-576,CTM SpA Cagliari,GQ0394,Golfo di Quartu (fronte lido Mediterraneo),39.225382,9.200038,bus,1,34,29
+tld-576,CTM SpA Cagliari,GQ0397,Golfo di Quartu (Fortino),39.228161,9.21275,bus,1,34,30
+tld-576,CTM SpA Cagliari,GQ0398,Golfo di Quartu (fronte Fortino),39.22838,9.211738,bus,1,34,29
+tld-576,CTM SpA Cagliari,GQ0399,Golfo di Quartu (angolo Da Vinci),39.229452,9.218731,bus,1,34,30
+tld-576,CTM SpA Cagliari,GQ0400,Golfo di Quartu (angolo Fiume),39.22945,9.217759,bus,1,34,29
+tld-576,CTM SpA Cagliari,GS1125,Ginestre (angolo Toti),39.252686,9.121018,bus,2,102,56
+tld-576,CTM SpA Cagliari,GS1126,Agavi (fronte dei Castagni),39.255613,9.122031,bus,2,102,56
+tld-576,CTM SpA Cagliari,GT0140,Giotto (angolo Carpaccio),39.250605,9.095952,bus,3,57,38
+tld-576,CTM SpA Cagliari,GT0141,Giotto (giardini),39.24952,9.100464,bus,3,57,38
+tld-576,CTM SpA Cagliari,GT0658,San Gottardo (Chiesa),39.25933,9.145813,bus,6,288,122
+tld-576,CTM SpA Cagliari,GT0659,San Gottardo (angolo Diocleziano),39.261029,9.145128,bus,6,288,122
+tld-576,CTM SpA Cagliari,GT0661,San Gottardo (angolo Dorgali),39.262815,9.143461,bus,1,14,0
+tld-576,CTM SpA Cagliari,GT0662,San Gottardo (fronte Quinto Fabio Massimo),39.260561,9.145184,bus,1,14,0
+tld-576,CTM SpA Cagliari,GT0666,San Gottardo (angolo Cortis),39.262364,9.144066,bus,6,288,122
+tld-576,CTM SpA Cagliari,GT0742,San Gottardo (Stazione Metro),39.263808,9.141525,bus,5,411,195
+tld-576,CTM SpA Cagliari,GT0767,Giotto (angolo Cornalias),39.249433,9.102231,bus,7,220,162
+tld-576,CTM SpA Cagliari,GT0805,Giotto (angolo Deliperi),39.249618,9.101729,bus,3,180,125
+tld-576,CTM SpA Cagliari,GT0881,Giotto (fronte giardini),39.249642,9.0999,bus,1,53,36
+tld-576,CTM SpA Cagliari,GT0882,Giotto (angolo Carpaccio),39.250366,9.096367,bus,1,53,36
+tld-576,CTM SpA Cagliari,GT0947,San Gottardo (stazione Metro),39.263865,9.14133,bus,1,27,0
+tld-576,CTM SpA Cagliari,GU0300,Giudicati,39.228392,9.124948,bus,1,82,68
+tld-576,CTM SpA Cagliari,GV0454,Vico (fronte Rosselli),39.236254,9.191365,bus,3,36,32
+tld-576,CTM SpA Cagliari,GV0455,Vico (angolo Salvemini),39.236264,9.191093,bus,3,37,32
+tld-576,CTM SpA Cagliari,GV0456,Vico (scuole),39.235147,9.187933,bus,3,36,32
+tld-576,CTM SpA Cagliari,GV0457,Vico (angolo Iglesias),39.235345,9.188253,bus,3,37,32
+tld-576,CTM SpA Cagliari,GV0992,Vico (angolo Manara),39.23443,9.185675,bus,3,36,32
+tld-576,CTM SpA Cagliari,GV0997,Vico (angolo Colombo),39.234412,9.185366,bus,3,37,32
+tld-576,CTM SpA Cagliari,HB0520,Ospedale Brotzu,39.250265,9.108662,bus,2,253,178
+tld-576,CTM SpA Cagliari,HB2058,Ospedale Brotzu (Ricchi),39.250434,9.108902,bus,1,41,34
+tld-576,CTM SpA Cagliari,HB2097,Ingresso Ospedale Brotzu,39.250066,9.108234,bus,1,41,34
+tld-576,CTM SpA Cagliari,ID0744,Indipendenza (Torre San Pancrazio),39.221224,9.116679,bus,1,29,29
+tld-576,CTM SpA Cagliari,IG0860,Is Guadazzonis (scuole),39.210404,9.139338,bus,1,64,36
+tld-576,CTM SpA Cagliari,IL1123,Marmilla (angolo Monsignor Virgilio),39.249643,9.122744,bus,2,102,56
+tld-576,CTM SpA Cagliari,IM0086,Is Mirrionis (angolo Falletti),39.234707,9.110383,bus,4,212,100
+tld-576,CTM SpA Cagliari,IM0087,Is Mirrionis (Chiesa),39.235043,9.109873,bus,7,315,168
+tld-576,CTM SpA Cagliari,IM0099,Is Mirrionis (Ospedale),39.236159,9.107707,bus,7,315,168
+tld-576,CTM SpA Cagliari,IM0100,Is Mirrionis (fronte Ospedale),39.236186,9.108043,bus,4,212,100
+tld-576,CTM SpA Cagliari,IM0101,Is Mirrionis (angolo Timavo),39.237026,9.105589,bus,7,315,168
+tld-576,CTM SpA Cagliari,IM0102,Is Mirrionis (angolo Fontana Raminosa),39.23712,9.105933,bus,4,212,100
+tld-576,CTM SpA Cagliari,IM0103,Is Mirrionis (angolo Montesanto),39.237786,9.102008,bus,6,274,136
+tld-576,CTM SpA Cagliari,IM0171,Is Mirrionis (Magistero),39.229267,9.111082,bus,5,100,64
+tld-576,CTM SpA Cagliari,IM2026,Is Mirrionis (fronte Magistero),39.229587,9.110902,bus,4,100,64
+tld-576,CTM SpA Cagliari,IM2169,Is Mirrionis (fronte CUS Cagliari),39.232913,9.11108,bus,3,96,64
+tld-576,CTM SpA Cagliari,IM2170,Is Mirrionis (CUS Cagliari),39.232892,9.111184,bus,5,99,64
+tld-576,CTM SpA Cagliari,IN1136,Brancaleone (Giua),39.243118,9.139683,bus,1,24,0
+tld-576,CTM SpA Cagliari,IN1137,Pisano (casa di riposo),39.242391,9.140975,bus,1,24,0
+tld-576,CTM SpA Cagliari,IP0356,Ippodromo (angolo Ausonia),39.206421,9.165121,bus,4,101,98
+tld-576,CTM SpA Cagliari,IR0077,Romagna (fronte parcheggi),39.227795,9.11858,bus,3,208,120
+tld-576,CTM SpA Cagliari,IS0668,Istria (angolo Gorizia),39.251201,9.163492,bus,8,225,104
+tld-576,CTM SpA Cagliari,IS0669,Istria (fronte Municipio),39.25346,9.165488,bus,8,225,104
+tld-576,CTM SpA Cagliari,IT0552,Italia (Vetreria),39.248417,9.13126,bus,9,319,143
+tld-576,CTM SpA Cagliari,IT0690,Italia (angolo D'Acquisto),39.246711,9.129851,bus,9,319,143
+tld-576,CTM SpA Cagliari,IT0815,Italia (angolo Sinnai),39.250168,9.13285,bus,1,1,0
+tld-576,CTM SpA Cagliari,IT0824,Italia (portici),39.246824,9.129754,bus,12,381,165
+tld-576,CTM SpA Cagliari,IT2030,Italia (angolo Dalla Chiesa),39.236357,9.209996,bus,1,57,0
+tld-576,CTM SpA Cagliari,IT2107,Italia (fronte Liguria),39.30887,8.969729,bus,1,62,0
+tld-576,CTM SpA Cagliari,JE0131,Jenner (fronte Oncologico),39.245735,9.115275,bus,1,41,34
+tld-576,CTM SpA Cagliari,JE0559,Jenner (Oncologico),39.245582,9.115203,bus,1,41,34
+tld-576,CTM SpA Cagliari,JE0560,Jenner (Ingresso Ospedale Brotzu),39.248907,9.110927,bus,1,41,34
+tld-576,CTM SpA Cagliari,JE0842,Jenner (angolo Koch),39.241105,9.117691,bus,5,106,65
+tld-576,CTM SpA Cagliari,JE0869,Jenner (fronte Koch),39.241159,9.11782,bus,1,41,34
+tld-576,CTM SpA Cagliari,JE0870,Jenner (fronte Casa Accoglienza),39.243639,9.116108,bus,1,41,34
+tld-576,CTM SpA Cagliari,JE0872,Jenner (Casa Accoglienza),39.243139,9.116194,bus,1,41,34
+tld-576,CTM SpA Cagliari,JE2079,Jenner (Uscita Ospedale Brotzu),39.248772,9.11088,bus,1,41,34
+tld-576,CTM SpA Cagliari,LA2069,Lanusei (fronte civico 51),39.214085,9.118869,bus,1,63,35
+tld-576,CTM SpA Cagliari,LB0315,Libeccio (fronte Aquilone),39.202717,9.146986,bus,3,106,68
+tld-576,CTM SpA Cagliari,LE0825,Legnano (angolo Santa Maria Chiara),39.241893,9.123216,bus,6,267,134
+tld-576,CTM SpA Cagliari,LG0755,Alfonso Ligas,39.251888,9.111663,bus,1,6,0
+tld-576,CTM SpA Cagliari,LI0078,Liguria (Pacinotti),39.229296,9.117714,bus,2,108,67
+tld-576,CTM SpA Cagliari,LI0079,Liguria (fronte Pacinotti),39.229423,9.117379,bus,3,117,67
+tld-576,CTM SpA Cagliari,LI0081,Liguria (angolo Istria),39.2307,9.115887,bus,3,117,67
+tld-576,CTM SpA Cagliari,LI0738,Liguria (parco),39.231105,9.115643,bus,2,108,67
+tld-576,CTM SpA Cagliari,LI2048,della Libertà (civico 97),39.257569,9.155397,bus,1,14,0
+tld-576,CTM SpA Cagliari,LI2050,della Libertà (civico 33),39.254759,9.157801,bus,6,288,122
+tld-576,CTM SpA Cagliari,LI2106,Liguria (civico 10),39.309065,8.973435,bus,1,62,0
+tld-576,CTM SpA Cagliari,LI2134,della Libertà (civico 20),39.254995,9.157565,bus,1,14,0
+tld-576,CTM SpA Cagliari,LL0327,Vergine di Lluc,39.19718,9.146918,bus,5,279,119
+tld-576,CTM SpA Cagliari,LM0909,Lamarmora (fronte Cattedrale),39.218694,9.116074,bus,1,29,29
+tld-576,CTM SpA Cagliari,LM0910,Lamarmora (angolo Bastione Santa Caterina),39.217097,9.115971,bus,1,29,29
+tld-576,CTM SpA Cagliari,LO0653,San Lorenzo (angolo Tonara),39.25917,9.136462,bus,4,242,106
+tld-576,CTM SpA Cagliari,LP0180,Poetto (angolo Pantelleria),39.196078,9.152054,bus,3,84,62
+tld-576,CTM SpA Cagliari,LP0308,Poetto (ponte Vittorio),39.20258,9.14066,bus,9,374,251
+tld-576,CTM SpA Cagliari,LP0310,Poetto (stadio Amsicora),39.204709,9.13861,bus,4,84,62
+tld-576,CTM SpA Cagliari,LP0322,Poetto (fronte Campo Rossi),39.201019,9.142709,bus,3,83,64
+tld-576,CTM SpA Cagliari,LP0328,Poetto (fronte Grecale),39.199371,9.145734,bus,3,83,64
+tld-576,CTM SpA Cagliari,LP0329,Poetto (angolo Grecale),39.199573,9.145789,bus,6,269,181
+tld-576,CTM SpA Cagliari,LP0330,Poetto (civico 38),39.198548,9.147639,bus,6,269,181
+tld-576,CTM SpA Cagliari,LP0331,Poetto (angolo Vergine di Lluc),39.197876,9.148425,bus,3,83,64
+tld-576,CTM SpA Cagliari,LP0332,Poetto (caserma Monfenera),39.196896,9.150141,bus,3,83,64
+tld-576,CTM SpA Cagliari,LP0333,Poetto (fronte Monfenera),39.197185,9.150092,bus,3,84,62
+tld-576,CTM SpA Cagliari,LP0335,Poetto (fronte dei Tritoni),39.195166,9.153239,bus,3,83,64
+tld-576,CTM SpA Cagliari,LP0357,Poetto (angolo Tremiti),39.206524,9.165263,bus,4,102,96
+tld-576,CTM SpA Cagliari,LP0358,Poetto (Ippodromo),39.20973,9.16904,bus,4,102,96
+tld-576,CTM SpA Cagliari,LP0359,Poetto (angolo San Pietro),39.207952,9.166861,bus,4,102,96
+tld-576,CTM SpA Cagliari,LP0371,Poetto (angolo Tramontana),39.201005,9.143171,bus,9,375,249
+tld-576,CTM SpA Cagliari,LP0374,Poetto (fronte Ippodromo),39.209644,9.169077,bus,4,101,98
+tld-576,CTM SpA Cagliari,LP0375,Poetto (fronte vecchio Ospedale),39.211787,9.171617,bus,4,102,96
+tld-576,CTM SpA Cagliari,LP0376,Poetto (ex Ospedale Marino),39.211451,9.171326,bus,4,101,98
+tld-576,CTM SpA Cagliari,LP0377,Poetto (Idrovora - Ospedale Marino),39.213103,9.172843,bus,4,101,98
+tld-576,CTM SpA Cagliari,LP0378,Poetto (Idrovora - Parco Molentargius),39.213003,9.172791,bus,4,102,96
+tld-576,CTM SpA Cagliari,LP0379,Saline (AIAS),39.216267,9.177768,bus,4,101,98
+tld-576,CTM SpA Cagliari,LP0381,Poetto (lido Polizia),39.21857,9.183129,bus,4,101,98
+tld-576,CTM SpA Cagliari,LP0948,Poetto (Lido Esercito),39.208072,9.167087,bus,4,101,98
+tld-576,CTM SpA Cagliari,LP2176,Marina Piccola,39.194149,9.156006,bus,3,83,64
+tld-576,CTM SpA Cagliari,LR2049,Liri (località Santa Luria),39.211342,9.304244,bus,1,52,0
+tld-576,CTM SpA Cagliari,LS0348,Lungo Saline (angolo Gorgona),39.197228,9.15826,bus,4,101,98
+tld-576,CTM SpA Cagliari,LS0349,Lungo Saline (fronte Gorgona),39.197219,9.158147,bus,4,102,96
+tld-576,CTM SpA Cagliari,LS0350,Lungo Saline (angolo Montecristo),39.198876,9.158774,bus,4,101,98
+tld-576,CTM SpA Cagliari,LS0351,Lungo Saline (fronte Montecristo),39.198765,9.158641,bus,4,102,96
+tld-576,CTM SpA Cagliari,LS0352,Lungo Saline (angolo Ischia),39.201638,9.160168,bus,4,101,98
+tld-576,CTM SpA Cagliari,LS0353,Lungo Saline (fronte Ischia),39.201606,9.15994,bus,4,102,96
+tld-576,CTM SpA Cagliari,LS0354,Lungo Saline (lato Chiesa),39.204774,9.162122,bus,4,101,98
+tld-576,CTM SpA Cagliari,LS0972,Lungo Saline (angolo d'Elba),39.195215,9.157665,bus,4,119,132
+tld-576,CTM SpA Cagliari,LU0120,Lunigiana (Hotel Sardegna),39.241785,9.098698,bus,1,108,67
+tld-576,CTM SpA Cagliari,LU2058,Lunigiana (lato civico 44),39.241652,9.098761,bus,3,113,40
+tld-576,CTM SpA Cagliari,LV0071,La Vega (Clinica),39.225792,9.117361,bus,1,91,53
+tld-576,CTM SpA Cagliari,LV0072,La Vega (angolo San Vincenzo),39.224769,9.117587,bus,1,91,53
+tld-576,CTM SpA Cagliari,LV0961,Centro Commerciale Le Vele,39.245335,9.166783,bus,1,16,0
+tld-576,CTM SpA Cagliari,LY0033,La Plaia (fronte parcheggio),39.214914,9.104283,bus,2,23,33
+tld-576,CTM SpA Cagliari,LY0035,La Plaia (fronte mercato Ittico),39.214871,9.102074,bus,2,23,33
+tld-576,CTM SpA Cagliari,LY0037,La Plaia (mercato ittico),39.21498,9.101073,bus,2,23,33
+tld-576,CTM SpA Cagliari,MA0218,Marconi (civico 71),39.230394,9.133745,bus,5,216,80
+tld-576,CTM SpA Cagliari,MA0219,Marconi (fronte Tommaseo),39.226679,9.130608,bus,5,216,80
+tld-576,CTM SpA Cagliari,MA0220,Marconi (Scuola Foscolo),39.229321,9.132461,bus,5,218,80
+tld-576,CTM SpA Cagliari,MA0229,Marconi (Asse Mediano),39.231297,9.134415,bus,5,218,80
+tld-576,CTM SpA Cagliari,MA0253,Marconi (fronte Quartiere Europeo),39.233767,9.137575,bus,5,216,80
+tld-576,CTM SpA Cagliari,MA0254,Marconi (lato Vienna),39.233397,9.136888,bus,5,218,80
+tld-576,CTM SpA Cagliari,MA0255,Marconi (Istituto ITS Mo.So.s.),39.235714,9.140261,bus,5,216,80
+tld-576,CTM SpA Cagliari,MA0256,Marconi (fronte Istituto ITS Mo.So.s.),39.23576,9.140038,bus,5,218,80
+tld-576,CTM SpA Cagliari,MA0464,Marconi (angolo Volta),39.241631,9.179174,bus,11,306,112
+tld-576,CTM SpA Cagliari,MA0465,Marconi (Credito Italiano),39.241663,9.178837,bus,10,313,154
+tld-576,CTM SpA Cagliari,MA0470,Marconi (angolo Angioy),39.243106,9.186704,bus,1,0,52
+tld-576,CTM SpA Cagliari,MA0478,Marconi (angolo Torricelli),39.242353,9.172138,bus,3,108,28
+tld-576,CTM SpA Cagliari,MA0480,Marconi (fronte Torricelli),39.24247,9.17216,bus,2,108,28
+tld-576,CTM SpA Cagliari,MA0482,Marconi (centro medico),39.237446,9.142888,bus,5,218,80
+tld-576,CTM SpA Cagliari,MA0483,Marconi (fronte le Vele),39.242959,9.167613,bus,3,108,28
+tld-576,CTM SpA Cagliari,MA0492,Manin (portici),39.252476,9.166692,bus,8,214,104
+tld-576,CTM SpA Cagliari,MA0493,Manin (fronte Sauro),39.251015,9.164692,bus,8,214,104
+tld-576,CTM SpA Cagliari,MA0519,Marconi (fronte Vigili del Fuoco),39.241073,9.149644,bus,4,108,80
+tld-576,CTM SpA Cagliari,MA0521,Marconi (civico 175),39.237356,9.143045,bus,5,216,80
+tld-576,CTM SpA Cagliari,MA0623,Marconi (angolo Tommaseo),39.226553,9.130309,bus,5,218,80
+tld-576,CTM SpA Cagliari,MA0636,Marconi (Vigili del Fuoco),39.24115,9.149425,bus,5,218,80
+tld-576,CTM SpA Cagliari,MA0911,Marconi (fronte Clinica),39.242015,9.175633,bus,2,108,28
+tld-576,CTM SpA Cagliari,MA0912,Marconi (Le Vele),39.243236,9.166309,bus,2,108,28
+tld-576,CTM SpA Cagliari,MA0915,Marconi (clinica),39.241861,9.175935,bus,3,108,28
+tld-576,CTM SpA Cagliari,MA1265,Marconi (angolo Cavaro),39.244484,9.189888,bus,1,0,52
+tld-576,CTM SpA Cagliari,MA2081,Don Matzeu (civico 3),39.235729,9.133915,bus,1,6,0
+tld-576,CTM SpA Cagliari,MA2082,Don Matzeu (campi sportivi),39.235825,9.133855,bus,1,6,0
+tld-576,CTM SpA Cagliari,MC0239,Santa Maria Chiara (angolo Cuoco),39.241012,9.120699,bus,5,130,61
+tld-576,CTM SpA Cagliari,MC0240,Santa Maria Chiara (fronte Calamattia),39.240927,9.120343,bus,8,172,69
+tld-576,CTM SpA Cagliari,MC0242,Santa Maria Chiara (scuole),39.243685,9.123654,bus,10,319,143
+tld-576,CTM SpA Cagliari,MC0555,Santa Maria Chiara (angolo Balilla),39.245367,9.126735,bus,11,380,165
+tld-576,CTM SpA Cagliari,MC1160,Santa Maria Chiara (angolo Fabio Filzi),39.244635,9.124247,bus,1,61,22
+tld-576,CTM SpA Cagliari,MD0966,Mandas (angolo Marrubiu),39.256559,9.183674,bus,1,16,0
+tld-576,CTM SpA Cagliari,ME0156,De Magistris (Teatro Massimo),39.222969,9.105614,bus,5,98,64
+tld-576,CTM SpA Cagliari,ME0157,Merello (chiesa),39.222395,9.106887,bus,6,163,99
+tld-576,CTM SpA Cagliari,ME0164,Merello (angolo Oslavia),39.223376,9.10857,bus,5,98,64
+tld-576,CTM SpA Cagliari,ME0165,Merello (angolo Vittorio Veneto),39.225235,9.110246,bus,5,98,64
+tld-576,CTM SpA Cagliari,ME0166,Merello (angolo San Giovanni Bosco),39.223559,9.109189,bus,6,163,99
+tld-576,CTM SpA Cagliari,ME0167,Merello (fronte Vittorio Veneto),39.225745,9.110442,bus,6,163,99
+tld-576,CTM SpA Cagliari,ME0168,Merello (fronte Ingegneria),39.227695,9.110259,bus,9,320,168
+tld-576,CTM SpA Cagliari,ME0476,Merello (angolo Sant'Antonio),39.23968,9.193424,bus,5,123,50
+tld-576,CTM SpA Cagliari,ME1151,della Menta (angolo Mereu),39.255132,9.116305,bus,1,61,22
+tld-576,CTM SpA Cagliari,MG0488,I Maggio (Salesiani),39.246311,9.158372,bus,3,110,52
+tld-576,CTM SpA Cagliari,MG0489,I Maggio (fronte Deledda),39.246031,9.158224,bus,2,108,52
+tld-576,CTM SpA Cagliari,MG0490,I Maggio (fronte liceo),39.247277,9.159668,bus,4,111,52
+tld-576,CTM SpA Cagliari,MG0491,I Maggio (Liceo),39.247367,9.159996,bus,3,122,52
+tld-576,CTM SpA Cagliari,MH0877,Marche (angolo Piceno),39.227313,9.119161,bus,1,41,34
+tld-576,CTM SpA Cagliari,MI0280,Milano (angolo Genova),39.208001,9.12839,bus,2,94,66
+tld-576,CTM SpA Cagliari,MI0281,Milano (angolo Perugia),39.208114,9.12813,bus,2,94,66
+tld-576,CTM SpA Cagliari,MI0284,Milano (angolo Messina),39.207647,9.130955,bus,2,94,66
+tld-576,CTM SpA Cagliari,MI0285,Milano (angolo Grosseto),39.207859,9.130783,bus,2,94,66
+tld-576,CTM SpA Cagliari,MI0286,Milano (angolo Arezzo),39.207194,9.133271,bus,2,94,66
+tld-576,CTM SpA Cagliari,MI0287,Milano (fronte Arezzo),39.207334,9.132926,bus,2,94,66
+tld-576,CTM SpA Cagliari,MM0044,Mameli (angolo Carlo Felice),39.216722,9.112335,bus,2,126,89
+tld-576,CTM SpA Cagliari,MM0045,Mameli (angolo Sassari),39.217756,9.110527,bus,2,126,89
+tld-576,CTM SpA Cagliari,MM0163,Mameli (angolo Caprera),39.218988,9.107979,bus,2,126,89
+tld-576,CTM SpA Cagliari,MO0246,Menotti (angolo Morelli),39.24243,9.1307,bus,2,126,89
+tld-576,CTM SpA Cagliari,MO0981,Mori (angolo Negri),39.238959,9.187503,bus,1,57,0
+tld-576,CTM SpA Cagliari,MO2027,Monaco (angolo Dalla Chiesa),39.2355,9.208418,bus,1,64,42
+tld-576,CTM SpA Cagliari,MP0088,Piovella (de Esquivel),39.236252,9.112673,bus,3,94,68
+tld-576,CTM SpA Cagliari,MP0094,Piovella (fronte Sella),39.238562,9.112786,bus,3,94,68
+tld-576,CTM SpA Cagliari,MP0095,Piovella (fronte chiesa),39.240367,9.112241,bus,3,94,68
+tld-576,CTM SpA Cagliari,MR0401,Margine Rosso (angolo Scirocco),39.229916,9.223501,bus,3,50,34
+tld-576,CTM SpA Cagliari,MR0402,Margine Rosso (angolo Melibodes),39.230106,9.22345,bus,3,51,33
+tld-576,CTM SpA Cagliari,MR0403,Margine Rosso (fronte Molaria),39.228866,9.226407,bus,3,50,34
+tld-576,CTM SpA Cagliari,MR0404,Margine Rosso (angolo Othoca),39.2293,9.225502,bus,3,51,33
+tld-576,CTM SpA Cagliari,MR0405,Margine Rosso (fronte Neapolis),39.228347,9.228893,bus,3,50,34
+tld-576,CTM SpA Cagliari,MR0406,Margine Rosso (angolo Sussalai),39.228542,9.22834,bus,3,51,33
+tld-576,CTM SpA Cagliari,MR0407,Margine Rosso (quarta fermata),39.227142,9.23338,bus,3,50,34
+tld-576,CTM SpA Cagliari,MR0408,Margine Rosso (angolo Antas),39.227025,9.23436,bus,3,51,33
+tld-576,CTM SpA Cagliari,MR0409,Margine Rosso (fronte Marco Polo),39.226618,9.238483,bus,3,50,34
+tld-576,CTM SpA Cagliari,MR0410,Margine Rosso (angolo Marco Polo),39.226673,9.238942,bus,3,51,33
+tld-576,CTM SpA Cagliari,MR0411,Margine Rosso (angolo Pianosa),39.225903,9.24338,bus,3,50,34
+tld-576,CTM SpA Cagliari,MR0412,L. da Vinci (angolo Asparago),39.226074,9.24335,bus,3,51,33
+tld-576,CTM SpA Cagliari,MR0740,San Martino (cimitero Pirri),39.243608,9.132203,bus,2,126,89
+tld-576,CTM SpA Cagliari,MR2131,Margine Rosso (angolo Cipro),39.224869,9.246016,bus,3,50,34
+tld-576,CTM SpA Cagliari,MS0172,Is Maglias (angolo Asiago),39.233862,9.101867,bus,4,157,69
+tld-576,CTM SpA Cagliari,MS0173,Is Maglias (Ingegneria),39.228206,9.108908,bus,3,157,69
+tld-576,CTM SpA Cagliari,MS0174,Is Maglias (angolo dei Punici),39.228382,9.108648,bus,4,157,69
+tld-576,CTM SpA Cagliari,MS0177,Is Maglias (fronte Montegrappa),39.233118,9.102666,bus,3,157,69
+tld-576,CTM SpA Cagliari,MS0178,Is Maglias (angolo Monte Grappa),39.232523,9.103096,bus,4,157,69
+tld-576,CTM SpA Cagliari,MS0179,Is Maglias (angolo Doberdò),39.234141,9.101747,bus,3,157,69
+tld-576,CTM SpA Cagliari,MS0181,Is Maglias (angolo Trincea delle Frasche),39.235693,9.100151,bus,3,157,69
+tld-576,CTM SpA Cagliari,MS0182,Is Maglias (angolo Pasubio),39.235278,9.100405,bus,4,157,69
+tld-576,CTM SpA Cagliari,MS0768,Is Maglias (Azuni),39.231756,9.104316,bus,3,157,69
+tld-576,CTM SpA Cagliari,MS0769,Is Maglias (fronte Azuni),39.231476,9.104622,bus,4,157,69
+tld-576,CTM SpA Cagliari,MS2037,Is Maglias (Ingegneria Elettronica),39.229933,9.107432,bus,3,157,69
+tld-576,CTM SpA Cagliari,MS2038,Is Maglias (nuovi edifici),39.230763,9.105841,bus,4,157,69
+tld-576,CTM SpA Cagliari,MT0648,Motorizzazione Civile,39.260814,9.092005,bus,1,20,0
+tld-576,CTM SpA Cagliari,MU0970,Musica (Parco Molentargius),39.231848,9.17744,bus,2,35,74
+tld-576,CTM SpA Cagliari,MU0975,Musica (Stradivari - Parco Molentargius),39.232091,9.177431,bus,1,14,32
+tld-576,CTM SpA Cagliari,MU1261,Musica (angolo Rossini),39.234545,9.175221,bus,1,14,32
+tld-576,CTM SpA Cagliari,MZ0670,Mazzini (poliambulatorio),39.253933,9.171856,bus,1,13,0
+tld-576,CTM SpA Cagliari,MZ2130,Mazzini (fronte civico 3),39.215622,9.11612,bus,1,29,29
+tld-576,CTM SpA Cagliari,MZ2155,Manzoni (civico 20),39.221763,9.123138,bus,2,38,32
+tld-576,CTM SpA Cagliari,NA0619,Nazionale (angolo Italia),39.3079,8.96913,bus,4,65,39
+tld-576,CTM SpA Cagliari,NA0620,Nazionale (fronte Italia),39.30722,8.969999,bus,3,67,40
+tld-576,CTM SpA Cagliari,NA0621,Nazionale (angolo Stazione),39.309116,8.967254,bus,4,65,39
+tld-576,CTM SpA Cagliari,NA0622,Nazionale (angolo Stazione),39.309103,8.967075,bus,3,67,40
+tld-576,CTM SpA Cagliari,NA0625,Nazionale (chiesa),39.309836,8.963292,bus,4,65,39
+tld-576,CTM SpA Cagliari,NG1107,Nigra (fronte polisportiva),39.241978,9.19599,bus,1,0,52
+tld-576,CTM SpA Cagliari,NO0701,4 Novembre (angolo Amsicora),39.239462,9.191367,bus,5,166,195
+tld-576,CTM SpA Cagliari,NO0849,IV Novembre (fronte Fiume),39.239316,9.192553,bus,4,205,68
+tld-576,CTM SpA Cagliari,NP0706,Paganini (fronte Fogazzaro),39.234383,9.181281,bus,1,14,32
+tld-576,CTM SpA Cagliari,NP0707,Paganini (angolo Fogazzaro),39.234338,9.180731,bus,1,14,32
+tld-576,CTM SpA Cagliari,NS0158,Sauro (uffici comunali),39.2223,9.103345,bus,7,224,153
+tld-576,CTM SpA Cagliari,NZ0956,Nazionale (del Crocifisso),39.255387,9.1814,bus,1,16,0
+tld-576,CTM SpA Cagliari,NZ0957,Nazionale (fronte municipio),39.254245,9.179968,bus,1,16,0
+tld-576,CTM SpA Cagliari,NZ0958,Nazionale (angolo Selargius),39.252699,9.177281,bus,1,16,0
+tld-576,CTM SpA Cagliari,NZ0962,Nazionale (angolo Ballero),39.251221,9.174515,bus,1,16,0
+tld-576,CTM SpA Cagliari,NZ0963,Nazionale (angolo Quartu),39.252537,9.177193,bus,1,16,0
+tld-576,CTM SpA Cagliari,NZ0964,Nazionale (biblioteca),39.253674,9.179317,bus,1,16,0
+tld-576,CTM SpA Cagliari,NZ0965,Nazionale (vico VI Nazionale),39.255126,9.181313,bus,1,16,0
+tld-576,CTM SpA Cagliari,NZ1138,Pisano (fronte Marconi),39.242323,9.139821,bus,1,24,0
+tld-576,CTM SpA Cagliari,OE0245,Poerio (angolo Melis),39.240733,9.128605,bus,2,126,89
+tld-576,CTM SpA Cagliari,OR2076,delle Ortensie (civico 27),39.258229,9.115643,bus,1,41,34
+tld-576,CTM SpA Cagliari,OS0060,Ospedale (clinica Macciotta),39.221642,9.113056,bus,3,133,62
+tld-576,CTM SpA Cagliari,OS0061,Ospedale (ospedale),39.221777,9.112963,bus,2,104,33
+tld-576,CTM SpA Cagliari,PA0205,Pascoli (angolo Petrarca),39.2238,9.126433,bus,6,300,189
+tld-576,CTM SpA Cagliari,PA0817,Palau (angolo Giulio Cesare),39.261754,9.138554,bus,2,138,73
+tld-576,CTM SpA Cagliari,PA2083,Parigi (civico 29),39.236255,9.136978,bus,1,6,0
+tld-576,CTM SpA Cagliari,PA2084,Parigi (fronte civico 29),39.236273,9.136967,bus,1,6,0
+tld-576,CTM SpA Cagliari,PA2085,Parigi (Polizia Municipale),39.238311,9.135868,bus,1,6,0
+tld-576,CTM SpA Cagliari,PA2086,Pascal (fronte civico 1),39.238479,9.13682,bus,1,6,0
+tld-576,CTM SpA Cagliari,PB1183,Porto Botte (fermta Metro),39.252756,9.134874,bus,2,36,0
+tld-576,CTM SpA Cagliari,PB1184,Porto Botte (angolo Scevola),39.255029,9.133075,bus,2,36,0
+tld-576,CTM SpA Cagliari,PB1185,Porto Botte (angolo Aritzo),39.257879,9.133793,bus,2,36,0
+tld-576,CTM SpA Cagliari,PC0119,Abruzzi (cimitero San Michele),39.242391,9.101143,bus,2,225,134
+tld-576,CTM SpA Cagliari,PC0657,Giorgino (Guardia di Finanza),39.210612,9.080555,bus,2,46,66
+tld-576,CTM SpA Cagliari,PC1272,della Pace (vico della Pace),39.248317,9.177488,bus,1,16,0
+tld-576,CTM SpA Cagliari,PC2055,Porto Canale,39.217252,9.082737,bus,2,23,33
+tld-576,CTM SpA Cagliari,PC2129,Porto Canale fronte GdF,39.210692,9.08063,bus,2,23,33
+tld-576,CTM SpA Cagliari,PC2170,Porto Canale (altezza agenzie marittime),39.212812,9.082378,bus,2,23,33
+tld-576,CTM SpA Cagliari,PE0190,Pergolesi (angolo Donizetti),39.221381,9.129366,bus,3,194,121
+tld-576,CTM SpA Cagliari,PE0191,Pergolesi (angolo Cimarosa),39.221066,9.129554,bus,3,194,121
+tld-576,CTM SpA Cagliari,PE0192,Pergolesi (angolo Rossini),39.222415,9.128011,bus,3,194,121
+tld-576,CTM SpA Cagliari,PE0193,Pergolesi (angolo San Benedetto),39.222492,9.127687,bus,3,194,121
+tld-576,CTM SpA Cagliari,PF0134,Piero della Francesca (angolo Peretti),39.250729,9.103109,bus,5,88,35
+tld-576,CTM SpA Cagliari,PF0135,Piero della Francesca (angolo Monte Bianco),39.256412,9.102157,bus,3,57,38
+tld-576,CTM SpA Cagliari,PF0626,Piero della Francesca (fronte Centro Commerciale),39.252999,9.10252,bus,1,110,74
+tld-576,CTM SpA Cagliari,PF0845,Piero della Francesca (angolo Aresu),39.254443,9.102371,bus,1,53,36
+tld-576,CTM SpA Cagliari,PF0887,Piero della Francesca (fronte Monte Bianco),39.256678,9.10198,bus,1,53,36
+tld-576,CTM SpA Cagliari,PF2072,Piero della Francesca (civico 4),39.25041,9.10292,bus,1,51,0
+tld-576,CTM SpA Cagliari,PG0221,Giovanni XXIII (Chiesa),39.227216,9.126371,bus,7,284,157
+tld-576,CTM SpA Cagliari,PG0222,Giovanni XXIII (fronte Alberti),39.227377,9.126614,bus,7,294,157
+tld-576,CTM SpA Cagliari,PG0699,Portogallo (angolo Sant'Antonio),39.242369,9.201509,bus,5,135,156
+tld-576,CTM SpA Cagliari,PG0851,Portogallo (angolo Pitz'e Serra),39.240885,9.202538,bus,5,135,156
+tld-576,CTM SpA Cagliari,PI0075,Piemonte (fronte Chiesa),39.227522,9.116921,bus,1,91,53
+tld-576,CTM SpA Cagliari,PI0703,Piemonte (fronte Ciusa),39.239932,9.198852,bus,5,127,113
+tld-576,CTM SpA Cagliari,PI2080,Luigi Pirandello (fronte civico 3),39.250949,9.11856,bus,1,41,34
+tld-576,CTM SpA Cagliari,PJ0982,Piemonte (angolo Iolanda),39.239516,9.197023,bus,5,127,113
+tld-576,CTM SpA Cagliari,PL0198,Paoli (angolo Tola),39.220099,9.123433,bus,5,166,121
+tld-576,CTM SpA Cagliari,PL0199,Paoli (angolo Settembrini),39.220239,9.123408,bus,2,127,89
+tld-576,CTM SpA Cagliari,PL0988,Perda Longa (fronte scuole),39.234231,9.191327,bus,1,57,0
+tld-576,CTM SpA Cagliari,PL0999,Perda Longa (scuole),39.234137,9.191109,bus,1,64,42
+tld-576,CTM SpA Cagliari,PL1157,Anassagora (fronte centro commerciale),39.248443,9.119484,bus,1,24,0
+tld-576,CTM SpA Cagliari,PL1161,Platone (Ierfop),39.247825,9.120544,bus,1,24,0
+tld-576,CTM SpA Cagliari,PM0029,Matteotti (fronte Stazione FS),39.215538,9.10929,bus,3,277,144
+tld-576,CTM SpA Cagliari,PM0030,Matteotti (fronte stazione Arst),39.215358,9.109275,bus,5,437,166
+tld-576,CTM SpA Cagliari,PM0832,Matteotti (fronte stazione FS),39.215502,9.109344,bus,3,208,33
+tld-576,CTM SpA Cagliari,PM1200,Roma (Stazione FS),39.215816,9.109032,bus,5,218,79
+tld-576,CTM SpA Cagliari,PM2108,Sassari (fronte parcheggio stazione),39.215028,9.108627,bus,1,99,67
+tld-576,CTM SpA Cagliari,PO0159,Pola (angolo Mameli),39.220486,9.105435,bus,7,226,153
+tld-576,CTM SpA Cagliari,PO0979,Eligio Porcu (angolo Cavour),39.241552,9.183292,bus,1,57,0
+tld-576,CTM SpA Cagliari,PR0062,Porcell (angolo dei Genovesi),39.220826,9.115686,bus,3,133,62
+tld-576,CTM SpA Cagliari,PR0660,Praga (angolo Atene),39.25207,9.15763,bus,1,13,0
+tld-576,CTM SpA Cagliari,PR0977,Parini (civ.81),39.236223,9.177268,bus,1,14,32
+tld-576,CTM SpA Cagliari,PR0978,Parini (angolo Cilea),39.237548,9.179601,bus,1,14,32
+tld-576,CTM SpA Cagliari,PS0257,Pessina (fronte Tribunale),39.215839,9.126253,bus,3,158,89
+tld-576,CTM SpA Cagliari,PS0258,Pessina (fronte Gianturco),39.215495,9.127037,bus,1,91,53
+tld-576,CTM SpA Cagliari,PS0263,Pessina (fronte Taramelli),39.213357,9.129226,bus,1,91,53
+tld-576,CTM SpA Cagliari,PS0264,Pessina  (angolo Taramelli),39.213438,9.129321,bus,1,91,53
+tld-576,CTM SpA Cagliari,PS0834,del Pino Solitario (fronte Garofani),39.271901,9.052533,bus,7,137,39
+tld-576,CTM SpA Cagliari,PS0835,del Pino Solitario (angolo Polveriera),39.268886,9.048235,bus,7,137,39
+tld-576,CTM SpA Cagliari,PS0867,Pessina (Palazzo di Giustizia),39.216231,9.125903,bus,2,70,36
+tld-576,CTM SpA Cagliari,PS2142,del Pino Solitario (Ufficio Postale),39.270624,9.05014,bus,7,137,39
+tld-576,CTM SpA Cagliari,PT0203,Petrarca (angolo Cavalcanti),39.22326,9.125749,bus,1,88,53
+tld-576,CTM SpA Cagliari,PT0204,Petrarca (angolo Dante),39.223395,9.125886,bus,6,352,242
+tld-576,CTM SpA Cagliari,PT1144,Pitagora,39.235144,9.131328,bus,1,13,0
+tld-576,CTM SpA Cagliari,PU0122,Puglia (parcheggi),39.242953,9.098031,bus,2,118,67
+tld-576,CTM SpA Cagliari,PU2060,Puglia (civico 1),39.243149,9.099981,bus,3,102,39
+tld-576,CTM SpA Cagliari,PV0428,Flumini (angolo San Teodoro),39.218436,9.298119,bus,2,84,32
+tld-576,CTM SpA Cagliari,PV0429,Provinciale Villasimius (angolo lago di Alserio),39.215716,9.301277,bus,2,81,32
+tld-576,CTM SpA Cagliari,PV0430,Provinciale Villasimius (angolo dei Papaveri),39.212214,9.305001,bus,2,84,32
+tld-576,CTM SpA Cagliari,PV0431,Provinciale Villasimius (angolo Liri),39.211636,9.305502,bus,1,32,32
+tld-576,CTM SpA Cagliari,PV0432,Provinciale Villasimius (fronte del Transatlantico),39.210023,9.308869,bus,1,32,32
+tld-576,CTM SpA Cagliari,PV0433,Provinciale Villasimius (angolo del Transatlantico),39.209788,9.309123,bus,1,32,32
+tld-576,CTM SpA Cagliari,PV0434,Provinciale Villasimius (fronte del Galeone),39.208537,9.311926,bus,1,32,32
+tld-576,CTM SpA Cagliari,PV0435,Provinciale Villasimius (angolo del Galeone),39.208014,9.312357,bus,1,32,32
+tld-576,CTM SpA Cagliari,PV0436,Provinciale Villasimius (Camping),39.205549,9.319092,bus,1,32,32
+tld-576,CTM SpA Cagliari,PV0437,Provinciale Villasimius (fronte Camping),39.205414,9.319171,bus,1,32,32
+tld-576,CTM SpA Cagliari,PV0438,Provinciale Villasimius (angolo dei Pioppi),39.199369,9.326502,bus,1,32,32
+tld-576,CTM SpA Cagliari,PV0439,Provinciale Villasimius (Is Mortorius),39.199079,9.327298,bus,1,32,32
+tld-576,CTM SpA Cagliari,PV0472,Provinciale Villasimius (fronte Lago di Alserio),39.215616,9.301577,bus,2,84,32
+tld-576,CTM SpA Cagliari,PV0475,Provinciale Villasimius (angolo Lago di Varese),39.217129,9.29957,bus,2,81,32
+tld-576,CTM SpA Cagliari,PV0772,Fiorelli (Istituto Biologia),39.202806,9.140529,bus,1,106,68
+tld-576,CTM SpA Cagliari,PV1134,Pisano (centro commerciale),39.248149,9.136753,bus,3,96,22
+tld-576,CTM SpA Cagliari,PV1181,Pisano (parco Terramaiani),39.244255,9.138285,bus,2,36,0
+tld-576,CTM SpA Cagliari,PV2186,Pisano (Piscina),39.247834,9.137193,bus,2,36,0
+tld-576,CTM SpA Cagliari,PY0047,Yenne (angolo Vittorio Emanuele),39.217127,9.113021,bus,3,168,97
+tld-576,CTM SpA Cagliari,PY0056,Yenne (fronte Azuni),39.217996,9.113603,bus,3,162,91
+tld-576,CTM SpA Cagliari,PZ0697,Pitz'e Serra (angolo Irlanda),39.240575,9.207425,bus,4,135,104
+tld-576,CTM SpA Cagliari,PZ0704,Pitz'e Serra (angolo Cecoslovacchia),39.2404,9.201864,bus,5,127,113
+tld-576,CTM SpA Cagliari,PZ0705,Pitz'e Serra (angolo Danimarca),39.240285,9.207972,bus,3,70,61
+tld-576,CTM SpA Cagliari,PZ0708,Pitz'e Serra (Liceo),39.240682,9.21264,bus,3,38,32
+tld-576,CTM SpA Cagliari,PZ0709,Pitz'e Serra,39.240533,9.213267,bus,1,32,32
+tld-576,CTM SpA Cagliari,PZ0752,Pitz'e Serra (fronte Nostra Signora del Buon Cammino),39.239736,9.224987,bus,2,33,32
+tld-576,CTM SpA Cagliari,PZ0753,Pitz'e Serra (Nostra Signora del Buon Cammino),39.239807,9.225152,bus,2,33,32
+tld-576,CTM SpA Cagliari,PZ0993,Pitz'e Serra (angolo Viniola),39.240345,9.219603,bus,2,33,32
+tld-576,CTM SpA Cagliari,PZ0996,Pitz'e Serra (fronte Viniola),39.240531,9.219141,bus,2,33,32
+tld-576,CTM SpA Cagliari,PZ1259,Pizzetti (fronte spiazzo),39.23215,9.179981,bus,2,57,32
+tld-576,CTM SpA Cagliari,PZ2145,Pitz'e Serra - Liceo Quartu Sant'Elena,39.24054,9.213848,bus,2,5,0
+tld-576,CTM SpA Cagliari,QR0032,Quirra (mercato civico),39.239079,9.107744,bus,2,53,36
+tld-576,CTM SpA Cagliari,QR0098,Quirra (fronte mercato),39.239016,9.106805,bus,5,151,106
+tld-576,CTM SpA Cagliari,QU1271,Quartu (fronte Chiesa),39.251257,9.177576,bus,1,16,0
+tld-576,CTM SpA Cagliari,RE0538,Redentore (Giardinetti),39.258104,9.138294,bus,4,242,106
+tld-576,CTM SpA Cagliari,RE0821,Redentore (angolo Giulio Cesare),39.255277,9.140732,bus,5,274,122
+tld-576,CTM SpA Cagliari,RE0837,Repubblica (angolo Stazione),39.307123,8.965729,bus,4,65,39
+tld-576,CTM SpA Cagliari,RE1016,Del Redentore (civico 56C),39.253963,9.142632,bus,5,274,122
+tld-576,CTM SpA Cagliari,RE2014,della Resistenza (mercato),39.24584,9.130931,bus,1,61,22
+tld-576,CTM SpA Cagliari,RE2171,della Resistenza (palestra),39.250509,9.15941,bus,1,1,0
+tld-576,CTM SpA Cagliari,RG0857,Raffa Garzia,39.209919,9.133594,bus,1,64,36
+tld-576,CTM SpA Cagliari,RG0864,Raffa Garzia,39.209928,9.134103,bus,1,64,36
+tld-576,CTM SpA Cagliari,RL0053,Regina Elena (fronte Bastione),39.216274,9.117034,bus,3,183,117
+tld-576,CTM SpA Cagliari,RL0063,Regina Elena (Unione Sarda),39.219826,9.117851,bus,2,154,88
+tld-576,CTM SpA Cagliari,RL0064,Regina Elena (fronte Unione Sarda),39.220087,9.117945,bus,2,154,88
+tld-576,CTM SpA Cagliari,RL0066,Regina Elena (Terrapieno),39.222173,9.118146,bus,2,154,88
+tld-576,CTM SpA Cagliari,RL0067,Regina Elena (Giardini Pubblici),39.222705,9.117973,bus,2,154,88
+tld-576,CTM SpA Cagliari,RL0749,Regina Elena (Bastione),39.216146,9.116868,bus,2,154,88
+tld-576,CTM SpA Cagliari,RM0024,Roma (Molo Sanità),39.214362,9.111572,bus,18,701,404
+tld-576,CTM SpA Cagliari,RM0026,Roma (fronte Molo Dogana),39.213194,9.113777,bus,19,735,431
+tld-576,CTM SpA Cagliari,RM0039,Roma (fronte civ.147),39.21521,9.110055,bus,5,100,64
+tld-576,CTM SpA Cagliari,RM0040,Roma (fronte Stazione FS),39.216298,9.108464,bus,12,333,192
+tld-576,CTM SpA Cagliari,RM0675,Roma (cimitero),39.259501,9.172299,bus,1,13,0
+tld-576,CTM SpA Cagliari,RM0734,Roma (Molo Dogana),39.212949,9.11407,bus,18,701,404
+tld-576,CTM SpA Cagliari,RM0739,Roma (fronte Molo Sanità),39.214454,9.111564,bus,9,292,214
+tld-576,CTM SpA Cagliari,RM2040,Rio Sa Murta (angolo Tevere),39.294113,9.005419,bus,7,98,39
+tld-576,CTM SpA Cagliari,RM2109,Roma (ingresso secondario Stazione FS),39.216233,9.108367,bus,3,97,64
+tld-576,CTM SpA Cagliari,RN0076,Romagna (parcheggi),39.227867,9.118458,bus,1,85,50
+tld-576,CTM SpA Cagliari,RO0498,Gallus (angolo vico Gallus),39.252666,9.172014,bus,8,214,104
+tld-576,CTM SpA Cagliari,RO0844,Rosselli (parco comunale),39.251949,9.172813,bus,6,213,104
+tld-576,CTM SpA Cagliari,RS0364,Risorgimento (angolo Mentana),39.243164,9.134575,bus,2,126,89
+tld-576,CTM SpA Cagliari,RS0510,Rossini (angolo Cilea),39.236637,9.180272,bus,2,78,74
+tld-576,CTM SpA Cagliari,RS0688,Risorgimento (angolo Berchet),39.243304,9.134068,bus,1,61,22
+tld-576,CTM SpA Cagliari,RS0689,Risorgimento (angolo Italia),39.245571,9.129857,bus,1,61,22
+tld-576,CTM SpA Cagliari,RS0812,Risorgimento (fronte Berchet ),39.243531,9.13333,bus,2,126,89
+tld-576,CTM SpA Cagliari,RS1118,Risorgimento (angolo Carbonari),39.24282,9.136214,bus,1,61,22
+tld-576,CTM SpA Cagliari,RS1257,Rossini (angolo Mascagni),39.235546,9.177925,bus,1,14,32
+tld-576,CTM SpA Cagliari,RT0746,Regina Margherita (Hotel),39.213704,9.116202,bus,2,120,82
+tld-576,CTM SpA Cagliari,RT0748,Regina Margherita (ex Manifattura Tabacchi),39.213304,9.116122,bus,1,91,53
+tld-576,CTM SpA Cagliari,RT2071,Regina Margherita (civico 3),39.214402,9.117335,bus,1,63,35
+tld-576,CTM SpA Cagliari,RV0237,Riva Villasanta (angolo Calamattia),39.238034,9.124969,bus,2,137,73
+tld-576,CTM SpA Cagliari,RV0238,Riva Villasanta (angolo dei Grilli),39.237723,9.125072,bus,3,164,69
+tld-576,CTM SpA Cagliari,RV0243,Riva Villasanta (fronte Bellavista),39.239894,9.125608,bus,2,137,73
+tld-576,CTM SpA Cagliari,RV0244,Riva Villasanta (angolo Randaccio),39.240745,9.125972,bus,9,319,143
+tld-576,CTM SpA Cagliari,RV0556,Riva Villasanta (angolo Villasanta),39.24319,9.127524,bus,9,319,143
+tld-576,CTM SpA Cagliari,SA0057,Santa Margherita (angolo Azuni),39.218429,9.113553,bus,2,104,33
+tld-576,CTM SpA Cagliari,SA0058,Santa Margherita (parcheggi),39.220457,9.113683,bus,3,133,62
+tld-576,CTM SpA Cagliari,SA0595,Sulcitana Assemini (angolo delle Margherite),39.277643,9.025992,bus,7,137,39
+tld-576,CTM SpA Cagliari,SA0596,Sulcitana Assemini (prima fermata),39.2775,9.026263,bus,6,146,40
+tld-576,CTM SpA Cagliari,SA0730,Sulcitana Assemini (fronte Mogoro),39.275556,9.030598,bus,6,146,40
+tld-576,CTM SpA Cagliari,SA0731,Sulcitana Assemini (angolo Sitzia),39.275574,9.030822,bus,7,137,39
+tld-576,CTM SpA Cagliari,SA1143,Matteotti (terza banchina),39.215331,9.109074,bus,1,46,0
+tld-576,CTM SpA Cagliari,SA2115,Matteotti (terza banchina),39.215398,9.109111,bus,5,83,59
+tld-576,CTM SpA Cagliari,SC0186,Scano (fronte clinica),39.217871,9.130328,bus,2,106,68
+tld-576,CTM SpA Cagliari,SC0187,Scano (clinica),39.217731,9.13052,bus,2,106,68
+tld-576,CTM SpA Cagliari,SC0259,Scano (angolo Cugia),39.215307,9.130175,bus,2,106,68
+tld-576,CTM SpA Cagliari,SC0260,Scano (chiesa),39.216014,9.130453,bus,2,106,68
+tld-576,CTM SpA Cagliari,SC0261,Scano (angolo Marini),39.21346,9.1301,bus,2,106,68
+tld-576,CTM SpA Cagliari,SC0262,Scano (angolo Gazzano),39.213302,9.130368,bus,2,106,68
+tld-576,CTM SpA Cagliari,SD0615,Cagliari (prima fermata),39.298652,8.983496,bus,4,65,39
+tld-576,CTM SpA Cagliari,SD0616,Cagliari (seconda fermata),39.29832,8.98385,bus,3,67,40
+tld-576,CTM SpA Cagliari,SD0617,Nazionale (angolo Veneto),39.30491,8.973764,bus,4,3,39
+tld-576,CTM SpA Cagliari,SD0618,Nazionale (fronte Toscana),39.305432,8.97277,bus,3,67,40
+tld-576,CTM SpA Cagliari,SD0639,Cagliari (seconda fermata Assemini Decimo),39.301707,8.9788,bus,4,65,39
+tld-576,CTM SpA Cagliari,SD0839,Cagliari (prima fermata Decimo Assemini),39.301833,8.978353,bus,3,67,40
+tld-576,CTM SpA Cagliari,SE0022,XX Settembre (ex Corte dei Conti),39.212513,9.117837,bus,7,307,193
+tld-576,CTM SpA Cagliari,SE0023,XX Settembre (angolo Lanusei),39.213175,9.118635,bus,6,301,193
+tld-576,CTM SpA Cagliari,SE0469,Sant'Elena (chiesa),39.242435,9.183306,bus,1,0,52
+tld-576,CTM SpA Cagliari,SE0584,Sulcitana Elmas (angolo Sestu),39.266531,9.052816,bus,6,147,40
+tld-576,CTM SpA Cagliari,SE0586,Sulcitana Elmas (Suella),39.267056,9.050722,bus,6,147,40
+tld-576,CTM SpA Cagliari,SE0587,Sulcitana Elmas (prima fermata),39.268666,9.047141,bus,7,137,39
+tld-576,CTM SpA Cagliari,SE0588,Sulcitana Elmas (angolo del Mare),39.268499,9.047332,bus,6,146,40
+tld-576,CTM SpA Cagliari,SE0589,Sulcitana Elmas (angolo Marsala),39.270208,9.043483,bus,7,137,39
+tld-576,CTM SpA Cagliari,SE0590,Sulcitana Elmas (fronte Talamone),39.269947,9.043879,bus,6,146,40
+tld-576,CTM SpA Cagliari,SE0591,Sulcitana Elmas (fronte Carloforte),39.271245,9.041116,bus,7,137,39
+tld-576,CTM SpA Cagliari,SE0592,Sulcitana Elmas (Discount),39.271532,9.040226,bus,6,146,40
+tld-576,CTM SpA Cagliari,SE0593,Sulcitana Elmas (angolo degli Sportivi),39.274433,9.033518,bus,7,137,39
+tld-576,CTM SpA Cagliari,SE0594,Sulcitana Elmas (fronte degli Sportivi),39.274504,9.03318,bus,6,146,40
+tld-576,CTM SpA Cagliari,SF1186,San Fulgezio (angolo Argentina),39.261874,9.131141,bus,2,36,0
+tld-576,CTM SpA Cagliari,SF1256,San Francesco (angolo Fadda),39.243798,9.193,bus,1,64,42
+tld-576,CTM SpA Cagliari,SF2133,San Fulgenzio (campi sportivi),39.260131,9.133157,bus,2,36,0
+tld-576,CTM SpA Cagliari,SG0059,San Giorgio (parcheggi),39.220655,9.113033,bus,2,104,33
+tld-576,CTM SpA Cagliari,SG0818,San Gavino (angolo Crasso),39.262179,9.136547,bus,2,138,73
+tld-576,CTM SpA Cagliari,SG1018,San Giovanni (civico 83),39.218528,9.11848,bus,1,29,29
+tld-576,CTM SpA Cagliari,SG1019,San Giovanni (civico 209),39.220648,9.119107,bus,1,29,29
+tld-576,CTM SpA Cagliari,SG1020,San Giovanni (civico 361),39.223685,9.119958,bus,1,29,29
+tld-576,CTM SpA Cagliari,SG1022,San Giacomo (civico 130),39.21945,9.119394,bus,1,29,29
+tld-576,CTM SpA Cagliari,SG1023,San Giacomo (civico 48),39.218108,9.119102,bus,1,29,29
+tld-576,CTM SpA Cagliari,SI0316,Scirocco (angolo Ghibli),39.201337,9.14798,bus,3,106,68
+tld-576,CTM SpA Cagliari,SI0477,Sicilia (angolo Arborea),39.244986,9.188868,bus,1,0,52
+tld-576,CTM SpA Cagliari,SI2061,Sant'Ignazio da Laconi (angolo Tigellio),39.221316,9.109815,bus,1,63,35
+tld-576,CTM SpA Cagliari,SI2065,Sant'Ignazio da Laconi (civico 74),39.222991,9.110432,bus,1,126,70
+tld-576,CTM SpA Cagliari,SL0614,Gobetti,39.293861,8.990144,bus,7,214,39
+tld-576,CTM SpA Cagliari,SM0106,San Michele (angolo Redipuglia),39.237463,9.100449,bus,9,386,197
+tld-576,CTM SpA Cagliari,SM0108,San Michele (Chiesa),39.23758,9.100329,bus,3,168,67
+tld-576,CTM SpA Cagliari,SM0142,San Michele (civico 60),39.236077,9.09837,bus,6,239,129
+tld-576,CTM SpA Cagliari,SM0143,San Michele (angolo Col di Lana),39.235001,9.097645,bus,6,229,128
+tld-576,CTM SpA Cagliari,SN0683,San Nicolò (scuole),39.258285,9.174867,bus,1,13,0
+tld-576,CTM SpA Cagliari,SO0019,Sonnino (angolo Alghero),39.217439,9.121335,bus,8,368,228
+tld-576,CTM SpA Cagliari,SO0020,Sonnino (angolo Abba),39.217205,9.121044,bus,7,364,228
+tld-576,CTM SpA Cagliari,SO0021,Sonnino (Gramsci),39.215565,9.120231,bus,7,364,228
+tld-576,CTM SpA Cagliari,SO0811,Sonnino (Archivio di Stato),39.214012,9.119836,bus,7,307,193
+tld-576,CTM SpA Cagliari,SP0036,S. Paolo (fronte case FS),39.217261,9.099517,bus,1,23,0
+tld-576,CTM SpA Cagliari,SP1169,S. Paolo (fronte Mincio),39.223699,9.098603,bus,1,42,0
+tld-576,CTM SpA Cagliari,SP2056,San Paolo (direzione San Simone),39.217388,9.099642,bus,1,19,0
+tld-576,CTM SpA Cagliari,SR1021,San Rocco,39.222692,9.121504,bus,4,169,101
+tld-576,CTM SpA Cagliari,SR1165,Sarcidano (angolo Marmilla),39.295613,9.003194,bus,7,98,39
+tld-576,CTM SpA Cagliari,SS0677,Don Orione (chiesa),39.260912,9.168661,bus,1,13,0
+tld-576,CTM SpA Cagliari,SS0750,Statale 554 (cavalcavia pedonale),39.235345,9.216708,bus,1,34,29
+tld-576,CTM SpA Cagliari,SS0751,Statale 554 (angolo Anastasia),39.235959,9.216195,bus,1,34,30
+tld-576,CTM SpA Cagliari,SS0946,San Salvatore (angolo vico San Salvatore),39.258247,9.170039,bus,1,13,0
+tld-576,CTM SpA Cagliari,ST0213,Stoccolma (angolo Budapest),39.225129,9.134315,bus,1,88,53
+tld-576,CTM SpA Cagliari,ST0627,Stazione (capolinea 9),39.305068,8.96579,bus,4,132,79
+tld-576,CTM SpA Cagliari,ST0628,Stendardi (fronte palestra),39.251298,9.120545,bus,1,61,22
+tld-576,CTM SpA Cagliari,ST2073,Stamira (fronte Ufficio Postale),39.248859,9.119572,bus,1,41,34
+tld-576,CTM SpA Cagliari,ST2074,Stamira (civico 41),39.249049,9.119261,bus,1,41,34
+tld-576,CTM SpA Cagliari,ST2187,Stazione (ang. Aldo Moro),39.30722,8.9663,bus,3,67,40
+tld-576,CTM SpA Cagliari,SU1024,Sulis (civico 71),39.216798,9.118042,bus,1,29,29
+tld-576,CTM SpA Cagliari,SV0343,Schiavazzi (fronte Lazzareto),39.191381,9.139805,bus,3,91,53
+tld-576,CTM SpA Cagliari,SV0344,Schiavazzi (Lazzaretto),39.191358,9.139672,bus,3,91,53
+tld-576,CTM SpA Cagliari,SV0346,Schiavazzi (fronte scuola),39.196035,9.136184,bus,3,91,53
+tld-576,CTM SpA Cagliari,SV0347,Schiavazzi (Silesu),39.195905,9.135779,bus,3,91,53
+tld-576,CTM SpA Cagliari,SV0541,Schiavazzi (Pigafetta),39.193458,9.139554,bus,3,91,53
+tld-576,CTM SpA Cagliari,SV0638,Schiavazzi (parco giochi),39.196376,9.136749,bus,3,91,53
+tld-576,CTM SpA Cagliari,SV0642,Schiavazzi (scuola),39.196419,9.139937,bus,3,91,53
+tld-576,CTM SpA Cagliari,SV0645,Schiavazzi (fronte scuola),39.196337,9.139879,bus,3,91,53
+tld-576,CTM SpA Cagliari,SV0646,Schiavazzi (fronte Pigafetta),39.193395,9.139336,bus,3,91,53
+tld-576,CTM SpA Cagliari,SV0901,Parcheggi Stadio,39.199723,9.138426,bus,1,182,106
+tld-576,CTM SpA Cagliari,SV0902,Schiavazzi (fronte Demuro),39.196483,9.138479,bus,3,91,53
+tld-576,CTM SpA Cagliari,SV0907,Schiavazzi (Demuro),39.196658,9.138708,bus,3,91,53
+tld-576,CTM SpA Cagliari,SV2068,San Vincenzo (civico 45),39.226586,9.115529,bus,1,63,35
+tld-576,CTM SpA Cagliari,TA0991,Tasso (angolo Petrarca),39.235269,9.179098,bus,1,64,42
+tld-576,CTM SpA Cagliari,TA2039,Taloro (angolo Tevere),39.29347,9.005353,bus,6,146,40
+tld-576,CTM SpA Cagliari,TB0879,Torbeno (T Hotel),39.227886,9.122809,bus,1,41,34
+tld-576,CTM SpA Cagliari,TC1104,Torricelli (angolo Flavio Gioia),39.237059,9.130518,bus,2,36,0
+tld-576,CTM SpA Cagliari,TC1105,Torricelli (angolo Asfodelo),39.236866,9.130192,bus,2,35,0
+tld-576,CTM SpA Cagliari,TG2066,Tigellio (civico 8),39.22057,9.107711,bus,1,63,35
+tld-576,CTM SpA Cagliari,TI0873,Trentino (fronte Molise),39.230931,9.114262,bus,1,41,34
+tld-576,CTM SpA Cagliari,TN0152,Trento (uffici regionali),39.22481,9.10248,bus,2,126,89
+tld-576,CTM SpA Cagliari,TN0153,Trento (angolo Zara),39.224598,9.102982,bus,2,127,89
+tld-576,CTM SpA Cagliari,TN0155,Trento (teatro Massimo),39.222392,9.105813,bus,2,127,89
+tld-576,CTM SpA Cagliari,TO0876,Toscana (angolo La Vega),39.226698,9.116686,bus,2,132,87
+tld-576,CTM SpA Cagliari,TR0311,Tramontana (campo Rossi),39.203672,9.143372,bus,3,212,136
+tld-576,CTM SpA Cagliari,TR2161,del Tritone,39.196104,9.332133,bus,1,64,64
+tld-576,CTM SpA Cagliari,TS0041,Trieste (civico 3),39.217379,9.108254,bus,11,329,192
+tld-576,CTM SpA Cagliari,TS0150,Trieste (angolo San Paolo),39.224595,9.10107,bus,4,113,40
+tld-576,CTM SpA Cagliari,TS0151,Trieste (fronte San Paolo),39.225109,9.101024,bus,4,102,39
+tld-576,CTM SpA Cagliari,TS0160,Trieste (Assessorato RAS),39.220448,9.103453,bus,4,102,39
+tld-576,CTM SpA Cagliari,TS0161,Trieste (fronte Assessorato RAS),39.219343,9.104898,bus,9,211,104
+tld-576,CTM SpA Cagliari,TS0162,Trieste (civico 57),39.218881,9.105785,bus,11,329,192
+tld-576,CTM SpA Cagliari,TS0506,Trieste (Poste),39.253622,9.162026,bus,5,104,52
+tld-576,CTM SpA Cagliari,TS0507,Trieste (fronte Poste),39.253541,9.162529,bus,4,105,52
+tld-576,CTM SpA Cagliari,TS0526,Trieste (angolo Bezzecca),39.254235,9.165534,bus,5,104,52
+tld-576,CTM SpA Cagliari,TS0527,Trieste (Comune),39.254095,9.165381,bus,4,105,52
+tld-576,CTM SpA Cagliari,TS0528,Trieste (fronte Tirana),39.25323,9.155541,bus,5,73,36
+tld-576,CTM SpA Cagliari,TS0529,Trieste (angolo Tirana),39.253113,9.155868,bus,8,349,158
+tld-576,CTM SpA Cagliari,TS0530,Trieste (angolo Monte Arci),39.252921,9.150894,bus,5,73,36
+tld-576,CTM SpA Cagliari,TS0531,Trieste (angolo Galilei),39.252768,9.150535,bus,8,349,158
+tld-576,CTM SpA Cagliari,TS0634,Trieste (fronte CTM),39.222341,9.102101,bus,4,113,40
+tld-576,CTM SpA Cagliari,TS0635,Trieste (CTM),39.222562,9.102176,bus,4,102,39
+tld-576,CTM SpA Cagliari,TS1149,Tamburino Sardo (angolo Pirandello),39.250832,9.118159,bus,1,61,22
+tld-576,CTM SpA Cagliari,TS1150,Tamburino Sardo (angolo Montale),39.252218,9.115535,bus,1,61,22
+tld-576,CTM SpA Cagliari,TZ0200,Tiziano (Mercato Civico),39.222705,9.121971,bus,1,88,53
+tld-576,CTM SpA Cagliari,TZ0201,Tiziano (angolo Alfieri),39.222406,9.123831,bus,1,88,53
+tld-576,CTM SpA Cagliari,UN0758,Università (porta dei Leoni),39.216417,9.115907,bus,1,29,29
+tld-576,CTM SpA Cagliari,UT2111,Umberto Ticca (fronte civico 8),39.258333,9.090137,bus,1,29,0
+tld-576,CTM SpA Cagliari,UT2112,Umberto Ticca (lato Hotel),39.258475,9.093682,bus,1,30,0
+tld-576,CTM SpA Cagliari,UV0830,Policlinico Universitario,39.2723,9.126271,bus,6,447,98
+tld-576,CTM SpA Cagliari,UV2059,Policlinico Universitario,39.271072,9.127379,bus,6,223,49
+tld-576,CTM SpA Cagliari,VB0733,Brotzu (angolo della Francesca),39.25192,9.101496,bus,4,159,89
+tld-576,CTM SpA Cagliari,VB0990,Brotzu (angolo Binaghi),39.252132,9.1013,bus,6,193,124
+tld-576,CTM SpA Cagliari,VD0855,Vidal (angolo Solmi),39.21495,9.131557,bus,1,64,36
+tld-576,CTM SpA Cagliari,VD0856,Vidal (angolo Besta),39.212831,9.132615,bus,1,64,36
+tld-576,CTM SpA Cagliari,VD0865,Vidal (fronte Besta),39.214751,9.132021,bus,1,64,36
+tld-576,CTM SpA Cagliari,VD0866,Vidal (parco),39.21307,9.13274,bus,1,64,36
+tld-576,CTM SpA Cagliari,VE2067,Vittorio Emanuele II (civico 441),39.221373,9.106675,bus,1,63,35
+tld-576,CTM SpA Cagliari,VE2105,Veneto (Parchetto),39.305238,8.974358,bus,1,62,0
+tld-576,CTM SpA Cagliari,VR0513,Verdi (fronte Pascoli),39.235241,9.179915,bus,1,57,0
+tld-576,CTM SpA Cagliari,VR0517,Verdi (angolo Bellini),39.236159,9.180617,bus,1,57,0
+tld-576,CTM SpA Cagliari,VR0998,Verdi (angolo Leoncavallo),39.233994,9.17892,bus,1,64,42
+tld-576,CTM SpA Cagliari,VS0247,Vesalio (angolo Turr),39.239513,9.132239,bus,4,161,89
+tld-576,CTM SpA Cagliari,VS0365,Vesalio (cittadella finanziaria),39.241833,9.136219,bus,4,161,89
+tld-576,CTM SpA Cagliari,VS0366,Vesalio (angolo Giovine Italia),39.240403,9.134291,bus,4,161,89
+tld-576,CTM SpA Cagliari,VS0684,Vesalio (scuole),39.238658,9.131517,bus,2,36,0
+tld-576,CTM SpA Cagliari,VS0685,Vesalio (fermata Metro),39.2415,9.136163,bus,2,36,0
+tld-576,CTM SpA Cagliari,VV0945,Vittorio Veneto (angolo Mazzini),39.253997,9.171353,bus,1,13,0
+tld-576,CTM SpA Cagliari,ZU0532,Zuddas (angolo vico Zuddas),39.252472,9.145876,bus,4,273,122

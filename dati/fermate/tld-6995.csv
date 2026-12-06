@@ -1,0 +1,301 @@
+id_feed,gestore,id_fermata,nome,lat,lon,mezzi,linee,partenze_feriale,partenze_domenica
+tld-6995,Autolinee Toscane - Urbano Carrara,CA0010_600,San Martino,44.074603,10.091224,bus,2,34,0
+tld-6995,Autolinee Toscane - Urbano Carrara,CA0011_600,S.Martino Park Dir.Mare,44.075918,10.093173,bus,2,17,0
+tld-6995,Autolinee Toscane - Urbano Carrara,CA0012_600,S.Martino Park Dir.Monti,44.075895,10.093253,bus,2,17,0
+tld-6995,Autolinee Toscane - Urbano Carrara,CA0013_600,Via Don Minzoni Inail,44.074545,10.103349,bus,1,5,0
+tld-6995,Autolinee Toscane - Urbano Carrara,CA0021_600,Piazza Matteotti,44.076194,10.097545,bus,7,137,47
+tld-6995,Autolinee Toscane - Urbano Carrara,CA0031_600,Piazza Tenderini,44.074873,10.095315,bus,6,137,47
+tld-6995,Autolinee Toscane - Urbano Carrara,CA0041_600,Carrara Poste,44.074868,10.096457,bus,6,115,34
+tld-6995,Autolinee Toscane - Urbano Carrara,CA0051_600,San Ceccardo Dir.Mare,44.071107,10.09046,bus,6,137,47
+tld-6995,Autolinee Toscane - Urbano Carrara,CA0052_600,San Ceccardo Dir.Monti,44.071076,10.09113,bus,6,115,34
+tld-6995,Autolinee Toscane - Urbano Carrara,CA0081_600,Piazza Monzoni,44.079086,10.101672,bus,10,173,54
+tld-6995,Autolinee Toscane - Urbano Carrara,CA0091_600,Carrara Ospedale,44.079788,10.103529,bus,12,343,97
+tld-6995,Autolinee Toscane - Urbano Carrara,CA0111_600,Piazza Allende Dir.Monti,44.07581,10.100142,bus,10,137,38
+tld-6995,Autolinee Toscane - Urbano Carrara,CA0112_600,Piazza Allende Dir.Mare,44.075792,10.099553,bus,7,137,47
+tld-6995,Autolinee Toscane - Urbano Carrara,CA0121_600,Mercato Coperto Dir.Mare,44.079739,10.095232,bus,3,19,2
+tld-6995,Autolinee Toscane - Urbano Carrara,CA0131_600,Apuana/Beccheria,44.079589,10.096767,bus,3,14,2
+tld-6995,Autolinee Toscane - Urbano Carrara,CA0141_600,Gragnana/Potrignano Dir.Mare,44.081439,10.09644,bus,2,8,2
+tld-6995,Autolinee Toscane - Urbano Carrara,CA0142_600,Potrignano/Gragnana Dir.Monti,44.081371,10.097925,bus,1,3,0
+tld-6995,Autolinee Toscane - Urbano Carrara,CA0151_600,Potrignano/Monte D'Arma Dir.Mare,44.082107,10.101516,bus,2,8,2
+tld-6995,Autolinee Toscane - Urbano Carrara,CA0152_600,Potrignano/Monte D'Arma Dir.Monti,44.081999,10.101448,bus,1,3,0
+tld-6995,Autolinee Toscane - Urbano Carrara,CA0161_600,Cimitero Marcognano Dir.Mare,44.087254,10.102591,bus,2,8,2
+tld-6995,Autolinee Toscane - Urbano Carrara,CA0162_600,Cimitero Marcognano Dir.Monti,44.087105,10.102646,bus,1,3,0
+tld-6995,Autolinee Toscane - Urbano Carrara,CA0171_600,Torano,44.091086,10.103811,bus,2,18,2
+tld-6995,Autolinee Toscane - Urbano Carrara,CA0181_600,Via Vii Luglio Comune,44.077259,10.097014,bus,4,61,4
+tld-6995,Autolinee Toscane - Urbano Carrara,CA0191_600,Cavatore Ospedale Dir.Monti,44.080055,10.102763,bus,3,14,3
+tld-6995,Autolinee Toscane - Urbano Carrara,CA0202_600,Buonarroti/Cattaneo Dir.Ovest,44.077033,10.103188,bus,1,19,2
+tld-6995,Autolinee Toscane - Urbano Carrara,CA0222_600,Miseglia,44.083642,10.113708,bus,1,18,4
+tld-6995,Autolinee Toscane - Urbano Carrara,CA0231_600,Miseglia Case Popolari,44.08191,10.115744,bus,1,9,2
+tld-6995,Autolinee Toscane - Urbano Carrara,CA0241_600,Canalie Dir.Mare,44.082349,10.118193,bus,1,2,3
+tld-6995,Autolinee Toscane - Urbano Carrara,CA0242_600,Canalie Dir.Monti,44.082335,10.118377,bus,1,1,0
+tld-6995,Autolinee Toscane - Urbano Carrara,CA0251_600,Colonnata,44.086204,10.155652,bus,1,18,4
+tld-6995,Autolinee Toscane - Urbano Carrara,CA0261_600,Bedizzano,44.078323,10.124936,bus,1,11,3
+tld-6995,Autolinee Toscane - Urbano Carrara,CA0262_600,Bedizzano,44.078226,10.12497,bus,1,12,4
+tld-6995,Autolinee Toscane - Urbano Carrara,CA0271_600,Bergiola,44.06679,10.124276,bus,1,20,4
+tld-6995,Autolinee Toscane - Urbano Carrara,CA0281_600,Codena Dir.Mare,44.07798,10.113341,bus,1,19,2
+tld-6995,Autolinee Toscane - Urbano Carrara,CA0282_600,Codena Dir.Monti,44.077848,10.113209,bus,1,20,3
+tld-6995,Autolinee Toscane - Urbano Carrara,CA0291_600,Sorgnano,44.087229,10.089715,bus,1,12,4
+tld-6995,Autolinee Toscane - Urbano Carrara,CA0301_600,Padula Dir.Mare,44.083869,10.093136,bus,1,6,2
+tld-6995,Autolinee Toscane - Urbano Carrara,CA0302_600,Padula Dir.Monti,44.083989,10.093213,bus,1,6,2
+tld-6995,Autolinee Toscane - Urbano Carrara,CA0341_600,Via Fivizzano Dir.Monti,44.055302,10.031814,bus,1,2,0
+tld-6995,Autolinee Toscane - Urbano Carrara,CA0351_600,Caina Dir.Torano,44.082774,10.103774,bus,3,13,2
+tld-6995,Autolinee Toscane - Urbano Carrara,CA0352_600,Caina Dir.Ponte Di Ferro,44.082669,10.103357,bus,1,3,0
+tld-6995,Autolinee Toscane - Urbano Carrara,CA0361_600,Viale Monzoni Dir.Mare,44.050019,10.052011,bus,3,44,6
+tld-6995,Autolinee Toscane - Urbano Carrara,CA0362_600,Viale Monzoni Dir.Monti,44.04981,10.051971,bus,2,13,6
+tld-6995,Autolinee Toscane - Urbano Carrara,CA1011_600,Fabbrica Dir.Mare,44.07052,10.087038,bus,6,137,47
+tld-6995,Autolinee Toscane - Urbano Carrara,CA1012_600,Fabbrica Dir.Monti,44.070575,10.088132,bus,6,115,34
+tld-6995,Autolinee Toscane - Urbano Carrara,CA1021_600,Provinciale/Xx Settembre Dir.Mare,44.070206,10.087291,bus,1,0,0
+tld-6995,Autolinee Toscane - Urbano Carrara,CA1031_600,Stadio Carrara Dir.Mare,44.065344,10.074394,bus,5,136,47
+tld-6995,Autolinee Toscane - Urbano Carrara,CA1032_600,Stadio Carrara Dir.Monti,44.065727,10.074958,bus,6,138,34
+tld-6995,Autolinee Toscane - Urbano Carrara,CA1041_600,Provinciale/Piave Dir.Est,44.060936,10.082806,bus,1,25,0
+tld-6995,Autolinee Toscane - Urbano Carrara,CA1042_600,Provinciale/Piave Dir.Ovest,44.061404,10.082247,bus,1,27,0
+tld-6995,Autolinee Toscane - Urbano Carrara,CA1051_600,Gildona Dir.Mare,44.062905,10.071649,bus,4,129,47
+tld-6995,Autolinee Toscane - Urbano Carrara,CA1052_600,Gildona Dir.Monti,44.063216,10.072169,bus,6,138,34
+tld-6995,Autolinee Toscane - Urbano Carrara,CA1061_600,Carriona/Trieste Dir.Mare,44.063699,10.076476,bus,1,26,0
+tld-6995,Autolinee Toscane - Urbano Carrara,CA1062_600,Carriona/Trieste Dir.Monti,44.063613,10.076558,bus,1,1,0
+tld-6995,Autolinee Toscane - Urbano Carrara,CA1071_600,Bonascola/Provinciale Dir.Mare,44.061597,10.083973,bus,1,0,0
+tld-6995,Autolinee Toscane - Urbano Carrara,CA1072_600,Bonascola/Provinciale Dir.Monti,44.061485,10.084121,bus,1,0,0
+tld-6995,Autolinee Toscane - Urbano Carrara,CA1081_600,Treno Dir.Monti,44.059909,10.084495,bus,1,25,0
+tld-6995,Autolinee Toscane - Urbano Carrara,CA1082_600,Treno Dir.Mare,44.059932,10.084206,bus,1,27,0
+tld-6995,Autolinee Toscane - Urbano Carrara,CA1091_600,Perla/Bonascola Dir.Est,44.057485,10.087878,bus,1,25,0
+tld-6995,Autolinee Toscane - Urbano Carrara,CA1092_600,Perla/Bonascola Dir.Ovest,44.057585,10.087921,bus,1,27,0
+tld-6995,Autolinee Toscane - Urbano Carrara,CA1101_600,Bonascola Perla,44.056901,10.091528,bus,1,52,0
+tld-6995,Autolinee Toscane - Urbano Carrara,CA1131_600,Brigate Partigiane/Galissano Dir.Est,44.057974,10.07178,bus,1,26,0
+tld-6995,Autolinee Toscane - Urbano Carrara,CA1132_600,Brigate Partigiane/Galissano Dir.Ovest,44.057926,10.072117,bus,1,1,0
+tld-6995,Autolinee Toscane - Urbano Carrara,CA1141_600,Ss1/Provinciale Nazzano Dir.Ovest,44.052269,10.070409,bus,1,26,0
+tld-6995,Autolinee Toscane - Urbano Carrara,CA1142_600,Ss1/Provinciale Nazzano Dir.Monti,44.05249,10.071594,bus,1,1,0
+tld-6995,Autolinee Toscane - Urbano Carrara,CA1171_600,Ss1/Ilice Dir.Est,44.052985,10.068893,bus,1,1,0
+tld-6995,Autolinee Toscane - Urbano Carrara,CA1172_600,Ss1/Ilice Dir. Ovest,44.053319,10.068608,bus,1,26,0
+tld-6995,Autolinee Toscane - Urbano Carrara,CA1181_600,Turigliano Dir.Mare,44.056855,10.064878,bus,4,129,47
+tld-6995,Autolinee Toscane - Urbano Carrara,CA1182_600,Turigliano Dir.Monti,44.056565,10.064713,bus,5,130,34
+tld-6995,Autolinee Toscane - Urbano Carrara,CA1191_600,Monteverde/Pascoli Dir.Est,44.063735,10.070549,bus,1,8,0
+tld-6995,Autolinee Toscane - Urbano Carrara,CA1192_600,Monteverde/Pascoli Dir.Ovest,44.063699,10.070803,bus,1,7,0
+tld-6995,Autolinee Toscane - Urbano Carrara,CA1201_600,Monteverde Castellaro Dir.Monti,44.06632,10.059057,bus,1,8,0
+tld-6995,Autolinee Toscane - Urbano Carrara,CA1202_600,Monteverde Castellaro Dir.Mare,44.066332,10.059351,bus,1,7,0
+tld-6995,Autolinee Toscane - Urbano Carrara,CA1211_600,Fossone Madonnetta,44.067254,10.057395,bus,1,8,0
+tld-6995,Autolinee Toscane - Urbano Carrara,CA1212_600,Fossone Madonnetta,44.067307,10.057304,bus,1,7,0
+tld-6995,Autolinee Toscane - Urbano Carrara,CA1221_600,Fossone Alto,44.074758,10.052617,bus,1,2,0
+tld-6995,Autolinee Toscane - Urbano Carrara,CA1231_600,Fossone Farmacia Dir.Monti,44.065996,10.048449,bus,1,8,0
+tld-6995,Autolinee Toscane - Urbano Carrara,CA1232_600,Fossone Farmacia Dir.Mare,44.066057,10.048391,bus,1,7,0
+tld-6995,Autolinee Toscane - Urbano Carrara,CA1241_600,Pelucara/Ss1 Dir.Monti,44.061392,10.042775,bus,1,8,0
+tld-6995,Autolinee Toscane - Urbano Carrara,CA1242_600,Pelucara/Ss1 Dir.Mare,44.061336,10.042587,bus,1,7,0
+tld-6995,Autolinee Toscane - Urbano Carrara,CA1252_600,Ss1 Baudoni Dir.Ovest,44.0596,10.045662,bus,2,9,0
+tld-6995,Autolinee Toscane - Urbano Carrara,CA1261_600,Provinciale/Tedeschi Dir.Mare,44.065024,10.083602,bus,1,0,0
+tld-6995,Autolinee Toscane - Urbano Carrara,CA1262_600,Provinciale/Tedeschi Dir.Monti,44.065189,10.083566,bus,1,0,0
+tld-6995,Autolinee Toscane - Urbano Carrara,CA1272_600,Ss1 Turigliano,44.055402,10.062272,bus,1,0,0
+tld-6995,Autolinee Toscane - Urbano Carrara,CA1281_600,Via Campo D'Appio Itis,44.053772,10.047683,bus,3,15,0
+tld-6995,Autolinee Toscane - Urbano Carrara,CA1282_600,Via Campo D'Appio Itis,44.053886,10.047949,bus,3,15,6
+tld-6995,Autolinee Toscane - Urbano Carrara,CA1291_600,Provinciale/Villafranca Dir.Est,44.055335,10.051285,bus,2,29,6
+tld-6995,Autolinee Toscane - Urbano Carrara,CA1292_600,Provinciale/Villafranca Dir.Ovest,44.05544,10.051292,bus,3,33,6
+tld-6995,Autolinee Toscane - Urbano Carrara,CA1311_600,Cavallotti Dir.Ovest,44.041741,10.038375,bus,1,11,0
+tld-6995,Autolinee Toscane - Urbano Carrara,CA1312_600,Cavallotti Dir.Est,44.041593,10.0383,bus,1,12,6
+tld-6995,Autolinee Toscane - Urbano Carrara,CA1321_600,Capitan Fiorillo Dir.Monti,44.040992,10.044707,bus,1,12,6
+tld-6995,Autolinee Toscane - Urbano Carrara,CA1322_600,Capitan Fiorillo Dir.Mare,44.040887,10.044392,bus,1,11,0
+tld-6995,Autolinee Toscane - Urbano Carrara,CA2011_600,Provinciale/Montignoso Dir.Est,44.057453,10.047575,bus,2,29,6
+tld-6995,Autolinee Toscane - Urbano Carrara,CA2012_600,Provinciale/Montignoso Dir.Ovest,44.057527,10.047643,bus,3,33,6
+tld-6995,Autolinee Toscane - Urbano Carrara,CA2022_600,Provinciale/Fiaschi Dir.Ovest,44.050823,10.057536,bus,4,35,6
+tld-6995,Autolinee Toscane - Urbano Carrara,CA2031_600,Xx Settembre/Petacchi Dir.Mare,44.052131,10.059585,bus,3,42,13
+tld-6995,Autolinee Toscane - Urbano Carrara,CA2032_600,Xx Settembre/Petacchi Dir.Monti,44.052094,10.059726,bus,4,20,0
+tld-6995,Autolinee Toscane - Urbano Carrara,CA2041_600,Via Petacchi Ponte Fs Dir. Est,44.052249,10.060243,bus,4,92,34
+tld-6995,Autolinee Toscane - Urbano Carrara,CA2042_600,Via Petacchi Ponte Fs Dir. Ovest,44.05224,10.06046,bus,4,90,34
+tld-6995,Autolinee Toscane - Urbano Carrara,CA2051_600,Avenza Fs,44.051233,10.06231,bus,4,105,34
+tld-6995,Autolinee Toscane - Urbano Carrara,CA2052_600,Avenza Fs,44.051582,10.06175,bus,4,90,34
+tld-6995,Autolinee Toscane - Urbano Carrara,CA2061_600,Avenza Via Toniolo,44.049622,10.060006,bus,5,95,35
+tld-6995,Autolinee Toscane - Urbano Carrara,CA2071_600,Avenza Via G.Pietro,44.04892,10.059822,bus,4,102,34
+tld-6995,Autolinee Toscane - Urbano Carrara,CA2072_600,Avenza Via G.Pietro,44.048657,10.059857,bus,1,1,0
+tld-6995,Autolinee Toscane - Urbano Carrara,CA2091_600,Giovan Pietro/Carriona Dir.Massa,44.047928,10.060699,bus,1,1,0
+tld-6995,Autolinee Toscane - Urbano Carrara,CA2101_600,Piazza Lucetti Dir.Est,44.046182,10.063495,bus,1,1,0
+tld-6995,Autolinee Toscane - Urbano Carrara,CA2122_600,Zaccagna/Pinete Dir.Monti,44.033957,10.055346,bus,1,1,0
+tld-6995,Autolinee Toscane - Urbano Carrara,CA2131_600,Verrazzano/Cadorna Dir.Est,44.03356,10.05017,bus,2,27,13
+tld-6995,Autolinee Toscane - Urbano Carrara,CA2132_600,Verrazzano/Cadorna Dir.Ovest,44.033554,10.050634,bus,1,1,0
+tld-6995,Autolinee Toscane - Urbano Carrara,CA2141_600,Garibaldi/Savonarola,44.036002,10.048971,bus,1,1,0
+tld-6995,Autolinee Toscane - Urbano Carrara,CA2151_600,Piazza Menconi,44.037331,10.044709,bus,5,109,41
+tld-6995,Autolinee Toscane - Urbano Carrara,CA2152_600,Piazza Menconi,44.037841,10.045348,bus,4,82,28
+tld-6995,Autolinee Toscane - Urbano Carrara,CA2161_600,Avenza Angolo Covetta Dir.Mare,44.047483,10.054337,bus,4,108,41
+tld-6995,Autolinee Toscane - Urbano Carrara,CA2162_600,Avenza Angolo Covetta Dir.Monti,44.04776,10.054945,bus,6,116,34
+tld-6995,Autolinee Toscane - Urbano Carrara,CA2171_600,Avenza Centrale Dir.Mare,44.05031,10.057547,bus,3,108,41
+tld-6995,Autolinee Toscane - Urbano Carrara,CA2172_600,Avenza Centrale Dir.Monti,44.0501,10.057567,bus,6,116,34
+tld-6995,Autolinee Toscane - Urbano Carrara,CA2181_600,Club Nautico Dir.Est,44.037162,10.040547,bus,5,82,28
+tld-6995,Autolinee Toscane - Urbano Carrara,CA2182_600,Club Nautico Dir.Ovest,44.036947,10.041508,bus,3,81,28
+tld-6995,Autolinee Toscane - Urbano Carrara,CA2191_600,Colombo/Rinchiosa Dir.Est,44.038304,10.037495,bus,5,82,28
+tld-6995,Autolinee Toscane - Urbano Carrara,CA2192_600,Colombo/Rinchiosa Dir.Ovest,44.038587,10.037121,bus,3,81,28
+tld-6995,Autolinee Toscane - Urbano Carrara,CA2201_600,Colombo/Parma Dir.Est,44.039377,10.034742,bus,5,82,28
+tld-6995,Autolinee Toscane - Urbano Carrara,CA2202_600,Colombo/Parma Dir.Ovest,44.039816,10.033852,bus,3,81,28
+tld-6995,Autolinee Toscane - Urbano Carrara,CA2211_600,Via Parma/Via Genova,44.040177,10.033741,bus,1,22,0
+tld-6995,Autolinee Toscane - Urbano Carrara,CA2212_600,Via Parma/Via Genova,44.040095,10.033811,bus,1,24,12
+tld-6995,Autolinee Toscane - Urbano Carrara,CA2221_600,Bertoloni/Bassa Dir.Mare,44.043327,10.047434,bus,1,11,0
+tld-6995,Autolinee Toscane - Urbano Carrara,CA2222_600,Bertoloni/Bassa Dir.Monti,44.043145,10.047386,bus,1,12,6
+tld-6995,Autolinee Toscane - Urbano Carrara,CA2231_600,Bertoloni/Covetta Dir.Mare,44.047507,10.052713,bus,1,11,0
+tld-6995,Autolinee Toscane - Urbano Carrara,CA2232_600,Bertoloni/Covetta Dir.Monti,44.047297,10.052712,bus,1,12,6
+tld-6995,Autolinee Toscane - Urbano Carrara,CA2241_600,Campo D'Appio Coop Dir.Est,44.051372,10.052254,bus,3,15,0
+tld-6995,Autolinee Toscane - Urbano Carrara,CA2242_600,Campo D'Appio Coop Dir.Ovest,44.051493,10.052487,bus,3,15,6
+tld-6995,Autolinee Toscane - Urbano Carrara,CA2251_600,Campo D'Appio/Mulazzo Dir.Est,44.055001,10.046128,bus,3,13,0
+tld-6995,Autolinee Toscane - Urbano Carrara,CA2252_600,Campo D'Appio/Mulazzo Dir.Ovest,44.055142,10.046322,bus,3,15,6
+tld-6995,Autolinee Toscane - Urbano Carrara,CA2261_600,Galilei Fornace Dir.Mare,44.057774,10.045569,bus,3,26,6
+tld-6995,Autolinee Toscane - Urbano Carrara,CA2262_600,Galilei Fornace Dir.Monti,44.05717,10.045538,bus,2,24,6
+tld-6995,Autolinee Toscane - Urbano Carrara,CA2271_600,Galilei/Covetta Dir.Mare,44.053344,10.040653,bus,3,16,6
+tld-6995,Autolinee Toscane - Urbano Carrara,CA2272_600,Galilei/Covetta Dir.Monti,44.053125,10.04065,bus,2,13,0
+tld-6995,Autolinee Toscane - Urbano Carrara,CA2281_600,Galilei/Genova Dir.Mare,44.041724,10.030881,bus,3,15,6
+tld-6995,Autolinee Toscane - Urbano Carrara,CA2282_600,Galilei/Genova Dir.Monti,44.041261,10.030878,bus,2,12,0
+tld-6995,Autolinee Toscane - Urbano Carrara,CA2291_600,Paradiso,44.041336,10.029483,bus,5,83,28
+tld-6995,Autolinee Toscane - Urbano Carrara,CA2292_600,Paradiso,44.04148,10.029503,bus,4,82,28
+tld-6995,Autolinee Toscane - Urbano Carrara,CA2301_600,Fossa Maestra Imm Dir.Est,44.042243,10.02694,bus,3,78,28
+tld-6995,Autolinee Toscane - Urbano Carrara,CA2302_600,Fossa Maestra Imm Dir.Ovest,44.043195,10.024833,bus,3,79,28
+tld-6995,Autolinee Toscane - Urbano Carrara,CA2311_600,Fossa Maestra,44.044351,10.021607,bus,3,129,56
+tld-6995,Autolinee Toscane - Urbano Carrara,CA2321_600,Viale Colombo Morgana Dir.Est,44.040735,10.031034,bus,1,12,6
+tld-6995,Autolinee Toscane - Urbano Carrara,CA2341_600,Pinete/Alberti Dir.Est,44.032402,10.05675,bus,1,26,13
+tld-6995,Autolinee Toscane - Urbano Carrara,CA2342_600,Pinete/Alberti Dir.Ovest,44.032548,10.056856,bus,1,1,0
+tld-6995,Autolinee Toscane - Urbano Carrara,CA2352_600,Zaccagna Ponte Autostrada Monti,44.03845,10.05961,bus,1,1,0
+tld-6995,Autolinee Toscane - Urbano Carrara,CA2371_600,Via Garibaldi/Viale Xx Settembre,44.037432,10.045413,bus,2,2,0
+tld-6995,Autolinee Toscane - Urbano Carrara,CA2392_600,Gotara Dir.Est,44.042357,10.073673,bus,1,1,0
+tld-6995,Autolinee Toscane - Urbano Carrara,CA3021_600,Ss1/Villafranca Dir.Ovest,44.05867,10.054565,bus,1,0,0
+tld-6995,Autolinee Toscane - Urbano Carrara,CA3032_600,Covetta/Bigioni Dir.Est,44.050203,10.0492,bus,1,1,0
+tld-6995,Autolinee Toscane - Urbano Carrara,CA3061_600,Ortomurano Dir.Mare,44.070339,10.085519,bus,6,137,47
+tld-6995,Autolinee Toscane - Urbano Carrara,CA3062_600,Ortomurano Dir.Monti,44.070223,10.08572,bus,6,115,34
+tld-6995,Autolinee Toscane - Urbano Carrara,CA3071_600,Fossola Dir.Mare,44.069754,10.082195,bus,6,137,47
+tld-6995,Autolinee Toscane - Urbano Carrara,CA3072_600,Fossola Dir.Monti,44.069611,10.082241,bus,6,115,34
+tld-6995,Autolinee Toscane - Urbano Carrara,CA3081_600,Tramonti Dir.Mare,44.068186,10.078053,bus,6,137,47
+tld-6995,Autolinee Toscane - Urbano Carrara,CA3082_600,Tramonti Dir.Monti,44.068239,10.078547,bus,6,115,34
+tld-6995,Autolinee Toscane - Urbano Carrara,CA3091_600,S.Antonio Dir.Mare,44.059825,10.068229,bus,4,129,47
+tld-6995,Autolinee Toscane - Urbano Carrara,CA3092_600,S.Antonio Dir.Monti,44.060335,10.06893,bus,5,130,34
+tld-6995,Autolinee Toscane - Urbano Carrara,CA3101_600,Turigliano Supermercato,44.054504,10.062206,bus,5,133,47
+tld-6995,Autolinee Toscane - Urbano Carrara,CA3111_600,Doganella Dir.Mare,44.045339,10.051985,bus,4,108,41
+tld-6995,Autolinee Toscane - Urbano Carrara,CA3112_600,Doganella Dir.Monti,44.045424,10.052283,bus,4,82,28
+tld-6995,Autolinee Toscane - Urbano Carrara,CA3121_600,Gianpaoli Dir.Mare,44.040741,10.047257,bus,4,108,41
+tld-6995,Autolinee Toscane - Urbano Carrara,CA3122_600,Gianpaoli Dir.Monti,44.040983,10.047645,bus,4,82,28
+tld-6995,Autolinee Toscane - Urbano Carrara,CA3141_600,Fossa Maestra Beach,44.043318,10.024114,bus,3,78,28
+tld-6995,Autolinee Toscane - Urbano Carrara,CA3151_600,Ss1/Pelucara Dir.Ovest,44.061496,10.041304,bus,1,1,0
+tld-6995,Autolinee Toscane - Urbano Carrara,CA3171_600,Monteverde Australiano Dir.Mare,44.064584,10.065636,bus,1,7,0
+tld-6995,Autolinee Toscane - Urbano Carrara,CA3172_600,Monteverde Australiano Dir.Monti,44.064535,10.065601,bus,1,8,0
+tld-6995,Autolinee Toscane - Urbano Carrara,CA3181_600,Monteverde Casa Cantoniera Dir.Mare,44.065366,10.062218,bus,1,7,0
+tld-6995,Autolinee Toscane - Urbano Carrara,CA3182_600,Monteverde Casa Cantoniera Dir.Monti,44.065328,10.062204,bus,1,8,0
+tld-6995,Autolinee Toscane - Urbano Carrara,CA3191_600,Fossone/Bocciofila Dir.Mare,44.066656,10.05125,bus,1,7,0
+tld-6995,Autolinee Toscane - Urbano Carrara,CA3192_600,Fossone/Bocciofila Dir.Monti,44.066601,10.051289,bus,1,8,0
+tld-6995,Autolinee Toscane - Urbano Carrara,CA3201_600,Pelucara Dir.Mare,44.063628,10.044797,bus,1,7,0
+tld-6995,Autolinee Toscane - Urbano Carrara,CA3202_600,Pelucara Dir.Monti,44.063653,10.044952,bus,1,8,0
+tld-6995,Autolinee Toscane - Urbano Carrara,CA3211_600,Fossone Alto 1 Dir.Monti,44.071056,10.054242,bus,1,2,0
+tld-6995,Autolinee Toscane - Urbano Carrara,CA3212_600,Fossone Alto 1 Dir.Mare,44.071009,10.054222,bus,1,1,0
+tld-6995,Autolinee Toscane - Urbano Carrara,CA3221_600,Gatto Rosso Dir.Mare,44.06718,10.084174,bus,1,0,0
+tld-6995,Autolinee Toscane - Urbano Carrara,CA3222_600,Gatto Rosso Dir.Monti,44.066882,10.083439,bus,1,0,0
+tld-6995,Autolinee Toscane - Urbano Carrara,CA3231_600,Provinciale Scuole Frezza Dir.Mare,44.063784,10.083789,bus,1,0,0
+tld-6995,Autolinee Toscane - Urbano Carrara,CA3232_600,Provinciale Scuole Frezza Dir.Monti,44.064037,10.083881,bus,1,0,0
+tld-6995,Autolinee Toscane - Urbano Carrara,CA3242_600,Villaggio San Luca Dir.Mare,44.060509,10.084415,bus,1,0,0
+tld-6995,Autolinee Toscane - Urbano Carrara,CA3251_600,Bonascola Scuole Medie Dir.Est,44.058553,10.086099,bus,1,25,0
+tld-6995,Autolinee Toscane - Urbano Carrara,CA3252_600,Bonascola Scuole Medie Dir.Ovest,44.058366,10.086313,bus,1,27,0
+tld-6995,Autolinee Toscane - Urbano Carrara,CA3271_600,Piave/Bandinelli Dir.Ovest,44.06299,10.079324,bus,1,27,0
+tld-6995,Autolinee Toscane - Urbano Carrara,CA3272_600,Piave/Bandinelli Dir.Est,44.062769,10.079515,bus,1,25,0
+tld-6995,Autolinee Toscane - Urbano Carrara,CA3281_600,Carriona/Carducci Dir.Mare,44.062018,10.07488,bus,1,26,0
+tld-6995,Autolinee Toscane - Urbano Carrara,CA3282_600,Carriona/Carducci Dir.Monti,44.061655,10.074711,bus,1,1,0
+tld-6995,Autolinee Toscane - Urbano Carrara,CA3291_600,Carriona/Brigate Partigiane Dir.Mare,44.058881,10.071733,bus,1,26,0
+tld-6995,Autolinee Toscane - Urbano Carrara,CA3292_600,Carriona/Brigate Partigiane Dir.Monti,44.058939,10.071928,bus,1,1,0
+tld-6995,Autolinee Toscane - Urbano Carrara,CA3301_600,Via Provinciale Scuole,44.054014,10.073188,bus,1,26,0
+tld-6995,Autolinee Toscane - Urbano Carrara,CA3302_600,Via Provinciale Scuole Dir.Monti,44.053844,10.073124,bus,1,1,0
+tld-6995,Autolinee Toscane - Urbano Carrara,CA3631_600,Bar Pensionati Dir.Monti,44.081606,10.093833,bus,1,6,2
+tld-6995,Autolinee Toscane - Urbano Carrara,CA3632_600,Bar Pensionati Dir.Mare,44.081675,10.09342,bus,1,6,2
+tld-6995,Autolinee Toscane - Urbano Carrara,CA3641_600,Fontana Fredda Dir.Monti,44.082323,10.092556,bus,1,6,2
+tld-6995,Autolinee Toscane - Urbano Carrara,CA3642_600,Fontana Fredda Dir.Mare,44.082206,10.092645,bus,1,6,2
+tld-6995,Autolinee Toscane - Urbano Carrara,CA3651_600,Padula 2 Dir.Monti,44.084135,10.09089,bus,1,6,2
+tld-6995,Autolinee Toscane - Urbano Carrara,CA3652_600,Padula 2 Dir.Mare,44.084027,10.090944,bus,1,6,2
+tld-6995,Autolinee Toscane - Urbano Carrara,CA3661_600,Sorgnano Pollina Dir.Monti,44.084876,10.089911,bus,1,6,2
+tld-6995,Autolinee Toscane - Urbano Carrara,CA3662_600,Sorgnano Pollina Dir.Mare,44.084964,10.089854,bus,1,6,2
+tld-6995,Autolinee Toscane - Urbano Carrara,CA3671_600,Sorgnano Casa Vigile Dir.Monti,44.086687,10.092315,bus,1,6,2
+tld-6995,Autolinee Toscane - Urbano Carrara,CA3672_600,Sorgnano Casa Vigile Dir.Mare,44.086801,10.092447,bus,1,6,2
+tld-6995,Autolinee Toscane - Urbano Carrara,CA3681_600,Inizio Sorgnano Dir.Monti,44.087414,10.092677,bus,1,6,2
+tld-6995,Autolinee Toscane - Urbano Carrara,CA3682_600,Fine Sorgnano Dir.Mare,44.087299,10.092625,bus,1,6,2
+tld-6995,Autolinee Toscane - Urbano Carrara,CA3691_600,Sorgnano Prietta Dir.Monti,44.086426,10.090145,bus,1,6,2
+tld-6995,Autolinee Toscane - Urbano Carrara,CA3692_600,Sorgnano Prietta Dir.Mare,44.086312,10.090143,bus,1,6,2
+tld-6995,Autolinee Toscane - Urbano Carrara,CA3701_600,Bivio Case Popolari Miseglia Dir.Monti,44.083189,10.109225,bus,1,9,2
+tld-6995,Autolinee Toscane - Urbano Carrara,CA3702_600,Bivio Case Popolari Miseglia Dir.Mare,44.083261,10.109186,bus,1,9,2
+tld-6995,Autolinee Toscane - Urbano Carrara,CA3711_600,Miseglia San Giuseppe Dir.Monti,44.084234,10.110965,bus,1,9,2
+tld-6995,Autolinee Toscane - Urbano Carrara,CA3712_600,Miseglia San Giuseppe Dir.Mare,44.084373,10.110776,bus,1,9,2
+tld-6995,Autolinee Toscane - Urbano Carrara,CA3722_600,Passo Volpe/Cocchi Dir.Est,44.044254,10.068746,bus,1,1,0
+tld-6995,Autolinee Toscane - Urbano Carrara,CA3751_600,Galilei/Battilana Dir.Mare,44.049618,10.035548,bus,3,15,6
+tld-6995,Autolinee Toscane - Urbano Carrara,CA3752_600,Galilei/Battilana Dir.Monti,44.04998,10.036277,bus,2,12,0
+tld-6995,Autolinee Toscane - Urbano Carrara,CA3761_600,Galilei/Bassagrande Dir.Mare,44.046134,10.032795,bus,3,15,6
+tld-6995,Autolinee Toscane - Urbano Carrara,CA3762_600,Galilei/Bassagrande Dir.Monti,44.04647,10.033178,bus,2,12,0
+tld-6995,Autolinee Toscane - Urbano Carrara,CA3771_600,Parma/Cavallotti Dir.Est,44.042057,10.035064,bus,1,12,6
+tld-6995,Autolinee Toscane - Urbano Carrara,CA3772_600,Parma/Cavallotti Dir.Ovest,44.042404,10.035864,bus,1,11,0
+tld-6995,Autolinee Toscane - Urbano Carrara,CA3781_600,Via Muttini Scuole Dir.Est,44.040567,10.042346,bus,1,12,6
+tld-6995,Autolinee Toscane - Urbano Carrara,CA3782_600,Via Muttini Scuole Dir.Ovest,44.041081,10.040948,bus,1,11,0
+tld-6995,Autolinee Toscane - Urbano Carrara,CA3791_600,Campo D'Appio/Podenzana Dir.Ovest,44.052595,10.050715,bus,3,15,6
+tld-6995,Autolinee Toscane - Urbano Carrara,CA3792_600,Campo D'Appio/Podenzana Dir.Est,44.05238,10.050494,bus,3,15,0
+tld-6995,Autolinee Toscane - Urbano Carrara,CA3841_600,Monteverde Dir.Monti,44.067279,10.057611,bus,1,1,0
+tld-6995,Autolinee Toscane - Urbano Carrara,CA3851_600,Fossone Alto 2 Dir.Monti,44.069341,10.056577,bus,1,2,0
+tld-6995,Autolinee Toscane - Urbano Carrara,CA3852_600,Fossone Alto 2 Dir.Mare,44.069274,10.056702,bus,1,1,0
+tld-6995,Autolinee Toscane - Urbano Carrara,CA3891_600,Perla/Acquafiora Dir.Est,44.056633,10.089315,bus,1,25,0
+tld-6995,Autolinee Toscane - Urbano Carrara,CA3892_600,Perla/Acquafiora Dir.Ovest,44.056828,10.089451,bus,1,27,0
+tld-6995,Autolinee Toscane - Urbano Carrara,CA4001_600,Carriona Frati Dir.Mare,44.07994,10.095432,bus,3,14,4
+tld-6995,Autolinee Toscane - Urbano Carrara,CA4021_600,Provinciale/Filattiera Dir.Ovest,44.053758,10.053638,bus,3,33,6
+tld-6995,Autolinee Toscane - Urbano Carrara,CA4022_600,Provinciale/Filattiera Dir.Est,44.053462,10.053859,bus,2,29,6
+tld-6995,Autolinee Toscane - Urbano Carrara,CA4051_600,Brigate Partigiane Dir. Ovest,44.056415,10.074839,bus,1,1,0
+tld-6995,Autolinee Toscane - Urbano Carrara,CA4052_600,Brigate Partigiane Dir.Est,44.056419,10.074569,bus,1,26,0
+tld-6995,Autolinee Toscane - Urbano Carrara,CA5000_600,Stadio Dei Marmi,44.065231,10.074849,bus,1,48,0
+tld-6995,Autolinee Toscane - Urbano Carrara,CA5301_600,Codena Curvone Dir.Monti,44.078427,10.107541,bus,1,20,3
+tld-6995,Autolinee Toscane - Urbano Carrara,CA5311_600,Codena Case Popolari Dir.Monti,44.078556,10.110922,bus,1,20,3
+tld-6995,Autolinee Toscane - Urbano Carrara,CA5312_600,Codena Case Popolari Dir.Mare,44.078621,10.110926,bus,1,19,2
+tld-6995,Autolinee Toscane - Urbano Carrara,CA5321_600,Bivio Bergiola Dir.Monti,44.077702,10.116525,bus,1,20,3
+tld-6995,Autolinee Toscane - Urbano Carrara,CA5322_600,Bivio Bergiola Dir.Mare,44.077786,10.116043,bus,1,19,2
+tld-6995,Autolinee Toscane - Urbano Carrara,CA5331_600,Bivio Canalie Dir.Monti,44.078366,10.126535,bus,1,11,4
+tld-6995,Autolinee Toscane - Urbano Carrara,CA5332_600,Bivio Canalie Dir.Mare,44.078346,10.127086,bus,1,9,2
+tld-6995,Autolinee Toscane - Urbano Carrara,CA5341_600,Souvenir Dir.Monti,44.080069,10.142174,bus,1,9,2
+tld-6995,Autolinee Toscane - Urbano Carrara,CA5342_600,Souvenir Dir.Mare,44.080529,10.142484,bus,1,9,2
+tld-6995,Autolinee Toscane - Urbano Carrara,CA5351_600,Calagio Dir.Monti,44.081983,10.145663,bus,1,9,2
+tld-6995,Autolinee Toscane - Urbano Carrara,CA5352_600,Calagio Dir.Mare,44.082079,10.145783,bus,1,9,2
+tld-6995,Autolinee Toscane - Urbano Carrara,CA5361_600,La Stazione Dir.Colonnata,44.084466,10.152646,bus,1,9,2
+tld-6995,Autolinee Toscane - Urbano Carrara,CA5362_600,La Stazione Dir.Carrara,44.084562,10.152627,bus,1,9,2
+tld-6995,Autolinee Toscane - Urbano Carrara,CA5371_600,Cà  Bianca Dir.Monti,44.077242,10.11469,bus,1,10,2
+tld-6995,Autolinee Toscane - Urbano Carrara,CA5372_600,Cà  Bianca Dir.Mare,44.077143,10.114522,bus,1,10,2
+tld-6995,Autolinee Toscane - Urbano Carrara,CA5381_600,Santa Croce Dir.Monti,44.077169,10.112375,bus,1,10,2
+tld-6995,Autolinee Toscane - Urbano Carrara,CA5382_600,Santa Croce Dir.Mare,44.077119,10.112165,bus,1,10,2
+tld-6995,Autolinee Toscane - Urbano Carrara,CA5391_600,Quarceta Dir.Monti,44.073266,10.1144,bus,1,10,2
+tld-6995,Autolinee Toscane - Urbano Carrara,CA5392_600,Quarceta Dir.Mare,44.073401,10.114489,bus,1,10,2
+tld-6995,Autolinee Toscane - Urbano Carrara,CA5401_600,Villa Rosa Dir.Monti,44.0682,10.118072,bus,1,10,2
+tld-6995,Autolinee Toscane - Urbano Carrara,CA5402_600,Villa Rosa Dir.Mare,44.06842,10.117901,bus,1,10,2
+tld-6995,Autolinee Toscane - Urbano Carrara,CA5403_600,Quarceta 2 Dir.Monti,44.071515,10.114501,bus,1,10,2
+tld-6995,Autolinee Toscane - Urbano Carrara,CA5404_600,Quarceta 2 Dir.Mare,44.07163,10.114737,bus,1,10,2
+tld-6995,Autolinee Toscane - Urbano Carrara,CA5411_600,Bergiola Scuole Dir.Monti,44.06606,10.120757,bus,1,10,2
+tld-6995,Autolinee Toscane - Urbano Carrara,CA5412_600,Bergiola Scuole Dir.Mare,44.066202,10.120727,bus,1,10,2
+tld-6995,Autolinee Toscane - Urbano Carrara,CA5421_600,Bergiola Campo Sportivo Dir.Monti,44.064637,10.125147,bus,1,10,2
+tld-6995,Autolinee Toscane - Urbano Carrara,CA5422_600,Bergiola Campo Sportivo Dir.Mare,44.064732,10.125123,bus,1,10,2
+tld-6995,Autolinee Toscane - Urbano Carrara,CA5431_600,Bergiola Park Dir.Mare,44.065725,10.126032,bus,1,10,2
+tld-6995,Autolinee Toscane - Urbano Carrara,CA5432_600,Bergiola Park Dir.Monti,44.065682,10.126089,bus,1,10,2
+tld-6995,Autolinee Toscane - Urbano Carrara,CA5441_600,Fossacava Dir.Monti,44.082374,10.148503,bus,1,9,2
+tld-6995,Autolinee Toscane - Urbano Carrara,CA5442_600,Fossacava Dir.Mare,44.082461,10.14868,bus,1,9,2
+tld-6995,Autolinee Toscane - Urbano Carrara,CA5451_600,Pappagallo Dir.Monti,44.078979,10.105432,bus,1,20,3
+tld-6995,Autolinee Toscane - Urbano Carrara,CA5452_600,Pappagallo Dir.Mare,44.079074,10.105465,bus,1,19,2
+tld-6995,Autolinee Toscane - Urbano Carrara,CA5461_600,Villa Ceci,44.039121,10.049844,bus,1,1,0
+tld-6995,Autolinee Toscane - Urbano Carrara,CA5471_600,Ponte Di Ferro,44.082693,10.106121,bus,1,9,2
+tld-6995,Autolinee Toscane - Urbano Carrara,CA5472_600,Ponte Di Ferro,44.082678,10.105965,bus,1,9,2
+tld-6995,Autolinee Toscane - Urbano Carrara,CA5481_600,Xx Settembre/Molina Dir.Monti,44.057933,10.066246,bus,5,130,34
+tld-6995,Autolinee Toscane - Urbano Carrara,CA5791_600,Ss1 Battilana Dir.Ovest,44.062847,10.038315,bus,1,1,0
+tld-6995,Autolinee Toscane - Urbano Carrara,CA5811_600,Viale Galilei Nautico Dir.Mare,44.044154,10.031946,bus,3,15,6
+tld-6995,Autolinee Toscane - Urbano Carrara,CA5812_600,Viale Galilei Nautico Dir.Monti,44.044072,10.032148,bus,2,12,0
+tld-6995,Autolinee Toscane - Urbano Carrara,CMG921_600,Mulino Castelnuovo Dir.Ovest,44.078862,10.011584,bus,1,1,0
+tld-6995,Autolinee Toscane - Urbano Carrara,CMG931_600,Molicciara Dir.Ovest,44.082215,10.008794,bus,1,1,0
+tld-6995,Autolinee Toscane - Urbano Carrara,CMG941_600,Molicciara Fornaci Dir.Ovest,44.086086,10.004537,bus,1,1,0
+tld-6995,Autolinee Toscane - Urbano Carrara,CMG951_600,Bivio Castelnuovo Dir.Ovest,44.090004,9.999076,bus,1,1,0
+tld-6995,Autolinee Toscane - Urbano Carrara,FDN213_600,Caniparola Supermercato,44.097538,9.987327,bus,1,1,0
+tld-6995,Autolinee Toscane - Urbano Carrara,FDN214_600,Via Melara,44.098202,9.987083,bus,1,1,0
+tld-6995,Autolinee Toscane - Urbano Carrara,FDN221_600,San Lazzaro Dir.Ovest,44.093394,9.992599,bus,1,1,0
+tld-6995,Autolinee Toscane - Urbano Carrara,LUN012_600,Dogana Di Ortonovo Dir.Ovest,44.067171,10.029845,bus,1,1,0
+tld-6995,Autolinee Toscane - Urbano Carrara,LUN022_600,Luni Fs Dir.Ovest,44.074897,10.016245,bus,1,1,0
+tld-6995,Autolinee Toscane - Urbano Carrara,LUN911_600,Bivio Casano,44.070959,10.023565,bus,1,1,0
+tld-6995,Autolinee Toscane - Urbano Carrara,MA3102_600,Ospedale Delle Apuane,44.017638,10.099786,bus,1,26,13
+tld-6995,Autolinee Toscane - Urbano Carrara,MA3192_600,Baracchini/Bozzone Dir.Mare,44.033627,10.074745,bus,1,1,0
+tld-6995,Autolinee Toscane - Urbano Carrara,MA3202_600,Baracchini/Massa Avenza Dir.Mare,44.036456,10.07799,bus,1,1,0
+tld-6995,Autolinee Toscane - Urbano Carrara,MA3212_600,Massa Avenza/Baracchini Dir.Est,44.037082,10.077689,bus,1,1,0
+tld-6995,Autolinee Toscane - Urbano Carrara,MA3291_600,Pinete/Bondano Dir.Est,44.014279,10.093098,bus,1,26,13
+tld-6995,Autolinee Toscane - Urbano Carrara,MA3301_600,Ricortola,44.017773,10.087416,bus,1,26,13
+tld-6995,Autolinee Toscane - Urbano Carrara,MA3311_600,Alberghiero,44.020976,10.081504,bus,1,26,13
+tld-6995,Autolinee Toscane - Urbano Carrara,MA3321_600,Pinete/Baracchini Dir.Est,44.027019,10.069246,bus,1,26,13
+tld-6995,Autolinee Toscane - Urbano Carrara,MA3322_600,Pinete/Baracchini Dir.Ovest,44.02754,10.068416,bus,1,1,0
+tld-6995,Autolinee Toscane - Urbano Carrara,MA5841_600,Pinete Ostello Dir.Est,44.029665,10.063568,bus,1,26,13
+tld-6995,Autolinee Toscane - Urbano Carrara,MA5842_600,Pinete Ostello Dir.Ovest,44.029756,10.063618,bus,1,1,0
+tld-6995,Autolinee Toscane - Urbano Carrara,MA6151_600,Pinete/S.Francesco Dir.Est,44.023938,10.075903,bus,1,26,13
+tld-6995,Autolinee Toscane - Urbano Carrara,MA6941_600,Baracchini/Pinete Dir.Mare,44.03,10.071082,bus,1,1,0
+tld-6995,Autolinee Toscane - Urbano Carrara,MA7102_600,Via Mattei/Via Pontremoli Dir.Monti,44.015267,10.096902,bus,1,26,13
+tld-6995,Autolinee Toscane - Urbano Carrara,SRZ101_600,Marinella,44.047346,10.016532,bus,1,28,0
+tld-6995,Autolinee Toscane - Urbano Carrara,SRZ102_600,Marinella,44.048228,10.014911,bus,1,14,0
+tld-6995,Autolinee Toscane - Urbano Carrara,SRZ131_600,Marinella Ponte Dir.Ovest,44.047208,10.019789,bus,1,14,0
+tld-6995,Autolinee Toscane - Urbano Carrara,SRZ132_600,Marinella Ponte Dir.Est,44.047168,10.019396,bus,1,14,0
+tld-6995,Autolinee Toscane - Urbano Carrara,SRZ212_600,Ponte Isolone Ss1,44.096962,9.986629,bus,1,1,0

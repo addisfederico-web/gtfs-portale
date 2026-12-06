@@ -1,0 +1,69 @@
+id_feed,gestore,id_fermata,nome,lat,lon,mezzi,linee,partenze_feriale,partenze_domenica
+mdb-3571,Italo,AAV,Reggio Emilia AV,44.724368,10.654888,treno,104,104,97
+mdb-3571,Italo,AGR,Agropoli,40.351517,15.002049,treno,34,23,21
+mdb-3571,Italo,AVR,Aversa,40.973324,14.218566,treno,2,2,2
+mdb-3571,Italo,BAC,Bari Centrale,41.11774,16.869598,treno,19,17,17
+mdb-3571,Italo,BC_,Bologna Centrale,44.50626,11.342268,treno,207,204,197
+mdb-3571,Italo,BEN,Benevento,41.141906,14.769983,treno,26,24,24
+mdb-3571,Italo,BIG,Bisceglie,41.23545,16.499484,treno,19,17,17
+mdb-3571,Italo,BLT,Barletta,41.315232,16.278861,treno,19,17,17
+mdb-3571,Italo,BLZ,Bolzano,46.496336,11.358574,treno,22,29,29
+mdb-3571,Italo,BSC,Brescia,45.532311,10.212845,treno,52,58,69
+mdb-3571,Italo,CDZ,Cortina D'Ampezzo BUS,46.539175,12.138057,treno,4,2,4
+mdb-3571,Italo,CEA,Caserta,41.068656,14.328444,treno,30,28,28
+mdb-3571,Italo,CON,Conegliano,45.884696,12.298926,treno,19,16,13
+mdb-3571,Italo,DSG,Desenzano,45.462677,10.536332,treno,30,40,39
+mdb-3571,Italo,ERL,Ercolano BUS,40.805843,14.352772,treno,7,6,6
+mdb-3571,Italo,FG_,Foggia,41.46601,15.555804,treno,19,17,17
+mdb-3571,Italo,F__,Ferrara,44.843038,11.603609,treno,69,60,61
+mdb-3571,Italo,GB_,Genova Brignole,44.407213,8.947558,treno,10,8,8
+mdb-3571,Italo,G__,Genova Piazza Principe (Genoa),44.41778,8.920709,treno,10,8,8
+mdb-3571,Italo,LGZ,Longarone-Zoldo,46.267457,12.301965,treno,4,2,4
+mdb-3571,Italo,LON,Lamezia Terme C,38.921347,16.255576,treno,38,23,21
+mdb-3571,Italo,LTL,Latisana-Lignano-Bibione,45.77772,13.0011,treno,21,14,14
+mdb-3571,Italo,MC_,Milano Centrale (Milan),45.486347,9.204545,treno,162,167,169
+mdb-3571,Italo,ML_,Molfetta,41.196013,16.596788,treno,19,17,17
+mdb-3571,Italo,MNF,Monfalcone,45.807664,13.542948,treno,21,14,14
+mdb-3571,Italo,MRT,Maratea,39.995028,15.709749,treno,25,18,13
+mdb-3571,Italo,NAC,Napoli Centrale (Naples),40.852933,14.272898,treno,118,110,114
+mdb-3571,Italo,NAF,Napoli Afragola,40.930696,14.331179,treno,68,75,76
+mdb-3571,Italo,OUE,Torino Porta Susa,45.0741,7.66725,treno,63,62,59
+mdb-3571,Italo,P3_,Pavia,45.188843,9.144686,treno,10,8,8
+mdb-3571,Italo,PAR,Paola,39.359443,16.033085,treno,38,23,21
+mdb-3571,Italo,PD_,Padua,45.417841,11.880797,treno,107,98,109
+mdb-3571,Italo,PEY,Pompei BUS,40.746941,14.501088,treno,3,2,2
+mdb-3571,Italo,PGR,Portogruaro-Caorle,45.78142,12.832384,treno,21,14,14
+mdb-3571,Italo,PNE,Pordenone,45.956272,12.654143,treno,19,16,13
+mdb-3571,Italo,PSY,Peschiera,45.438501,10.702516,treno,26,25,37
+mdb-3571,Italo,RCE,Reggio Calabria,38.103888,15.635844,treno,36,22,18
+mdb-3571,Italo,RG_,Milano Rogoredo,45.433861,9.23911,treno,68,80,77
+mdb-3571,Italo,RHA,Trieste Airport,45.819612,13.486277,treno,21,14,14
+mdb-3571,Italo,RMT,Roma Termini (Rome),41.900636,12.502013,treno,214,215,213
+mdb-3571,Italo,RRO,Milano Rho Fiera,45.521258,9.088039,treno,36,29,29
+mdb-3571,Italo,RTB,Roma Tiburtina,41.910904,12.530735,treno,104,109,103
+mdb-3571,Italo,RUT,Rosarno,38.488602,15.97015,treno,38,23,21
+mdb-3571,Italo,RVR,Rovereto,45.890976,11.033537,treno,22,29,29
+mdb-3571,Italo,R__,Rovigo,45.076993,11.780912,treno,13,13,13
+mdb-3571,Italo,SAL,Salerno (Amalfi Coast),40.675134,14.77281,treno,63,50,48
+mdb-3571,Italo,SDC,Scalea,39.8083,15.801389,treno,24,19,13
+mdb-3571,Italo,SDP,San Donà -Jesolo,45.639826,12.559799,treno,21,14,14
+mdb-3571,Italo,SDX,San Vito di Cadore BUS,46.463986,12.204753,treno,4,2,4
+mdb-3571,Italo,SGM,Villa San Giovanni Marittima,38.210042,15.635136,treno,36,23,21
+mdb-3571,Italo,SMN,Firenze S.M.Novella (Florence),43.776893,11.247388,treno,184,175,175
+mdb-3571,Italo,SRI,Sapri,40.078013,15.627202,treno,34,23,21
+mdb-3571,Italo,TCN,Trento,46.072405,11.118964,treno,22,29,29
+mdb-3571,Italo,TDX,Tai di Cadore BUS,46.422488,12.359924,treno,4,2,4
+mdb-3571,Italo,TOP,Torino Porta Nuova (Turin),45.060969,7.67747,treno,58,61,57
+mdb-3571,Italo,TRX,Treviso BUS,45.65219,12.306419,treno,17,16,13
+mdb-3571,Italo,TR_,Trani,41.272697,16.417648,treno,19,17,17
+mdb-3571,Italo,TSC,Trieste Centrale,45.657442,13.771876,treno,15,14,14
+mdb-3571,Italo,TVC,Treviso Centrale,45.659515,12.246144,treno,2,0,0
+mdb-3571,Italo,UDN,Udine,46.055781,13.242027,treno,19,16,13
+mdb-3571,Italo,VEM,Venezia Mestre,45.482123,12.232075,treno,96,89,96
+mdb-3571,Italo,VIC,Vicenza,45.541093,11.540767,treno,43,45,61
+mdb-3571,Italo,VIP,Vibo-Pizzo,38.714594,16.139885,treno,23,10,8
+mdb-3571,Italo,VLH,Vallo della Lucania,40.229614,15.158047,treno,34,23,21
+mdb-3571,Italo,VPN,Verona Porta Nuova,45.428603,10.982384,treno,73,81,96
+mdb-3571,Italo,VSG,Villa San Giovanni,38.214847,15.634346,treno,3,0,0
+mdb-3571,Italo,VSL,Venezia S.Lucia (Venice),45.441574,12.320878,treno,47,55,64
+mdb-3571,Italo,XOR,Sorrento BUS,40.611365,15.297296,treno,7,6,6

@@ -1,0 +1,59 @@
+id_feed,gestore,id_fermata,nome,lat,lon,mezzi,linee,partenze_feriale,partenze_domenica
+mdb-2020,STP Brindisi,1,Ostuni - largo Falcone,40.727491,17.570946,bus,2,70,22
+mdb-2020,STP Brindisi,10,Ostuni - via Avv. Vincenzo Palma - Guardia di Finanza,40.720803,17.581401,bus,2,42,11
+mdb-2020,STP Brindisi,11,Ostuni - via Avv. Vincenzo Palma - Campo Comunale,40.720876,17.580849,bus,1,33,11
+mdb-2020,STP Brindisi,12,Ostuni - via Prof. Domenico Silletti - Monnet,40.72183,17.583355,bus,1,33,11
+mdb-2020,STP Brindisi,13,Ostuni - via Prof. Domenico Silletti ang. via Tanzarella,40.721877,17.583546,bus,1,32,11
+mdb-2020,STP Brindisi,14,Ostuni - via Rodio - Biblioteca Comunale,40.728202,17.572198,bus,1,5,0
+mdb-2020,STP Brindisi,15,Ostuni - via Rodio ang. largo Falcone,40.728283,17.571526,bus,2,5,0
+mdb-2020,STP Brindisi,16,Ostuni - via Pola - Barnaba,40.728102,17.573405,bus,2,33,11
+mdb-2020,STP Brindisi,17,Ostuni - via Pola ang. via Carlo Alberto,40.728107,17.57363,bus,1,32,11
+mdb-2020,STP Brindisi,18,Ostuni - via Martiri di Kindu ang. via Diaz,40.727945,17.579409,bus,1,0,0
+mdb-2020,STP Brindisi,19,Ostuni - via Ludovico Pepe,40.729125,17.576821,bus,1,0,0
+mdb-2020,STP Brindisi,2,Ostuni - viale dello Sport,40.722487,17.578467,bus,3,80,22
+mdb-2020,STP Brindisi,20,Ostuni - piazza Italia - Pessina,40.726589,17.577614,bus,2,37,11
+mdb-2020,STP Brindisi,21,Ostuni - piazza Italia ang. via Luisa Sanfelice,40.726442,17.577737,bus,2,38,11
+mdb-2020,STP Brindisi,22,Ostuni - via Fogazzaro ang. via Pesaro,40.725609,17.582232,bus,1,33,11
+mdb-2020,STP Brindisi,23,Ostuni - via Fogazzaro - Chiesa,40.725625,17.58217,bus,1,32,11
+mdb-2020,STP Brindisi,24,Ostuni - via San Giovanni Bosco ang. via Petraroli,40.724767,17.587751,bus,1,8,0
+mdb-2020,STP Brindisi,25,Ostuni - via San Giovanni Bosco,40.725922,17.585152,bus,1,32,11
+mdb-2020,STP Brindisi,26,Ostuni - via San Giovanni Bosco ang. via Fogazzaro,40.725748,17.585116,bus,1,33,11
+mdb-2020,STP Brindisi,27,Ostuni - via San Giovanni Bosco ang. via Lotesoriere,40.725031,17.587337,bus,1,8,0
+mdb-2020,STP Brindisi,28,Ostuni - Santa Caterina - via Puglia ang. via Bari,40.720491,17.603303,bus,1,8,0
+mdb-2020,STP Brindisi,29,Ostuni - corso Mazzini (Monte Sarago),40.732321,17.56919,bus,3,38,11
+mdb-2020,STP Brindisi,3,Ostuni - Istituto Agrario,40.743062,17.571715,bus,2,16,2
+mdb-2020,STP Brindisi,30,Ostuni - corso Mazzini ang. via Tenente Specchia,40.732265,17.569462,bus,3,42,11
+mdb-2020,STP Brindisi,31,Ostuni - viale Aldo Moro ang. largo Falcone,40.727542,17.570797,bus,2,5,0
+mdb-2020,STP Brindisi,32,Ostuni - viale Aldo Moro ang. piazza I Maggio,40.727248,17.57047,bus,2,5,0
+mdb-2020,STP Brindisi,33,Ostuni - via Tenente Specchia - Parcheggio,40.732615,17.573754,bus,3,69,33
+mdb-2020,STP Brindisi,34,Ostuni - via Tenente Specchia ang. viale Tancredi,40.732614,17.57134,bus,1,65,22
+mdb-2020,STP Brindisi,35,Ostuni - via Pinto,40.732809,17.581482,bus,1,0,0
+mdb-2020,STP Brindisi,36,Ostuni - via delle Comunicazioni ang. via Stazione,40.746886,17.579804,bus,1,38,15
+mdb-2020,STP Brindisi,37,Ostuni - via delle Comunicazioni ang. via della Fisica,40.750084,17.578441,bus,1,38,15
+mdb-2020,STP Brindisi,38,Ostuni - via Stazione ang. via della Meccanica dir. Ostuni,40.745207,17.579598,bus,1,38,15
+mdb-2020,STP Brindisi,39,Ostuni - via Stazione ang. via del Commercio,40.750218,17.581665,bus,1,37,15
+mdb-2020,STP Brindisi,4,Ostuni - Cimitero,40.741151,17.572917,bus,2,11,2
+mdb-2020,STP Brindisi,40,Ostuni - SP 20 - Villa della Speranza dir. Villanova,40.779795,17.582917,bus,1,5,4
+mdb-2020,STP Brindisi,41,Ostuni - SP 20 - Villa della Speranza dir. Ostuni,40.779882,17.582832,bus,1,5,4
+mdb-2020,STP Brindisi,42,Ostuni - SP 20 - villa Nazareth,40.737046,17.573716,bus,2,37,11
+mdb-2020,STP Brindisi,43,Ostuni - SS16 dir. Carovigno,40.722961,17.599343,bus,1,8,0
+mdb-2020,STP Brindisi,44,Ostuni - SS16 dir. Ostuni,40.722861,17.599856,bus,1,8,0
+mdb-2020,STP Brindisi,45,Ostuni - SS16 dir. Carovigno - Milfer,40.722155,17.60167,bus,1,8,0
+mdb-2020,STP Brindisi,46,Ostuni - SS16 ang. via Verona - Villa Specchia,40.724433,17.595157,bus,1,8,0
+mdb-2020,STP Brindisi,47,Ostuni - SS16 dir. Carovigno - Villa Specchia,40.724131,17.595767,bus,1,8,0
+mdb-2020,STP Brindisi,48,Villanova - via Consolato Veneziano - Centro Sportivo,40.787985,17.588736,bus,1,5,4
+mdb-2020,STP Brindisi,49,Villanova - via Consolato Veneziano dir. capolinea,40.78763,17.591998,bus,1,5,4
+mdb-2020,STP Brindisi,5,Ostuni - Stazione FF.SS.,40.751675,17.580601,bus,2,69,33
+mdb-2020,STP Brindisi,50,Villanova - via Consolato Veneziano ang. viale Venezia,40.787073,17.595205,bus,1,5,4
+mdb-2020,STP Brindisi,51,Villanova - Baia di Camerini dir. via Consolato Veneziano,40.786417,17.597643,bus,1,10,8
+mdb-2020,STP Brindisi,52,Villanova - via Consolato Veneziano ang. viale Dogana,40.787522,17.593458,bus,1,5,4
+mdb-2020,STP Brindisi,53,Villanova - via Consolato Veneziano ang. viale Petrarolo,40.787996,17.589315,bus,1,5,4
+mdb-2020,STP Brindisi,54,Ostuni - SP 20 - Telcom dir. Villanova,40.755377,17.583266,bus,1,5,4
+mdb-2020,STP Brindisi,55,Ostuni - SP 20 incr. Cimitero dir. Ostuni,40.741035,17.572582,bus,1,0,0
+mdb-2020,STP Brindisi,56,Ostuni - via Giuseppe di Vittorio ang. via Cisaria,40.727352,17.573401,bus,1,5,0
+mdb-2020,STP Brindisi,57,Ostuni - via Giuseppe di Vittorio ang. via Brodolini,40.726776,17.572891,bus,1,5,0
+mdb-2020,STP Brindisi,58,Ostuni - ASL1,40.739019,17.558426,bus,1,10,0
+mdb-2020,STP Brindisi,6,Ostuni - via degli Emigranti ang. via dei Calzolai,40.722044,17.573839,bus,2,38,11
+mdb-2020,STP Brindisi,7,Ostuni - via degli Emigranti,40.722557,17.572904,bus,2,32,11
+mdb-2020,STP Brindisi,8,Ostuni - via Avv. D. Cirignola ang. via Livio Massari,40.72157,17.575422,bus,2,37,11
+mdb-2020,STP Brindisi,9,Ostuni - via Avv. D. Cirignola ang. via Danese,40.721762,17.575972,bus,2,33,11

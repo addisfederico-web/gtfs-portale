@@ -1,0 +1,573 @@
+id_feed,gestore,id_fermata,nome,lat,lon,mezzi,linee,partenze_feriale,partenze_domenica
+mdb-3722,Comune di Marsala,20977,Via degli Atleti,37.802929,12.444047,bus,4,13,4
+mdb-3722,Comune di Marsala,20981,Corso Calatafimi dir. Autostazione,37.793684,12.444453,bus,5,29,0
+mdb-3722,Comune di Marsala,20982,Piazza Caprera dir. Via Mazara,37.791513,12.447703,bus,5,28,0
+mdb-3722,Comune di Marsala,20983,Via Crispi dir. Autostazione,37.794669,12.442143,bus,5,29,0
+mdb-3722,Comune di Marsala,20984,Stazione Ferroviaria FS Viale Fazio,37.793389,12.442884,bus,5,28,0
+mdb-3722,Comune di Marsala,20988,Via Mazzini dir Inam,37.793315,12.440285,bus,5,28,0
+mdb-3722,Comune di Marsala,20993,Piazza Pizzo dir. FFSS,37.792556,12.442155,bus,5,28,0
+mdb-3722,Comune di Marsala,21000,Piazza del Popolo,37.796504,12.435112,bus,10,108,8
+mdb-3722,Comune di Marsala,21001,Via Mazzini dir. Autostazione,37.793384,12.44031,bus,5,29,0
+mdb-3722,Comune di Marsala,21003,Corso Calatafimi dir. P.zza Caprera,37.793643,12.444372,bus,5,28,0
+mdb-3722,Comune di Marsala,21004,Piazza Caprera dir. C.so Calatafimi,37.791857,12.448148,bus,5,29,0
+mdb-3722,Comune di Marsala,21006,Contrada Berbaro dir. Lidi,37.767189,12.467373,bus,1,4,0
+mdb-3722,Comune di Marsala,21007,Contrada Ponte Fiumarella dir. Autoparco,37.767202,12.46796,bus,1,6,0
+mdb-3722,Comune di Marsala,21008,Contrada Ponte Fiumarella dir. P.zza Caprera,37.767275,12.467847,bus,1,6,0
+mdb-3722,Comune di Marsala,21009,Lido Pakeka dir. lido Signorino,37.756167,12.46434,bus,1,4,0
+mdb-3722,Comune di Marsala,21012,Contrada Fossarunza dir. Petrosino,37.748098,12.480807,bus,1,4,0
+mdb-3722,Comune di Marsala,21013,Via Leonardo da Vinci dir. Pio La Torre,37.719767,12.501855,bus,1,3,0
+mdb-3722,Comune di Marsala,21014,Viale Francesco De Vitamps dir. Viale Regine,37.716369,12.494793,bus,1,4,0
+mdb-3722,Comune di Marsala,21016,Viale Regione Siciliana dir. Biscione,37.702307,12.511057,bus,1,4,0
+mdb-3722,Comune di Marsala,21017,Viale Regione Siciliana dir. Via Gianinea,37.702345,12.51118,bus,1,4,0
+mdb-3722,Comune di Marsala,21018,Via Cafiso dir. Viale Regione Siciliana,37.705425,12.49474,bus,2,5,0
+mdb-3722,Comune di Marsala,21020,Via San Giuseppe dir. Biscione,37.698804,12.492394,bus,2,5,0
+mdb-3722,Comune di Marsala,21022,Piazza Biscione,37.701845,12.473784,bus,2,10,0
+mdb-3722,Comune di Marsala,21023,via dei Platani dir. Viale Regione Siciliana,37.720914,12.511831,bus,2,4,0
+mdb-3722,Comune di Marsala,21024,Via Dei Platani dir. FFSS Petrosino,37.720952,12.51189,bus,1,2,0
+mdb-3722,Comune di Marsala,21025,Contrada Strasatti dir. P.zza Fiera,37.716933,12.525781,bus,2,6,0
+mdb-3722,Comune di Marsala,21026,Contrada Strasatti dir. Viale Regione Siciliana,37.716903,12.525679,bus,2,4,0
+mdb-3722,Comune di Marsala,21027,Piazza Fiera dir. Marsala,37.725366,12.514336,bus,2,6,0
+mdb-3722,Comune di Marsala,21028,Piazza Fiera dir. Viale Regione Siciliana,37.725312,12.514267,bus,2,4,0
+mdb-3722,Comune di Marsala,21029,Istituto Geometra Via dei Limoni,37.727699,12.503515,bus,1,1,0
+mdb-3722,Comune di Marsala,21031,Cantina Europa,37.715149,12.528137,bus,1,4,0
+mdb-3722,Comune di Marsala,21032,Via dei Pescatori Petrosino,37.704957,12.476147,bus,2,5,0
+mdb-3722,Comune di Marsala,21034,Via Gianinea dir. Via Pio La Torre,37.712722,12.508909,bus,1,3,0
+mdb-3722,Comune di Marsala,21035,Contrada Strassatti dir. P.zza Caprera,37.726936,12.51228,bus,2,9,0
+mdb-3722,Comune di Marsala,21037,Via Mazara dir. C. Ponte,37.788271,12.450354,bus,4,20,0
+mdb-3722,Comune di Marsala,21038,Via Mazara dir. Piazza Caprera,37.788314,12.450445,bus,4,21,0
+mdb-3722,Comune di Marsala,21039,contra. casa bianca dir.Ponte,37.768693,12.46638,bus,4,20,0
+mdb-3722,Comune di Marsala,21040,Contrada Casa Bianca dir. Piazza Caprera,37.768787,12.466401,bus,4,21,0
+mdb-3722,Comune di Marsala,21041,Via Mazara cen. dir ponte,37.784836,12.453184,bus,4,20,0
+mdb-3722,Comune di Marsala,21042,Via Mazara cen. dir piaz. Caprera,37.784848,12.453254,bus,4,21,0
+mdb-3722,Comune di Marsala,21043,Via Mazara tab. dir ponte,37.784216,12.453678,bus,4,20,0
+mdb-3722,Comune di Marsala,21044,Via Mazara tab. dir.piaz.Caprera,37.784268,12.453709,bus,4,21,0
+mdb-3722,Comune di Marsala,21045,Via Mazara vest.dir.ponte,37.781774,12.455644,bus,4,20,0
+mdb-3722,Comune di Marsala,21047,Via Mazara vest.dir.piaz.Caprera,37.781844,12.455663,bus,4,21,0
+mdb-3722,Comune di Marsala,21048,Via Mazara yes dir. Ponte,37.77899,12.457938,bus,4,20,0
+mdb-3722,Comune di Marsala,21049,Via Mazara yes dir.piaz. Caprera,37.779051,12.45798,bus,4,21,0
+mdb-3722,Comune di Marsala,21050,Via Mazara scu.dir.Ponte,37.777284,12.459325,bus,4,20,0
+mdb-3722,Comune di Marsala,21051,Via Mazara scu.dir.piaz.Caprera,37.777328,12.459397,bus,4,21,0
+mdb-3722,Comune di Marsala,21052,Via Mazara eur.dir Ponte,37.774884,12.461345,bus,4,20,0
+mdb-3722,Comune di Marsala,21053,Via Mazara eur.dir.piz.Caprera,37.774669,12.46158,bus,4,20,0
+mdb-3722,Comune di Marsala,21054,Via Mazara mdp.dir.Ponte,37.773133,12.462784,bus,4,20,0
+mdb-3722,Comune di Marsala,21055,VIa mazara mdp.dir. piaz.Caprera,37.77314,12.46284,bus,4,21,0
+mdb-3722,Comune di Marsala,21056,Via Mazara casa b.dir Ponte,37.771423,12.464191,bus,4,20,0
+mdb-3722,Comune di Marsala,21057,Via Mazara casa b.dir .piaz.Caprera,37.771465,12.464201,bus,4,21,0
+mdb-3722,Comune di Marsala,21058,Berbarello dir. Pakeka,37.761532,12.469788,bus,1,4,0
+mdb-3722,Comune di Marsala,21059,Berbarello ma.dir.Pakeka,37.758283,12.467155,bus,1,4,0
+mdb-3722,Comune di Marsala,21060,Lido Marina dir.Signorino,37.754826,12.465889,bus,1,4,0
+mdb-3722,Comune di Marsala,21062,Beach hotel dir.Signorino,37.7531,12.4677,bus,1,4,0
+mdb-3722,Comune di Marsala,21064,Lido Sbocco dir.Signorino,37.749049,12.472219,bus,1,4,0
+mdb-3722,Comune di Marsala,21066,Contrada Fossarunza dir.petrosino,37.742385,12.485327,bus,1,4,0
+mdb-3722,Comune di Marsala,21067,Contrada Berbaro Fossarunza dir. petrosino,37.7473,12.478728,bus,1,4,0
+mdb-3722,Comune di Marsala,21068,Via L.da Vinci dir petrosino,37.730536,12.494063,bus,1,4,0
+mdb-3722,Comune di Marsala,21069,Via L. Da Vinci sta. dir. Petrosino,37.726615,12.496926,bus,1,4,0
+mdb-3722,Comune di Marsala,21070,Via L.da Vinci por.dir petrosino,37.724228,12.498642,bus,1,4,0
+mdb-3722,Comune di Marsala,21071,Via L.da Vinci ger.dir.petrosino,37.722483,12.50018,bus,1,1,0
+mdb-3722,Comune di Marsala,21073,Via Pio La Torre chi.dir.Via F. De Vita,37.716866,12.495315,bus,1,4,0
+mdb-3722,Comune di Marsala,21074,Via Pio La Torre far.dir. Via F. De Vita,37.717801,12.497104,bus,1,4,0
+mdb-3722,Comune di Marsala,21075,Via F.De Vita scu. dir.viale regione,37.715058,12.495852,bus,1,4,0
+mdb-3722,Comune di Marsala,21076,Via F.De Vita scu.dir. Via Pio La Torre,37.715068,12.495891,bus,1,1,0
+mdb-3722,Comune di Marsala,21077,Via Baglio tab.dir. Viale Regione,37.712557,12.497935,bus,1,4,0
+mdb-3722,Comune di Marsala,21078,Via baglio tab.dir. Via Pio La Torre,37.712674,12.497881,bus,1,1,0
+mdb-3722,Comune di Marsala,21079,Via Baglio cdc.dir. Viale Regione,37.710633,12.500598,bus,1,4,0
+mdb-3722,Comune di Marsala,21080,Via baglio cdc.dir.Via Pio La Torre,37.710591,12.500831,bus,1,1,0
+mdb-3722,Comune di Marsala,21081,Via Baglio prc.dir.Viale Regione,37.70743,12.505496,bus,1,4,0
+mdb-3722,Comune di Marsala,21082,Via Baglio prc.dir. Via Pio La Torre,37.707481,12.505515,bus,1,1,0
+mdb-3722,Comune di Marsala,21083,Via Baglio fin.dir.Viale Regione,37.703962,12.510795,bus,1,4,0
+mdb-3722,Comune di Marsala,21084,Via Baglio fin.dir.Via Pio La Torre,37.703964,12.510845,bus,1,1,0
+mdb-3722,Comune di Marsala,21085,Viale Regione lav.dir. Via S.Giuseppe,37.698581,12.507525,bus,1,4,0
+mdb-3722,Comune di Marsala,21086,Viale Regione lav.dir.Via Gianinea,37.698643,12.507622,bus,1,4,0
+mdb-3722,Comune di Marsala,21087,Via S.Giuseppe cap.dir.Biscone,37.700065,12.490082,bus,2,5,0
+mdb-3722,Comune di Marsala,21089,Via S.Michele dir.Biscione,37.703434,12.486364,bus,2,5,0
+mdb-3722,Comune di Marsala,21091,Via S.Michele sec.dir.Biscione,37.70608,12.484476,bus,2,5,0
+mdb-3722,Comune di Marsala,21093,Via S.Michele sup.dir.Biscione,37.708891,12.482425,bus,2,5,0
+mdb-3722,Comune di Marsala,21095,Viale Mediterraneo dir.Biscione,37.707279,12.476052,bus,2,5,0
+mdb-3722,Comune di Marsala,21096,Via dei Pescatori coc.dir. Viale mediterraneo,37.702512,12.475754,bus,2,5,0
+mdb-3722,Comune di Marsala,21097,Via A. De Gasperi dir. Strasatti,37.709141,12.482647,bus,2,5,0
+mdb-3722,Comune di Marsala,21098,Via A.De Gasperi ste.dir. strasatti,37.710232,12.485976,bus,2,5,0
+mdb-3722,Comune di Marsala,21099,Via Cafiso hos.dir Viale Regione,37.707974,12.491556,bus,2,5,0
+mdb-3722,Comune di Marsala,21101,Via Cafisi sve.dir.Viale Regione,37.70387,12.497216,bus,2,4,0
+mdb-3722,Comune di Marsala,21103,Via Cafiso pas.dir.Viale Regione,37.701896,12.499877,bus,2,5,0
+mdb-3722,Comune di Marsala,21105,Via Cafiso tqt.dir Viale Regione,37.699969,12.502509,bus,2,5,0
+mdb-3722,Comune di Marsala,21107,Via Cafiso pav. dir.Viale Regione,37.698717,12.504204,bus,2,5,0
+mdb-3722,Comune di Marsala,21109,Via Gianinea dir.Viale Regione,37.712601,12.508927,bus,1,1,0
+mdb-3722,Comune di Marsala,21110,Via Gianinea pie.dir.via U.la Malfa,37.710941,12.511147,bus,1,4,0
+mdb-3722,Comune di Marsala,21111,Via Gianinea pie.dir.Viale Regione,37.710994,12.510955,bus,1,1,0
+mdb-3722,Comune di Marsala,21112,Via Gianinena nad.dir Via u.La Malfa,37.713268,12.50822,bus,1,1,0
+mdb-3722,Comune di Marsala,21113,Via Gianinea nad.dir.Via Regione,37.713268,12.508102,bus,1,1,0
+mdb-3722,Comune di Marsala,21114,Via Gianinea mol.dir.Via U.La Malfa,37.714581,12.506702,bus,1,4,0
+mdb-3722,Comune di Marsala,21115,Via Gianinea mol.dir.Viale Regione,37.714478,12.506706,bus,1,1,0
+mdb-3722,Comune di Marsala,21116,Via Gianinea bas.dir.Via U.La Mafa,37.716282,12.505175,bus,1,4,0
+mdb-3722,Comune di Marsala,21117,"Via Gianinea bas.dir,Viale Regione",37.71627,12.505096,bus,1,1,0
+mdb-3722,Comune di Marsala,21118,Via U.La Malfa dir.Strasatti,37.719723,12.502516,bus,2,6,0
+mdb-3722,Comune di Marsala,21119,Via U.La Malfa dir.Via Pio La Torre,37.719614,12.502223,bus,2,2,0
+mdb-3722,Comune di Marsala,21120,Via Dei Platani dir.Viale Regione,37.723331,12.50939,bus,2,4,0
+mdb-3722,Comune di Marsala,21121,Via dei Platani dir.FF.SS. Petrosino,37.723448,12.509318,bus,1,2,0
+mdb-3722,Comune di Marsala,21122,Via dei Platani ros.dir.Viale Regione,37.719111,12.513687,bus,1,1,0
+mdb-3722,Comune di Marsala,21123,Via di Platani ros.dir.FF:SS Petrosino,37.719145,12.513754,bus,1,2,0
+mdb-3722,Comune di Marsala,21124,Via di Platani scl.dir.Viale Regione,37.717507,12.515657,bus,2,4,0
+mdb-3722,Comune di Marsala,21125,Via dei Platani sgl.dir.FF.SS Petrosino,37.717442,12.515819,bus,1,2,0
+mdb-3722,Comune di Marsala,21126,Viale Regione dir.via Mazara,37.714598,12.524782,bus,2,4,0
+mdb-3722,Comune di Marsala,21127,Viale Regione dir.s.Giuseppe,37.714559,12.52462,bus,1,2,0
+mdb-3722,Comune di Marsala,21128,Via Mazara ats.dir.Piazza Fiera,37.719235,12.522612,bus,2,6,0
+mdb-3722,Comune di Marsala,21129,Via Mazara ats.dir.Cantina Europa,37.719282,12.52245,bus,2,4,0
+mdb-3722,Comune di Marsala,21130,Via Mazara mil.dir Piazza Fiera,37.721535,12.519456,bus,2,6,0
+mdb-3722,Comune di Marsala,21131,Via Mazara mil.dir.Cantina europa,37.721623,12.519274,bus,2,4,0
+mdb-3722,Comune di Marsala,21132,Via Mazara tuc.dir.Piaza Fiera,37.722704,12.517897,bus,2,6,0
+mdb-3722,Comune di Marsala,21133,Via Mazara tuc.dir.Cantina Europa,37.722687,12.517859,bus,1,2,0
+mdb-3722,Comune di Marsala,21134,Via Mazara tab.dir.Pizza Fiera,37.723225,12.517193,bus,2,6,0
+mdb-3722,Comune di Marsala,21135,Via Mazara tab.dir.Cantina Europa,37.723252,12.517093,bus,2,4,0
+mdb-3722,Comune di Marsala,21136,Contrada Strasatti dir .Cantina Europa,37.726911,12.512155,bus,2,4,0
+mdb-3722,Comune di Marsala,21137,Contrada Strasatti agp dir.Ponte,37.728477,12.510107,bus,2,9,0
+mdb-3722,Comune di Marsala,21138,Contrada Strasatti dir Cantina Europa,37.728529,12.509971,bus,2,4,0
+mdb-3722,Comune di Marsala,21139,Contrada Cuore di Gesù dir.Ponte,37.730187,12.507795,bus,2,9,0
+mdb-3722,Comune di Marsala,21140,Contrada Cuore di Gesù dir.Strasatti,37.729969,12.508005,bus,2,4,0
+mdb-3722,Comune di Marsala,21141,Contrada Cuore di Gesù lad.dir.Ponte,37.732464,12.504728,bus,2,9,0
+mdb-3722,Comune di Marsala,21142,Contrada Cuore di Gesù lad.dir.strasatti,37.732546,12.504519,bus,2,4,0
+mdb-3722,Comune di Marsala,21143,Contrada Cuore di Gesù tds.dir.Bambina,37.739,12.495968,bus,2,9,0
+mdb-3722,Comune di Marsala,21144,Contrada Cuore di Gesù tds.dir.Strasatti,37.73899,12.4959,bus,2,4,0
+mdb-3722,Comune di Marsala,21145,Contrada Terrenove dir.Ponte,37.739949,12.494684,bus,2,8,0
+mdb-3722,Comune di Marsala,21146,Contrda Terrenove dir.Strasatti,37.739862,12.494705,bus,2,4,0
+mdb-3722,Comune di Marsala,21147,Contrada Terrenove con.dir.Ponte,37.745047,12.487838,bus,2,8,0
+mdb-3722,Comune di Marsala,21148,"Contrada Terrenove con,dir.Strasatti",37.745077,12.487745,bus,2,4,0
+mdb-3722,Comune di Marsala,21149,Contrada Terrenove rai.dir.Ponte,37.748513,12.483167,bus,2,8,0
+mdb-3722,Comune di Marsala,21150,Contrada Terrenove rai.dir.Strasatti,37.748365,12.483276,bus,2,4,0
+mdb-3722,Comune di Marsala,21151,Contrada Terrenove tab.dir.Ponte,37.751288,12.480714,bus,2,8,0
+mdb-3722,Comune di Marsala,21152,Contrada Terrenove tab.dir.Strasatti,37.751325,12.48064,bus,2,4,0
+mdb-3722,Comune di Marsala,21153,Contrada Berbarello far.dir.Ponte,37.755609,12.477196,bus,2,8,0
+mdb-3722,Comune di Marsala,21154,Contrada Berbarello far.dir.Strasatti,37.755697,12.477079,bus,2,4,0
+mdb-3722,Comune di Marsala,21155,Contrada Berbarello prf.dirPonte,37.757691,12.475518,bus,2,8,0
+mdb-3722,Comune di Marsala,21156,Contrada Berbarello pfc.dir Strasatti,37.757698,12.475435,bus,2,4,0
+mdb-3722,Comune di Marsala,21157,Contrada Berbarello cdi.dir.Ponte,37.763569,12.470671,bus,2,8,0
+mdb-3722,Comune di Marsala,21158,Contrada Berbarello cdu.dir.Strasatti,37.763572,12.470596,bus,2,4,0
+mdb-3722,Comune di Marsala,21159,Via Mazara dir.Piazza Caprera,37.767013,12.467861,bus,1,1,0
+mdb-3722,Comune di Marsala,21160,Via L. Da Vinci dier.Via U.La Malfa,37.719684,12.501918,bus,1,1,0
+mdb-3722,Comune di Marsala,21162,Contrada Ponte trv.dir Piazza Caprera,37.76707,12.467801,bus,3,11,0
+mdb-3722,Comune di Marsala,21163,Via U La Malfa sve.dir Strasatti,37.720618,12.504346,bus,2,5,0
+mdb-3722,Comune di Marsala,21164,"Via U,La Malfa sve.dir.Via P.La Torre",37.720787,12.504456,bus,1,1,0
+mdb-3722,Comune di Marsala,21165,Via Ugo.La Malfa Furore,37.724154,12.509394,bus,2,4,0
+mdb-3722,Comune di Marsala,21166,Via U.La Malfa Furore,37.724161,12.509319,bus,1,1,0
+mdb-3722,Comune di Marsala,21167,Via Istria ess.dir.Via Regione,37.792029,12.454871,bus,1,8,0
+mdb-3722,Comune di Marsala,21168,Via Istra ess.dir.Piazza Caprera,37.792046,12.454999,bus,1,8,0
+mdb-3722,Comune di Marsala,21169,Via Nino Bixio pos.dir.Via Salemi,37.791959,12.449998,bus,1,8,0
+mdb-3722,Comune di Marsala,21170,Via Nino Bixio post.dir.Piazza Caprera,37.791991,12.450031,bus,1,8,0
+mdb-3722,Comune di Marsala,21171,Via Nino Bixio man.dir.Via Salemi,37.792162,12.452452,bus,1,8,0
+mdb-3722,Comune di Marsala,21172,Via Nino Bixio man.dir.Pizza Caprera,37.792191,12.452363,bus,1,8,0
+mdb-3722,Comune di Marsala,21173,Via Regione s. dir Via tunisi,37.790202,12.454077,bus,1,8,0
+mdb-3722,Comune di Marsala,21174,Via Tunisi dir dir Ciavolo,37.788405,12.455549,bus,1,8,0
+mdb-3722,Comune di Marsala,21175,Via Tunisi vip.dir Ciavolo,37.786039,12.457986,bus,1,8,0
+mdb-3722,Comune di Marsala,21176,Via Tunisi agr.dir Ciavolo,37.784651,12.459408,bus,1,8,0
+mdb-3722,Comune di Marsala,21177,Via Tunisi bar.dir.Ciavolo,37.783825,12.460413,bus,1,8,0
+mdb-3722,Comune di Marsala,21178,Via Tunisi and.dir.Ciavolo,37.780753,12.464123,bus,1,8,0
+mdb-3722,Comune di Marsala,21179,Via Tunsi fut.dir.Ciavolo,37.778727,12.466556,bus,1,8,0
+mdb-3722,Comune di Marsala,21181,Contrada Cozzaro dir. Piazza Caprera,37.777438,12.468672,bus,1,8,0
+mdb-3722,Comune di Marsala,21183,Contrada Cozzaro and.dir.Piazza Caprera,37.776453,12.470991,bus,1,8,0
+mdb-3722,Comune di Marsala,21185,Contrada Cozzaro bad.dir.Pizza Caprera,37.775264,12.4739,bus,1,8,0
+mdb-3722,Comune di Marsala,21187,Contrada Ciancio ant.dir Piazza Caprera,37.776169,12.476932,bus,1,8,0
+mdb-3722,Comune di Marsala,21189,Contrada Ciancio com.dir.Piazza Caprera,37.775915,12.48078,bus,1,8,0
+mdb-3722,Comune di Marsala,21191,Contrada Ciancio dsv.dir.Piazza Caprera,37.775836,12.484091,bus,1,8,0
+mdb-3722,Comune di Marsala,21193,Contrada Ciancio,37.777371,12.487377,bus,1,14,0
+mdb-3722,Comune di Marsala,21195,Via Agnello dir Ciavolo,37.781898,12.473636,bus,1,16,0
+mdb-3722,Comune di Marsala,21196,Contrada Scacciaiazzo sig. dir.Ciavolo,37.777103,12.504393,bus,1,6,0
+mdb-3722,Comune di Marsala,21197,Contrada Scacciaiazzo sig. dir.Ventrischi,37.777126,12.504376,bus,1,6,0
+mdb-3722,Comune di Marsala,21198,Contrada Scacciaiazzo mer.dir.Ciavolo,37.778964,12.513969,bus,1,6,0
+mdb-3722,Comune di Marsala,21199,Contrada Scacciaiazzo mer.dir.Ventrischi,37.778985,12.513662,bus,1,6,0
+mdb-3722,Comune di Marsala,21200,Contrada Digerbato bar.dir.Ciavolo,37.779449,12.526449,bus,1,6,0
+mdb-3722,Comune di Marsala,21201,Contrada Digerbato bar.dir.Ventrischi,37.77952,12.526535,bus,1,6,0
+mdb-3722,Comune di Marsala,21202,Contrada Digerbato dir.Piazza,37.781671,12.529291,bus,1,6,0
+mdb-3722,Comune di Marsala,21203,Contrada Digerbato dir. Ciavolo,37.781615,12.529194,bus,1,6,0
+mdb-3722,Comune di Marsala,21204,Contrada Digerbato,37.784924,12.53071,bus,1,6,0
+mdb-3722,Comune di Marsala,21205,Contrada Ciavolotto lat.dir.Ciavolo,37.779743,12.530692,bus,1,6,0
+mdb-3722,Comune di Marsala,21206,Contrada Ciavolotto lat.dir.Ventrschi,37.779761,12.530714,bus,1,6,0
+mdb-3722,Comune di Marsala,21207,Contrada Ciavolotto don.dir.Ciavolo,37.779133,12.532238,bus,1,6,0
+mdb-3722,Comune di Marsala,21208,Contrada Ciavolotto don.dir.Ventrischi,37.779155,12.532242,bus,1,6,0
+mdb-3722,Comune di Marsala,21209,Contrada Ciavolotto pfa.dir.Ciavolo,37.777941,12.534849,bus,1,6,0
+mdb-3722,Comune di Marsala,21210,Contrada Ciavolotto pfc.dir.Ventrschi,37.777934,12.534936,bus,1,6,0
+mdb-3722,Comune di Marsala,21211,Contrada Ciavolotto far.dir.Ciavolo,37.776796,12.537154,bus,1,6,0
+mdb-3722,Comune di Marsala,21212,"Contrada Ciavolotto far,dir.Ventrischi",37.776823,12.537183,bus,1,6,0
+mdb-3722,Comune di Marsala,21213,Contrada Ciavolotto dam.dir.Ciavolo,37.776356,12.538335,bus,1,6,0
+mdb-3722,Comune di Marsala,21215,Contrada Ciavolotto tel.dir. Ciavolo,37.777168,12.540288,bus,1,6,0
+mdb-3722,Comune di Marsala,21216,Contrada Ciavolotto tel.dir.Ventrischi,37.777036,12.540152,bus,1,6,0
+mdb-3722,Comune di Marsala,21217,Contrada Ciavolo dir.S.Padre,37.77704,12.545073,bus,1,6,0
+mdb-3722,Comune di Marsala,21218,Contrada Ciavolo Dir.Ventrischi,37.777237,12.544497,bus,1,6,0
+mdb-3722,Comune di Marsala,21219,Contrada Ciavolo crd.dir.S.Padre,37.776748,12.547361,bus,1,6,0
+mdb-3722,Comune di Marsala,21220,Contrada Ciavolo crd.dir.Ventrischi,37.776782,12.547254,bus,1,6,0
+mdb-3722,Comune di Marsala,21221,Contrada Ciavolo fiu.dir.S.Padre,37.77654,12.551298,bus,1,6,0
+mdb-3722,Comune di Marsala,21222,Contrada Ciavolo fiu.dir Ventrischi,37.776553,12.551316,bus,1,6,0
+mdb-3722,Comune di Marsala,21223,Contrada Ciavolo rif.dir.S.Padre,37.776519,12.552381,bus,1,6,0
+mdb-3722,Comune di Marsala,21224,Contrada Ciavolo rif.dir.Ventrischi,37.776547,12.55222,bus,1,6,0
+mdb-3722,Comune di Marsala,21225,Contrada Ciavolo bar.dir.S.Padre,37.776505,12.554339,bus,1,6,0
+mdb-3722,Comune di Marsala,21226,Contrada Ciavolo bar.dir.Ventrischi,37.776534,12.554225,bus,1,6,0
+mdb-3722,Comune di Marsala,21227,Contrada Ciavolo cap.dir.S.Padre,37.776524,12.556753,bus,1,6,0
+mdb-3722,Comune di Marsala,21228,Contrada Ciavolo,37.776551,12.556814,bus,1,12,0
+mdb-3722,Comune di Marsala,21231,Contrada Ponte Fiumarella dir.aut.,37.767972,12.490218,bus,1,12,0
+mdb-3722,Comune di Marsala,21232,Contrada Ponte Fiumarella dir.Ponte,37.768095,12.489912,bus,1,12,0
+mdb-3722,Comune di Marsala,21233,Contrada Ponte Fiumarella Autoparco dir.Ponte,37.769329,12.488024,bus,1,12,0
+mdb-3722,Comune di Marsala,21234,Contrada Ponte Fiumarella lav.dir.Ciavolo,37.766932,12.49242,bus,1,6,0
+mdb-3722,Comune di Marsala,21235,Contrada Ponte Fiumarella lav. dir.Ponte,37.766847,12.492577,bus,1,6,0
+mdb-3722,Comune di Marsala,21236,Via E.Sommaruga zil.dir.Ponte,37.76583,12.493559,bus,1,6,0
+mdb-3722,Comune di Marsala,21237,Via E.Sommaruga zil.dir.autoparco,37.765745,12.493545,bus,1,6,0
+mdb-3722,Comune di Marsala,21238,Via E.Sommaruga ric.dir.Ciavolo,37.763447,12.491651,bus,1,6,0
+mdb-3722,Comune di Marsala,21239,Via E Sommaruga ric.dir.Ponte,37.763438,12.491579,bus,1,6,0
+mdb-3722,Comune di Marsala,21240,Contrada Ponte fiumarella erg.dir.Sommaruga,37.76078,12.489191,bus,1,6,0
+mdb-3722,Comune di Marsala,21241,Contrada Ponte Fiumarella erg.dir.Ponte,37.760763,12.489298,bus,1,6,0
+mdb-3722,Comune di Marsala,21242,Contrada Ponte Fiumarella mac.dir.Sommaruga,37.761819,12.486448,bus,1,6,0
+mdb-3722,Comune di Marsala,21243,Contrada Ponte Fiumarella mac.dir.Ponte,37.76188,12.486385,bus,1,6,0
+mdb-3722,Comune di Marsala,21244,Contrada Ponte Fiumarella evo.dir.Sommaruga,37.76249,12.484959,bus,1,6,0
+mdb-3722,Comune di Marsala,21245,Contrada Ponte Fiumarella evo.dir.Ponte,37.762555,12.484868,bus,1,6,0
+mdb-3722,Comune di Marsala,21246,Via Mazzini dir.FF.SS.,37.794675,12.438084,bus,5,28,0
+mdb-3722,Comune di Marsala,21247,Via mazzini dir.Piazza del Popolo,37.794965,12.437697,bus,5,29,0
+mdb-3722,Comune di Marsala,21248,Via Agnello fut.dir.zona industriale,37.778111,12.468251,bus,1,16,0
+mdb-3722,Comune di Marsala,21249,Via Agnello ros.dir.zona Indrustriale,37.779573,12.470868,bus,1,16,0
+mdb-3722,Comune di Marsala,21250,Contrada S.Silvestro dir.Ciavolo,37.784704,12.47667,bus,1,8,0
+mdb-3722,Comune di Marsala,21251,Contrada Ciancio gms.dir.Piazza Caprera,37.785212,12.475339,bus,1,8,0
+mdb-3722,Comune di Marsala,21252,Contrada Ciancio cas.dir.Piazza Caprera,37.786338,12.472424,bus,1,8,0
+mdb-3722,Comune di Marsala,21253,Contrada Ciancio fru.dir Piazza Caprera,37.787024,12.470751,bus,1,8,0
+mdb-3722,Comune di Marsala,21254,Contrada Ciancio fal.dir.Piazza Caprera,37.788005,12.468326,bus,1,8,0
+mdb-3722,Comune di Marsala,21255,Contrada Ciancio mbi.dir.Piazza Caprera,37.788905,12.465796,bus,1,8,0
+mdb-3722,Comune di Marsala,21256,Contrada Ciancio col.dir PiazzaCaprera,37.789931,12.462311,bus,1,8,0
+mdb-3722,Comune di Marsala,21257,Contrada Ventrischi cas.dir.Ponte,37.768657,12.49354,bus,1,6,0
+mdb-3722,Comune di Marsala,21258,Contrada Ventrschi cas.dir.Ciavolo,37.768725,12.493697,bus,1,6,0
+mdb-3722,Comune di Marsala,21259,Contrada Ponte Fiumarella grc.dir.Ponte,37.764476,12.481073,bus,1,6,0
+mdb-3722,Comune di Marsala,21260,Contrada Ponte Fiumarella grc.dir.Ciavolo,37.764532,12.480823,bus,1,6,0
+mdb-3722,Comune di Marsala,21261,Contrada Ponte Fiumarella vag.dir.Ponte,37.767339,12.470812,bus,1,6,0
+mdb-3722,Comune di Marsala,21262,Contrada Ponte Fiumarella vag.dir.Ciavolo,37.767372,12.470253,bus,1,6,0
+mdb-3722,Comune di Marsala,21263,Lido Signorino rap dir.Fossarunza,37.745738,12.476042,bus,1,4,0
+mdb-3722,Comune di Marsala,21265,Via Mazara aco.dir.Ponte,37.790342,12.448683,bus,4,20,0
+mdb-3722,Comune di Marsala,21266,Via Mazara aco.dir.Piazza Caprera,37.790488,12.448638,bus,4,21,0
+mdb-3722,Comune di Marsala,21267,Via Mazara gaz.dir.Strasatti,37.761237,12.472528,bus,2,8,0
+mdb-3722,Comune di Marsala,21268,Via Mazara gaz.dir.Pizza Caprera,37.76128,12.472541,bus,2,7,0
+mdb-3722,Comune di Marsala,21269,Via Mazara trv.dir.Strasatti,37.767079,12.467741,bus,3,10,0
+mdb-3722,Comune di Marsala,21270,Via Mazara trv.dir.Piazza Caprera,37.767038,12.467817,bus,1,3,0
+mdb-3722,Comune di Marsala,21271,Contrada Berbarello aul.dir.Bambina,37.761064,12.474511,bus,1,6,0
+mdb-3722,Comune di Marsala,21272,Contrda Berbarello alv.dir.Ponte,37.761128,12.474456,bus,2,7,0
+mdb-3722,Comune di Marsala,21273,Contrada Berbarello lav. dir.Bambina,37.760112,12.476142,bus,1,6,0
+mdb-3722,Comune di Marsala,21274,Contrada Berbarello lav.dir.Piazza Caprera,37.76014,12.476135,bus,2,7,0
+mdb-3722,Comune di Marsala,21275,Contrada Berbarello dep. dir.Bambina,37.759238,12.477954,bus,1,6,0
+mdb-3722,Comune di Marsala,21276,Contrada Berbarello dep.dir.Piazza Caprera,37.759239,12.478135,bus,2,7,0
+mdb-3722,Comune di Marsala,21277,Contrada Berbarello iep.dir.Bambina,37.757375,12.482557,bus,1,6,0
+mdb-3722,Comune di Marsala,21278,Contrada Berbarello isp.dir. Piazza Caprera,37.757429,12.482554,bus,2,7,0
+mdb-3722,Comune di Marsala,21279,Contrada Berbarello bsr.dir.Bambina,37.755372,12.485666,bus,1,6,0
+mdb-3722,Comune di Marsala,21280,Contrada Berbarello bsr.dir.Piazza Caprera,37.755423,12.485662,bus,2,7,0
+mdb-3722,Comune di Marsala,21281,Contrada Bambina elp dir.S.Padre,37.756653,12.487207,bus,1,6,0
+mdb-3722,Comune di Marsala,21283,Contrada Bambina cap.dir.S.Padre,37.759744,12.48947,bus,1,6,0
+mdb-3722,Comune di Marsala,21285,Contrada Bambina dir.S.Padre,37.759226,12.493641,bus,1,6,0
+mdb-3722,Comune di Marsala,21287,Contrada Bambina gem.dir.S.Padre,37.75652,12.499332,bus,1,6,0
+mdb-3722,Comune di Marsala,21289,Contrada Bambina bed.dir.S.Padre,37.755547,12.500884,bus,1,6,0
+mdb-3722,Comune di Marsala,21291,Contrada Bambina fam.dir.S.Padre,37.754007,12.50287,bus,1,6,0
+mdb-3722,Comune di Marsala,21293,Contrada Pastorella bsf.dir.S.Padre,37.750447,12.507409,bus,1,6,0
+mdb-3722,Comune di Marsala,21294,Contrada Pastorella piz.dir.S.padre,37.748164,12.511704,bus,1,6,0
+mdb-3722,Comune di Marsala,21295,Contrada Pastorella con.dir.S.Padre,37.745835,12.517454,bus,1,6,0
+mdb-3722,Comune di Marsala,21296,Contrada Pastorella pos.dir.S.Padre,37.744682,12.520203,bus,1,6,0
+mdb-3722,Comune di Marsala,21297,Contrada Pastorella chi.dir.Sanperi,37.742915,12.524208,bus,1,6,0
+mdb-3722,Comune di Marsala,21298,Santo Padre,37.742605,12.525268,bus,1,12,0
+mdb-3722,Comune di Marsala,21299,S.Padre dir.Sanperi,37.742608,12.525198,bus,1,6,0
+mdb-3722,Comune di Marsala,21300,Contrada S.Padre dir.Samperi,37.741742,12.527212,bus,1,6,0
+mdb-3722,Comune di Marsala,21301,Contrada S.Padre dir.Fornara,37.741868,12.526971,bus,1,6,0
+mdb-3722,Comune di Marsala,21302,Contrada S.Padre cdt.dir.Sanperi,37.735651,12.537229,bus,1,6,0
+mdb-3722,Comune di Marsala,21303,Contrada S.Padre cdt.dir.Fornara,37.735656,12.537256,bus,1,6,0
+mdb-3722,Comune di Marsala,21304,Contrada S.Padre aza.dir.Sanperi,37.733968,12.540313,bus,1,6,0
+mdb-3722,Comune di Marsala,21305,Contrada S.padre aza.dir.Fornara,37.733979,12.540341,bus,1,6,0
+mdb-3722,Comune di Marsala,21306,Contrada S.Padre cec.dir.Fornara,37.731431,12.544694,bus,1,6,0
+mdb-3722,Comune di Marsala,21307,Contrada S.Padre cec.dir.Sanperi,37.731497,12.54455,bus,1,6,0
+mdb-3722,Comune di Marsala,21309,Contrada Pastorella rif. dir.Fornara,37.738538,12.521418,bus,1,6,0
+mdb-3722,Comune di Marsala,21310,Contrada Pastorella rfo.dir.Fornara,37.734581,12.518732,bus,1,6,0
+mdb-3722,Comune di Marsala,21311,Contrada Fornara scu. dir.Strasatti,37.732433,12.519693,bus,1,6,0
+mdb-3722,Comune di Marsala,21312,Contrada Fornara col.dir.Strasatti,37.731863,12.521099,bus,1,6,0
+mdb-3722,Comune di Marsala,21313,Contrada Fornara mec.dir.Strasatti,37.730195,12.525294,bus,1,6,0
+mdb-3722,Comune di Marsala,21314,Contrada Fornara tds.dir.Strasatti,37.727241,12.525976,bus,1,6,0
+mdb-3722,Comune di Marsala,21315,Contrada Fornara rot. dir.Strasatti,37.726309,12.527416,bus,1,6,0
+mdb-3722,Comune di Marsala,21316,Contrada Strasatti dir.Cuore di Gesù,37.723938,12.525921,bus,1,6,0
+mdb-3722,Comune di Marsala,21317,Contrada Strasatti std.dir.Cuore di Gesù,37.72567,12.522018,bus,1,6,0
+mdb-3722,Comune di Marsala,21318,Contrada Strasatti fal.dir.Cuore di Gesù,37.730621,12.516687,bus,1,6,0
+mdb-3722,Comune di Marsala,21319,Contrada Cuore di Gesù bbc.dir.Piazza Caprera,37.733689,12.517328,bus,1,6,0
+mdb-3722,Comune di Marsala,21320,Contrada Cuore di Gesù ngf.dir.Piazza Caprera,37.738934,12.509672,bus,1,6,0
+mdb-3722,Comune di Marsala,21321,Contrada Cuore di Gesù psl.dir. Piazza Caprera,37.742583,12.503601,bus,1,6,0
+mdb-3722,Comune di Marsala,21323,Contrada Bambina vil.dir.Piazza Caprera,37.746538,12.497907,bus,2,7,0
+mdb-3722,Comune di Marsala,21324,Contrada Bambina rcp dir.Piazza Caprera,37.749995,12.492893,bus,2,7,0
+mdb-3722,Comune di Marsala,21325,Contrada Bambina tab.dir.Piazza Caprera,37.751194,12.491301,bus,2,7,0
+mdb-3722,Comune di Marsala,21326,Contrada bambina pvm.dirPiazza Caprera,37.753016,12.488851,bus,2,7,0
+mdb-3722,Comune di Marsala,21328,Piazza della Vittoria dir.Via Trapani,37.801572,12.431489,bus,6,26,4
+mdb-3722,Comune di Marsala,21329,Via del Fante dir.Lungomare,37.805116,12.435677,bus,5,14,0
+mdb-3722,Comune di Marsala,21330,Via del Fante dir. via M.D'Azeglio,37.805048,12.435577,bus,6,22,4
+mdb-3722,Comune di Marsala,21331,Piazza Paolo Borsellino dir.C.Gramsci,37.804013,12.437931,bus,6,22,4
+mdb-3722,Comune di Marsala,21332,Corso A.Gramsci dir.Sappusi,37.804135,12.440001,bus,6,22,4
+mdb-3722,Comune di Marsala,21333,Via Trapani dir.Sappusi,37.805011,12.444834,bus,4,6,0
+mdb-3722,Comune di Marsala,21334,Via Trapani dir.Via Trieste,37.804982,12.444811,bus,4,18,4
+mdb-3722,Comune di Marsala,21335,Via Trapani far.dir.Via Trieste,37.805013,12.445596,bus,3,18,0
+mdb-3722,Comune di Marsala,21336,Via Trapani far.dir.Sappusi,37.805042,12.445557,bus,4,6,0
+mdb-3722,Comune di Marsala,21337,Via Trapani psa.dir.Via Trieste,37.805062,12.446877,bus,4,18,4
+mdb-3722,Comune di Marsala,21338,Via Trapani psa.dir.Sappusi,37.805089,12.446879,bus,4,6,0
+mdb-3722,Comune di Marsala,21339,Via Trapani agr.dir.Sappusi,37.805162,12.448562,bus,4,13,0
+mdb-3722,Comune di Marsala,21340,Via Trapani agr.dir.Via Trieste,37.805128,12.448661,bus,2,10,0
+mdb-3722,Comune di Marsala,21341,Via Trapani slt.dir.Sappusi,37.805238,12.451004,bus,3,12,0
+mdb-3722,Comune di Marsala,21342,Via Trapani slt.dir.Via Trieste,37.805211,12.45083,bus,2,10,0
+mdb-3722,Comune di Marsala,21343,Via Trapani yes.dir.Sappusi,37.805432,12.455174,bus,2,10,0
+mdb-3722,Comune di Marsala,21344,Via Trapani yes.dir.Via Trieste,37.805415,12.455226,bus,2,10,0
+mdb-3722,Comune di Marsala,21345,Via Trapani pen.dir.Sappusi,37.805548,12.456641,bus,2,10,0
+mdb-3722,Comune di Marsala,21346,Via Trapani pen.dir.Via Trieste,37.805518,12.456627,bus,2,10,0
+mdb-3722,Comune di Marsala,21347,Via Trapani swh dir.Sappusi,37.805761,12.458934,bus,2,10,0
+mdb-3722,Comune di Marsala,21348,Via Trapani swh dir.Via Trieste,37.805747,12.458976,bus,2,10,0
+mdb-3722,Comune di Marsala,21349,Via Trapani tre.dir.Sappusi,37.805933,12.460634,bus,2,10,0
+mdb-3722,Comune di Marsala,21350,Via Trapani tre.dir.Via Trieste,37.80589,12.460545,bus,2,10,0
+mdb-3722,Comune di Marsala,21351,Via Trieste dir.via Trapani,37.805671,12.46348,bus,1,4,0
+mdb-3722,Comune di Marsala,21352,Via Trieste dir.Conca,37.805648,12.463463,bus,1,4,0
+mdb-3722,Comune di Marsala,21353,Via Trieste qic dir.Via Trapani,37.804698,12.467703,bus,1,4,0
+mdb-3722,Comune di Marsala,21354,Via Trieste qic.dir.Conca,37.804658,12.467672,bus,1,4,0
+mdb-3722,Comune di Marsala,21355,Via Trieste rom.dir.Via Trapani,37.805717,12.470474,bus,1,4,0
+mdb-3722,Comune di Marsala,21356,Via Trieste rom.dir.Conca,37.805703,12.470522,bus,1,4,0
+mdb-3722,Comune di Marsala,21357,Via Trieste gor.dir.Via Trapani,37.806594,12.474302,bus,1,4,0
+mdb-3722,Comune di Marsala,21358,Via Trieste gor.dir.Conca,37.806582,12.474268,bus,1,4,0
+mdb-3722,Comune di Marsala,21359,Via Trieste agr.dir.Sappusi,37.806361,12.477078,bus,1,4,0
+mdb-3722,Comune di Marsala,21360,Via Trieste agr dir.Conca,37.806328,12.477107,bus,1,4,0
+mdb-3722,Comune di Marsala,21361,Via Trieste gin.dir.Via Trapani,37.806444,12.478968,bus,1,4,0
+mdb-3722,Comune di Marsala,21362,Via Trieste gin.dir.Conca,37.80642,12.478932,bus,1,4,0
+mdb-3722,Comune di Marsala,21363,Via Trieste vcd.dir.Via Trapani,37.808773,12.481955,bus,1,4,0
+mdb-3722,Comune di Marsala,21365,Via Trieste vcd.dir.Conca,37.808749,12.482013,bus,1,4,0
+mdb-3722,Comune di Marsala,21366,Via Trieste ang.dir.Via Trapani,37.810572,12.487712,bus,1,4,0
+mdb-3722,Comune di Marsala,21367,Via Trieste ang.dir.Conca,37.810624,12.488121,bus,1,4,0
+mdb-3722,Comune di Marsala,21369,Contrada Fontanelle dir.Conca,37.810202,12.486351,bus,1,4,0
+mdb-3722,Comune di Marsala,21371,Contrada Fontanelle scu.dir.Via Trapani,37.817232,12.499121,bus,1,4,0
+mdb-3722,Comune di Marsala,21372,Contrada Fontanelle scu.dir.Conca,37.817237,12.499189,bus,1,4,0
+mdb-3722,Comune di Marsala,21373,Via pakistan2 bar.dir.Via Trapani,37.818913,12.501357,bus,1,4,0
+mdb-3722,Comune di Marsala,21374,Via Pakistan2 bar.dir.Conca,37.819062,12.50149,bus,1,4,0
+mdb-3722,Comune di Marsala,21375,Via Pakistan2 sat.dir.via Trapani,37.82473,12.503876,bus,1,4,0
+mdb-3722,Comune di Marsala,21376,Via Pakistan2 sat.dir.Conca,37.824706,12.503903,bus,1,4,0
+mdb-3722,Comune di Marsala,21377,Via Pakistan2 lav.dir.via Trapani,37.828451,12.50582,bus,1,4,0
+mdb-3722,Comune di Marsala,21378,Via Pakistan2 lav.dir.Conca,37.828429,12.505849,bus,1,4,0
+mdb-3722,Comune di Marsala,21379,Via Pakistan2 bcs.dir.Via Trapani,37.831328,12.506908,bus,1,4,0
+mdb-3722,Comune di Marsala,21380,Via pakistan2 bcs.dir.Conca,37.831343,12.506939,bus,1,4,0
+mdb-3722,Comune di Marsala,21381,Via pakistan2 sem.dir.Via Trieste,37.835021,12.50611,bus,1,4,0
+mdb-3722,Comune di Marsala,21382,Via Pakistan2 sem.dir.Conca,37.835007,12.506174,bus,1,4,0
+mdb-3722,Comune di Marsala,21384,Contrada Conca ali.dir.Casazze,37.837538,12.50916,bus,1,4,0
+mdb-3722,Comune di Marsala,21386,Contrada Conca tab.dir.Casazze,37.840867,12.513915,bus,1,4,0
+mdb-3722,Comune di Marsala,21387,Contrada Conca sis dir.Via Trapani,37.842012,12.516935,bus,1,4,0
+mdb-3722,Comune di Marsala,21388,Contrada Conca sis.dir.Casazze,37.841956,12.516799,bus,1,4,0
+mdb-3722,Comune di Marsala,21389,Contrada Bufalata dir.Casazze,37.841048,12.520377,bus,1,4,0
+mdb-3722,Comune di Marsala,21390,Contrada Bufalata dir.Madonna Cava,37.84179,12.520441,bus,1,4,0
+mdb-3722,Comune di Marsala,21391,Contrada Bufalata svl.dir.Madonna Cava,37.833753,12.517857,bus,1,0,0
+mdb-3722,Comune di Marsala,21392,Contrada Bufalata svl.dir.Casazze,37.833812,12.517833,bus,1,4,0
+mdb-3722,Comune di Marsala,21393,Contrada Bufalata lom.dir.Via Trapani,37.84314,12.520685,bus,1,4,0
+mdb-3722,Comune di Marsala,21394,Contrada Bufalata lom.dir.Madonna Cava,37.843161,12.520743,bus,1,4,0
+mdb-3722,Comune di Marsala,21395,Contrada Bufalata bar.dir.Madonna Cava,37.844383,12.523212,bus,1,4,0
+mdb-3722,Comune di Marsala,21396,Contrada Bufalata dib.dir.Madonna Cava,37.845585,12.527568,bus,1,4,0
+mdb-3722,Comune di Marsala,21397,Contrada Madonna Cava,37.838564,12.543841,bus,1,8,0
+mdb-3722,Comune di Marsala,21398,Contrada Madonna sec.Cava dir.Bufalata,37.838199,12.540565,bus,1,4,0
+mdb-3722,Comune di Marsala,21399,Contrada Madonna Cava ter.dir.Bufalata,37.834017,12.533563,bus,1,4,0
+mdb-3722,Comune di Marsala,21400,Contrada Madonna Cava qua.dir.Bufalata,37.835444,12.530843,bus,1,4,0
+mdb-3722,Comune di Marsala,21401,Contrada Madonna Cava qin.dir.Bufalata,37.838164,12.529546,bus,1,4,0
+mdb-3722,Comune di Marsala,21402,Contrada Madonna Cava pos.dir.Bufalata,37.83895,12.527652,bus,1,4,0
+mdb-3722,Comune di Marsala,21403,Contrada Madonna Cava can.dir.Bufalata,37.839712,12.526769,bus,1,4,0
+mdb-3722,Comune di Marsala,21404,Contrada Madonna Cava cop.dir.Bufalata,37.840512,12.525642,bus,1,4,0
+mdb-3722,Comune di Marsala,21405,Contrada Madonna Cava fin.dir.Bufalata,37.84153,12.52283,bus,1,4,0
+mdb-3722,Comune di Marsala,21406,Contrada Conca chi dir.Casazze,37.842832,12.515731,bus,1,0,0
+mdb-3722,Comune di Marsala,21407,Contrada Conca chi.dir.Via Trapani,37.842824,12.515788,bus,1,4,0
+mdb-3722,Comune di Marsala,21408,Contrada Conca ant.dir.Casazze,37.846092,12.516642,bus,1,0,0
+mdb-3722,Comune di Marsala,21409,Contrada Conca ant.dir.via Trapani,37.845931,12.516622,bus,1,4,0
+mdb-3722,Comune di Marsala,21410,Contrada Conca pnt.dir.Casazze,37.848058,12.516752,bus,1,0,0
+mdb-3722,Comune di Marsala,21411,Contrada Conca pen.dir.via Trapani,37.847892,12.516819,bus,1,4,0
+mdb-3722,Comune di Marsala,21412,Contrada Conca bvd.dir.Casazze,37.850131,12.517099,bus,1,0,0
+mdb-3722,Comune di Marsala,21413,Contrada Conca blv.dir via Trapani,37.849998,12.517098,bus,1,4,0
+mdb-3722,Comune di Marsala,21414,Contrada Conca ult.dir.Casazze,37.85304,12.518041,bus,1,0,0
+mdb-3722,Comune di Marsala,21415,Contrada Conca ult.dir.via Trapani,37.853243,12.518113,bus,1,4,0
+mdb-3722,Comune di Marsala,21416,Contrada Dara cdm dir.via Trapani,37.854256,12.516662,bus,1,4,0
+mdb-3722,Comune di Marsala,21417,Contrada Dara cdm.dir.Conca,37.854238,12.516611,bus,1,0,0
+mdb-3722,Comune di Marsala,21418,Contrada Dara lea.dir.Casazze,37.853149,12.513745,bus,1,0,0
+mdb-3722,Comune di Marsala,21419,Contrada Dara lea.dir.via Trapani,37.853151,12.513666,bus,1,4,0
+mdb-3722,Comune di Marsala,21420,Contrada Bosco cim dir.Dara,37.851854,12.512643,bus,2,6,0
+mdb-3722,Comune di Marsala,21421,Contrada Bosco cim.dir.Marsala,37.851978,12.512692,bus,1,4,0
+mdb-3722,Comune di Marsala,21422,Contrada Bosco bar.dir.Dara,37.848223,12.509154,bus,2,6,0
+mdb-3722,Comune di Marsala,21423,Contrada Bosco bar.dir.Marsala,37.847757,12.508619,bus,1,4,0
+mdb-3722,Comune di Marsala,21424,Contrada bosco pul.dir.Dara,37.84747,12.508381,bus,2,6,0
+mdb-3722,Comune di Marsala,21426,Contrada Bosco sis.dir.Marsala,37.841007,12.502035,bus,1,4,0
+mdb-3722,Comune di Marsala,21427,Contrada Bosco sis.dir.Dara,37.840639,12.501733,bus,2,6,0
+mdb-3722,Comune di Marsala,21428,Contrada Bosco cam.dir.Fontanelle,37.839388,12.502427,bus,1,4,0
+mdb-3722,Comune di Marsala,21429,Contrada Bosco cam.dir.via Trapani,37.839383,12.502476,bus,1,0,0
+mdb-3722,Comune di Marsala,21430,Contrada Bosco ccr.dir.Fontanelle,37.837155,12.504333,bus,1,4,0
+mdb-3722,Comune di Marsala,21431,Contrada Bosco ccr.dir.via Trapani,37.837149,12.504383,bus,1,0,0
+mdb-3722,Comune di Marsala,21432,Via D.Alighieri com.dir.Piazza del Popolo,37.803659,12.44746,bus,3,12,0
+mdb-3722,Comune di Marsala,21434,Via Degli Atleti dir.Piazza del Popolo,37.802587,12.447015,bus,4,13,4
+mdb-3722,Comune di Marsala,21435,Piazza G.Matteotti dir.Piazza del Popolo,37.798034,12.437245,bus,4,13,4
+mdb-3722,Comune di Marsala,21437,Via degli Atleti tab..dir.Piazza del popolo,37.802085,12.441035,bus,4,13,4
+mdb-3722,Comune di Marsala,21438,Via G.Amendola dir.Piazza del Popolo,37.800175,12.439241,bus,4,13,4
+mdb-3722,Comune di Marsala,21439,Corso Gramsci pan.dir.Sappusi,37.805378,12.441008,bus,6,18,4
+mdb-3722,Comune di Marsala,21440,Corso Gramsci pan.dir.Via Trapani,37.805333,12.440932,bus,4,8,4
+mdb-3722,Comune di Marsala,21441,Corso Gramsci pot.dir.Sappusi,37.806704,12.442111,bus,6,18,4
+mdb-3722,Comune di Marsala,21442,Corso Gramsci pos.dir.Via Trapani,37.806733,12.442093,bus,4,8,4
+mdb-3722,Comune di Marsala,21443,Via g.Falcone scr.dir.Via Virgilio,37.808107,12.444373,bus,6,22,4
+mdb-3722,Comune di Marsala,21444,Via Virgilio dir.Via A.Linares,37.80851,12.444313,bus,5,18,0
+mdb-3722,Comune di Marsala,21445,Via del Fante ipr.dir.Lungomare,37.806333,12.438746,bus,5,14,0
+mdb-3722,Comune di Marsala,21446,Via Isolato Egadi dir.Lungomare,37.804866,12.433662,bus,5,18,0
+mdb-3722,Comune di Marsala,21447,Via Boeo dir.Autostazione,37.801044,12.426441,bus,5,14,0
+mdb-3722,Comune di Marsala,21448,Via Boeo rif.dir.Autostazione,37.798243,12.429208,bus,5,14,0
+mdb-3722,Comune di Marsala,21449,Via Boeo mam.dir Autostazione,37.796218,12.431546,bus,5,14,0
+mdb-3722,Comune di Marsala,21450,Piazza Piemonte e Lombardo dir Autostazione,37.793503,12.434629,bus,5,14,0
+mdb-3722,Comune di Marsala,21451,Via Mario Nuccio dir. Autostazione,37.794955,12.436879,bus,5,14,0
+mdb-3722,Comune di Marsala,21452,Via G.Falcone isc.dir Sappusi,37.808414,12.44499,bus,1,6,0
+mdb-3722,Comune di Marsala,21453,Viale M.Linares dir.Mothia,37.809954,12.447255,bus,1,6,0
+mdb-3722,Comune di Marsala,21454,Viale M.Linares rot.dir.Mothia,37.811146,12.446793,bus,1,6,0
+mdb-3722,Comune di Marsala,21455,Viale M.Linares rot.dir.Via del Fante,37.811164,12.446765,bus,2,6,4
+mdb-3722,Comune di Marsala,21456,Contrada Dammusello sge.dir Mothia,37.816595,12.464714,bus,1,6,0
+mdb-3722,Comune di Marsala,21457,Contrada Dammusello sge.dir.Sappusi,37.816398,12.463673,bus,1,6,0
+mdb-3722,Comune di Marsala,21458,Viale M.Linares dir Via del Fante,37.81042,12.448303,bus,2,6,4
+mdb-3722,Comune di Marsala,21459,Viale M.Linares chi.dir.Mothia,37.81042,12.448257,bus,1,6,0
+mdb-3722,Comune di Marsala,21460,Contrada Spagnola cai.dir.Mothia,37.825792,12.468916,bus,1,6,0
+mdb-3722,Comune di Marsala,21461,Contrada Spagnola cai.dir.Sappusi,37.82582,12.468876,bus,1,6,0
+mdb-3722,Comune di Marsala,21462,Contrada Giunghi fab.dir.Sappusi,37.83366,12.473394,bus,1,6,0
+mdb-3722,Comune di Marsala,21463,Contrada Giunchi fab.dir.Mothia,37.833602,12.473395,bus,1,6,0
+mdb-3722,Comune di Marsala,21464,Contrada Giunchi rif.dir Sappusi,37.836111,12.475777,bus,1,6,0
+mdb-3722,Comune di Marsala,21465,Contrada Giunchi rif. dir.Mothia,37.836232,12.475933,bus,1,6,0
+mdb-3722,Comune di Marsala,21466,Contrada Spagnola fam.dir.Sappusi,37.839677,12.478521,bus,1,6,0
+mdb-3722,Comune di Marsala,21467,Contrada Spagnola far. dir.Mothia,37.839702,12.478595,bus,1,6,0
+mdb-3722,Comune di Marsala,21468,Contrada Spagnola cot.dir.Sappusi,37.841247,12.479503,bus,1,6,0
+mdb-3722,Comune di Marsala,21469,Contrada Spagnola cot.dir.Mothia,37.841218,12.479519,bus,1,6,0
+mdb-3722,Comune di Marsala,21470,Contrada Spagnola chi.dir.Sappusi,37.845566,12.481746,bus,1,6,0
+mdb-3722,Comune di Marsala,21471,Contrada Spagnola chi.dir.Mothia,37.845495,12.481766,bus,1,6,0
+mdb-3722,Comune di Marsala,21472,Contrada Spagnola hom.dir.Sappusi,37.855356,12.486861,bus,1,6,0
+mdb-3722,Comune di Marsala,21473,Contrada Spagnola homdir.Mothia,37.855442,12.486965,bus,1,6,0
+mdb-3722,Comune di Marsala,21474,Mothia Casello Bonetto,37.861984,12.490544,bus,1,6,0
+mdb-3722,Comune di Marsala,21475,Cotrada E.Ifersa cbn.dir.Birgi,37.862211,12.490702,bus,1,6,0
+mdb-3722,Comune di Marsala,21476,Contrada E. Ifersa mec.dir.Sappusi,37.86952,12.493319,bus,1,6,0
+mdb-3722,Comune di Marsala,21477,Contrada E.Ifersa mec.dir.Mothia,37.869539,12.493376,bus,1,6,0
+mdb-3722,Comune di Marsala,21478,Contrada S.Leonardo dir Sappusi,37.87302,12.494549,bus,1,6,0
+mdb-3722,Comune di Marsala,21479,Contrada S.leonardo dir.Birgi,37.873029,12.49462,bus,1,6,0
+mdb-3722,Comune di Marsala,21480,Contrada S.leonardo trl.dir.Sappusi,37.874511,12.495136,bus,1,6,0
+mdb-3722,Comune di Marsala,21481,Contrada S.Leonardo trl.dir.Birgi,37.874676,12.495244,bus,1,6,0
+mdb-3722,Comune di Marsala,21483,Contrada Birgi prc.dir.S.teodoro,37.876304,12.495836,bus,1,6,0
+mdb-3722,Comune di Marsala,21484,Contrada Birgi cpl.dir.Sappusi,37.878217,12.496487,bus,1,6,0
+mdb-3722,Comune di Marsala,21485,Contrada Birgi csp dir.S.Teodoro,37.878279,12.496564,bus,1,6,0
+mdb-3722,Comune di Marsala,21486,Contrada Birgi lom.dir.Sappusi,37.880646,12.497357,bus,1,6,0
+mdb-3722,Comune di Marsala,21487,Contrada Birgi lom dir.S.Teodiro,37.88067,12.497431,bus,1,6,0
+mdb-3722,Comune di Marsala,21488,Contrada Birgi cant.dir.S.Teodoro,37.88439,12.498101,bus,1,6,0
+mdb-3722,Comune di Marsala,21489,Contrada Birgi can.dir.Sappusi,37.884346,12.498105,bus,1,6,0
+mdb-3722,Comune di Marsala,21490,Contrada Birgi Vecchi lom.dir.Sappusi,37.890128,12.489152,bus,1,6,0
+mdb-3722,Comune di Marsala,21491,Contrada Birgi Vecchi lom.dir.S.Teodoro,37.890167,12.489155,bus,1,6,0
+mdb-3722,Comune di Marsala,21492,Contrada Birgi Vecchi bar.dir.Sappusi,37.891587,12.486944,bus,1,6,0
+mdb-3722,Comune di Marsala,21493,Contrada Birgi vecchi bar. dir.S.Teodoro,37.891642,12.486921,bus,1,6,0
+mdb-3722,Comune di Marsala,21494,Contrada Birgi Vecchi bon.dir.Sappusi,37.894464,12.482561,bus,1,6,0
+mdb-3722,Comune di Marsala,21495,Contrada Birgi Vecchi bon.dir.S.Maria,37.894591,12.482431,bus,1,6,0
+mdb-3722,Comune di Marsala,21496,Via S.Maria uli.dir.Molo,37.888665,12.478637,bus,1,6,0
+mdb-3722,Comune di Marsala,21497,Via S.Maria dir.S.Teodoro,37.888641,12.478651,bus,1,6,0
+mdb-3722,Comune di Marsala,21498,Via S.Maria pia.dir. molo,37.885925,12.476897,bus,1,6,0
+mdb-3722,Comune di Marsala,21499,Via S.Maria pia.dir.S.Teodoro,37.885903,12.476917,bus,1,6,0
+mdb-3722,Comune di Marsala,21500,Molo Santa Maria dri.S.Teodoro,37.883233,12.478082,bus,1,6,0
+mdb-3722,Comune di Marsala,21501,Birgi,37.89856,12.47629,bus,1,12,0
+mdb-3722,Comune di Marsala,21502,Via Dante Alighieri cin.dir.Amabilina,37.802343,12.447543,bus,2,8,4
+mdb-3722,Comune di Marsala,21503,Via Dante Alighieri cin.dir.Via degli Atleti,37.802339,12.447585,bus,2,6,4
+mdb-3722,Comune di Marsala,21504,Via N.Colaianni dir.Amabilina,37.800836,12.448,bus,2,8,4
+mdb-3722,Comune di Marsala,21505,Via N. Colaianni dir.Via degli Atleti,37.800865,12.447948,bus,2,6,4
+mdb-3722,Comune di Marsala,21506,Via Colaianni vec.dir.Amabilina,37.800735,12.453559,bus,2,8,4
+mdb-3722,Comune di Marsala,21507,Via N.Colaianni vec.dir.Via Dante,37.800795,12.453501,bus,2,6,4
+mdb-3722,Comune di Marsala,21508,Via N.Colaianni lat.dir.Amabilina,37.801283,12.455843,bus,2,8,4
+mdb-3722,Comune di Marsala,21509,Via N.Colaianni lat.dir.Via Dante,37.801334,12.455831,bus,2,6,4
+mdb-3722,Comune di Marsala,21510,Via Vita mor.dir.Amabilina,37.803271,12.458425,bus,2,8,4
+mdb-3722,Comune di Marsala,21511,Via Vita mor.dir.Via Dante,37.803318,12.4584,bus,2,8,4
+mdb-3722,Comune di Marsala,21512,Via Vita rot.dir.Amabilina,37.800848,12.465127,bus,2,8,4
+mdb-3722,Comune di Marsala,21513,Via Vita rot.dir.Via Dante,37.800891,12.465119,bus,2,8,4
+mdb-3722,Comune di Marsala,21514,Contrada Amabilina lav.dir.Ospedale,37.798421,12.471003,bus,2,8,4
+mdb-3722,Comune di Marsala,21515,Contrada Amabilina lav.dir.Via Dante,37.798385,12.471103,bus,2,8,4
+mdb-3722,Comune di Marsala,21516,Contrada Amabilina dri.dir.Ospedale,37.797352,12.472133,bus,2,8,4
+mdb-3722,Comune di Marsala,21517,Contrada Amabilina dri.dir.Via Dante,37.79725,12.472317,bus,2,8,4
+mdb-3722,Comune di Marsala,21518,Contrada Ambilina chi.dir.Ospedale,37.796294,12.474599,bus,2,8,4
+mdb-3722,Comune di Marsala,21519,Via Salemi ard.dir.Ospedale,37.794406,12.478241,bus,2,8,4
+mdb-3722,Comune di Marsala,21520,Via Salemi ard.dir.Amabilina,37.794377,12.477605,bus,2,8,4
+mdb-3722,Comune di Marsala,21521,Via Salemi bar.dir.Ospedale,37.794736,12.482122,bus,2,8,4
+mdb-3722,Comune di Marsala,21522,Via Salemi sci.dir.Ospedale,37.79516,12.487214,bus,3,10,4
+mdb-3722,Comune di Marsala,21523,Via Salemi sci.dir.Amabilina,37.795127,12.48646,bus,3,10,4
+mdb-3722,Comune di Marsala,21524,Via Salemi pan.dir Ospedale,37.795329,12.489044,bus,3,10,4
+mdb-3722,Comune di Marsala,21525,Via salemi pan.dir.Amabilina,37.795358,12.489129,bus,3,10,4
+mdb-3722,Comune di Marsala,21526,Ospedale,37.79617,12.498878,bus,3,15,8
+mdb-3722,Comune di Marsala,21527,Via Salemi Ospedale dir.Amabilina,37.796238,12.499212,bus,1,5,0
+mdb-3722,Comune di Marsala,21528,Via Salemi mon.dir.Ospedale,37.795876,12.495514,bus,3,10,4
+mdb-3722,Comune di Marsala,21529,Via Salemi mon.dir.Amabilana,37.795942,12.495845,bus,3,10,4
+mdb-3722,Comune di Marsala,21530,Contrada Cardilla pri.dir.misilla,37.797118,12.50579,bus,1,5,0
+mdb-3722,Comune di Marsala,21532,Contrada Cardilla ter.dir.Misilla,37.802042,12.504524,bus,1,5,0
+mdb-3722,Comune di Marsala,21533,Contrada Cardilla qua.dir.Misilla,37.803406,12.503446,bus,1,5,0
+mdb-3722,Comune di Marsala,21534,Contrada Torrelunga Puleo dir.Misilla,37.804294,12.504616,bus,1,5,0
+mdb-3722,Comune di Marsala,21535,Contrada Torrelunga Puleo sec.dir.Misilla,37.804813,12.505963,bus,1,5,0
+mdb-3722,Comune di Marsala,21536,Contrada Torrelunga Puleo ter.dir.Misilla,37.805187,12.509761,bus,1,5,0
+mdb-3722,Comune di Marsala,21537,Matarocco agor,37.806401,12.518431,bus,1,5,0
+mdb-3722,Comune di Marsala,21538,Contrada Matarocco dir.Misilla,37.809066,12.522039,bus,1,5,0
+mdb-3722,Comune di Marsala,21539,Contrada Matarocco sec.dir. Misilla,37.810124,12.522485,bus,1,5,0
+mdb-3722,Comune di Marsala,21540,Contrada Matarocco ter.dir.Misilla,37.812394,12.52417,bus,1,5,0
+mdb-3722,Comune di Marsala,21541,Contrada Matarocco con.dir.Salemi,37.8155,12.527146,bus,1,5,0
+mdb-3722,Comune di Marsala,21542,Contrada Matarocco ban.dir.Salemi,37.811187,12.532281,bus,1,5,0
+mdb-3722,Comune di Marsala,21543,Contrada Matarocco ult.dir.Salemi,37.805637,12.533877,bus,1,5,0
+mdb-3722,Comune di Marsala,21545,Via Salemi Ospedale,37.79595,12.498937,bus,3,5,4
+mdb-3722,Comune di Marsala,21546,Via Salemi can.dir.Marsala,37.798349,12.512115,bus,1,5,0
+mdb-3722,Comune di Marsala,21547,Contrada Amabilina pep.dir.Marsala,37.796327,12.475678,bus,2,8,4
+mdb-3722,Comune di Marsala,21548,Contrada Amabilina usc.dir.Marsala,37.797921,12.473989,bus,2,8,4
+mdb-3722,Comune di Marsala,21549,Contrada Amabilina qad.dir.Marsala,37.797718,12.476155,bus,2,8,4
+mdb-3722,Comune di Marsala,21550,Contrada Amabilina qsc.dir .Marsala,37.798707,12.47617,bus,2,8,4
+mdb-3722,Comune di Marsala,21551,Contrada Amabilina qtu.dir.Marsala,37.799219,12.475971,bus,2,8,4
+mdb-3722,Comune di Marsala,21552,Contrada Amabilina qcu.dir.Marsala,37.799072,12.475282,bus,2,8,4
+mdb-3722,Comune di Marsala,21553,Contrada Ambilina qqu.dir.Marsala,37.798564,12.475446,bus,2,8,4
+mdb-3722,Comune di Marsala,21554,Contrada Amabilina usc.dir. Marsala,37.797256,12.473267,bus,2,8,4
+mdb-3722,Comune di Marsala,21555,Birgi chi dir.S.Teodoro,37.898024,12.477209,bus,1,6,0
+mdb-3722,Comune di Marsala,21560,Via Trapani bct.dir.Birgi,37.816565,12.478769,bus,1,6,0
+mdb-3722,Comune di Marsala,21561,Via Trapani bct.dir.Marsala,37.816608,12.47876,bus,1,6,0
+mdb-3722,Comune di Marsala,21562,Contrada Tabaccaro pos.dir.Trapani,37.830168,12.491616,bus,1,6,0
+mdb-3722,Comune di Marsala,21563,Contrada Cutusio,37.873922,12.515521,bus,1,12,0
+mdb-3722,Comune di Marsala,21564,Contrada Cutusio pri.dir.Pispisia,37.867571,12.503717,bus,1,6,0
+mdb-3722,Comune di Marsala,21565,Contrada Cutusio sec.dir.Pispisia,37.859348,12.4953,bus,1,6,0
+mdb-3722,Comune di Marsala,21566,Contrada Catenazzi dir.Pispisia,37.85129,12.492871,bus,1,6,0
+mdb-3722,Comune di Marsala,21567,Contrada Catenazzi ria.dir. pispisia,37.845644,12.496452,bus,1,6,0
+mdb-3722,Comune di Marsala,21568,Contrada Addolorata dir.via Trapani,37.825551,12.479785,bus,1,6,0
+mdb-3722,Comune di Marsala,21569,Contrada Addolorata chi.dir.via Trapani,37.820602,12.475178,bus,1,6,0
+mdb-3722,Comune di Marsala,21581,Via Trapani tab.dir.Cutusio,37.806443,12.463232,bus,1,6,0
+mdb-3722,Comune di Marsala,21582,Via Trapani tab.dir.Sappusi,37.806536,12.463358,bus,1,6,0
+mdb-3722,Comune di Marsala,21583,Via Trapani for.dir.Cutusio,37.809847,12.471047,bus,1,6,0
+mdb-3722,Comune di Marsala,21584,Via Trapani for.dir.Sappusi,37.80957,12.470385,bus,1,6,0
+mdb-3722,Comune di Marsala,21585,Via Trapani gor.dir.Cutusio,37.812177,12.474434,bus,1,6,0
+mdb-3722,Comune di Marsala,21586,Via Trapani gor.dir.Sappusi,37.812195,12.474407,bus,1,6,0
+mdb-3722,Comune di Marsala,21587,Via Trapani kad.dir.Cutusio,37.815016,12.477259,bus,1,6,0
+mdb-3722,Comune di Marsala,21589,Via Trapani cst.dir.Cutusio,37.819277,12.481379,bus,1,6,0
+mdb-3722,Comune di Marsala,21591,Via Trapani far.dir. Cutusio,37.822946,12.484856,bus,1,6,0
+mdb-3722,Comune di Marsala,21592,Via Trapani scu.dir.Cutusio,37.825245,12.48701,bus,1,6,0
+mdb-3722,Comune di Marsala,21593,Via Trapani unc.dir.Cutusio,37.826125,12.487843,bus,1,6,0
+mdb-3722,Comune di Marsala,21594,Via Trapani chi.dir.Cutusio,37.827346,12.488963,bus,1,6,0
+mdb-3722,Comune di Marsala,21595,Via Trapani sfc.dir.Cutusio,37.834169,12.495448,bus,1,6,0
+mdb-3722,Comune di Marsala,21596,Via Trapani pin.dir.Cutusio,37.835497,12.496736,bus,1,6,0
+mdb-3722,Comune di Marsala,21597,Via Trapani oas.dir.Cutusio,37.838517,12.499671,bus,1,6,0
+mdb-3722,Comune di Marsala,21598,Via Trapani edv.dir.Cutusio,37.840277,12.501386,bus,1,6,0
+mdb-3722,Comune di Marsala,21599,Via Trapani ali.dir.Cutusio,37.843712,12.504712,bus,1,6,0
+mdb-3722,Comune di Marsala,21601,Via Trapani mac.dir.Cutusio,37.855149,12.514151,bus,1,6,0
+mdb-3722,Comune di Marsala,21602,Via Trapani rif.dir Cutusio,37.860607,12.515682,bus,1,6,0
+mdb-3722,Comune di Marsala,21603,Via Trapani lav.dir.Cutusio,37.863996,12.516609,bus,1,6,0
+mdb-3722,Comune di Marsala,21604,Via Trapani csa.dir.Cutusio,37.871509,12.518996,bus,1,6,0
+mdb-3722,Comune di Marsala,21605,Contrada Cutusio crs dir.Pispisia,37.866423,12.508006,bus,1,6,0
+mdb-3722,Comune di Marsala,21606,Contrada Cutusio cop.dir Pispisia,37.866786,12.500273,bus,1,6,0
+mdb-3722,Comune di Marsala,21607,Contrada Cutusio mic.dir.Pispisia,37.863781,12.498489,bus,1,6,0
+mdb-3722,Comune di Marsala,21608,Contrada Cutuasio pri.dir.Pispisia,37.860712,12.496157,bus,1,6,0
+mdb-3722,Comune di Marsala,21609,Contrada Catenazzi tab.dir.Pispisia,37.848647,12.493429,bus,1,6,0
+mdb-3722,Comune di Marsala,21610,Contrada Pispisia zfi.dir.via Trapani,37.834994,12.485836,bus,1,6,0
+mdb-3722,Comune di Marsala,21611,Contrada Pispisia ant.dir.via Trapani,37.833172,12.484376,bus,1,6,0
+mdb-3722,Comune di Marsala,21621,Matarocco,37.815188,12.528115,bus,1,10,0
+mdb-3722,Comune di Marsala,21642,Via Mario Nuccio dir. P&L,37.79518,12.437036,bus,6,26,4
+mdb-3722,Comune di Marsala,21643,Piazza Piemonte e Lombardo dir.pazza Vittoria,37.7955,12.432647,bus,6,26,4
+mdb-3722,Comune di Marsala,21644,Via Boeo mam.dir Piazza Vittoria,37.796287,12.431482,bus,6,26,4
+mdb-3722,Comune di Marsala,21645,Via Boeo rif.dir.- Piazza Vittoria,37.7983,12.429214,bus,6,26,4
+mdb-3722,Comune di Marsala,21646,Via dei Platani lom.dir.furore,37.713194,12.521249,bus,1,2,0
+mdb-3722,Comune di Marsala,21699,Contrada Matarocco acq.dir Marsala,37.812948,12.530011,bus,1,5,0
+mdb-3722,Comune di Marsala,21711,Via Giovanni Falcone can dir.Mothia,37.80975,12.449324,bus,1,6,0
+mdb-3722,Comune di Marsala,21712,"Via G.Falcone can,dir sappusi",37.809846,12.449491,bus,1,6,0
+mdb-3722,Comune di Marsala,21713,Contrada Dammusello lnv.dir.birgi,37.815371,12.459397,bus,1,6,0
+mdb-3722,Comune di Marsala,21714,C/da Dammusello lnv.dir.sappusi,37.815472,12.459529,bus,1,6,0
+mdb-3722,Comune di Marsala,21723,C/da Birgi san.dir.S.Teodoro,37.887298,12.493551,bus,1,6,0
+mdb-3722,Comune di Marsala,21724,C/da Birgi san.dir.Marsala,37.887011,12.493858,bus,1,6,0
+mdb-3722,Comune di Marsala,21728,C/da Bambina lvg dir. Marsala,37.747891,12.496056,bus,1,6,0
+mdb-3722,Comune di Marsala,21729,Terrenove cuore di Gesù,37.74332,12.500839,bus,1,1,0
+mdb-3722,Comune di Marsala,21730,C/da Ciancio dir.revs,37.783551,12.479534,bus,1,8,0
+mdb-3722,Comune di Marsala,21731,C/da Ciancio ros.dir revis,37.782806,12.481228,bus,1,8,0
+mdb-3722,Comune di Marsala,22047,Contrada Pastorella roc dir.Marsala,37.735164,12.515265,bus,1,6,0
+mdb-3722,Comune di Marsala,22048,Contrada Cuore di Gesù rdu dir.Marsala,37.736477,12.513466,bus,1,6,0
+mdb-3722,Comune di Marsala,22049,Contrada Cuore di Gesù gip. dir.Marsala,37.737779,12.511475,bus,1,6,0
+mdb-3722,Comune di Marsala,22053,Contrada Bufalata dfr. dir.cava,37.848831,12.53713,bus,1,4,0
+mdb-3722,Comune di Marsala,22062,via F.zichitella aias dir. Ospedale,37.786431,12.491779,bus,1,2,0
+mdb-3722,Comune di Marsala,22063,Via F.Zichittella aias.dir rsevis,37.786387,12.491623,bus,1,2,0
+mdb-3722,Comune di Marsala,22064,Via F.Zichittella zi dir.ospedale,37.792951,12.488068,bus,1,2,0
+mdb-3722,Comune di Marsala,22065,Via F.Zichittella zi dir.revis,37.793014,12.487935,bus,1,2,0
+mdb-3722,Comune di Marsala,22066,Via F.Zichittella fer.dir. ospedale,37.794674,12.486129,bus,1,2,0
+mdb-3722,Comune di Marsala,22067,Via F. Zichittella dir. revis,37.794671,12.486069,bus,1,2,0
+mdb-3722,Comune di Marsala,22068,Via C. Vito Falco,37.807239,12.433759,bus,4,4,0

@@ -1,0 +1,799 @@
+id_feed,gestore,id_fermata,nome,lat,lon,mezzi,linee,partenze_feriale,partenze_domenica
+mdb-2021,STP Brindisi,1,Brindisi - via Bastioni Carlo V (Stazione),40.634288,17.940124,bus,9,106,20
+mdb-2021,STP Brindisi,10,Brindisi - via Provinciale San Vito - passaggio a livello,40.64,17.93,bus,8,44,8
+mdb-2021,STP Brindisi,100,Carovigno - corso Umberto I ang. via Veneto,40.702649,17.66054,bus,5,54,6
+mdb-2021,STP Brindisi,101,Carovigno - Stazione FF.SS.,40.736946,17.683889,bus,1,11,0
+mdb-2021,STP Brindisi,102,Carovigno - viale Foggia ang. via Sicilia,40.710861,17.659044,bus,1,6,0
+mdb-2021,STP Brindisi,103,Carovigno - viale Foggia ang. via Lecce,40.710957,17.658959,bus,1,5,0
+mdb-2021,STP Brindisi,104,Carovigno - viale Foggia ang. via Cristoforo Colombo,40.713163,17.660159,bus,1,6,0
+mdb-2021,STP Brindisi,105,Carovigno - viale Foggia ang. via Einstein,40.713794,17.660583,bus,1,5,0
+mdb-2021,STP Brindisi,106,Carovigno - via Aldo Moro ang. via San Giovanni Bosco,40.71073,17.656796,bus,2,17,0
+mdb-2021,STP Brindisi,107,Cisternino - piazza Navigatori,40.741303,17.432376,bus,4,72,12
+mdb-2021,STP Brindisi,108,Cisternino - via Clarizia,40.744841,17.425133,bus,4,64,9
+mdb-2021,STP Brindisi,109,Cisternino - SP9 dir. Caranna (SGS),40.752309,17.42527,bus,3,19,3
+mdb-2021,STP Brindisi,11,Brindisi - viale Aldo Moro ang. via Giuseppe di Vittorio,40.627881,17.934907,bus,10,127,14
+mdb-2021,STP Brindisi,110,Cisternino - SP9 dir. Cisternino (SGS),40.752243,17.425121,bus,3,18,3
+mdb-2021,STP Brindisi,111,Cisternino - SP9 dir. Caranna (FIAT),40.757484,17.423892,bus,3,19,3
+mdb-2021,STP Brindisi,112,Cisternino - SP9 dir. Cisternino (FIAT),40.75737,17.423768,bus,3,18,3
+mdb-2021,STP Brindisi,113,Cisternino - SP9 - contrada Monte Pizzuto dir. SS16,40.772333,17.446368,bus,3,19,3
+mdb-2021,STP Brindisi,114,Cisternino - SP9 - contrada Monte Pizzuto dir. Cisternino,40.772523,17.446373,bus,3,17,3
+mdb-2021,STP Brindisi,115,Cisternino - SP9 dir. Caranna,40.76264,17.422968,bus,3,19,3
+mdb-2021,STP Brindisi,116,Cisternino - SP9 dir. Cisternino,40.762634,17.422831,bus,3,18,3
+mdb-2021,STP Brindisi,117,Cisternino - SP9 incrocio Speziale dir. SS16,40.787356,17.450477,bus,3,19,3
+mdb-2021,STP Brindisi,118,Cisternino - SP9 incrocio Speziale dir. Cisternino,40.786963,17.450017,bus,3,17,3
+mdb-2021,STP Brindisi,119,Cisternino - via Nazario Sauro ang. via Cristoforo Colombo,40.744092,17.430217,bus,1,1,0
+mdb-2021,STP Brindisi,12,Brindisi - viale Aldo Moro ang. via Toscana,40.628155,17.934504,bus,9,68,14
+mdb-2021,STP Brindisi,120,SS16 S.Vito Br -  Boschetto - Direzione Brindisi,40.648861,17.855056,bus,4,45,14
+mdb-2021,STP Brindisi,121,Brindisi - Boschetto - Direzione S. Vito,40.664524,17.74019,bus,4,51,14
+mdb-2021,STP Brindisi,122,Brindisi - Complanare S. Angelo,40.619561,17.939634,bus,1,9,0
+mdb-2021,STP Brindisi,123,Brindisi - Centrale Enel,40.561098,18.009946,bus,1,0,0
+mdb-2021,STP Brindisi,124,Brindisi - Villa Gigante - Direzione S. Vito,40.645801,17.902635,bus,4,51,14
+mdb-2021,STP Brindisi,125,SS16 S.Vito Br - Base Nato - Direzione Brindisi,40.649621,17.844438,bus,4,45,14
+mdb-2021,STP Brindisi,126,Brindisi - Base Nato - Direzione S. Vito,40.649588,17.844555,bus,4,51,14
+mdb-2021,STP Brindisi,127,Brindisi - Battaglione S. Marco - Direzione S. Vito,40.648019,17.869104,bus,4,51,14
+mdb-2021,STP Brindisi,128,Brindisi - Battaglione S. Marco - Ferm. Esterna,40.648019,17.869104,bus,2,2,0
+mdb-2021,STP Brindisi,129,Ceglie M.ca - Istituto Alberghiero / Contrada Galante,40.652502,17.509269,bus,1,1,0
+mdb-2021,STP Brindisi,13,Brindisi - viale Aldo Moro ang. via Liguria,40.62993,17.93894,bus,10,126,14
+mdb-2021,STP Brindisi,130,Ceglie M.ca - Contrada Cappella - SS 581 - Dir. S. Michele,40.643493,17.573422,bus,1,18,5
+mdb-2021,STP Brindisi,131,SP581 - Contrada Cappella  Dir. Ceglie,40.643273,17.573723,bus,1,17,5
+mdb-2021,STP Brindisi,132,SP581 -  S.Mich Cegl - C.da Casamassima - Dir.S.Michele,40.640958,17.584848,bus,1,18,5
+mdb-2021,STP Brindisi,133,SP581 -  S.Mich Cegl - C.da Casamassima - Dir. Ceglie,40.644662,17.549385,bus,1,17,5
+mdb-2021,STP Brindisi,134,Ceglie M.ca - Contrada Petrelli - SS 581 - Dir. S. Michele,40.643331,17.536997,bus,1,18,5
+mdb-2021,STP Brindisi,135,SP581 - Contrada Petrelli  Dir. Ceglie,40.643445,17.536908,bus,1,17,5
+mdb-2021,STP Brindisi,136,Ceglie M.ca - Via Crispi n°65,40.643446,17.513678,bus,1,2,0
+mdb-2021,STP Brindisi,137,Ceglie M.ca - Via Crispi n°65 - Villa Centopini,40.643391,17.513813,bus,1,1,2
+mdb-2021,STP Brindisi,138,Ceglie M.ca - Cotrada Faddocchia - SS 581 - Dir. S. Michele,40.641376,17.578656,bus,1,18,5
+mdb-2021,STP Brindisi,139,SP581 - Cotrada Faddocchia  Dir. Ceglie,40.641376,17.578656,bus,1,17,5
+mdb-2021,STP Brindisi,14,Brindisi - viale Aldo Moro ang. via Tirolo,40.63002,17.93868,bus,9,67,14
+mdb-2021,STP Brindisi,140,Ceglie M.ca - Via Francavilla - Di Fronte al n. 26,40.644491,17.521199,bus,2,20,7
+mdb-2021,STP Brindisi,141,Ceglie M.ca - Via Francavilla,40.644857,17.520942,bus,2,19,7
+mdb-2021,STP Brindisi,142,Ceglie M.ca - Via S.Lorenzo di fronte Chiesa,40.645217,17.508574,bus,2,17,5
+mdb-2021,STP Brindisi,143,Ceglie M.ca - Largo Don Minzoni,40.642475,17.514862,bus,2,35,12
+mdb-2021,STP Brindisi,144,Ceglie M.ca - Via Matteotti - Chiesa S. Lorenzo n°3,40.645169,17.509227,bus,1,2,0
+mdb-2021,STP Brindisi,145,Ceglie M.ca - Via Matteotti - Chiesa S. Lorenzo,40.645246,17.508861,bus,1,1,2
+mdb-2021,STP Brindisi,146,Ceglie M.ca - Via Matteotti n°66,40.643305,17.511976,bus,1,1,2
+mdb-2021,STP Brindisi,147,Ceglie M.ca - Via Matteotti n. 66 - Di fronte,40.643245,17.512001,bus,1,2,0
+mdb-2021,STP Brindisi,148,Ceglie M.ca - Via Montevicoli,40.640577,17.512793,bus,2,35,12
+mdb-2021,STP Brindisi,149,Ceglie M.ca - Via Petracca n°35,40.647428,17.510862,bus,2,20,7
+mdb-2021,STP Brindisi,15,Brindisi - Ospedale Perrino,40.625191,17.916479,bus,10,149,22
+mdb-2021,STP Brindisi,150,Ceglie M.ca - Via Petracca n°50,40.647633,17.51148,bus,2,18,7
+mdb-2021,STP Brindisi,151,Ceglie M.ca - Viale A. Moro - Di Fronte n. 110,40.640553,17.5128,bus,2,20,7
+mdb-2021,STP Brindisi,152,Ceglie M.ca - Viale A. Moro - Capolinea - n. 110,40.640553,17.5128,bus,1,2,2
+mdb-2021,STP Brindisi,153,Ceglie M.ca - Contrada Natalicchio - SS 581 - Dir. S.Michele,40.641837,17.592231,bus,1,18,5
+mdb-2021,STP Brindisi,154,SP581 - Contrada Natalicchio - - Dir. Ceglie,40.641697,17.59028,bus,1,17,5
+mdb-2021,STP Brindisi,155,Ceglie M.ca - Ospedale Neurolesi e Motolesi,40.644188,17.517729,bus,1,35,10
+mdb-2021,STP Brindisi,156,Ceglie M.ca - Via Martina n°111,40.649895,17.511041,bus,2,18,7
+mdb-2021,STP Brindisi,157,Ceglie M.ca - Via Martina  - n°106 - Distr. Esso,40.650272,17.510484,bus,2,20,7
+mdb-2021,STP Brindisi,158,Ceglie M.ca - Via Emilio Notte - Capolinea,40.638001,17.517207,bus,2,39,14
+mdb-2021,STP Brindisi,159,Ceglie M.ca - Via Petracca n°13,40.64792,17.511841,bus,2,20,7
+mdb-2021,STP Brindisi,16,Brindisi - via Appia ang. via Mantova,40.627352,17.922043,bus,10,92,11
+mdb-2021,STP Brindisi,160,Ceglie M.ca - Via Petracca n°12,40.648001,17.512065,bus,2,18,7
+mdb-2021,STP Brindisi,161,Ceglie M.ca - Via S.Lorenzo Chiesa,40.645217,17.508574,bus,2,18,7
+mdb-2021,STP Brindisi,162,Cisternino - Contrada Caranna - Largo Croce,40.768919,17.419469,bus,2,31,0
+mdb-2021,STP Brindisi,163,Cisternino - Circonvallazione incrocio Monti,40.745746,17.430692,bus,4,37,9
+mdb-2021,STP Brindisi,164,Cisternino - Via Domenico Cirillo 36,40.74132,17.429876,bus,2,1,0
+mdb-2021,STP Brindisi,165,Cisternino - Via Fasano 120,40.745535,17.42396,bus,1,0,0
+mdb-2021,STP Brindisi,166,Cisternino - C.da Marinelli,40.769226,17.38477,bus,1,2,0
+mdb-2021,STP Brindisi,167,Cisternino - Via Monte la Croce - S. Media,40.744668,17.419669,bus,1,1,0
+mdb-2021,STP Brindisi,168,SP17 - Via Ostuni - Cimitero Dir. Ostuni,40.74134,17.434397,bus,2,21,3
+mdb-2021,STP Brindisi,169,SP17 - Via Ostuni - Cimitero - Dir. Cisternino,40.741527,17.434396,bus,2,21,3
+mdb-2021,STP Brindisi,17,Brindisi - via Appia - Istituto Alberghiero,40.627387,17.921849,bus,9,69,11
+mdb-2021,STP Brindisi,170,SP17 - Cisternino - Contrada Buongiorno - Dir. Ostuni,40.726404,17.501536,bus,2,21,3
+mdb-2021,STP Brindisi,171,SP17 - Cisternino - Contrada Buongiorno - Dir. Cisternino,40.726404,17.501536,bus,2,21,3
+mdb-2021,STP Brindisi,172,Cisternino - Istituto Pedagogico,40.747334,17.423256,bus,2,15,0
+mdb-2021,STP Brindisi,173,Cisternino - Via Roma 78,40.743251,17.425094,bus,2,1,0
+mdb-2021,STP Brindisi,174,Cisternino - S.P.9 incrocio S.S. 16 dir. Cisternino,40.796744,17.446268,bus,3,17,3
+mdb-2021,STP Brindisi,175,Cisternino - S.P.9 incrocio S.S. 16 dir. Speziale,40.796165,17.446058,bus,3,19,3
+mdb-2021,STP Brindisi,176,SP17 - Cisternino  - Contrada Donna Pasqua - Dir. Ostuni,40.733178,17.485226,bus,2,21,3
+mdb-2021,STP Brindisi,177,SP17 - Cisternino - Contrada Donna Pasqua - Dir. Cisterni,40.733319,17.484731,bus,2,21,3
+mdb-2021,STP Brindisi,178,Cellino S. Marco - Via Amalfi n° 5,40.473699,17.970275,bus,2,9,6
+mdb-2021,STP Brindisi,179,Cellino S. Marco - Via Martiri F.Ardeatine di fronte al n°7,40.468924,17.960203,bus,2,9,5
+mdb-2021,STP Brindisi,18,Brindisi - via Appia - Salus dir. Mesagne,40.628752,17.924269,bus,6,50,7
+mdb-2021,STP Brindisi,180,Cellino S. Marco - Via Bari - di fr. n°20,40.475531,17.962165,bus,2,9,6
+mdb-2021,STP Brindisi,181,Cellino S. Marco - Via Bari n°20,40.475518,17.962172,bus,2,8,6
+mdb-2021,STP Brindisi,182,Cellino S. Marco - Via Genova - di fr. n°57,40.475755,17.965493,bus,2,9,6
+mdb-2021,STP Brindisi,183,Cellino S. Marco - Via Genova - n°57,40.475755,17.965493,bus,2,8,6
+mdb-2021,STP Brindisi,184,Cellino S. Marco - Via Ginosa n°9,40.469545,17.960729,bus,2,8,6
+mdb-2021,STP Brindisi,185,Cellino S. Marco - Via Ginosa di fr. n°9,40.469545,17.960729,bus,2,0,1
+mdb-2021,STP Brindisi,186,Cellino S. Marco - Via Mascagni - dir Tut./S. Pietro,40.473036,17.960017,bus,2,9,6
+mdb-2021,STP Brindisi,187,Cellino S. Marco - Via Mascagni - dir. Sandonaci,40.473036,17.960017,bus,1,4,3
+mdb-2021,STP Brindisi,188,Cellino S. Marco - Piazza Mercato,40.47127,17.964964,bus,1,0,0
+mdb-2021,STP Brindisi,189,Cellino S. Marco - Via Prov. S. Pietro - n°136 - dir. S. PT,40.476132,17.975451,bus,2,9,6
+mdb-2021,STP Brindisi,19,Brindisi - via Provinciale San Vito - Arsenale,40.638669,17.927463,bus,10,96,7
+mdb-2021,STP Brindisi,190,Cellino S. Marco - Via Prov. S. Pietro - n°103 - Dir. Sand,40.477458,17.97803,bus,2,8,6
+mdb-2021,STP Brindisi,191,Cellino S. Marco - Via Napoli - Comune,40.474412,17.969536,bus,2,8,6
+mdb-2021,STP Brindisi,192,Casalini - Via Brindisi n°94 - Direzione Ostuni,40.738212,17.471068,bus,2,21,3
+mdb-2021,STP Brindisi,193,Casalini - Via Brindisi n°94 - Direzione Cisternino,40.738212,17.471068,bus,2,21,3
+mdb-2021,STP Brindisi,194,Casalini - Via Brindisi n°140 - Direzione Brindisi,40.737517,17.473745,bus,2,20,3
+mdb-2021,STP Brindisi,195,Casalini - Via Brindisi n°140 - Direzione Cisternino,40.737517,17.473745,bus,2,21,3
+mdb-2021,STP Brindisi,196,Casalini - Largo Pertini,40.737071,17.471958,bus,1,1,0
+mdb-2021,STP Brindisi,197,Carovigno - Carbrun - Direzione S. Vito,40.679386,17.685109,bus,4,43,6
+mdb-2021,STP Brindisi,198,SS16 S.Vito Car -  Carbrun - Direzione Carovigno,40.67889,17.685556,bus,3,39,6
+mdb-2021,STP Brindisi,199,Carovigno - C.da Fornace - Direzione S. Vito,40.681471,17.683009,bus,4,43,6
+mdb-2021,STP Brindisi,2,Brindisi - via Indipendenza,40.633748,17.941269,bus,10,129,14
+mdb-2021,STP Brindisi,20,Brindisi - via Provinciale San Vito - Fontana Tancredi,40.63824,17.92766,bus,2,2,0
+mdb-2021,STP Brindisi,200,SS16 S.Vito Car - C.da Fornace - Direzione Carovigno,40.681515,17.683117,bus,3,39,6
+mdb-2021,STP Brindisi,201,Carovigno - Largo Machiavelli,40.701929,17.661338,bus,1,1,0
+mdb-2021,STP Brindisi,202,Carovigno - C.da Matteo Pati - Direzione S. Vito,40.675662,17.688841,bus,4,43,6
+mdb-2021,STP Brindisi,203,SS16  C.da Matteo Pati - Direzione Carovigno ( Stura),40.68222,17.682501,bus,3,39,6
+mdb-2021,STP Brindisi,204,Carovigno - Via S. Sabina n°278 -  dir. Ostuni,40.710512,17.657497,bus,1,10,0
+mdb-2021,STP Brindisi,205,Carovigno - Via S. Sabina di fr.al 278 -  dir. S.Vito,40.706112,17.653334,bus,2,15,0
+mdb-2021,STP Brindisi,206,Carovigno - Via San Vito - Di fr. Distr. Agip - Dir. S Vito,40.70111,17.663055,bus,4,43,6
+mdb-2021,STP Brindisi,207,Carovigno - Via San Vito - Dist. Agip - Dir. Carovigno,40.701111,17.663055,bus,3,39,6
+mdb-2021,STP Brindisi,208,Erchie - Via Gorizia,40.440915,17.734917,bus,2,3,3
+mdb-2021,STP Brindisi,209,Erchie - Via Michelangelo,40.432929,17.738324,bus,2,6,3
+mdb-2021,STP Brindisi,21,Brindisi - via Provinciale San Vito dir. centro,40.643004,17.921963,bus,7,40,8
+mdb-2021,STP Brindisi,210,Erchie - Via Pr. Erchie/Torre di fr. n°111 dir. Torre,40.447494,17.735512,bus,2,9,6
+mdb-2021,STP Brindisi,211,Erchie - Via Pr. Erchie/Torre n. 111 dir. Erchie,40.447494,17.735512,bus,2,9,6
+mdb-2021,STP Brindisi,212,Erchie - Via Pr. Erchie/Torre n°41,40.443337,17.735364,bus,2,10,6
+mdb-2021,STP Brindisi,213,Erchie - Via Prov. Erchie Stazione n.5 dir Torre,40.432279,17.735931,bus,1,3,3
+mdb-2021,STP Brindisi,214,Erchie - Via Prov. Erchie Stazione di fr.n.5 dir S.Pan,40.432279,17.735931,bus,1,5,3
+mdb-2021,STP Brindisi,215,Erchie - Via Principe di Napoli n°192,40.43586,17.735327,bus,2,9,6
+mdb-2021,STP Brindisi,216,Erchie - Via Roma - Comune,40.436328,17.734272,bus,1,3,3
+mdb-2021,STP Brindisi,217,Erchie - Via Roma - di fr. P.za Umberto - Dir. Torre,40.436067,17.734592,bus,2,3,3
+mdb-2021,STP Brindisi,218,Erchie - Via Savoia (scuole element.),40.439325,17.736853,bus,2,6,3
+mdb-2021,STP Brindisi,219,Erchie - Via Stazione n°1,40.432374,17.73589,bus,1,0,0
+mdb-2021,STP Brindisi,22,Brindisi - via Nicola Brandi ang. via Zanella,40.644506,17.922866,bus,1,6,0
+mdb-2021,STP Brindisi,220,Erchie - Via Stazione n°64 dir S. Pancrazio,40.42677,17.737575,bus,1,4,3
+mdb-2021,STP Brindisi,221,Erchie - Via Stazione n°91 dir Erchie,40.427656,17.73745,bus,2,5,3
+mdb-2021,STP Brindisi,222,Erchie - Via Stazione 91 dir. ErchieN,40.427656,17.73745,bus,1,1,0
+mdb-2021,STP Brindisi,223,Erchie - Via Pr. Erchie/Torre n. 164 dir.Torre,40.447308,17.735617,bus,1,1,0
+mdb-2021,STP Brindisi,224,Fasano - Istituto Alberghiero,40.833959,17.365671,bus,1,0,1
+mdb-2021,STP Brindisi,225,Fasano - S. P. 4 - Villa Schiavone - Dir. Savelletri,40.842862,17.375832,bus,1,14,0
+mdb-2021,STP Brindisi,226,Fasano - S. P. 4 - Villa Schiavone - Dir. Fasano,40.842862,17.375832,bus,1,13,0
+mdb-2021,STP Brindisi,227,Francavilla F.na - Via Baracca n°3,40.532347,17.586977,bus,3,16,0
+mdb-2021,STP Brindisi,228,Francavilla F.na - Via De Reggio - Agip - Dir. Latiano,40.526403,17.592585,bus,3,14,8
+mdb-2021,STP Brindisi,229,Francavilla F.na - Via De Reggio - n. 69 - Dir. Francavilla,40.526403,17.592585,bus,3,14,4
+mdb-2021,STP Brindisi,23,Brindisi - via Nicola Brandi - Scuola Europea dir. Paradiso,40.644401,17.925514,bus,11,114,13
+mdb-2021,STP Brindisi,230,Francavilla F.na - Via B. Forleo n°1,40.533235,17.583351,bus,2,11,3
+mdb-2021,STP Brindisi,231,Francavilla F.na - Via S. Francesco n°305,40.52828,17.578239,bus,3,32,11
+mdb-2021,STP Brindisi,232,Francavilla F.na - Via Latiano - Direzione Latiano,40.529121,17.606107,bus,2,7,5
+mdb-2021,STP Brindisi,233,Francavilla F.na - Via Latiano - Direzione Francavilla,40.529121,17.606107,bus,2,7,4
+mdb-2021,STP Brindisi,234,Francavilla F.na - Via Oria n°32 - Dir. Oria,40.524086,17.592695,bus,3,22,6
+mdb-2021,STP Brindisi,235,Francavilla F.na - Via Oria n°87 - Dir. Francavilla,40.524262,17.592786,bus,3,28,6
+mdb-2021,STP Brindisi,236,Francavilla F.na - Via Villa Castelli - Pretura - N. 7,40.53404,17.578418,bus,1,17,3
+mdb-2021,STP Brindisi,237,Francavilla F.na - Pretura,40.534704,17.577884,bus,2,42,3
+mdb-2021,STP Brindisi,238,Grottaglie - Via Paparazio,40.529274,17.442335,bus,1,2,0
+mdb-2021,STP Brindisi,239,Latiano - Via Berlinguer (angolo Via Albanese),40.548625,17.713962,bus,4,48,15
+mdb-2021,STP Brindisi,24,Brindisi - via Nicola Brandi - Scuola Europea dir. Casale,40.64438,17.926124,bus,10,51,14
+mdb-2021,STP Brindisi,240,Latiano - Via Avv. Camassa,40.548752,17.70936,bus,1,2,0
+mdb-2021,STP Brindisi,241,Latiano - Rondo' Cimitero,40.560232,17.715006,bus,1,1,0
+mdb-2021,STP Brindisi,242,Latiano - Via Cotrino n°36,40.549324,17.711446,bus,2,18,3
+mdb-2021,STP Brindisi,243,Latiano - Via Cotrino - Tamoil - Di fr. civ. 5,40.549928,17.713552,bus,2,4,0
+mdb-2021,STP Brindisi,244,Latiano - Via L.Einaudi n°38,40.547569,17.718614,bus,4,48,15
+mdb-2021,STP Brindisi,245,Latiano - Via Francavilla n°93 - dir. Mesagne,40.54992,17.713064,bus,4,27,8
+mdb-2021,STP Brindisi,246,Latiano - Via Francavilla n° 108 - Dir. Francavilla-Oria,40.550115,17.713365,bus,3,15,4
+mdb-2021,STP Brindisi,247,Latiano - Via D'Ippolito - Di fr. 163,40.556853,17.715188,bus,1,1,0
+mdb-2021,STP Brindisi,248,Latiano - Via Martin Luter King n°179,40.555279,17.71121,bus,2,5,0
+mdb-2021,STP Brindisi,249,Latiano - Via della Libertà n°46 - Dir. Mesagne,40.55314,17.724434,bus,2,3,0
+mdb-2021,STP Brindisi,25,Brindisi - via Nicola Brandi - Liceo Scientifico,40.64456,17.92701,bus,11,114,13
+mdb-2021,STP Brindisi,250,Latiano - Via della Libertà n°91 - Dir. Francavilla-Oria,40.553066,17.724452,bus,3,9,0
+mdb-2021,STP Brindisi,251,Latiano - Piazza Bartolo Longo  n°11 - Dir. Mesagne,40.551562,17.717629,bus,2,3,0
+mdb-2021,STP Brindisi,252,Latiano - Piazza Bartolo Longo n°46 - Dir. Francavilla-Oria,40.55168,17.717587,bus,3,9,0
+mdb-2021,STP Brindisi,253,Latiano - Via Martiri della Libertà,40.552275,17.711475,bus,1,2,0
+mdb-2021,STP Brindisi,254,Latiano - Via Montanaro 80 - Dir. Mesagne,40.551142,17.725404,bus,2,3,0
+mdb-2021,STP Brindisi,255,Latiano - Via Montanaro Di Fr. 80 - Dir. Francavilla-Oria,40.551142,17.725404,bus,3,9,0
+mdb-2021,STP Brindisi,256,Latiano - Via A.Moro-zona 167,40.54935,17.731118,bus,4,48,15
+mdb-2021,STP Brindisi,257,Latiano - Via A.Moro n°8,40.552961,17.729841,bus,4,48,15
+mdb-2021,STP Brindisi,258,Latiano - Via Papa Giovanni XXIII,40.549718,17.710431,bus,2,3,0
+mdb-2021,STP Brindisi,259,Latiano - Via della Repubblica n°25,40.54825,17.721614,bus,4,48,15
+mdb-2021,STP Brindisi,26,Brindisi - via Nicola Brandi - Liceo Scientifico dir. Casale,40.644503,17.92739,bus,10,51,14
+mdb-2021,STP Brindisi,260,Latiano - Rondò Via San Vito,40.556525,17.716634,bus,2,5,0
+mdb-2021,STP Brindisi,261,Latiano - Via Salento,40.547063,17.72792,bus,4,48,15
+mdb-2021,STP Brindisi,262,Latiano - S. P. 45 Latiano-Mesagne - n°40 - Dir. Mesagne,40.552565,17.72022,bus,2,3,0
+mdb-2021,STP Brindisi,263,Latiano - S. P. 45 Latiano-Mesagne n°41 - Dir. Latiano,40.55232,17.719355,bus,3,9,0
+mdb-2021,STP Brindisi,264,Latiano - S. P. 71 - Santuario Cotrino - Dir. Latiano,40.550163,17.714294,bus,1,16,3
+mdb-2021,STP Brindisi,265,Latiano - S. P. 71 - Santuario Cotrino - Dir. Oria,40.550302,17.714113,bus,2,24,3
+mdb-2021,STP Brindisi,266,Lecce - Via Calasso dir Universita',40.359341,18.168742,bus,1,0,0
+mdb-2021,STP Brindisi,267,Lecce - Via Calasso verso Brindisi,40.359243,18.168871,bus,1,0,0
+mdb-2021,STP Brindisi,268,Lecce - Via Ugo Foscolo dir Vl. Leopardi,40.362835,18.173357,bus,1,4,0
+mdb-2021,STP Brindisi,269,Lecce - Via Ugo Foscolo dir Brindisi,40.362966,18.173274,bus,1,5,0
+mdb-2021,STP Brindisi,27,Brindisi - via Nicola Brandi dir. Casale,40.64451,17.93148,bus,10,51,14
+mdb-2021,STP Brindisi,270,Lecce - Viale Japigia,40.351785,18.185822,bus,1,3,0
+mdb-2021,STP Brindisi,271,Lecce - Viale Leopardi n°95,40.359392,18.182404,bus,1,1,0
+mdb-2021,STP Brindisi,272,Lecce - Viale Leopardi n°147,40.358329,18.182889,bus,1,4,0
+mdb-2021,STP Brindisi,273,Lecce - Via Massaglia 85 - Dir. Lecce,40.3472,18.154041,bus,1,7,0
+mdb-2021,STP Brindisi,274,Lecce - Viale dell'Università - Porta Rudiae - Dir. Centro,40.35161,18.16388,bus,1,0,0
+mdb-2021,STP Brindisi,275,Lecce - Viale dell'Università - Porta Rudiae - Dir. Brindisi,40.351447,18.164116,bus,1,0,0
+mdb-2021,STP Brindisi,276,Lecce - Piazzale dello Sport,40.362596,18.191676,bus,1,3,0
+mdb-2021,STP Brindisi,277,Lecce - Viale Rossini,40.347546,18.184415,bus,1,3,0
+mdb-2021,STP Brindisi,278,Lecce - Via dei Salesiani,40.363918,18.182149,bus,1,6,0
+mdb-2021,STP Brindisi,279,Lecce - Hotel Tiziano - Dir. Brindisi,40.362103,18.16866,bus,1,17,0
+mdb-2021,STP Brindisi,28,Brindisi - via Nicola Brandi - Ostello della Gioventù,40.64469,17.931112,bus,11,114,13
+mdb-2021,STP Brindisi,280,Lecce - Viale dell'Università - Ateneo - Dir. Centro,40.356687,18.167056,bus,1,0,0
+mdb-2021,STP Brindisi,281,Lecce - Viale dell'Università - Ateneo - Dir. Brindisi,40.356597,18.167249,bus,1,0,0
+mdb-2021,STP Brindisi,282,Martina Franca - Viale De Gasperi - Dir. Ostuni,40.704962,17.346002,bus,1,3,0
+mdb-2021,STP Brindisi,283,Martina Franca - Viale De Gasperi - Dir. Martina,40.705161,17.345891,bus,1,3,0
+mdb-2021,STP Brindisi,284,Martina Franca - Viale Europa - Capolinea,40.705546,17.342274,bus,1,6,0
+mdb-2021,STP Brindisi,285,Montalbano - Via Calatafimi n°147,40.776057,17.478262,bus,1,3,0
+mdb-2021,STP Brindisi,286,Montalbano - Casa Cantoniera - Dir. Ostuni,40.780821,17.483855,bus,2,8,3
+mdb-2021,STP Brindisi,287,Montalbano - Casa Cantoniera - Dir. Fasano,40.780821,17.483855,bus,2,7,3
+mdb-2021,STP Brindisi,288,Montalbano - Contrada Fontevecchia - Direzione Ostuni,40.773524,17.499785,bus,2,8,3
+mdb-2021,STP Brindisi,289,Montalbano - Contrada Fontevecchia - Direzione Fasano,40.773524,17.499785,bus,2,7,3
+mdb-2021,STP Brindisi,29,Brindisi - via Ciciriello dir. Casale,40.641386,17.928477,bus,8,39,7
+mdb-2021,STP Brindisi,290,Montalbano - Via XXIV Maggio n°30,40.782496,17.477332,bus,1,3,0
+mdb-2021,STP Brindisi,291,Montalbano - Via Teano n°109,40.778867,17.480626,bus,1,3,0
+mdb-2021,STP Brindisi,292,Oria - Via D. Bonifacio n°83,40.496301,17.641332,bus,3,27,8
+mdb-2021,STP Brindisi,293,Oria - Via F. Ciriaco n°49,40.499718,17.639095,bus,2,23,3
+mdb-2021,STP Brindisi,294,Oria - Via Crocifisso,40.505215,17.638024,bus,1,3,0
+mdb-2021,STP Brindisi,295,Oria - Via  D'Oria,40.498122,17.639733,bus,3,27,8
+mdb-2021,STP Brindisi,296,Oria - Via Erodoto di Alicarnasso n°1,40.503281,17.640439,bus,1,3,0
+mdb-2021,STP Brindisi,297,Oria - Via Francavilla n°53,40.499787,17.638696,bus,3,22,5
+mdb-2021,STP Brindisi,298,Oria - Via Francavilla  n°40,40.499798,17.638897,bus,2,17,0
+mdb-2021,STP Brindisi,299,Oria - Via Frascata,40.500983,17.635397,bus,1,6,4
+mdb-2021,STP Brindisi,3,Brindisi - via Cristoforo Colombo - Porta Mesagne,40.63686,17.93912,bus,10,95,7
+mdb-2021,STP Brindisi,30,Brindisi - via Ciciriello dir. centro,40.641148,17.927994,bus,8,38,8
+mdb-2021,STP Brindisi,300,Oria - Viale Grande Europa,40.49322,17.65222,bus,1,3,1
+mdb-2021,STP Brindisi,301,Oria - Piazza Lama n°30,40.50037,17.644011,bus,2,17,3
+mdb-2021,STP Brindisi,302,Oria - Via Latiano n°12,40.500697,17.643927,bus,3,24,3
+mdb-2021,STP Brindisi,303,Oria - Via Latiano n°125,40.50249,17.646094,bus,2,17,3
+mdb-2021,STP Brindisi,304,Oria - Via Latiano n°110,40.502501,17.645871,bus,2,24,3
+mdb-2021,STP Brindisi,305,Oria - Via Latiano n°233b,40.504565,17.649691,bus,2,16,3
+mdb-2021,STP Brindisi,306,Oria - Via Latiano n°214,40.504697,17.649651,bus,2,24,3
+mdb-2021,STP Brindisi,307,Oria - Piazza Lorch - Villetta,40.496917,17.645127,bus,2,17,3
+mdb-2021,STP Brindisi,308,Oria - Piazza Lorch n°32,40.496515,17.643827,bus,3,15,5
+mdb-2021,STP Brindisi,309,Oria - S. P. 71 Oria - Latiano - Direzione Latiano,40.50887,17.658233,bus,1,16,3
+mdb-2021,STP Brindisi,31,Brindisi - via Ruggero de Simone dir. Aeroporto,40.645362,17.932481,bus,2,6,6
+mdb-2021,STP Brindisi,310,Oria - S. P. 71 Oria - Latiano - Direzione Oria,40.508871,17.658233,bus,2,24,3
+mdb-2021,STP Brindisi,311,Oria - Via Torre S. Susanna,40.493462,17.652584,bus,3,14,5
+mdb-2021,STP Brindisi,312,Oria - Via Torre S. Susanna 230,40.493839,17.651659,bus,3,16,6
+mdb-2021,STP Brindisi,313,Oria - Via Torre S. Susanna 239,40.493576,17.652781,bus,2,5,3
+mdb-2021,STP Brindisi,314,Ostuni - C.da Assorbola - Direzione Martina,40.716332,17.562018,bus,1,3,0
+mdb-2021,STP Brindisi,315,Ostuni - C.da Assorbola - Direzione Ostuni,40.715569,17.5609,bus,1,3,0
+mdb-2021,STP Brindisi,316,SP17 C.da Badessa - Direzione Ostuni,40.7267,17.518808,bus,2,20,3
+mdb-2021,STP Brindisi,317,Ostuni - C.da Badessa - Direzione Cisternino,40.726914,17.515694,bus,2,21,3
+mdb-2021,STP Brindisi,318,Ostuni - Masseria Boccadoro - Direzione S. Michele,40.663325,17.599764,bus,2,6,0
+mdb-2021,STP Brindisi,319,Ostuni - Masseria Boccadoro - Direzione Ostuni,40.663398,17.599834,bus,2,5,0
+mdb-2021,STP Brindisi,32,Brindisi - via Ruggero de Simone dir. centro,40.645005,17.932377,bus,1,3,3
+mdb-2021,STP Brindisi,320,Ostuni - C.da Camera - Direzione Martina,40.717663,17.562494,bus,1,3,0
+mdb-2021,STP Brindisi,321,Ostuni - C.da Camera - Direzione Ostuni,40.71766,17.56257,bus,1,3,0
+mdb-2021,STP Brindisi,322,SP17 - C.da Campanile - Direzione Ostuni,40.726767,17.55455,bus,2,20,3
+mdb-2021,STP Brindisi,323,Ostuni - C.da Campanile - Direzione Cisternino,40.726848,17.554352,bus,2,21,3
+mdb-2021,STP Brindisi,324,Ostuni - C.da Casamassima - Direzione S. Michele,40.654554,17.604336,bus,2,6,0
+mdb-2021,STP Brindisi,325,Ostuni - C.da Casamassima - Direzione Ostuni,40.654554,17.604336,bus,2,5,0
+mdb-2021,STP Brindisi,326,Ostuni - C.da S. Caterina - Direzione Carovigno,40.72416,17.595684,bus,4,46,6
+mdb-2021,STP Brindisi,327,SS16 Car Ost -  C.da S. Caterina - Direzione Ostuni,40.722256,17.601497,bus,4,43,6
+mdb-2021,STP Brindisi,328,Ostuni - C.da Cavallerizza - Chiesa - Direzione Cister.,40.717008,17.471657,bus,1,0,0
+mdb-2021,STP Brindisi,329,Ostuni - C.da Cavallerizza  - Direzione Ceglie,40.717008,17.471657,bus,1,0,0
+mdb-2021,STP Brindisi,33,Brindisi - Aeroporto del Salento,40.658566,17.939644,bus,2,12,12
+mdb-2021,STP Brindisi,330,Ostuni - C.da Cavallerizza - Scuole - Direzione Cisternino,40.715193,17.47633,bus,1,0,0
+mdb-2021,STP Brindisi,331,Ostuni - C.da Cavallerizza - Scuole - Direzione Ceglie,40.715193,17.47633,bus,1,0,0
+mdb-2021,STP Brindisi,332,Ostuni - C.da Cervarolo - Fermata 1 - Direzione Martina,40.704688,17.502222,bus,1,3,0
+mdb-2021,STP Brindisi,333,Ostuni - C.da Cervarolo - Fermata 1 - Direzione Ostuni,40.704688,17.502222,bus,1,3,0
+mdb-2021,STP Brindisi,334,Ostuni - C.da Cervarolo - Fermata 2 - Direzione Martina,40.705648,17.505446,bus,1,3,0
+mdb-2021,STP Brindisi,335,Ostuni - C.da Cervarolo - Fermata 2 - Direzione Ostuni,40.705629,17.50549,bus,1,3,0
+mdb-2021,STP Brindisi,336,Ostuni - C.da Chiobbica - Direzione Martina F.,40.700975,17.492324,bus,1,3,0
+mdb-2021,STP Brindisi,337,Ostuni - C.da Chiobbica - Fermata 1 - Direzione Ceglie,40.700975,17.492324,bus,1,0,0
+mdb-2021,STP Brindisi,338,Ostuni - C.da Chiobbica - Cappella - Direzione Cisternino,40.708542,17.487078,bus,1,0,0
+mdb-2021,STP Brindisi,339,Ostuni - C.da Chiobbica - Cappella - Direzione Ceglie,40.708696,17.486369,bus,1,0,0
+mdb-2021,STP Brindisi,34,Brindisi - via Pisa ang. via Amalfi,40.645503,17.937593,bus,8,54,0
+mdb-2021,STP Brindisi,340,Ostuni - C.da Ciola - Direzione Martina,40.707742,17.513043,bus,1,3,0
+mdb-2021,STP Brindisi,341,Ostuni - C.da Ciola - Direzione Ostuni,40.707644,17.51319,bus,1,3,0
+mdb-2021,STP Brindisi,342,Ostuni - C.da Falghero - Direzione S. Michele,40.670277,17.597559,bus,2,6,0
+mdb-2021,STP Brindisi,343,Ostuni - C.da Falghero - Direzione Ostuni,40.670277,17.597559,bus,2,5,0
+mdb-2021,STP Brindisi,344,Ostuni - C.da Ferri - Direzione Martina,40.699897,17.403845,bus,1,3,0
+mdb-2021,STP Brindisi,345,Ostuni - C.da Ferri - Direzione Ostuni,40.699572,17.404274,bus,1,3,0
+mdb-2021,STP Brindisi,346,Ostuni - C.da Fumarola - Direzione Martina,40.708534,17.520811,bus,1,3,0
+mdb-2021,STP Brindisi,347,Ostuni - C.da Fumarola - Direzione Ostuni,40.708534,17.520811,bus,1,3,0
+mdb-2021,STP Brindisi,348,Ostuni - C.da Galante - Direzione Martina,40.696376,17.41756,bus,1,3,0
+mdb-2021,STP Brindisi,349,Ostuni - C.da Galante - Direzione Ostuni,40.69637,17.418128,bus,1,3,0
+mdb-2021,STP Brindisi,35,Brindisi - viale Arno ang. via Tevere,40.631665,17.95164,bus,4,17,12
+mdb-2021,STP Brindisi,350,Ostuni - Masseria il Gallo - Direzione Martina,40.704523,17.388502,bus,1,3,0
+mdb-2021,STP Brindisi,351,Ostuni - Masseria il Gallo - Direzione Ostuni,40.704523,17.388502,bus,1,3,0
+mdb-2021,STP Brindisi,352,Ostuni - C.da Geremia - Direzione Martina,40.695769,17.445271,bus,1,3,0
+mdb-2021,STP Brindisi,353,Ostuni - C.da Geremia - Direzione Ostuni,40.695769,17.445271,bus,1,3,0
+mdb-2021,STP Brindisi,354,Ostuni - C.da Grotte di Figazzano - Direzione Martina,40.696173,17.451444,bus,1,3,0
+mdb-2021,STP Brindisi,355,Ostuni - C.da Grotte di Figazzano - Direzione Ostuni,40.696173,17.451444,bus,1,3,0
+mdb-2021,STP Brindisi,356,Ostuni - Via Giovanni XXIII (di fr. IP),40.721344,17.576957,bus,2,1,1
+mdb-2021,STP Brindisi,357,Ostuni - Via Giovanni XXIII - Distr. IP,40.721384,17.577149,bus,2,1,1
+mdb-2021,STP Brindisi,358,SP17  incr. ITIS - Direzione Ostuni,40.728175,17.564218,bus,2,20,3
+mdb-2021,STP Brindisi,359,Ostuni - incr. ITIS - Direzione Cisternino,40.728242,17.564305,bus,2,21,3
+mdb-2021,STP Brindisi,36,Brindisi - viale Arno ang. via Adige,40.63172,17.951342,bus,4,19,12
+mdb-2021,STP Brindisi,360,Ostuni - C.da Lamacoppa Piccola - Direzione S. Michele,40.663325,17.587053,bus,2,6,0
+mdb-2021,STP Brindisi,361,Ostuni - C.da Lamacoppa Piccola - Direzione Ostuni,40.696055,17.587128,bus,2,5,0
+mdb-2021,STP Brindisi,362,SP17 - C.da Lamie Brune - Direzione Ostuni,40.724958,17.52801,bus,2,20,3
+mdb-2021,STP Brindisi,363,Ostuni - C.da Lamie Brune - Direzione Cisternino,40.724958,17.52801,bus,2,21,3
+mdb-2021,STP Brindisi,364,Ostuni - C.da Lacertosa - Direzione Martina,40.707658,17.526478,bus,1,3,0
+mdb-2021,STP Brindisi,365,Ostuni - C.da Lacertosa - Direzione Ostuni,40.707515,17.526295,bus,1,3,0
+mdb-2021,STP Brindisi,366,Ostuni - Limite di Provincia - Direzione Martina,40.701518,17.393741,bus,1,3,0
+mdb-2021,STP Brindisi,367,Ostuni - Limite di Provincia - Direzione Ostuni,40.701471,17.393679,bus,1,3,0
+mdb-2021,STP Brindisi,368,Ostuni - Villa Lucia - Direzione Carovigno,40.716461,17.618748,bus,4,46,6
+mdb-2021,STP Brindisi,369,SS16 Car Ost -  Villa Lucia - Direzione Ostuni,40.716466,17.61902,bus,4,43,6
+mdb-2021,STP Brindisi,37,Brindisi - viale Arno - Cimitero dir. Perrino,40.628899,17.94806,bus,4,17,12
+mdb-2021,STP Brindisi,370,Ostuni - C.da Madonna dei Fiori - Direzione S. Michele,40.676782,17.592646,bus,2,6,0
+mdb-2021,STP Brindisi,371,Ostuni - C.da Madonna dei Fiori - Direzione Ostuni,40.676969,17.592635,bus,2,5,0
+mdb-2021,STP Brindisi,372,SP17 - C.da Minguccio - Direzione Ostuni,40.726445,17.500803,bus,2,20,3
+mdb-2021,STP Brindisi,373,Ostuni - C.da Minguccio - Direzione Cisternino,40.726525,17.499733,bus,2,21,3
+mdb-2021,STP Brindisi,374,Ostuni - C.da Molillo - Direzione S. Michele,40.706478,17.580213,bus,2,6,0
+mdb-2021,STP Brindisi,375,Ostuni - C.da Molillo - Direzione Ostuni,40.706532,17.580233,bus,2,5,0
+mdb-2021,STP Brindisi,376,Ostuni - C.da Musone - Direzione S. Michele,40.658418,17.601128,bus,2,6,0
+mdb-2021,STP Brindisi,377,Ostuni - C.da Musone - Direzione Ostuni,40.658532,17.601203,bus,2,5,0
+mdb-2021,STP Brindisi,378,Ostuni - C.da Natalicchio - Direzione S. Michele,40.64632,17.608005,bus,2,6,0
+mdb-2021,STP Brindisi,379,Ostuni - C.da Natalicchio - Direzione Ostuni,40.646587,17.607562,bus,2,5,0
+mdb-2021,STP Brindisi,38,Brindisi - viale Arno - Cimitero dir. centro,40.63,17.95,bus,4,19,12
+mdb-2021,STP Brindisi,380,Ostuni - S.P. 14 - Incrocio Cisternino-Ceglie - Dir. Martina,40.704827,17.362995,bus,1,3,0
+mdb-2021,STP Brindisi,381,Ostuni - S.P. 14 - Incrocio Cisternino-Ceglie - Dir. Ostuni,40.704729,17.362915,bus,1,3,0
+mdb-2021,STP Brindisi,382,Ostuni - S.P. 14 - Incrocio Cisternino - Direzione Martina,40.705687,17.365831,bus,1,3,0
+mdb-2021,STP Brindisi,383,Ostuni - S.P. 14 - Incrocio Cisternino- Direzione Ostuni,40.705615,17.365706,bus,1,3,0
+mdb-2021,STP Brindisi,384,Ostuni - S.P. 14 - Incrocio per Ceglie - Direzione Martina,40.704851,17.363176,bus,1,3,0
+mdb-2021,STP Brindisi,385,Ostuni - S.P. 14 - Incrocio per Ceglie - Direzione Ostuni,40.704867,17.363366,bus,1,3,0
+mdb-2021,STP Brindisi,386,Ostuni - Incrocio C.da Pascarosa - Direzione Martina,40.691162,17.475871,bus,1,3,0
+mdb-2021,STP Brindisi,387,Ostuni - Incrocio C.da Pascarosa - Direzione Ostuni,40.691107,17.476006,bus,1,3,0
+mdb-2021,STP Brindisi,388,Ostuni - C.da Passaturo - Direzione Carovigno,40.716483,17.618625,bus,4,46,6
+mdb-2021,STP Brindisi,389,SS16 Car Ost -  C.da Passaturo - Direzione Ostuni,40.717137,17.617019,bus,4,43,6
+mdb-2021,STP Brindisi,39,Brindisi - via Togliatti ang. via Sant'Angelo,40.625782,17.93069,bus,10,127,14
+mdb-2021,STP Brindisi,390,Ostuni - Ponte Ferroviario - Direzione Martina,40.695225,17.462297,bus,1,3,0
+mdb-2021,STP Brindisi,391,Ostuni - Ponte Ferroviario - Direzione Ostuni,40.695176,17.462195,bus,1,3,0
+mdb-2021,STP Brindisi,392,Ostuni - C.da Picoco - Direzione S. Michele,40.695886,17.587187,bus,2,6,0
+mdb-2021,STP Brindisi,393,Ostuni - C.da Picoco - Direzione Ostuni,40.696055,17.587096,bus,2,5,0
+mdb-2021,STP Brindisi,394,Ostuni - C.da Polinisse - Direzione Carovigno,40.716468,17.618732,bus,4,46,6
+mdb-2021,STP Brindisi,395,SS16 Car Ost -  C.da Polinisse - Direzione Ostuni,40.714291,17.625193,bus,4,43,6
+mdb-2021,STP Brindisi,396,Ostuni - C.da Pozzo Colonna - Direzione Cisternino,40.700878,17.491507,bus,1,0,0
+mdb-2021,STP Brindisi,397,SP17 C.da Riccio - Direzione Ostuni,40.724985,17.537328,bus,2,20,3
+mdb-2021,STP Brindisi,398,Ostuni - C.da Riccio - Direzione Cisternino,40.724985,17.537328,bus,2,21,3
+mdb-2021,STP Brindisi,399,Ostuni - Casa Rurale - Direzione Carovigno,40.719061,17.610889,bus,4,46,6
+mdb-2021,STP Brindisi,4,Brindisi - via De' Carpentieri,40.637183,17.938453,bus,8,44,8
+mdb-2021,STP Brindisi,40,Brindisi - via Togliatti ang. via Cattaneo,40.625496,17.929891,bus,9,68,14
+mdb-2021,STP Brindisi,400,SS16 Car Ost - Casa Rurale - Direzione Ostuni,40.719127,17.611012,bus,4,43,6
+mdb-2021,STP Brindisi,401,SP17  C.da Sangalera - Direzione Ostuni,40.730418,17.490739,bus,2,20,3
+mdb-2021,STP Brindisi,402,Ostuni - C.da Sangalera- Direzione Cisternino,40.730752,17.490451,bus,2,21,3
+mdb-2021,STP Brindisi,403,Ostuni - Shabuya - Direzione Ostuni,40.720857,17.605875,bus,4,46,6
+mdb-2021,STP Brindisi,404,Ostuni - Ristorante Il Silenzio - Direzione S. Michele,40.697379,17.585889,bus,2,6,0
+mdb-2021,STP Brindisi,405,Ostuni - Ristorante Il Silenzio - Direzione Ostuni,40.697511,17.585896,bus,2,5,0
+mdb-2021,STP Brindisi,406,Ostuni - C.da S. Lucia - Direzione Martina,40.716016,17.561715,bus,1,3,0
+mdb-2021,STP Brindisi,407,Ostuni - C.da S. Lucia - Direzione Ostuni,40.716007,17.561824,bus,1,3,0
+mdb-2021,STP Brindisi,408,Ostuni - SS 16 - Deposito STP - Direzione Ostuni,40.748925,17.554472,bus,2,8,3
+mdb-2021,STP Brindisi,409,Ostuni - SS 16 - Deposito STP - Direzione Fasano,40.749587,17.553229,bus,2,7,3
+mdb-2021,STP Brindisi,41,Brindisi - viale Aldo Moro ang. via Nino Bixio,40.626739,17.932664,bus,7,20,1
+mdb-2021,STP Brindisi,410,SS16 Car Ost - Telcom - Direzione Ostuni,40.722998,17.599458,bus,4,43,6
+mdb-2021,STP Brindisi,411,SP17 C.da Vallegna - Direzione Ostuni,40.724802,17.543778,bus,2,20,3
+mdb-2021,STP Brindisi,412,Ostuni - C.da Vallegna - Direzione Cisternino,40.724802,17.543778,bus,2,21,3
+mdb-2021,STP Brindisi,413,Ostuni - SP14 - Incrocio Villaggio degli Ulivi - Dir.Martina,40.696243,17.482843,bus,1,3,0
+mdb-2021,STP Brindisi,414,Ostuni - SP14 - Incrocio Villaggio degli Ulivi - Dir. Ostuni,40.696189,17.482887,bus,1,3,0
+mdb-2021,STP Brindisi,415,Pezze di Greco - corso Nazionale ang. via Gioberti,40.812512,17.413252,bus,3,23,6
+mdb-2021,STP Brindisi,416,Pezze di Greco - corso Nazionale ang. via Minò,40.812441,17.41362,bus,4,24,6
+mdb-2021,STP Brindisi,417,Pezze di Greco - corso Nazionale ang. via Apruzzi,40.811141,17.416304,bus,3,23,6
+mdb-2021,STP Brindisi,418,Pezze di Greco - corso Nazionale ang. via Costa,40.811494,17.415704,bus,4,24,6
+mdb-2021,STP Brindisi,419,Pezze di Greco - corso Nazionale ang. via Verga,40.815323,17.407382,bus,3,23,6
+mdb-2021,STP Brindisi,42,Brindisi - viale Aldo Moro ang. via Daunia,40.626984,17.932722,bus,6,29,4
+mdb-2021,STP Brindisi,420,Pezze di Greco - corso Nazionale ang. via della Fiera,40.815485,17.406804,bus,4,24,6
+mdb-2021,STP Brindisi,421,Pozzo Faceto - piazzale del Santuario,40.807579,17.45176,bus,1,3,0
+mdb-2021,STP Brindisi,422,Erchie - via Principe di Napoli ang. via Risorgimento,40.439523,17.735219,bus,2,9,6
+mdb-2021,STP Brindisi,423,Erchie - via Paisiello ang. via Puccini (campo sportivo),40.429397,17.738287,bus,2,6,3
+mdb-2021,STP Brindisi,424,Erchie - via Stazione ang. via Verdi,40.432358,17.735744,bus,1,4,3
+mdb-2021,STP Brindisi,425,Sandonaci - Via  Campi n° 74 dir.S.Pancr.,40.445211,17.925096,bus,2,5,3
+mdb-2021,STP Brindisi,426,Sandonaci - Via Cellino n°129,40.449836,17.926728,bus,1,0,0
+mdb-2021,STP Brindisi,427,Sandonaci - Largo Costantini n°9,40.448145,17.923879,bus,1,0,0
+mdb-2021,STP Brindisi,428,Sandonaci - Via Cellino n°96,40.45013,17.927359,bus,2,9,6
+mdb-2021,STP Brindisi,429,Sandonaci - Via Cellino n°188,40.451815,17.930357,bus,2,9,6
+mdb-2021,STP Brindisi,43,Brindisi - piazza Sapri,40.626826,17.924247,bus,7,49,3
+mdb-2021,STP Brindisi,430,Sandonaci - Largo Costantini n°4,40.447839,17.923098,bus,2,0,1
+mdb-2021,STP Brindisi,431,Sandonaci - Via Cellino2,40.448829,17.925105,bus,2,17,11
+mdb-2021,STP Brindisi,432,Sandonaci - Via  Foscolo incrocio Cimitero dir.Cellino,40.444686,17.921149,bus,2,9,5
+mdb-2021,STP Brindisi,433,Sandonaci - Via  Foscolo incrocio Cimitero dir.S.Pancr.,40.444768,17.921085,bus,2,5,3
+mdb-2021,STP Brindisi,434,Sandonaci - Via A. Diaz n° 62,40.445991,17.924167,bus,1,0,0
+mdb-2021,STP Brindisi,435,Sandonaci - Via S. Pancrazio n° 107 - Dir. Sandonaci,40.445534,17.917154,bus,2,9,6
+mdb-2021,STP Brindisi,436,Sandonaci - Via S. Pancrazio n°128 - Direzione S. Pancrazio,40.445579,17.916973,bus,2,8,6
+mdb-2021,STP Brindisi,437,Sandonaci - Via Vecchia Campi n° 23,40.4457,17.925068,bus,2,9,5
+mdb-2021,STP Brindisi,438,San Giorgio - Corso Europa,40.460528,17.384831,bus,1,2,0
+mdb-2021,STP Brindisi,439,San Michele S.no - Ctd Agnisdei - Direzione Francavilla,40.617688,17.636431,bus,2,7,0
+mdb-2021,STP Brindisi,44,Brindisi - viale Porta Pia ang. via Peschiera,40.624183,17.924956,bus,7,85,3
+mdb-2021,STP Brindisi,440,San Michele S.no - Ctd Agnisdei - Direzione S. Michele,40.617688,17.636431,bus,2,10,0
+mdb-2021,STP Brindisi,441,San Michele S.no - Ctd Ajena - Direzione S. Vito,40.629401,17.674636,bus,3,26,5
+mdb-2021,STP Brindisi,442,SP581 - Ctd AjenI - Direzione S. Michele,40.630707,17.66413,bus,3,25,5
+mdb-2021,STP Brindisi,443,San Michele S.no - Via Boito n°16,40.630004,17.636729,bus,4,25,5
+mdb-2021,STP Brindisi,444,San Michele S.no - Via N.Sauro,40.632226,17.6294,bus,5,36,5
+mdb-2021,STP Brindisi,445,San Michele S.no - Cimitero - Direzione S. Vito,40.630422,17.639456,bus,3,26,5
+mdb-2021,STP Brindisi,446,SP581 - Cimitero - Direzione S. Michele,40.630507,17.63941,bus,3,25,5
+mdb-2021,STP Brindisi,447,San Michele S.no - Ctd Cuengo - Direzione S. Vito,40.629731,17.660398,bus,3,26,5
+mdb-2021,STP Brindisi,448,SP581 - Ctd Cuengo - Direzione San Michele,40.629731,17.660398,bus,3,25,5
+mdb-2021,STP Brindisi,449,San Michele S.no - Via De Amicis - Villa Comunale,40.629083,17.630565,bus,5,39,5
+mdb-2021,STP Brindisi,45,Brindisi - via Bezzecca,40.625029,17.927009,bus,6,20,0
+mdb-2021,STP Brindisi,450,San Michele S.no - Via Duca d'Aosta  - n°114,40.626082,17.633757,bus,2,7,0
+mdb-2021,STP Brindisi,451,San Michele S.no - Via Duca d'Aosta - n°163,40.626061,17.633893,bus,2,10,0
+mdb-2021,STP Brindisi,452,San Michele S.no - Via Duca d'Aosta - n°201,40.623429,17.634699,bus,2,7,0
+mdb-2021,STP Brindisi,453,San Michele S.no - Via Duca d'Aosta - n° 180,40.622641,17.634828,bus,2,10,0
+mdb-2021,STP Brindisi,454,San Michele S.no - Via A.Volta,40.631294,17.628676,bus,5,36,5
+mdb-2021,STP Brindisi,455,San Michele S.no - Masseria S. Giacomo - Direzione Francav,40.607817,17.647267,bus,2,7,0
+mdb-2021,STP Brindisi,456,San Michele S.no - Masseria S. Giacomo - Direzione S. Michel,40.608102,17.646881,bus,2,10,0
+mdb-2021,STP Brindisi,457,San Michele S.no - Masseria Grattile - Direzione Francavilla,40.61027,17.656767,bus,2,7,0
+mdb-2021,STP Brindisi,458,San Michele S.no - Masseria Grattile - Direzione S. Michele,40.61027,17.656767,bus,2,10,0
+mdb-2021,STP Brindisi,459,San Michele S.no - Via Leopardi n°6,40.630608,17.634897,bus,5,33,5
+mdb-2021,STP Brindisi,46,Brindisi - via San Giovanni Bosco ang. via Villafranca,40.625734,17.928453,bus,9,66,11
+mdb-2021,STP Brindisi,460,San Michele S.no - Piazza Marconi n. 10,40.630406,17.631877,bus,2,10,0
+mdb-2021,STP Brindisi,461,San Michele S.no - Via Italia,40.630964,17.627856,bus,5,36,5
+mdb-2021,STP Brindisi,462,SP581 - Contrada Palagogna - Direzione S. Michele,40.646488,17.617641,bus,3,24,5
+mdb-2021,STP Brindisi,463,SP581 - Contrada Palagogna - Direzione Ceglie,40.646465,17.618941,bus,3,22,5
+mdb-2021,STP Brindisi,464,San Michele S.no - Via Pisacane n°14,40.628687,17.634425,bus,4,28,5
+mdb-2021,STP Brindisi,465,San Michele S.no - Via della Repubblica n°40,40.6332,17.634728,bus,5,33,5
+mdb-2021,STP Brindisi,466,San Michele S.no - Via della Repubblica n°5,40.633101,17.632586,bus,5,33,5
+mdb-2021,STP Brindisi,467,San Michele S.no - Via Getsemani,40.633521,17.632068,bus,5,36,5
+mdb-2021,STP Brindisi,468,San Michele S.no - SP48 dir. Francavilla,40.614297,17.637417,bus,2,7,0
+mdb-2021,STP Brindisi,469,San Michele S.no - SP48 - dir S.Michele,40.614297,17.637417,bus,2,10,0
+mdb-2021,STP Brindisi,47,Brindisi - via San Giovanni Bosco ang. via Solferino,40.626997,17.927407,bus,7,45,8
+mdb-2021,STP Brindisi,470,SP581 -   S.Mich Cegl- Ristor. l'Ulivo-Mob.Tetesi - Dir.SMi,40.645264,17.630208,bus,3,23,5
+mdb-2021,STP Brindisi,471,San Michele S.no - Apruzzi Auto,40.642056,17.631911,bus,3,22,5
+mdb-2021,STP Brindisi,472,San Michele S.no - Via Tagliaferro,40.636713,17.632014,bus,3,26,5
+mdb-2021,STP Brindisi,473,San Michele S.no - Via Vittorio Veneto n. 86,40.630478,17.635271,bus,2,8,0
+mdb-2021,STP Brindisi,474,San Pancrazio S.no - Via Alfieri n°14,40.42079,17.847522,bus,1,1,0
+mdb-2021,STP Brindisi,475,San Pancrazio S.no - Via Mesagne n°122 - Dir. Mesagne,40.42213,17.840855,bus,2,12,0
+mdb-2021,STP Brindisi,476,San Pancrazio S.no - Via Mesagne 139 - Dir. S. Pancrazio,40.422815,17.840921,bus,2,18,0
+mdb-2021,STP Brindisi,477,San Pancrazio S.no - Via Sandonaci n°78,40.419001,17.842584,bus,1,1,0
+mdb-2021,STP Brindisi,478,San Pancrazio S.no - Via Sandonaci n. 170 - Dir. Sandonaci,40.421176,17.84804,bus,2,9,6
+mdb-2021,STP Brindisi,479,San Pancrazio S.no - Via Sandonaci 137 - Dir. S. Pancrazio,40.421028,17.848053,bus,2,8,6
+mdb-2021,STP Brindisi,48,Brindisi - via San Giovanni Bosco ang. via Cattaneo,40.627106,17.92754,bus,6,35,7
+mdb-2021,STP Brindisi,480,San Pancrazio S.no - Via Taranto n°17 - dir Centro,40.418012,17.833587,bus,4,21,6
+mdb-2021,STP Brindisi,481,San Pancrazio S.no - Via Taranto n°32 - dir. Erchie,40.418112,17.832524,bus,4,26,6
+mdb-2021,STP Brindisi,482,San Pancrazio S.no - Via Taranto n°75,40.417831,17.831224,bus,1,1,0
+mdb-2021,STP Brindisi,483,San Pancrazio S.no - Corso Umberto I  n° 180 - Dir. Sandon.,40.418338,17.838255,bus,4,25,6
+mdb-2021,STP Brindisi,484,San Pietro V.co - Via P. Amedeo - Di fronte n. 52,40.487784,18.000519,bus,2,8,0
+mdb-2021,STP Brindisi,485,San Pietro V.co - Via P. Amedeo - N. 52,40.487784,18.000519,bus,4,13,0
+mdb-2021,STP Brindisi,486,San Pietro V.co - Via S. Antonio 103,40.4837,18.001039,bus,3,1,0
+mdb-2021,STP Brindisi,487,San Pietro V.co - Via Brindisi n°266,40.49591,17.994777,bus,2,35,0
+mdb-2021,STP Brindisi,488,San Pietro V.co - Via Cellino n° 150,40.48509,17.990679,bus,1,0,1
+mdb-2021,STP Brindisi,489,San Pietro V.co - Circonv.ang. via De Gasperi dir.Cellino,40.49482,17.990885,bus,2,5,3
+mdb-2021,STP Brindisi,49,Brindisi - via San Giovanni Bosco ang. via Magenta,40.628603,17.926315,bus,7,45,8
+mdb-2021,STP Brindisi,490,San Pietro V.co - Circonv. ang. via De Gasperi dir. Brindisi,40.494556,17.990856,bus,3,16,5
+mdb-2021,STP Brindisi,491,San Pietro V.co - Via Lecce n°136,40.484976,18.001539,bus,2,8,0
+mdb-2021,STP Brindisi,492,San Pietro V.co - Via Lecce n. 201 - Di Fronte,40.48273,18.003345,bus,2,1,0
+mdb-2021,STP Brindisi,493,San Pietro V.co - Via Lecce n° 201,40.48273,18.003345,bus,4,13,0
+mdb-2021,STP Brindisi,494,San Pietro V.co - Via Lecce - Ospedale Civile,40.480064,18.005337,bus,2,19,0
+mdb-2021,STP Brindisi,495,San Pietro V.co - Piazza Regina Margherita - n° 34,40.486186,17.99647,bus,3,1,0
+mdb-2021,STP Brindisi,496,San Pietro V.co - Via Mesagne n° 22,40.488033,17.994303,bus,3,1,0
+mdb-2021,STP Brindisi,497,San Pietro V.co - Via Mesagne n° 152,40.490692,17.989868,bus,3,1,0
+mdb-2021,STP Brindisi,498,San Pietro V.co - Via Torchiarolo  - Dir. Torch,40.487897,18.00451,bus,1,9,0
+mdb-2021,STP Brindisi,499,San Pietro V.co - Via Torchiarolo - dir San Pietro,40.487897,18.00451,bus,2,8,0
+mdb-2021,STP Brindisi,5,Brindisi - via Provinciale per Lecce ang. strada per Patri,40.63129,17.945994,bus,3,13,9
+mdb-2021,STP Brindisi,50,Brindisi - via San Giovanni Bosco ang. via Svetonio,40.628647,17.926497,bus,3,25,4
+mdb-2021,STP Brindisi,500,Squinzano - Via Brindisi 224,40.442623,18.034684,bus,1,5,0
+mdb-2021,STP Brindisi,501,Squinzano - Via Lecce 2,40.432751,18.048971,bus,1,6,0
+mdb-2021,STP Brindisi,502,Squinzano - Via R. Sanzio 226 (Liceo),40.429331,18.0335,bus,1,3,0
+mdb-2021,STP Brindisi,503,Serranova - S. P. 37 - Direzione S. Vito,40.694292,17.759959,bus,1,1,0
+mdb-2021,STP Brindisi,504,Serranova - S. P. 37 - Direzione Serranova,40.659314,17.777499,bus,1,1,0
+mdb-2021,STP Brindisi,505,Serranova - S.P. 37 - Direzione S. Vito,40.694292,17.759959,bus,1,1,0
+mdb-2021,STP Brindisi,506,Serranova - S.P. 37 - Direzione Serranova,40.659314,17.777499,bus,1,1,0
+mdb-2021,STP Brindisi,507,Serranova - S. P. 37 - Direzione S. Vito,40.694292,17.759959,bus,1,1,0
+mdb-2021,STP Brindisi,508,Serranova - S. P. 37 - Direzione Serranova,40.659314,17.777499,bus,1,1,0
+mdb-2021,STP Brindisi,509,Serranova - S. P. 37 - Direzione S. Vito,40.694292,17.759959,bus,1,1,0
+mdb-2021,STP Brindisi,51,Brindisi - via Togliatti ang. via Lanzellotti (Tribunale),40.62,17.93,bus,1,5,3
+mdb-2021,STP Brindisi,510,Serranova - S. P. 37 - Direzione Serranova,40.659314,17.777499,bus,1,1,0
+mdb-2021,STP Brindisi,511,Serranova - S. P. 37 - Direzione S. Vito,40.694292,17.759959,bus,1,1,0
+mdb-2021,STP Brindisi,512,Serranova - S. P. 37 - Direzione Serranova,40.659314,17.777499,bus,1,1,0
+mdb-2021,STP Brindisi,513,Serranova - S.P. 37 - Direzione S. Vito,40.694292,17.759959,bus,1,1,0
+mdb-2021,STP Brindisi,514,Serranova - S.P. 37 - Direzione Serranova,40.659314,17.777499,bus,1,1,0
+mdb-2021,STP Brindisi,515,Serranova - Centro - Direzione S. Vito,40.691565,17.762811,bus,2,4,0
+mdb-2021,STP Brindisi,516,Serranova - Centro - Direzione Serranova,40.691516,17.762819,bus,1,1,0
+mdb-2021,STP Brindisi,517,Serranova - S. P. 36 - Direzione S. Vito 1,40.676885,17.740354,bus,1,1,0
+mdb-2021,STP Brindisi,518,Serranova - S. P. 36 - Direzione Serranova 2,40.67131,17.734624,bus,1,1,0
+mdb-2021,STP Brindisi,519,Serranova - S.P. 36 - Direzione S. Vito 2,40.671397,17.734599,bus,1,1,0
+mdb-2021,STP Brindisi,52,Brindisi - via Togliatti ang. via Goito,40.624,17.926967,bus,1,4,3
+mdb-2021,STP Brindisi,520,Serranova - S.P. 36 - Direzione Serranova,40.676634,17.740124,bus,1,1,0
+mdb-2021,STP Brindisi,521,San Vito dei N.nni - Via Annunziata n°7,40.658358,17.705942,bus,6,45,8
+mdb-2021,STP Brindisi,522,San Vito dei N.nni - Via Annunziata n°135,40.658316,17.701969,bus,6,45,8
+mdb-2021,STP Brindisi,523,San Vito dei N.nni - Largo S. Antonio n°16,40.65449,17.703171,bus,5,49,8
+mdb-2021,STP Brindisi,524,San Vito dei N.nni - Largo S. Antonio n°69,40.653977,17.70234,bus,6,37,8
+mdb-2021,STP Brindisi,525,San Vito dei N.nni - Via Brindisi - Giornalaio,40.658018,17.711383,bus,2,23,6
+mdb-2021,STP Brindisi,526,San Vito dei N.nni - Via Brindisi n°130 - di fr. Giornalaio,40.658018,17.711383,bus,7,72,14
+mdb-2021,STP Brindisi,527,San Vito dei N.nni - Via Brindisi - Penny1,40.657598,17.718286,bus,4,45,14
+mdb-2021,STP Brindisi,528,San Vito dei N.nni - Via Brindisi - Penny2,40.657656,17.71885,bus,4,51,14
+mdb-2021,STP Brindisi,529,SS16 S.Vito Br - Casa Cantoniera - Dir. Brindisi,40.651943,17.818056,bus,4,45,14
+mdb-2021,STP Brindisi,53,Brindisi - via Arturo Martini ang. via Dalbono,40.619899,17.931891,bus,1,7,0
+mdb-2021,STP Brindisi,530,SS16 S.Vito Br - Casa Cantoniera - Dir. S. Vito,40.651943,17.818056,bus,4,51,14
+mdb-2021,STP Brindisi,531,SP48 -  S.Vito S.Mich - Mass Cardellicchio - Direzione S. V,40.637598,17.687561,bus,3,26,5
+mdb-2021,STP Brindisi,532,San Vito dei N.nni - Masseria Cardellicchio - Dir. S. Michel,40.629435,17.670397,bus,3,25,5
+mdb-2021,STP Brindisi,533,San Vito dei N.nni - Via Carovigno n. 52 - Dir. S. Vito,40.659842,17.704845,bus,6,47,6
+mdb-2021,STP Brindisi,534,San Vito dei N.nni - Via Carovigno - Dist. IP - Dir. Carovig,40.65994,17.704909,bus,4,46,6
+mdb-2021,STP Brindisi,535,SP48 - Cimitero S.Vito - Direzione S. Vito,40.647358,17.700706,bus,2,19,5
+mdb-2021,STP Brindisi,536,San Vito dei N.nni - Cimitero - Direzione S. Michele,40.647685,17.700806,bus,3,25,5
+mdb-2021,STP Brindisi,537,San Vito dei N.nni - Via San Donato - Chiesa di S. Francesco,40.65352,17.707771,bus,5,49,8
+mdb-2021,STP Brindisi,538,San Vito dei N.nni - Via Francavilla n. 20,40.652979,17.701112,bus,5,39,8
+mdb-2021,STP Brindisi,539,San Vito dei N.nni - Via Francavilla - Capolinea,40.65317,17.700814,bus,5,30,6
+mdb-2021,STP Brindisi,54,Brindisi - via Arturo Martini ang. via Ciardi,40.620363,17.92848,bus,1,7,0
+mdb-2021,STP Brindisi,540,San Vito dei N.nni - Via Fra Giacomo,40.656658,17.712757,bus,8,60,8
+mdb-2021,STP Brindisi,541,SS16 S.Vito Br - Cda Giannaricchiella - dir Brind.,40.655936,17.746082,bus,4,45,14
+mdb-2021,STP Brindisi,542,SS16 S.Vito Br - Cda Giannaricchiella dir. San Vito,40.656606,17.734581,bus,4,51,14
+mdb-2021,STP Brindisi,543,SS16 S.Vito Br - Ctd San Gioacchino - Dir. Brindisi,40.657129,17.725854,bus,4,45,14
+mdb-2021,STP Brindisi,544,SS16 S.Vito Br - Ctd San Gioacchino - Dir. S. Vito,40.657164,17.726869,bus,4,51,14
+mdb-2021,STP Brindisi,545,SS16 S.Vito Br - Ctd Lamaferrara - Dir. Brindisi,40.656596,17.734567,bus,4,45,14
+mdb-2021,STP Brindisi,546,SS16 S.Vito Br - Ctd Lamaferrara - Dir. S. Vito,40.65668,17.734629,bus,4,51,14
+mdb-2021,STP Brindisi,547,San Vito dei N.nni - Liceo Scientifico,40.65679,17.718311,bus,4,9,0
+mdb-2021,STP Brindisi,548,SS16 S.Vito Br - Km 899 - Villa Lidia - Dir. Br,40.656195,17.740703,bus,4,45,14
+mdb-2021,STP Brindisi,549,SS16 S.Vito Br - Km 899 - Villa Lidia - Dir. SVi,40.656304,17.740597,bus,4,51,14
+mdb-2021,STP Brindisi,55,Brindisi - via Fontanesi ang. viale Caravaggio,40.620963,17.926107,bus,1,1,0
+mdb-2021,STP Brindisi,550,San Vito dei N.nni - Via XXV Luglio - Piazzetta,40.655339,17.709611,bus,8,57,8
+mdb-2021,STP Brindisi,551,San Vito dei N.nni - Via Mesagne - Chiesa Madre,40.65644,17.707559,bus,4,7,0
+mdb-2021,STP Brindisi,552,San Vito dei N.nni - Via Mesagne n°158,40.65261,17.711546,bus,4,4,0
+mdb-2021,STP Brindisi,553,San Vito dei N.nni - Via Milo - Q8,40.652429,17.710808,bus,3,7,0
+mdb-2021,STP Brindisi,554,SS16 S.Vito Br - Rotonda per Serranova - Dir.Brindis,40.654016,17.774402,bus,4,45,14
+mdb-2021,STP Brindisi,555,SS16 S.Vito Br - Rotatoria  per Serranova - Dir. SVito,40.654088,17.774948,bus,4,51,14
+mdb-2021,STP Brindisi,556,SP581 -  S.Mich Ceg - Parco Monsignore  - Direzione S. Vito,40.64461,17.648531,bus,1,1,0
+mdb-2021,STP Brindisi,557,SS16 S.Vito Br - Resort dei N.nni - Dir. Brindisi,40.6562,17.740701,bus,4,45,14
+mdb-2021,STP Brindisi,558,SS16 S.Vito Br - Resort dei N.nni - Dir. S. Vito,40.656347,17.739653,bus,4,51,14
+mdb-2021,STP Brindisi,559,San Vito dei N.nni - Viale ONU,40.662017,17.699537,bus,2,7,0
+mdb-2021,STP Brindisi,56,Brindisi - centro commerciale Brinpark,40.621872,17.917823,bus,1,0,8
+mdb-2021,STP Brindisi,560,SS16 S.Vito Br - Rist.Otium - Dir. Brindisi,40.654363,17.769312,bus,4,45,14
+mdb-2021,STP Brindisi,561,SS16 S.Vito Br - Rist.Otium - Dir. S.Vito,40.654511,17.76848,bus,4,51,14
+mdb-2021,STP Brindisi,562,SS16 S.Vito Br - Distr. Pennetta - Dir. Brindisi,40.65285,17.792764,bus,4,45,14
+mdb-2021,STP Brindisi,563,SS16 S.Vito Br - Distr. Pennetta - Dir. S. Vito,40.653025,17.791481,bus,4,51,14
+mdb-2021,STP Brindisi,564,SP48 -  S.Vito S.Mich - Mass Pigne - Direzione S. Vito,40.637716,17.687614,bus,3,26,5
+mdb-2021,STP Brindisi,565,San Vito dei N.nni - Masseria Pigne - Direzione S. Michele,40.631324,17.678699,bus,3,25,5
+mdb-2021,STP Brindisi,566,SS16 S.Vito Br - Chiesa S. Antonio - Dir. Brind,40.654811,17.762488,bus,4,45,14
+mdb-2021,STP Brindisi,567,SS16 S.Vito Br - Chiesa S. Antonio - Dir. S. Vit,40.654811,17.76372,bus,4,51,14
+mdb-2021,STP Brindisi,568,San Vito dei N.nni - S. S. 16 - Inc Viale ONU - Dir. S.Vito,40.664322,17.700342,bus,4,43,6
+mdb-2021,STP Brindisi,569,San Vito dei N.nni - S. S. 16 - Inc. Viale ONU - Dir. Carovi,40.664322,17.700342,bus,3,39,6
+mdb-2021,STP Brindisi,57,Brindisi - viale Caduti di via Fani dir. centro,40.621453,17.914996,bus,1,0,4
+mdb-2021,STP Brindisi,570,Speziale - Via Lecce,40.791399,17.460337,bus,2,8,3
+mdb-2021,STP Brindisi,571,Speziale - Via Lecce n°95,40.791523,17.460159,bus,2,7,3
+mdb-2021,STP Brindisi,572,Taranto - Portineria Belleli,40.511547,17.22153,bus,2,26,12
+mdb-2021,STP Brindisi,573,Taranto - Piazza del Gesù,40.494559,17.226194,bus,2,30,18
+mdb-2021,STP Brindisi,574,Taranto - Portineria Imprese,40.521896,17.214281,bus,2,26,12
+mdb-2021,STP Brindisi,575,Taranto - Portineria ISE,40.503979,17.198119,bus,2,26,12
+mdb-2021,STP Brindisi,576,Taranto - Via Machiavelli,40.487179,17.221666,bus,2,2,0
+mdb-2021,STP Brindisi,577,Taranto - Via Porto Mercantile,40.481171,17.224044,bus,2,17,12
+mdb-2021,STP Brindisi,578,Taranto - Portineria A,40.500371,17.20143,bus,2,26,12
+mdb-2021,STP Brindisi,579,Taranto - Portineria D,40.523222,17.196897,bus,2,26,12
+mdb-2021,STP Brindisi,58,Brindisi - viale Caduti di via Fani dir. centri commerciali,40.62139,17.9191,bus,1,0,4
+mdb-2021,STP Brindisi,580,Taranto - Rondo' SS7 per Bari,40.500371,17.20143,bus,2,3,3
+mdb-2021,STP Brindisi,581,Taranto - Portineria Tubificio,40.513199,17.221204,bus,2,26,12
+mdb-2021,STP Brindisi,582,Taranto - Vestas,40.506037,17.228255,bus,2,15,8
+mdb-2021,STP Brindisi,583,Torchiarolo - Via Brindisi N. 75,40.486632,18.048357,bus,2,15,3
+mdb-2021,STP Brindisi,584,Torchiarolo - Via Brindisi n°54,40.486395,18.048682,bus,3,25,3
+mdb-2021,STP Brindisi,585,Torchiarolo - Via C. Colombo - Capolinea-Villetta Padre Pio,40.480546,18.05522,bus,3,35,6
+mdb-2021,STP Brindisi,586,Torchiarolo - Via Leopardi - Incrocio Via isonzo,40.480532,18.052045,bus,2,15,3
+mdb-2021,STP Brindisi,587,Torchiarolo - Via Leopardi - Inc. Via Kennedy - Di Fronte,40.482296,18.050314,bus,3,25,3
+mdb-2021,STP Brindisi,588,Torchiarolo - Via Leopardi - Incrocio Via Caneva - Di Fronte,40.484364,18.048129,bus,3,25,3
+mdb-2021,STP Brindisi,589,Torre S. Susanna - Largo Colonna n. 10,40.463766,17.740752,bus,1,0,0
+mdb-2021,STP Brindisi,59,Brindisi - centro commerciale Decathlon dir. Sant'Elia,40.62346,17.91088,bus,1,0,4
+mdb-2021,STP Brindisi,590,Torre S. Susanna - Via Galaso n. 76,40.465436,17.741858,bus,1,0,0
+mdb-2021,STP Brindisi,591,Torre S. Susanna - Via Galliano n. 29,40.462938,17.73674,bus,1,0,0
+mdb-2021,STP Brindisi,592,Torre S. Susanna - Via Muscogiuri n°87,40.460847,17.741616,bus,2,10,6
+mdb-2021,STP Brindisi,593,Torre S. Susanna - Via Muscogiuri n°3,40.460744,17.736443,bus,2,10,6
+mdb-2021,STP Brindisi,594,Torre S. Susanna - Via Oria - Carabinieri - Di fronte,40.463855,17.735055,bus,2,10,6
+mdb-2021,STP Brindisi,595,Torre S. Susanna - Via Oria - Carabinieri,40.463855,17.735055,bus,2,5,3
+mdb-2021,STP Brindisi,596,Torre S. Susanna - S. P. 82 - Torre-Oria - Dir. Oria,40.468151,17.722981,bus,1,5,3
+mdb-2021,STP Brindisi,597,Torre S. Susanna - S. P. 82 - Torre-Oria - Dir. Torre,40.468151,17.722981,bus,1,5,3
+mdb-2021,STP Brindisi,598,Torre S. Susanna - Via Prov. per Erchie n°119 dir. Torre,40.455084,17.735935,bus,1,1,0
+mdb-2021,STP Brindisi,599,Torre S. Susanna - Via Prov. per Erchie n°80,40.462316,17.736152,bus,1,1,0
+mdb-2021,STP Brindisi,6,Brindisi - via Provinciale per Lecce ang. via Spalato,40.631489,17.946145,bus,3,15,9
+mdb-2021,STP Brindisi,60,Brindisi - centro commerciale Decathlon dir. Ospedale,40.62345,17.9109,bus,1,0,4
+mdb-2021,STP Brindisi,600,Torre S. Susanna - Via Prov. per Erchie n°63 - dir Torre,40.460883,17.736174,bus,2,9,6
+mdb-2021,STP Brindisi,601,Torre S. Susanna - Via Prov. per Erchie n°68 - dir Erchie,40.457553,17.735945,bus,2,9,6
+mdb-2021,STP Brindisi,602,Torre S. Susanna - Via Prov per Erchie n°115,40.457259,17.736043,bus,1,4,3
+mdb-2021,STP Brindisi,603,Torre S. Susanna - Via San Rocco n°48,40.467206,17.741578,bus,1,0,0
+mdb-2021,STP Brindisi,604,Torre S. Susanna - Via Tagliamento n. 5,40.469188,17.741715,bus,2,10,6
+mdb-2021,STP Brindisi,605,Torre S. Susanna - Via Tevere n°1,40.463656,17.744741,bus,2,10,6
+mdb-2021,STP Brindisi,606,Torre S. Susanna - Via Tevere n°26,40.461072,17.743269,bus,2,10,6
+mdb-2021,STP Brindisi,607,Torre S. Susanna - Via P. Togliatti n°83,40.469245,17.735624,bus,2,10,6
+mdb-2021,STP Brindisi,608,Torre S. Susanna - Via P. Togliatti n°5,40.464867,17.732993,bus,2,11,6
+mdb-2021,STP Brindisi,609,Torre S. Susanna - Via Papa Giovanni XXIII N.15,40.465196,17.744673,bus,2,10,6
+mdb-2021,STP Brindisi,61,Brindisi - centro commerciale Le Colonne,40.617978,17.902554,bus,1,0,8
+mdb-2021,STP Brindisi,610,Villa Castelli - C.da Antoglia - Direzione Francavilla,40.560737,17.490423,bus,1,13,3
+mdb-2021,STP Brindisi,611,Villa Castelli - C.da Antoglia - Direzione Villa Castelli,40.560737,17.490423,bus,1,19,3
+mdb-2021,STP Brindisi,612,Villa Castelli - Via Ceglie - Ufficio Postale - N. 89,40.584555,17.475805,bus,2,14,3
+mdb-2021,STP Brindisi,613,Villa Castelli - Via Ceglie - Ufficio Postale,40.584555,17.475805,bus,1,19,3
+mdb-2021,STP Brindisi,614,Villa Castelli - Via Prov. Francavilla -SP50,40.572288,17.479205,bus,1,13,3
+mdb-2021,STP Brindisi,615,Villa Castelli - Via Prov. Francavilla - N. 7,40.576796,17.475254,bus,1,19,3
+mdb-2021,STP Brindisi,616,Villa Castelli - Chiesa Nuova - Di fronte n. 18,40.581373,17.475846,bus,1,13,3
+mdb-2021,STP Brindisi,617,Villa Castelli - Chiesa Nuova n. 20,40.581373,17.475846,bus,1,19,3
+mdb-2021,STP Brindisi,618,Villa Castelli - C.da Tagliavanti - Direzione Francavilla,40.558332,17.500936,bus,1,13,3
+mdb-2021,STP Brindisi,619,Villa Castelli - C.da Tagliavanti - Direzione Villa Castelli,40.558332,17.500936,bus,1,19,3
+mdb-2021,STP Brindisi,62,Brindisi - via degli Oleandri ang. via dei Platani,40.608808,17.952946,bus,1,2,0
+mdb-2021,STP Brindisi,620,Fasano - Stazione FF.SS.,40.851967,17.385913,bus,1,27,0
+mdb-2021,STP Brindisi,621,Fasano - corso Garibaldi ang. via Bianco,40.835804,17.362645,bus,2,17,3
+mdb-2021,STP Brindisi,622,Fasano - corso Garibaldi ang. via Ristori,40.835842,17.362552,bus,2,16,3
+mdb-2021,STP Brindisi,623,Fasano - viale della Resistenza (Villa Comunale),40.833064,17.359556,bus,3,30,5
+mdb-2021,STP Brindisi,624,Fasano - via Roma ang. via Giacomo Brodolini,40.833987,17.365527,bus,4,31,6
+mdb-2021,STP Brindisi,625,Fasano - via Roma ang. via Falcolini (Polizia Stradale),40.833179,17.367088,bus,3,23,6
+mdb-2021,STP Brindisi,626,Fasano - via dell'Artigianato ang. via Enrico Mattei,40.832855,17.363288,bus,3,25,4
+mdb-2021,STP Brindisi,627,Fasano - via Virgilio ang. via Santa Margherita,40.830983,17.363462,bus,3,25,4
+mdb-2021,STP Brindisi,628,Fasano - S.P.4 dir. Stazione,40.842801,17.375857,bus,1,14,0
+mdb-2021,STP Brindisi,629,Fasano - Ipermercato Conforama dir. Fasano,40.839894,17.376655,bus,1,13,0
+mdb-2021,STP Brindisi,63,Brindisi - SS16 civ.21 dir. Brindisi,40.602155,17.956606,bus,1,2,0
+mdb-2021,STP Brindisi,630,Francavilla F.na - Ospedale Camberlingo,40.539666,17.578784,bus,1,15,0
+mdb-2021,STP Brindisi,631,Francavilla F.na - via G. di Vagno ang. via Lupo,40.532841,17.578102,bus,3,29,3
+mdb-2021,STP Brindisi,632,Francavilla F.na - via San Francesco ang. via Conciliazione,40.528265,17.578346,bus,4,42,11
+mdb-2021,STP Brindisi,633,Francavilla F.na - via San Francesco ang. via Quinto Ennio,40.525888,17.588631,bus,4,43,7
+mdb-2021,STP Brindisi,634,Francavilla F.na - via Capitano di Castri ang.vico Battaglia,40.526966,17.588361,bus,3,16,0
+mdb-2021,STP Brindisi,635,Francavilla F.na - via Baracca ang. via Fabio Filzi,40.529407,17.586485,bus,3,16,0
+mdb-2021,STP Brindisi,636,Francavilla F.na - viale G. Abbadessa ang. via Ugo la Malfa,40.531094,17.603268,bus,1,2,0
+mdb-2021,STP Brindisi,637,Francavilla F.na - viale G. Abbadessa ang. via dalla Chiesa,40.531475,17.596232,bus,2,7,3
+mdb-2021,STP Brindisi,638,Francavilla F.na - via San Lorenzo ang. via Pompeo Pisciotta,40.532239,17.591351,bus,1,3,3
+mdb-2021,STP Brindisi,639,Francavilla F.na - via San Lorenzo ang. via Trieste,40.532336,17.589706,bus,1,3,3
+mdb-2021,STP Brindisi,64,Brindisi - SS16 civ.29 dir. Brindisi,40.597718,17.958217,bus,1,2,0
+mdb-2021,STP Brindisi,640,Francavilla F.na - via San Lorenzo ang. via Flora Francesco,40.532472,17.587301,bus,2,5,3
+mdb-2021,STP Brindisi,641,Francavilla F.na - via San Francesco ang. via Marrucci,40.527579,17.581639,bus,4,34,7
+mdb-2021,STP Brindisi,642,Francavilla F.na - via San Francesco ang. via G. Di Summa,40.528279,17.578623,bus,3,32,11
+mdb-2021,STP Brindisi,643,Francavilla F.na - via Carella ang. via Occhi Bianchi,40.52972,17.576259,bus,2,22,0
+mdb-2021,STP Brindisi,644,Francavilla F.na - via San Vito ang. via Confalonieri,40.532985,17.58619,bus,2,10,0
+mdb-2021,STP Brindisi,645,Lecce - viale Porta d'Europa ang. via Indino,40.362066,18.168395,bus,1,18,0
+mdb-2021,STP Brindisi,646,Lecce - viale della Repubblica dir. Ecotekne,40.355912,18.15265,bus,1,13,0
+mdb-2021,STP Brindisi,647,Lecce - via Massaglia ang. viale Grassi,40.34735,18.154147,bus,1,6,0
+mdb-2021,STP Brindisi,648,Lecce - Ecotekne,40.335338,18.111255,bus,1,13,0
+mdb-2021,STP Brindisi,649,Brindisi - Casale - Via Ruta - Via Amalfi2,40.64545,17.936128,bus,4,14,0
+mdb-2021,STP Brindisi,65,Brindisi - SS16 civ.48 dir. Tuturano,40.587894,17.961592,bus,1,2,0
+mdb-2021,STP Brindisi,650,Brindisi -,40.635698,17.940756,bus,9,62,4
+mdb-2021,STP Brindisi,651,Brindisi - Via Cristoforo Colombo 130,40.637882,17.93858,bus,2,4,0
+mdb-2021,STP Brindisi,652,Brindisi - Piazza Curtatone - Direzione S. Chiara,40.627457,17.9252,bus,4,18,4
+mdb-2021,STP Brindisi,653,Brindisi - Viale S.G.Bosco - di fr. Sc.Marco Pacuvio,40.62561,17.92842,bus,5,16,3
+mdb-2021,STP Brindisi,654,Brindisi - Via Appia - Focolare - Ospedale,40.625576,17.918698,bus,8,53,7
+mdb-2021,STP Brindisi,655,Brindisi - Via Bastioni San Giacomo1,40.631711,17.943194,bus,8,64,10
+mdb-2021,STP Brindisi,656,Brindisi - Statale 16 - Brancasi - Dir. S. Vito,40.64813,17.86664,bus,4,49,14
+mdb-2021,STP Brindisi,657,Brindisi - Enichem - Capolinea,40.64365,17.99088,bus,4,34,24
+mdb-2021,STP Brindisi,658,Brindisi - Viale E. Fermi - Enel - Direzione Centro,40.63954,17.97882,bus,4,31,24
+mdb-2021,STP Brindisi,659,Brindisi - Viale E. Fermi - Enel - Direzione Z.I.,40.63965,17.97902,bus,1,1,0
+mdb-2021,STP Brindisi,66,Brindisi - SS16 civ.48 dir. Brindisi,40.587773,17.961761,bus,1,2,0
+mdb-2021,STP Brindisi,660,Brindisi - Viale E. Fermi - Rondò - Dir. Z.I. - di fr. Palma,40.63665,17.97455,bus,4,17,12
+mdb-2021,STP Brindisi,661,Brindisi - Viale E.Fermi - Off. Ciracì,40.63822,17.97695,bus,4,22,12
+mdb-2021,STP Brindisi,662,Brindisi - Via per Pandi - Mobil Plastic,40.63391,17.97786,bus,4,17,12
+mdb-2021,STP Brindisi,663,Brindisi - strada per Pandi (Jindal Films),40.63412,17.97788,bus,4,22,12
+mdb-2021,STP Brindisi,664,Brindisi - Via per Pandi - Alfer,40.62873,17.98046,bus,4,17,12
+mdb-2021,STP Brindisi,665,Brindisi - strada per Pandi (Alfer),40.62897,17.98052,bus,4,22,12
+mdb-2021,STP Brindisi,666,Brindisi - Viale E.Fermi - Taf - Direzione Brindisi,40.63016,17.96422,bus,4,19,12
+mdb-2021,STP Brindisi,667,Brindisi - Viale E.Fermi - Taf - Direzione Z.I.,40.63063,17.96518,bus,4,17,12
+mdb-2021,STP Brindisi,668,Brindisi - Viale E.Fermi - Progresso e Lavoro - Direzione Br,40.63474,17.97136,bus,4,19,12
+mdb-2021,STP Brindisi,669,Brindisi - Viale E. Fermi - Progresso e Lavoro - Dir. Z.I.,40.63453,17.97124,bus,4,17,12
+mdb-2021,STP Brindisi,67,Brindisi - SS16 civ.54 dir. Brindisi,40.585186,17.962802,bus,1,2,0
+mdb-2021,STP Brindisi,670,Brindisi - Polymer,40.62469,17.99002,bus,4,36,24
+mdb-2021,STP Brindisi,671,Brindisi - Viale E. Fermi - Himont - Direzione Brindisi,40.64439,17.98901,bus,4,31,24
+mdb-2021,STP Brindisi,672,Brindisi - Viale E. Fermi - Himont - Direzione Z.I.,40.64413,17.98865,bus,4,34,24
+mdb-2021,STP Brindisi,673,Brindisi - Viale E. Fermi - Dopolavoro - Direzione Brindisi,40.64272,17.9858,bus,4,31,24
+mdb-2021,STP Brindisi,674,Mesagne - via Antonucci dir. via San Pancrazio,40.551448,17.813675,bus,3,32,4
+mdb-2021,STP Brindisi,675,Mesagne - via Antonucci dir. via San Donaci,40.5514,17.813911,bus,3,36,4
+mdb-2021,STP Brindisi,676,Mesagne - centro commerciale AppiAntica dir. Brindisi,40.579819,17.838961,bus,4,37,4
+mdb-2021,STP Brindisi,677,Mesagne - centro commerciale AppiAntica dir. Mesagne,40.579932,17.839019,bus,2,0,4
+mdb-2021,STP Brindisi,678,Mesagne - centro commerciale AppiAntica - via Murri,40.580641,17.834199,bus,2,0,4
+mdb-2021,STP Brindisi,679,Mesagne - centro commerciale AppiAntica - via Murri dir. BR,40.580605,17.8344,bus,1,24,4
+mdb-2021,STP Brindisi,68,Brindisi - SS16 civ.56 dir. Brindisi,40.582584,17.963824,bus,1,2,0
+mdb-2021,STP Brindisi,680,Mesagne - via Brindisi ang. via Giolitti,40.566152,17.817119,bus,3,2,4
+mdb-2021,STP Brindisi,681,Mesagne - via Brindisi dir. Mesagne,40.56605,17.816875,bus,4,5,4
+mdb-2021,STP Brindisi,682,Mesagne - via Brindisi ang. via Epifanio Ferdinando,40.562421,17.810666,bus,6,44,8
+mdb-2021,STP Brindisi,683,Mesagne - via Maja Materdona ang. via Solferino,40.557666,17.813549,bus,3,36,4
+mdb-2021,STP Brindisi,684,Mesagne - via Maja Materdona ang. via Morgese,40.55768,17.817043,bus,3,36,4
+mdb-2021,STP Brindisi,685,Mesagne - via San Donaci ang. via Torino,40.554727,17.811488,bus,3,32,4
+mdb-2021,STP Brindisi,686,Mesagne - via San Donaci ang. via Storni,40.555549,17.810679,bus,3,36,4
+mdb-2021,STP Brindisi,687,Mesagne - via San Donaci ang. via XXV aprile,40.552572,17.813873,bus,3,32,4
+mdb-2021,STP Brindisi,688,Mesagne - via San Donaci ang. via Novara,40.552857,17.813678,bus,3,36,4
+mdb-2021,STP Brindisi,689,Mesagne - strada comunale Vecchia Ceglie,40.56602,17.787477,bus,2,4,4
+mdb-2021,STP Brindisi,69,Brindisi - SS16 ang. str. Flaminio dir. Brindisi,40.574352,17.96706,bus,1,2,0
+mdb-2021,STP Brindisi,690,Mesagne - strada comunale Vecchia Ceglie ang. via Cellini,40.56435,17.792453,bus,2,11,4
+mdb-2021,STP Brindisi,691,Mesagne - via Melissa Bassi,40.556532,17.808438,bus,2,25,4
+mdb-2021,STP Brindisi,692,Mesagne - viale Indipendenza ang. via Crispi,40.561155,17.816879,bus,1,24,4
+mdb-2021,STP Brindisi,693,Mesagne - viale Indipendenza ang. via Tevere,40.559037,17.818429,bus,1,24,4
+mdb-2021,STP Brindisi,694,Mesagne - viale Indipendenza ang. via Brindisi,40.56454,17.814872,bus,4,38,4
+mdb-2021,STP Brindisi,695,Mesagne - via Foggia ang. via Catania,40.550071,17.811241,bus,2,25,4
+mdb-2021,STP Brindisi,696,Mesagne - via Foggia ang. via Monte Bianco,40.549962,17.807419,bus,2,25,4
+mdb-2021,STP Brindisi,697,Mesagne - via Brindisi - Cimitero,40.563849,17.81307,bus,6,44,8
+mdb-2021,STP Brindisi,698,Mesagne - via Marconi ang. via Gramsci,40.559232,17.792092,bus,1,5,0
+mdb-2021,STP Brindisi,699,Mesagne - via Marconi ang. via Mameli,40.559922,17.800428,bus,5,51,12
+mdb-2021,STP Brindisi,7,Brindisi - via Cattaneo dir. centro,40.625867,17.929192,bus,8,108,8
+mdb-2021,STP Brindisi,70,Brindisi - SS16 civ.72 dir. Brindisi,40.569652,17.96894,bus,1,2,0
+mdb-2021,STP Brindisi,700,Mesagne - via Marconi ang. via Cadore,40.559675,17.797734,bus,5,51,12
+mdb-2021,STP Brindisi,701,Mesagne - via Marconi ang. via Galvani,40.559465,17.795813,bus,5,51,12
+mdb-2021,STP Brindisi,702,Francavilla F.na - Via Abbadessa - Chiesa,40.531502,17.594804,bus,2,6,3
+mdb-2021,STP Brindisi,703,Francavilla F.na - Via Di Vagno n°168,40.529336,17.577944,bus,3,29,3
+mdb-2021,STP Brindisi,704,Francavilla F.na - Via S. Francesco n°152,40.528278,17.578634,bus,4,34,7
+mdb-2021,STP Brindisi,705,Mesagne - Via Arco Ferraro - civ. 18,40.555687,17.807536,bus,1,14,0
+mdb-2021,STP Brindisi,706,Mesagne - Via Arco Ferraro - civ. 90,40.556356,17.804681,bus,1,14,0
+mdb-2021,STP Brindisi,707,Mesagne - Via Brindisi 110 dir. Brindisi,40.563319,17.812203,bus,5,24,8
+mdb-2021,STP Brindisi,708,Mesagne - Via Brindisi 111 dir. Mesagne,40.563339,17.811944,bus,2,20,3
+mdb-2021,STP Brindisi,709,Mesagne - Via Brindisi - di fr. Cimitero,40.56414,17.813673,bus,5,24,8
+mdb-2021,STP Brindisi,71,Brindisi - SS16 ang. SC27 - Masseria San Paolo dir. Brindisi,40.562729,17.971593,bus,1,2,0
+mdb-2021,STP Brindisi,710,Mesagne - Via Carmine,40.56184,17.802921,bus,2,3,0
+mdb-2021,STP Brindisi,711,Cittadella della ricerca ( SS 7 ) - Cittadella della ricerca,40.58628,17.850607,bus,7,76,6
+mdb-2021,STP Brindisi,712,Mesagne - Via Foggia - civico 62,40.549991,17.807685,bus,1,14,0
+mdb-2021,STP Brindisi,713,Mesagne - Via Foggia - civico 14,40.550132,17.8116,bus,1,14,0
+mdb-2021,STP Brindisi,714,Mesagne - via Malvindi,40.556786,17.810801,bus,3,36,4
+mdb-2021,STP Brindisi,715,Mesagne - Via Marconi-Caserma dei Carabinieri,40.559937,17.800448,bus,5,46,7
+mdb-2021,STP Brindisi,716,Mesagne - Via Marconi-civ. 150,40.5597,17.797835,bus,4,45,7
+mdb-2021,STP Brindisi,717,Mesagne - Via Marconi 186,40.559535,17.795367,bus,4,45,7
+mdb-2021,STP Brindisi,718,Mesagne - via Manfredi Svevo ang. via Marconi,40.560349,17.806581,bus,3,57,8
+mdb-2021,STP Brindisi,719,Mesagne - via Manfredi Svevo ang. via dei Musciacchi,40.558448,17.80797,bus,3,57,8
+mdb-2021,STP Brindisi,72,Brindisi - SP81 ang. via Negramaro dir. Brindisi,40.550017,17.974736,bus,1,2,0
+mdb-2021,STP Brindisi,720,Mesagne - via Gualtiero D'Ocra - Ufficio Postale,40.556632,17.809956,bus,3,32,4
+mdb-2021,STP Brindisi,721,Mesagne - piazza Raffaello,40.561167,17.797009,bus,2,16,8
+mdb-2021,STP Brindisi,722,Mesagne - Via Romagna- civ. 14,40.5573,17.801798,bus,1,14,0
+mdb-2021,STP Brindisi,723,Mesagne - via San Pancrazio ang. via Antonucci,40.551395,17.811637,bus,1,0,4
+mdb-2021,STP Brindisi,724,Mesagne - Via Torre S.Susanna - civ.197 (Chiesa),40.553367,17.807297,bus,1,14,0
+mdb-2021,STP Brindisi,725,Mesagne - via Torre S.Susanna ang. via Machiavelli,40.553312,17.807272,bus,2,25,4
+mdb-2021,STP Brindisi,726,Mesagne - via Torre S.Susanna ang. via San Filippo Neri,40.548483,17.806116,bus,1,0,4
+mdb-2021,STP Brindisi,727,Mesagne - Villa Comunale - Direzione Brindisi,40.56031,17.8066,bus,6,28,8
+mdb-2021,STP Brindisi,728,Mesagne - Villa Comunale - Direzione Latiano,40.560588,17.806711,bus,3,29,7
+mdb-2021,STP Brindisi,729,Ostuni - Via Giovanni XXIII (di fr. Esso),40.726311,17.579406,bus,3,0,1
+mdb-2021,STP Brindisi,73,Brindisi - SP81 ang. via delle Mandorle dir. Brindisi,40.548858,17.968841,bus,1,2,0
+mdb-2021,STP Brindisi,730,Ostuni - Via Giovanni XXIII - Distr. Esso,40.726357,17.579347,bus,3,0,1
+mdb-2021,STP Brindisi,731,Ostuni - Via Nobile - Liceo Scientifico,40.723233,17.579343,bus,2,1,2
+mdb-2021,STP Brindisi,732,Ostuni - Via Verona - Di fronte n. 11,40.723056,17.581943,bus,2,1,2
+mdb-2021,STP Brindisi,733,Ostuni - Via Verona - Supermercato C3,40.723331,17.583055,bus,2,2,2
+mdb-2021,STP Brindisi,734,Ostuni - largo Falcone,40.727491,17.570946,bus,6,4,0
+mdb-2021,STP Brindisi,735,Ostuni - viale dello Sport,40.722487,17.578467,bus,8,120,18
+mdb-2021,STP Brindisi,736,Ostuni - Istituto Agrario,40.743062,17.571715,bus,3,5,0
+mdb-2021,STP Brindisi,737,Ostuni - Cimitero,40.741151,17.572917,bus,3,4,0
+mdb-2021,STP Brindisi,738,Ostuni - via degli Emigranti ang. via dei Calzolai,40.722044,17.573839,bus,8,48,5
+mdb-2021,STP Brindisi,739,Ostuni - via degli Emigranti,40.722557,17.572904,bus,8,46,5
+mdb-2021,STP Brindisi,74,Brindisi - Tuturano - SP81 - Cimitero dir. Brindisi,40.547352,17.961338,bus,1,2,0
+mdb-2021,STP Brindisi,740,Ostuni - via Avv. D. Cirignola ang. via Livio Massari,40.72157,17.575422,bus,7,51,5
+mdb-2021,STP Brindisi,741,Ostuni - via Avv. D. Cirignola ang. via Danese,40.721762,17.575972,bus,8,43,5
+mdb-2021,STP Brindisi,742,Ostuni - via Prof. Domenico Silletti - Monnet,40.72183,17.583355,bus,4,40,4
+mdb-2021,STP Brindisi,743,Ostuni - via Prof. Domenico Silletti ang. via Tanzarella,40.721877,17.583546,bus,4,40,4
+mdb-2021,STP Brindisi,744,Ostuni - via Rodio - Biblioteca Comunale,40.728202,17.572198,bus,3,8,2
+mdb-2021,STP Brindisi,745,Ostuni - via Rodio ang. largo Falcone,40.728283,17.571526,bus,4,11,2
+mdb-2021,STP Brindisi,746,Ostuni - via Pola - Barnaba,40.728102,17.573405,bus,5,6,1
+mdb-2021,STP Brindisi,747,Ostuni - via Pola ang. via Carlo Alberto,40.728107,17.57363,bus,5,1,1
+mdb-2021,STP Brindisi,748,Ostuni - piazza Italia - Pessina,40.726589,17.577614,bus,6,1,1
+mdb-2021,STP Brindisi,749,Ostuni - piazza Italia ang. via Luisa Sanfelice,40.726442,17.577737,bus,6,6,1
+mdb-2021,STP Brindisi,75,Brindisi - Tuturano - SP81 ang. via Catalani dir. Brindisi,40.546304,17.956026,bus,1,2,0
+mdb-2021,STP Brindisi,750,Ostuni - via Rodio ang. viale Aldo Moro,40.72813,17.556933,bus,2,20,3
+mdb-2021,STP Brindisi,751,Ostuni - via Rodio ang. via Angelo Solari,40.72808,17.568785,bus,2,21,3
+mdb-2021,STP Brindisi,752,Ostuni - via Fogazzaro ang. via Pesaro,40.725609,17.582232,bus,3,5,0
+mdb-2021,STP Brindisi,753,Ostuni - via Fogazzaro - Chiesa,40.725625,17.58217,bus,3,1,0
+mdb-2021,STP Brindisi,754,Ostuni - via San Giovanni Bosco ang. via Petraroli,40.724767,17.587751,bus,4,46,6
+mdb-2021,STP Brindisi,755,Ostuni - via San Giovanni Bosco ang. via Lotesoriere,40.725031,17.587337,bus,4,43,6
+mdb-2021,STP Brindisi,756,Ostuni - corso Mazzini (Monte Sarago),40.732321,17.56919,bus,4,12,3
+mdb-2021,STP Brindisi,757,Ostuni - corso Mazzini ang. via Tenente Specchia,40.732265,17.569462,bus,3,8,3
+mdb-2021,STP Brindisi,758,Ostuni - viale Aldo Moro ang. largo Falcone,40.727542,17.570797,bus,8,60,5
+mdb-2021,STP Brindisi,759,Ostuni - viale Aldo Moro ang. piazza I Maggio,40.727248,17.57047,bus,5,30,5
+mdb-2021,STP Brindisi,76,Brindisi - Tuturano - via Stazione ang. via Gigante,40.545537,17.951726,bus,1,0,0
+mdb-2021,STP Brindisi,760,Ostuni - SP 20 - villa Nazareth,40.737046,17.573716,bus,1,1,0
+mdb-2021,STP Brindisi,761,Ostuni - SS16 dir. Carovigno,40.722961,17.599343,bus,4,46,6
+mdb-2021,STP Brindisi,762,Ostuni - SS16 dir. Carovigno - Milfer,40.722155,17.60167,bus,4,43,6
+mdb-2021,STP Brindisi,763,Ostuni - SS16 ang. via Verona - Villa Specchia,40.724433,17.595157,bus,4,43,6
+mdb-2021,STP Brindisi,764,Ostuni - SS16 dir. Carovigno - Villa Specchia,40.724131,17.595767,bus,4,46,6
+mdb-2021,STP Brindisi,765,Ostuni - SP 20 incr. Cimitero dir. Ostuni,40.741035,17.572582,bus,3,4,0
+mdb-2021,STP Brindisi,766,Ostuni - via Giuseppe di Vittorio ang. via Cisaria,40.727352,17.573401,bus,1,1,0
+mdb-2021,STP Brindisi,767,San Pancrazio Salentino - via Verga ang. via Pascoli,40.421563,17.847004,bus,1,1,0
+mdb-2021,STP Brindisi,768,San Pancrazio Salentino - corso Umberto I ang. via Fontana,40.417717,17.84092,bus,1,1,0
+mdb-2021,STP Brindisi,769,San Pancrazio Salentino - piazza Umberto I ang. viale Grassi,40.418464,17.839175,bus,4,22,6
+mdb-2021,STP Brindisi,77,Brindisi - Tuturano - via Stazione ang. via Boito,40.545472,17.951774,bus,2,2,0
+mdb-2021,STP Brindisi,770,San Pancrazio Salentino - via Taranto ang. via Duca d'Aosta,40.418128,17.833457,bus,1,1,0
+mdb-2021,STP Brindisi,771,San Pancrazio Salentino - via Taranto ang. via Fermi,40.417979,17.831427,bus,1,1,0
+mdb-2021,STP Brindisi,772,San Pietro Vernotico - piazza Madonna dei Fiori,40.498604,17.99158,bus,3,35,0
+mdb-2021,STP Brindisi,773,San Pietro Vernotico - via Rieti ang. via Brindisi,40.497871,17.994689,bus,3,10,0
+mdb-2021,STP Brindisi,774,San Pietro Vernotico - piazza Regina Margherita,40.486183,17.996454,bus,3,30,0
+mdb-2021,STP Brindisi,775,San Pietro Vernotico - via Mesagne ang. via Fermi,40.490738,17.989613,bus,4,31,1
+mdb-2021,STP Brindisi,776,San Pietro Vernotico - via Rizzo ang. via Parenzo,40.481525,17.999083,bus,3,30,0
+mdb-2021,STP Brindisi,777,San Pietro Vernotico - viale degli Studi ang. via Campi,40.481409,18.001789,bus,5,30,0
+mdb-2021,STP Brindisi,778,San Pietro Vernotico - via Pola ang. via Lecce,40.482409,18.003486,bus,1,6,0
+mdb-2021,STP Brindisi,779,San Pietro Vernotico - via Lecce (Fontana Libertà),40.485014,18.001676,bus,4,19,0
+mdb-2021,STP Brindisi,78,Brindisi - Tuturano - via Stazione ang. via Rossini,40.545008,17.949392,bus,1,2,0
+mdb-2021,STP Brindisi,780,San Pietro Vernotico - piazzale Stazione,40.489468,18.000138,bus,5,69,5
+mdb-2021,STP Brindisi,781,San Pietro Vernotico - via Mesagne ang. via S.Pietro,40.487508,17.995024,bus,4,29,1
+mdb-2021,STP Brindisi,782,San Pietro Vernotico - via Mare ang. via Albatros,40.496506,18.002526,bus,2,1,0
+mdb-2021,STP Brindisi,783,Torchiarolo - via Unità d'Italia - Campo Sportivo,40.479115,18.055868,bus,2,8,0
+mdb-2021,STP Brindisi,784,Torchiarolo - via Leopardi ang. Lo Marchese,40.480821,18.05191,bus,3,32,3
+mdb-2021,STP Brindisi,785,Torchiarolo - via Leopardi ang. via Kennedy,40.482239,18.050392,bus,2,18,3
+mdb-2021,STP Brindisi,786,Torchiarolo - via Leopardi ang. via Brindisi,40.486004,18.045992,bus,2,18,3
+mdb-2021,STP Brindisi,787,Brindisi - Via Brin - Collegio Navale,40.64498,17.93347,bus,1,1,0
+mdb-2021,STP Brindisi,788,Brindisi - via Benedetto Brin ang. via Ruggero de Simone,40.645005,17.93343,bus,7,24,0
+mdb-2021,STP Brindisi,789,Brindisi - Statale 16 - Cantina Sociale - Dir. Brindisi,40.55507,17.974181,bus,1,2,0
+mdb-2021,STP Brindisi,79,Brindisi - Tuturano - via Giuseppe Verdi,40.545621,17.948858,bus,1,0,0
+mdb-2021,STP Brindisi,790,Brindisi - Statale 16 - s.n.c. - Dir. Brindisi,40.579067,17.965229,bus,1,2,0
+mdb-2021,STP Brindisi,791,Francavilla F.na - Via Abbadessa - Scuole Elementari - Di Fr,40.53119,17.59897,bus,1,2,0
+mdb-2021,STP Brindisi,792,Francavilla F.na - Via Abbadessa - Scuole Elementari,40.53119,17.59897,bus,1,2,0
+mdb-2021,STP Brindisi,793,Francavilla F.na - Via Renato Imperiali n°103,40.532738,17.575444,bus,2,22,0
+mdb-2021,STP Brindisi,794,Lecce - Piazzale Rudiae,40.347804,18.159674,bus,1,12,0
+mdb-2021,STP Brindisi,795,Mesagne - via Marconi ang. via Gramsci,40.559232,17.792092,bus,2,38,8
+mdb-2021,STP Brindisi,796,Mesagne - via Salvo d'Acquisto,40.552964,17.809379,bus,1,0,4
+mdb-2021,STP Brindisi,797,Mesagne - Via S.Vito 2,40.561168,17.807524,bus,1,2,0
+mdb-2021,STP Brindisi,798,San Vito dei N.nni - Via Milo 16,40.652429,17.710808,bus,1,1,0
+mdb-2021,STP Brindisi,8,Brindisi - via del Lavoro ang. via Tacito,40.637031,17.92526,bus,1,1,0
+mdb-2021,STP Brindisi,80,Brindisi - Tuturano - via Vittorio Emanuele ang. via Verdi,40.545348,17.946934,bus,1,11,0
+mdb-2021,STP Brindisi,81,Brindisi - via Enrico Fermi 1 dir. Z.I.,40.632447,17.954768,bus,4,17,12
+mdb-2021,STP Brindisi,82,Brindisi - via Angelo Titi - GE Avio,40.636042,17.954536,bus,4,36,24
+mdb-2021,STP Brindisi,83,Brindisi - via Angelo Titi ang. strada delle Bocce,40.63884,17.9548,bus,4,36,24
+mdb-2021,STP Brindisi,84,Brindisi - via Maestri del Lavoro (Leonardo SpA),40.67229,17.9168,bus,2,8,6
+mdb-2021,STP Brindisi,85,Brindisi - SS16 Caserma Carlotto dir. Brindisi,40.648107,17.866851,bus,4,46,14
+mdb-2021,STP Brindisi,86,Brindisi - SS16 1 dir. Brindisi,40.647115,17.882101,bus,4,45,14
+mdb-2021,STP Brindisi,87,Brindisi - SS16 3 dir. Brindisi,40.646098,17.896934,bus,4,45,14
+mdb-2021,STP Brindisi,88,Brindisi - via Provinciale San Vito ang. via Parigi,40.644598,17.919455,bus,10,49,14
+mdb-2021,STP Brindisi,89,Brindisi - via Provinciale San Vito ang. via Egnazia,40.644667,17.919694,bus,11,109,13
+mdb-2021,STP Brindisi,9,Brindisi - via Provinciale San Vito ang. via Ariete,40.63774,17.93109,bus,10,95,7
+mdb-2021,STP Brindisi,90,Brindisi - via Napoli ang. via Primo Longobardo,40.644927,17.937847,bus,7,34,0
+mdb-2021,STP Brindisi,91,Carovigno - via Santa Sabina ang. via Scrascia,40.706011,17.653178,bus,2,16,0
+mdb-2021,STP Brindisi,92,Carovigno - via Santa Sabina ang. via Trisolini,40.705943,17.653245,bus,3,17,0
+mdb-2021,STP Brindisi,93,Carovigno - via Santa Sabina ang. via Labriola,40.708461,17.662609,bus,2,16,0
+mdb-2021,STP Brindisi,94,Carovigno - via Santa Sabina ang. via Confalonieri,40.708494,17.662502,bus,3,24,0
+mdb-2021,STP Brindisi,95,Carovigno - via Santa Sabina ang. via Grieco,40.704686,17.663613,bus,2,16,0
+mdb-2021,STP Brindisi,96,Carovigno - via Santa Sabina ang. via Damiano Chiesa,40.70467,17.663467,bus,3,24,0
+mdb-2021,STP Brindisi,97,Carovigno - corso Umberto I ang. via Matilde Serao,40.704655,17.654184,bus,5,50,6
+mdb-2021,STP Brindisi,98,Carovigno - corso Umberto I ang. via Ugo Betti,40.704662,17.654401,bus,5,54,6
+mdb-2021,STP Brindisi,99,Carovigno - corso Umberto I ang. via Fiore,40.702673,17.660122,bus,5,46,6

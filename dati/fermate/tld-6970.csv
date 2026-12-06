@@ -1,0 +1,774 @@
+id_feed,gestore,id_fermata,nome,lat,lon,mezzi,linee,partenze_feriale,partenze_domenica
+tld-6970,Autolinee Toscane - Urbano Pisa,CAS001_600,Cascina Centro,43.675264,10.550567,bus,1,94,40
+tld-6970,Autolinee Toscane - Urbano Pisa,CAS002_600,Cascina Russoli 2,43.676651,10.546547,bus,1,65,33
+tld-6970,Autolinee Toscane - Urbano Pisa,CAS029_600,Navacchio 2,43.687183,10.486579,bus,1,66,33
+tld-6970,Autolinee Toscane - Urbano Pisa,CAS102_600,Cascina Teatro 2,43.678048,10.534648,bus,1,65,33
+tld-6970,Autolinee Toscane - Urbano Pisa,CAS103_600,Cascina Teatro 1,43.678137,10.535395,bus,1,62,35
+tld-6970,Autolinee Toscane - Urbano Pisa,CAS192_600,Navacchio Fucini 2,43.686596,10.490258,bus,1,65,33
+tld-6970,Autolinee Toscane - Urbano Pisa,CAS193_600,San Prospero 2,43.686027,10.493835,bus,1,65,33
+tld-6970,Autolinee Toscane - Urbano Pisa,CAS194_600,Sant'Anna 2,43.684569,10.503182,bus,1,65,33
+tld-6970,Autolinee Toscane - Urbano Pisa,CAS195_600,San Frediano Curtatone 2,43.683087,10.512191,bus,1,65,33
+tld-6970,Autolinee Toscane - Urbano Pisa,CAS197_600,San Benedetto 2,43.681363,10.523935,bus,1,65,33
+tld-6970,Autolinee Toscane - Urbano Pisa,CAS198_600,Marciana 1,43.678088,10.530026,bus,1,62,35
+tld-6970,Autolinee Toscane - Urbano Pisa,CAS199_600,Cascina Ovest 2,43.678142,10.537761,bus,1,65,33
+tld-6970,Autolinee Toscane - Urbano Pisa,CAS200_600,Cascina Sant'Ilario 2,43.677655,10.541935,bus,1,65,33
+tld-6970,Autolinee Toscane - Urbano Pisa,CAS201_600,Cascina Ex Mostra 2,43.676272,10.552206,bus,1,1,0
+tld-6970,Autolinee Toscane - Urbano Pisa,CAS202_600,Cascina Est 2,43.675542,10.559537,bus,1,1,0
+tld-6970,Autolinee Toscane - Urbano Pisa,CAS217_600,Navacchio Cammeo 2,43.687284,10.485748,bus,1,3,0
+tld-6970,Autolinee Toscane - Urbano Pisa,CAS304_600,San Frediano A Settimo 2,43.68226,10.517307,bus,1,65,33
+tld-6970,Autolinee Toscane - Urbano Pisa,CAS329_600,Casciavola Cammeo 1,43.691885,10.48806,bus,1,4,0
+tld-6970,Autolinee Toscane - Urbano Pisa,CAS330_600,Zambra Giardino 1,43.698298,10.49433,bus,1,4,0
+tld-6970,Autolinee Toscane - Urbano Pisa,CAS331_600,Zambra Nord 1,43.702301,10.497668,bus,1,4,0
+tld-6970,Autolinee Toscane - Urbano Pisa,CAS413_600,Zambra Nord 2,43.70211,10.497376,bus,1,3,0
+tld-6970,Autolinee Toscane - Urbano Pisa,CAS419_600,Zambra Giardino 2,43.697991,10.493944,bus,1,3,0
+tld-6970,Autolinee Toscane - Urbano Pisa,CAS420_600,Casciavola Cammeo 2,43.691446,10.487707,bus,1,3,0
+tld-6970,Autolinee Toscane - Urbano Pisa,CAS421_600,Visignano 2,43.689658,10.47485,bus,2,68,33
+tld-6970,Autolinee Toscane - Urbano Pisa,CAS423_600,Remaggi 2,43.690352,10.46866,bus,2,68,33
+tld-6970,Autolinee Toscane - Urbano Pisa,CAS437_600,Cascina Russoli 1,43.676538,10.546505,bus,1,61,35
+tld-6970,Autolinee Toscane - Urbano Pisa,CAS453_600,Navacchio 1,43.686934,10.487505,bus,2,63,35
+tld-6970,Autolinee Toscane - Urbano Pisa,CAS456_600,Navacchio Fucini 1,43.686378,10.490715,bus,1,62,35
+tld-6970,Autolinee Toscane - Urbano Pisa,CAS470_600,San Prospero 1,43.685777,10.494551,bus,1,62,35
+tld-6970,Autolinee Toscane - Urbano Pisa,CAS474_600,Sant'Anna 1,43.684332,10.503595,bus,1,62,35
+tld-6970,Autolinee Toscane - Urbano Pisa,CAS475_600,San Frediano Curtatone 1,43.682869,10.512766,bus,1,62,35
+tld-6970,Autolinee Toscane - Urbano Pisa,CAS476_600,San Frediano A Settimo 1,43.682038,10.51792,bus,1,62,35
+tld-6970,Autolinee Toscane - Urbano Pisa,CAS477_600,San Benedetto 1,43.68137,10.523087,bus,1,62,35
+tld-6970,Autolinee Toscane - Urbano Pisa,CAS480_600,Cascina Ovest 1,43.678034,10.538101,bus,1,62,35
+tld-6970,Autolinee Toscane - Urbano Pisa,CAS481_600,Cascina Sant'Ilario 1,43.677393,10.542598,bus,1,62,35
+tld-6970,Autolinee Toscane - Urbano Pisa,CAS482_600,Cascina Ex Mostra 1,43.676126,10.552452,bus,1,1,0
+tld-6970,Autolinee Toscane - Urbano Pisa,CAS483_600,Cascina Est 1,43.675433,10.559728,bus,1,1,0
+tld-6970,Autolinee Toscane - Urbano Pisa,CAS487_600,Cascina Santuario 1,43.672618,10.56831,bus,1,1,0
+tld-6970,Autolinee Toscane - Urbano Pisa,CAS684_600,Badia 1,43.691921,10.460212,bus,2,65,35
+tld-6970,Autolinee Toscane - Urbano Pisa,CAS685_600,Montione 1,43.691216,10.464534,bus,2,65,35
+tld-6970,Autolinee Toscane - Urbano Pisa,CAS686_600,Remaggi 1,43.69007,10.469247,bus,2,65,35
+tld-6970,Autolinee Toscane - Urbano Pisa,CAS687_600,Visignano 1,43.689559,10.475582,bus,2,65,35
+tld-6970,Autolinee Toscane - Urbano Pisa,CAS688_600,Navacchio Variante 1,43.687607,10.483453,bus,2,65,35
+tld-6970,Autolinee Toscane - Urbano Pisa,CAS690_600,Marciana 2,43.678112,10.531264,bus,1,65,33
+tld-6970,Autolinee Toscane - Urbano Pisa,CAS691_600,Navacchio Variante 2,43.687939,10.482202,bus,2,68,33
+tld-6970,Autolinee Toscane - Urbano Pisa,CAS692_600,Montione 2,43.691401,10.463991,bus,2,68,33
+tld-6970,Autolinee Toscane - Urbano Pisa,CAS693_600,Badia 2,43.692049,10.460154,bus,2,68,33
+tld-6970,Autolinee Toscane - Urbano Pisa,CAS916_600,Cascina Fosso Vecchio,43.670994,10.542695,bus,1,1,0
+tld-6970,Autolinee Toscane - Urbano Pisa,CAS917_600,Navacchio Cammeo 1,43.687588,10.486006,bus,1,4,0
+tld-6970,Autolinee Toscane - Urbano Pisa,CAS972_600,San Casciano 2,43.685348,10.498339,bus,1,65,33
+tld-6970,Autolinee Toscane - Urbano Pisa,CAS987_600,San Casciano 1,43.685135,10.499036,bus,1,62,35
+tld-6970,Autolinee Toscane - Urbano Pisa,CLC001_600,Calci Campo Sportivo,43.727333,10.517059,bus,2,48,6
+tld-6970,Autolinee Toscane - Urbano Pisa,CLC010_600,Chiasso San Lorenzo 1,43.718738,10.528723,bus,1,1,0
+tld-6970,Autolinee Toscane - Urbano Pisa,CLC011_600,Chiasso Badie 1,43.719703,10.533492,bus,1,1,0
+tld-6970,Autolinee Toscane - Urbano Pisa,CLC032_600,Calci 1,43.72567,10.515906,bus,2,24,3
+tld-6970,Autolinee Toscane - Urbano Pisa,CLC034_600,Pontegrande 1,43.733042,10.518369,bus,1,1,0
+tld-6970,Autolinee Toscane - Urbano Pisa,CLC066_600,Castelmaggiore Nuova 1,43.738753,10.523472,bus,1,1,0
+tld-6970,Autolinee Toscane - Urbano Pisa,CLC080_600,Nicosia 1,43.719084,10.519785,bus,1,1,0
+tld-6970,Autolinee Toscane - Urbano Pisa,CLC122_600,Gabella 1,43.723478,10.4962,bus,2,21,3
+tld-6970,Autolinee Toscane - Urbano Pisa,CLC206_600,Montemagno,43.72037,10.536366,bus,1,2,0
+tld-6970,Autolinee Toscane - Urbano Pisa,CLC334_600,La Corte Zucchini 2,43.718368,10.510275,bus,2,23,3
+tld-6970,Autolinee Toscane - Urbano Pisa,CLC335_600,Calci San Vito 1,43.722584,10.513512,bus,2,24,3
+tld-6970,Autolinee Toscane - Urbano Pisa,CLC389_600,Pirone 2,43.742529,10.527229,bus,1,1,0
+tld-6970,Autolinee Toscane - Urbano Pisa,CLC390_600,Castelmaggiore Semaforo 2,43.74142,10.525984,bus,1,1,0
+tld-6970,Autolinee Toscane - Urbano Pisa,CLC393_600,Castelmaggiore Benvenuti 2,43.739963,10.524851,bus,1,1,0
+tld-6970,Autolinee Toscane - Urbano Pisa,CLC394_600,Castelmaggiore Nuova 2,43.738818,10.523343,bus,1,1,0
+tld-6970,Autolinee Toscane - Urbano Pisa,CLC395_600,Chiostra 2,43.736122,10.520775,bus,1,1,0
+tld-6970,Autolinee Toscane - Urbano Pisa,CLC396_600,Calci Distretto Sanitario 2,43.72901,10.517795,bus,1,1,0
+tld-6970,Autolinee Toscane - Urbano Pisa,CLC401_600,Pontegrande 2,43.732965,10.51827,bus,1,1,0
+tld-6970,Autolinee Toscane - Urbano Pisa,CLC411_600,Calci 2,43.725827,10.515877,bus,2,23,3
+tld-6970,Autolinee Toscane - Urbano Pisa,CLC412_600,Calci San Vito 2,43.72232,10.513342,bus,2,23,3
+tld-6970,Autolinee Toscane - Urbano Pisa,CLC492_600,Pirone 1,43.742598,10.527567,bus,1,1,0
+tld-6970,Autolinee Toscane - Urbano Pisa,CLC493_600,Castelmaggiore Semaforo 1,43.74118,10.526117,bus,1,1,0
+tld-6970,Autolinee Toscane - Urbano Pisa,CLC494_600,Castelmaggiore Benvenuti 1,43.73987,10.525065,bus,1,1,0
+tld-6970,Autolinee Toscane - Urbano Pisa,CLC660_600,Calci  Supermercato 2,43.724087,10.514623,bus,2,23,3
+tld-6970,Autolinee Toscane - Urbano Pisa,CLC663_600,Calci  Supermercato 1,43.723873,10.514506,bus,2,24,3
+tld-6970,Autolinee Toscane - Urbano Pisa,CLC811_600,Tre Colli,43.743345,10.532371,bus,1,2,0
+tld-6970,Autolinee Toscane - Urbano Pisa,CLC840_600,La Corte Zucchini 1,43.718877,10.5106,bus,2,24,3
+tld-6970,Autolinee Toscane - Urbano Pisa,CLC866_600,Chiostra 1,43.736226,10.52111,bus,1,1,0
+tld-6970,Autolinee Toscane - Urbano Pisa,CLC868_600,Calci Distretto Sanitario 1,43.72904,10.518002,bus,1,1,0
+tld-6970,Autolinee Toscane - Urbano Pisa,CLC912_600,Chiasso Badie 2,43.719749,10.533447,bus,1,1,0
+tld-6970,Autolinee Toscane - Urbano Pisa,CLC913_600,Chiasso San Lorenzo 2,43.718781,10.528621,bus,1,1,0
+tld-6970,Autolinee Toscane - Urbano Pisa,CLC915_600,Rezzano Certosa 2,43.718993,10.524199,bus,1,1,0
+tld-6970,Autolinee Toscane - Urbano Pisa,CLC918_600,Nicosia 2,43.719237,10.519602,bus,1,1,0
+tld-6970,Autolinee Toscane - Urbano Pisa,CLC922_600,Gabella 2,43.724002,10.49541,bus,2,22,3
+tld-6970,Autolinee Toscane - Urbano Pisa,CLC923_600,Gabella Rotatoria 2,43.72209,10.501808,bus,2,22,3
+tld-6970,Autolinee Toscane - Urbano Pisa,CLC924_600,Gabella Rotatoria 1,43.721794,10.502187,bus,2,21,3
+tld-6970,Autolinee Toscane - Urbano Pisa,CLC997_600,Rezzano Certosa 1,43.718958,10.524118,bus,1,1,0
+tld-6970,Autolinee Toscane - Urbano Pisa,CLN113_600,Fornacette 1,43.670615,10.580097,bus,1,1,0
+tld-6970,Autolinee Toscane - Urbano Pisa,CLN203_600,Cascina Santuario 2,43.672999,10.567927,bus,1,1,0
+tld-6970,Autolinee Toscane - Urbano Pisa,CLN247_600,Fornacette Ovest 2,43.671498,10.571894,bus,1,1,0
+tld-6970,Autolinee Toscane - Urbano Pisa,CLN491_600,Fornacette Ovest 1,43.67129,10.572498,bus,1,1,0
+tld-6970,Autolinee Toscane - Urbano Pisa,CLN689_600,Fornacette Impianti Sportivi,43.67261,10.575887,bus,1,1,0
+tld-6970,Autolinee Toscane - Urbano Pisa,CLN703_600,Fornacette 2,43.671107,10.581472,bus,1,1,0
+tld-6970,Autolinee Toscane - Urbano Pisa,PI0001_600,Stazione 1,43.708814,10.398894,bus,1,171,97
+tld-6970,Autolinee Toscane - Urbano Pisa,PI0002_600,Stazione 2,43.708569,10.399075,bus,3,168,60
+tld-6970,Autolinee Toscane - Urbano Pisa,PI0003_600,Stazione 3,43.70853,10.399297,bus,1,113,60
+tld-6970,Autolinee Toscane - Urbano Pisa,PI0004_600,Stazione 4,43.708698,10.399525,bus,1,167,94
+tld-6970,Autolinee Toscane - Urbano Pisa,PI0005_600,Stazione 5,43.708982,10.399135,bus,3,290,128
+tld-6970,Autolinee Toscane - Urbano Pisa,PI0006_600,Stazione 6,43.708862,10.399293,bus,3,292,128
+tld-6970,Autolinee Toscane - Urbano Pisa,PI0007_600,Stazione 7,43.708813,10.399297,bus,1,86,40
+tld-6970,Autolinee Toscane - Urbano Pisa,PI0008_600,Stazione 8,43.708768,10.399264,bus,1,86,42
+tld-6970,Autolinee Toscane - Urbano Pisa,PI0009_600,Stazione 9,43.70872,10.399215,bus,1,86,34
+tld-6970,Autolinee Toscane - Urbano Pisa,PI0014_600,Pisa Battisti,43.710363,10.396321,bus,10,253,100
+tld-6970,Autolinee Toscane - Urbano Pisa,PI0016_600,Pisa Sesta Porta,43.710255,10.395857,bus,11,245,102
+tld-6970,Autolinee Toscane - Urbano Pisa,PI0031_600,Calambrone Lido 1,43.587631,10.299525,bus,1,24,17
+tld-6970,Autolinee Toscane - Urbano Pisa,PI0032_600,Pisa Sant'Antonio,43.710909,10.397458,bus,7,154,40
+tld-6970,Autolinee Toscane - Urbano Pisa,PI0109_600,Calambrone Pineta 2,43.591477,10.2977,bus,1,25,16
+tld-6970,Autolinee Toscane - Urbano Pisa,PI0115_600,Calambrone Rondine 2,43.58651,10.300351,bus,1,25,16
+tld-6970,Autolinee Toscane - Urbano Pisa,PI0143_600,Contessa Matilde Itis 1,43.724637,10.393828,bus,4,72,12
+tld-6970,Autolinee Toscane - Urbano Pisa,PI0152_600,Bagni Di Nerone 1,43.722934,10.402353,bus,4,72,12
+tld-6970,Autolinee Toscane - Urbano Pisa,PI0159_600,La Vettola 1,43.69106,10.36723,bus,1,33,20
+tld-6970,Autolinee Toscane - Urbano Pisa,PI0160_600,La Vettola Farmacia 2,43.688833,10.36691,bus,1,33,13
+tld-6970,Autolinee Toscane - Urbano Pisa,PI0168_600,La Vettola Isole Egadi 2,43.686785,10.364664,bus,1,33,13
+tld-6970,Autolinee Toscane - Urbano Pisa,PI0171_600,La Vettola Guidotti 2,43.684286,10.360746,bus,1,33,13
+tld-6970,Autolinee Toscane - Urbano Pisa,PI0177_600,La Vettola Cavalcavia 2,43.682474,10.358001,bus,1,33,13
+tld-6970,Autolinee Toscane - Urbano Pisa,PI0183_600,Marina Di Pisa Sardegna,43.663371,10.278438,bus,1,43,25
+tld-6970,Autolinee Toscane - Urbano Pisa,PI0186_600,Tirreno Pappafico 2,43.654902,10.282526,bus,1,44,24
+tld-6970,Autolinee Toscane - Urbano Pisa,PI0209_600,S.Piero A Grado Cisam 1,43.670002,10.348275,bus,1,9,0
+tld-6970,Autolinee Toscane - Urbano Pisa,PI0214_600,S.Piero A Grado Vecchia Di Marina 1,43.6765,10.347021,bus,1,9,0
+tld-6970,Autolinee Toscane - Urbano Pisa,PI0221_600,S.Guido,43.659491,10.350494,bus,1,9,0
+tld-6970,Autolinee Toscane - Urbano Pisa,PI0223_600,S.Guido Veterinaria,43.665099,10.349382,bus,1,18,0
+tld-6970,Autolinee Toscane - Urbano Pisa,PI0227_600,S.Piero A Grado Cisam 2,43.670759,10.348267,bus,1,9,0
+tld-6970,Autolinee Toscane - Urbano Pisa,PI0235_600,S.Piero A Grado Vecchia Di Marina 2,43.677296,10.347037,bus,1,11,0
+tld-6970,Autolinee Toscane - Urbano Pisa,PI0236_600,S.Piero A Grado Cavalcavia,43.680685,10.350784,bus,1,33,13
+tld-6970,Autolinee Toscane - Urbano Pisa,PI0240_600,La Vettola Cavalcavia 1,43.682481,10.357227,bus,1,33,20
+tld-6970,Autolinee Toscane - Urbano Pisa,PI0242_600,La Vettola Guidotti 1,43.684316,10.360541,bus,1,33,20
+tld-6970,Autolinee Toscane - Urbano Pisa,PI0247_600,La Vettola Isole Egadi 1,43.686434,10.363981,bus,1,33,20
+tld-6970,Autolinee Toscane - Urbano Pisa,PI0248_600,La Vettola Farmacia 1,43.688672,10.366609,bus,1,33,20
+tld-6970,Autolinee Toscane - Urbano Pisa,PI0249_600,La Vettola Autostrada 1,43.693899,10.366692,bus,1,33,20
+tld-6970,Autolinee Toscane - Urbano Pisa,PI0250_600,La Vettola Ciclopista 1,43.698198,10.365826,bus,1,33,20
+tld-6970,Autolinee Toscane - Urbano Pisa,PI0251_600,Livornese Ville 1,43.701303,10.367486,bus,1,33,20
+tld-6970,Autolinee Toscane - Urbano Pisa,PI0252_600,Livornese Capri 1,43.704274,10.370807,bus,1,33,20
+tld-6970,Autolinee Toscane - Urbano Pisa,PI0262_600,Livornese 5,43.705581,10.373581,bus,1,33,20
+tld-6970,Autolinee Toscane - Urbano Pisa,PI0278_600,Brennero San Zeno 1,43.724028,10.407008,bus,4,72,12
+tld-6970,Autolinee Toscane - Urbano Pisa,PI0285_600,Riglione 1,43.694748,10.446036,bus,2,65,35
+tld-6970,Autolinee Toscane - Urbano Pisa,PI0318_600,S.Piero A Grado 1,43.680308,10.349169,bus,1,33,20
+tld-6970,Autolinee Toscane - Urbano Pisa,PI0351_600,Tirrenia Belvedere 1,43.62731,10.291428,bus,1,24,17
+tld-6970,Autolinee Toscane - Urbano Pisa,PI0383_600,Riglione 2,43.694815,10.446166,bus,2,68,33
+tld-6970,Autolinee Toscane - Urbano Pisa,PI0480_600,S.Piero A Grado Castagnolo,43.676759,10.35082,bus,1,4,0
+tld-6970,Autolinee Toscane - Urbano Pisa,PI0484_600,S.Piero A Grado Cimitero 1,43.682994,10.347321,bus,1,22,20
+tld-6970,Autolinee Toscane - Urbano Pisa,PI0485_600,S.Piero A Grado Ciclopista 1,43.685978,10.34428,bus,1,22,20
+tld-6970,Autolinee Toscane - Urbano Pisa,PI0488_600,D'Annunzio Torretta 2,43.675939,10.321099,bus,1,44,24
+tld-6970,Autolinee Toscane - Urbano Pisa,PI0491_600,D'Annunzio Naviglio 2,43.676055,10.314074,bus,1,44,24
+tld-6970,Autolinee Toscane - Urbano Pisa,PI0492_600,D'Annunzio Marinanova 1,43.677329,10.304023,bus,1,43,25
+tld-6970,Autolinee Toscane - Urbano Pisa,PI0494_600,D'Annunzio Marinanova 2,43.677176,10.304375,bus,1,44,24
+tld-6970,Autolinee Toscane - Urbano Pisa,PI0495_600,D'Annunzio Arnovecchio 2,43.678828,10.295898,bus,1,44,24
+tld-6970,Autolinee Toscane - Urbano Pisa,PI0496_600,D'Annunzio Lega Navale 2,43.679272,10.284074,bus,1,44,24
+tld-6970,Autolinee Toscane - Urbano Pisa,PI0497_600,Marina Di Pisa Ceccherini 2,43.677868,10.277502,bus,1,44,24
+tld-6970,Autolinee Toscane - Urbano Pisa,PI0498_600,Marina Di Pisa Barbolani 2,43.676292,10.274215,bus,1,44,24
+tld-6970,Autolinee Toscane - Urbano Pisa,PI0499_600,Marina Di Pisa Maiorca 2,43.673584,10.272857,bus,1,44,24
+tld-6970,Autolinee Toscane - Urbano Pisa,PI0500_600,Marina Di Pisa Moriconi,43.670629,10.274202,bus,1,43,25
+tld-6970,Autolinee Toscane - Urbano Pisa,PI0501_600,Marina Di Pisa Gorgona,43.667846,10.275857,bus,1,43,25
+tld-6970,Autolinee Toscane - Urbano Pisa,PI0505_600,Marina Di Pisa S.Stefano Salvini,43.671388,10.27516,bus,1,44,24
+tld-6970,Autolinee Toscane - Urbano Pisa,PI0507_600,Marina Di Pisa S.Stefano Gusmari,43.667151,10.27763,bus,1,44,24
+tld-6970,Autolinee Toscane - Urbano Pisa,PI0509_600,Tirreno Vittoria 2,43.651701,10.284394,bus,1,44,24
+tld-6970,Autolinee Toscane - Urbano Pisa,PI0510_600,Tirreno Impero 2,43.64852,10.286251,bus,1,44,24
+tld-6970,Autolinee Toscane - Urbano Pisa,PI0524_600,Tirreno Bigattiera 1,43.64326,10.289136,bus,1,43,25
+tld-6970,Autolinee Toscane - Urbano Pisa,PI0525_600,Tirreno Mistral 1,43.640179,10.290592,bus,1,43,25
+tld-6970,Autolinee Toscane - Urbano Pisa,PI0527_600,Tirreno Bigattiera 2,43.644469,10.288608,bus,1,44,24
+tld-6970,Autolinee Toscane - Urbano Pisa,PI0528_600,Tirreno Orange Beach 2,43.633901,10.291891,bus,1,44,24
+tld-6970,Autolinee Toscane - Urbano Pisa,PI0529_600,Tirreno Perla 2,43.632224,10.291864,bus,1,44,24
+tld-6970,Autolinee Toscane - Urbano Pisa,PI0530_600,Tirreno Maddalena 2,43.619066,10.291372,bus,1,25,16
+tld-6970,Autolinee Toscane - Urbano Pisa,PI0531_600,Tirreno Maddalena 1,43.618622,10.291166,bus,1,24,17
+tld-6970,Autolinee Toscane - Urbano Pisa,PI0534_600,Calambrone Stella Maris 2,43.608755,10.291867,bus,1,25,16
+tld-6970,Autolinee Toscane - Urbano Pisa,PI0536_600,Calambrone Aiazzi 2,43.603796,10.292949,bus,1,25,16
+tld-6970,Autolinee Toscane - Urbano Pisa,PI0537_600,Calambrone Regina Del Mare 2,43.595185,10.29572,bus,1,25,16
+tld-6970,Autolinee Toscane - Urbano Pisa,PI0570_600,Contessa Matilde Itis 2,43.72452,10.395114,bus,5,73,12
+tld-6970,Autolinee Toscane - Urbano Pisa,PI0571_600,Bagni Di Nerone 2,43.723093,10.402572,bus,4,72,12
+tld-6970,Autolinee Toscane - Urbano Pisa,PI0572_600,Brennero San Zeno 2,43.724298,10.407623,bus,4,72,12
+tld-6970,Autolinee Toscane - Urbano Pisa,PI0601_600,Gello Cei,43.7328,10.40818,bus,2,35,6
+tld-6970,Autolinee Toscane - Urbano Pisa,PI0642_600,Ii Settembre Navicelli 2,43.709992,10.382855,bus,1,22,12
+tld-6970,Autolinee Toscane - Urbano Pisa,PI0643_600,Ii Settembre Ponte Cep 2,43.707878,10.377305,bus,1,22,12
+tld-6970,Autolinee Toscane - Urbano Pisa,PI0644_600,D'Annunzio Anas 2,43.70535,10.371721,bus,1,22,12
+tld-6970,Autolinee Toscane - Urbano Pisa,PI0645_600,D'Annunzio Curvone 2,43.703053,10.366837,bus,1,22,12
+tld-6970,Autolinee Toscane - Urbano Pisa,PI0647_600,D'Annunzio Luicchio 2,43.695673,10.357496,bus,1,22,12
+tld-6970,Autolinee Toscane - Urbano Pisa,PI0648_600,D'Annunzio Deledda 1,43.692295,10.350974,bus,1,21,5
+tld-6970,Autolinee Toscane - Urbano Pisa,PI0649_600,D'Annunzio Passerella 2,43.68988,10.347771,bus,1,22,12
+tld-6970,Autolinee Toscane - Urbano Pisa,PI0711_600,Calambrone Rondine 1,43.586142,10.300289,bus,1,24,17
+tld-6970,Autolinee Toscane - Urbano Pisa,PI0712_600,Tirreno Perla 1,43.631703,10.291635,bus,1,43,25
+tld-6970,Autolinee Toscane - Urbano Pisa,PI0726_600,Tirreno Orange Beach 1,43.634526,10.291687,bus,1,43,25
+tld-6970,Autolinee Toscane - Urbano Pisa,PI0727_600,Tirreno Americani 1,43.636672,10.291471,bus,1,43,25
+tld-6970,Autolinee Toscane - Urbano Pisa,PI0728_600,Tirreno Impero 1,43.648134,10.286363,bus,1,43,25
+tld-6970,Autolinee Toscane - Urbano Pisa,PI0729_600,Calambrone Porcari 1,43.596152,10.294958,bus,1,24,17
+tld-6970,Autolinee Toscane - Urbano Pisa,PI0730_600,Calambrone Porcari 2,43.597546,10.294484,bus,1,25,16
+tld-6970,Autolinee Toscane - Urbano Pisa,PI0733_600,Marina Di Pisa Maiorca 1,43.673246,10.272582,bus,1,43,25
+tld-6970,Autolinee Toscane - Urbano Pisa,PI0734_600,Marina Di Pisa Barbolani 1,43.676431,10.274089,bus,1,43,25
+tld-6970,Autolinee Toscane - Urbano Pisa,PI0735_600,Marina Di Pisa Ceccherini 1,43.67776,10.277385,bus,1,43,25
+tld-6970,Autolinee Toscane - Urbano Pisa,PI0736_600,D'Annunzio Lega Navale 1,43.679348,10.283547,bus,1,43,25
+tld-6970,Autolinee Toscane - Urbano Pisa,PI0766_600,D'Annunzio Arnovecchio 1,43.678959,10.2953,bus,1,43,25
+tld-6970,Autolinee Toscane - Urbano Pisa,PI0767_600,D'Annunzio Naviglio 1,43.676221,10.313537,bus,1,43,25
+tld-6970,Autolinee Toscane - Urbano Pisa,PI0768_600,D'Annunzio Torretta 1,43.675897,10.320538,bus,1,43,25
+tld-6970,Autolinee Toscane - Urbano Pisa,PI0769_600,D'Annunzio Passerella 1,43.68968,10.347343,bus,1,21,5
+tld-6970,Autolinee Toscane - Urbano Pisa,PI0770_600,D'Annunzio Luicchio 1,43.695541,10.357035,bus,1,21,5
+tld-6970,Autolinee Toscane - Urbano Pisa,PI0771_600,D'Annunzio Isola Del Giglio 1,43.698108,10.360577,bus,1,21,5
+tld-6970,Autolinee Toscane - Urbano Pisa,PI0772_600,D'Annunzio Curvone 1,43.702842,10.366202,bus,1,21,5
+tld-6970,Autolinee Toscane - Urbano Pisa,PI0773_600,D'Annunzio Anas 1,43.705267,10.371337,bus,1,21,5
+tld-6970,Autolinee Toscane - Urbano Pisa,PI0774_600,Ii Settembre Ponte Cep 1,43.707646,10.376445,bus,1,21,5
+tld-6970,Autolinee Toscane - Urbano Pisa,PI0775_600,Ii Settembre Navicelli 1,43.709991,10.382468,bus,1,21,5
+tld-6970,Autolinee Toscane - Urbano Pisa,PI0776_600,D'Annunzio Rotatoria S.Piero 1,43.685674,10.341464,bus,1,43,25
+tld-6970,Autolinee Toscane - Urbano Pisa,PI0778_600,Calambrone Stella Maris 1,43.607601,10.291881,bus,1,24,17
+tld-6970,Autolinee Toscane - Urbano Pisa,PI0900_600,Nenni - Complesso Marchesi,43.713985,10.42116,bus,1,3,0
+tld-6970,Autolinee Toscane - Urbano Pisa,PI0902_600,Valgimigli - Complesso Marchesi,43.715015,10.419625,bus,5,7,0
+tld-6970,Autolinee Toscane - Urbano Pisa,PI0929_600,Vittorio Veneto,43.721282,10.409931,bus,2,36,6
+tld-6970,Autolinee Toscane - Urbano Pisa,PI0931_600,Calambrone Lido 2,43.588892,10.299083,bus,1,25,16
+tld-6970,Autolinee Toscane - Urbano Pisa,PI0951_600,Tirrenia Belvedere 2,43.627549,10.29171,bus,1,63,32
+tld-6970,Autolinee Toscane - Urbano Pisa,PI1339_600,Riglione Marsala 1,43.695053,10.442369,bus,2,65,35
+tld-6970,Autolinee Toscane - Urbano Pisa,PI1424_600,Fiorentina Bocchette 2,43.697185,10.434534,bus,2,65,33
+tld-6970,Autolinee Toscane - Urbano Pisa,PI1425_600,Fiorentina Putignano 2,43.698965,10.428742,bus,2,65,33
+tld-6970,Autolinee Toscane - Urbano Pisa,PI1426_600,Fiorentina La Cella 1,43.703492,10.41521,bus,1,4,0
+tld-6970,Autolinee Toscane - Urbano Pisa,PI1440_600,Livornese 6,43.705588,10.373912,bus,1,33,13
+tld-6970,Autolinee Toscane - Urbano Pisa,PI1441_600,Livornese Capri 2,43.704518,10.371451,bus,1,33,13
+tld-6970,Autolinee Toscane - Urbano Pisa,PI1442_600,Livornese Ville 2,43.701894,10.368095,bus,1,33,13
+tld-6970,Autolinee Toscane - Urbano Pisa,PI1443_600,La Vettola Ciclopista 2,43.698261,10.365959,bus,1,33,13
+tld-6970,Autolinee Toscane - Urbano Pisa,PI1518_600,Riglione Park 2,43.694337,10.450576,bus,2,68,33
+tld-6970,Autolinee Toscane - Urbano Pisa,PI1676_600,Emilia 3 Bis,43.70579,10.408756,bus,2,62,35
+tld-6970,Autolinee Toscane - Urbano Pisa,PI1677_600,Vecchia Tranvia,43.704296,10.411591,bus,2,62,35
+tld-6970,Autolinee Toscane - Urbano Pisa,PI1679_600,Fiorentina Putignano 1,43.69856,10.430349,bus,2,62,35
+tld-6970,Autolinee Toscane - Urbano Pisa,PI1680_600,Fiorentina Bocchette 1,43.696727,10.435232,bus,2,62,35
+tld-6970,Autolinee Toscane - Urbano Pisa,PI1682_600,Riglione Marsala 2,43.695226,10.441434,bus,2,68,33
+tld-6970,Autolinee Toscane - Urbano Pisa,PI1683_600,Riglione Park 1,43.693874,10.451516,bus,2,65,35
+tld-6970,Autolinee Toscane - Urbano Pisa,PI1697_600,Tirreno Lomi 1,43.62327,10.291322,bus,1,24,17
+tld-6970,Autolinee Toscane - Urbano Pisa,PI1698_600,Tirreno Luana 1,43.6151,10.291014,bus,1,24,17
+tld-6970,Autolinee Toscane - Urbano Pisa,PI1699_600,Calambrone Vannini 1,43.611289,10.291156,bus,1,24,17
+tld-6970,Autolinee Toscane - Urbano Pisa,PI1700_600,Calambrone Colonia V.Emanuele Iii 1,43.604938,10.292477,bus,1,24,17
+tld-6970,Autolinee Toscane - Urbano Pisa,PI1701_600,Calambrone Aiazzi 1,43.601607,10.293232,bus,1,24,17
+tld-6970,Autolinee Toscane - Urbano Pisa,PI1702_600,Calambrone 1,43.598959,10.29376,bus,1,24,17
+tld-6970,Autolinee Toscane - Urbano Pisa,PI1708_600,D'Annunzio Grilli 1,43.682779,10.336509,bus,1,43,25
+tld-6970,Autolinee Toscane - Urbano Pisa,PI1709_600,La Vettola Autostrada 2,43.694124,10.366812,bus,1,33,13
+tld-6970,Autolinee Toscane - Urbano Pisa,PI1710_600,D'Annunzio Ospedalieri 1,43.68044,10.332153,bus,1,43,25
+tld-6970,Autolinee Toscane - Urbano Pisa,PI1711_600,D'Annunzio Vecchia Di Marina 1,43.678644,10.328193,bus,1,43,25
+tld-6970,Autolinee Toscane - Urbano Pisa,PI1712_600,D'Annunzio Punto Arno 1,43.679363,10.28869,bus,1,43,25
+tld-6970,Autolinee Toscane - Urbano Pisa,PI1713_600,Calambrone Regina Del Mare 1,43.593028,10.296651,bus,1,24,17
+tld-6970,Autolinee Toscane - Urbano Pisa,PI1714_600,Calambrone Pineta 1,43.590591,10.297933,bus,1,24,17
+tld-6970,Autolinee Toscane - Urbano Pisa,PI1718_600,Marina Di Pisa Diacono,43.65978,10.280502,bus,1,43,25
+tld-6970,Autolinee Toscane - Urbano Pisa,PI1719_600,Tirreno Pappafico 1,43.65434,10.282757,bus,1,43,25
+tld-6970,Autolinee Toscane - Urbano Pisa,PI1720_600,Tirreno Vittoria 1,43.651376,10.284472,bus,1,43,25
+tld-6970,Autolinee Toscane - Urbano Pisa,PI1722_600,Calambrone Colonia V.Emanuele Iii 2,43.606153,10.292438,bus,1,25,16
+tld-6970,Autolinee Toscane - Urbano Pisa,PI1723_600,Tirreno Luana 2,43.615461,10.291223,bus,1,25,16
+tld-6970,Autolinee Toscane - Urbano Pisa,PI1724_600,Calambrone Vannini 2,43.611474,10.291349,bus,1,25,16
+tld-6970,Autolinee Toscane - Urbano Pisa,PI1725_600,Marina Di Pisa S.Stefano Vecchiani,43.660232,10.281652,bus,1,44,24
+tld-6970,Autolinee Toscane - Urbano Pisa,PI1726_600,D'Annunzio Vecchia Di Marina 2,43.678739,10.328603,bus,1,44,24
+tld-6970,Autolinee Toscane - Urbano Pisa,PI1729_600,Calambrone 2,43.599046,10.294023,bus,1,25,16
+tld-6970,Autolinee Toscane - Urbano Pisa,PI1730_600,Tirreno Lomi 2,43.623682,10.291529,bus,1,25,16
+tld-6970,Autolinee Toscane - Urbano Pisa,PI1731_600,D'Annunzio Punto Arno 2,43.679277,10.288971,bus,1,44,24
+tld-6970,Autolinee Toscane - Urbano Pisa,PI1732_600,D'Annunzio Ospedalieri 2,43.680623,10.332737,bus,1,44,24
+tld-6970,Autolinee Toscane - Urbano Pisa,PI1733_600,D'Annunzio Rotatoria S.Piero 2,43.685072,10.34059,bus,1,44,24
+tld-6970,Autolinee Toscane - Urbano Pisa,PI1734_600,D'Annunzio Deledda 2,43.691571,10.35007,bus,1,22,12
+tld-6970,Autolinee Toscane - Urbano Pisa,PI1742_600,Pratale Palazzi,43.721552,10.418836,bus,2,31,6
+tld-6970,Autolinee Toscane - Urbano Pisa,PI1765_600,Marina Di Pisa S.Stefano Masca,43.661944,10.28071,bus,1,44,24
+tld-6970,Autolinee Toscane - Urbano Pisa,PI1794_600,Pietrasantina Cimitero Suburbano 2,43.733366,10.385007,bus,1,26,3
+tld-6970,Autolinee Toscane - Urbano Pisa,PI1907_600,Gello Napoli,43.728384,10.405911,bus,2,35,6
+tld-6970,Autolinee Toscane - Urbano Pisa,PI2404_600,Garibaldi Matteotti,43.717815,10.417407,bus,2,6,0
+tld-6970,Autolinee Toscane - Urbano Pisa,PI2405_600,Carlini,43.720142,10.416335,bus,2,6,0
+tld-6970,Autolinee Toscane - Urbano Pisa,PI2691_600,Pietrasantina Cimitero Misericordia 2,43.73641,10.383099,bus,1,26,3
+tld-6970,Autolinee Toscane - Urbano Pisa,PI2698_600,S.Piero A Grado Ciclopista 2,43.685731,10.344399,bus,1,22,12
+tld-6970,Autolinee Toscane - Urbano Pisa,PI2699_600,S.Piero A Grado Cimitero 2,43.682543,10.347461,bus,1,22,12
+tld-6970,Autolinee Toscane - Urbano Pisa,PI2710_600,Rindi Ipsia,43.727247,10.394099,bus,1,1,0
+tld-6970,Autolinee Toscane - Urbano Pisa,PI2743_600,La Vettola 2,43.691623,10.367266,bus,1,33,13
+tld-6970,Autolinee Toscane - Urbano Pisa,PI2744_600,S.Piero A Grado 2,43.679883,10.348486,bus,1,33,13
+tld-6970,Autolinee Toscane - Urbano Pisa,PI2746_600,Marina Di Pisa S.Stefano Lanfreducci,43.664717,10.279094,bus,1,44,24
+tld-6970,Autolinee Toscane - Urbano Pisa,PI2771_600,D'Annunzio Grilli 2,43.683021,10.337092,bus,1,44,24
+tld-6970,Autolinee Toscane - Urbano Pisa,PI2772_600,Tirreno Americani 2,43.637049,10.291606,bus,1,44,24
+tld-6970,Autolinee Toscane - Urbano Pisa,PI2773_600,Tirreno Mistral 2,43.640702,10.290585,bus,1,44,24
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4003_600,Agnelli,43.709633,10.412015,bus,2,57,30
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4005_600,Arginone 1,43.688834,10.427019,bus,1,62,29
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4006_600,Arginone 2,43.69005,10.428252,bus,1,62,29
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4007_600,Arginone 3,43.693183,10.427548,bus,1,62,29
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4008_600,Arginone 4,43.694802,10.427519,bus,1,62,29
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4009_600,Pierin Del Vaga,43.711145,10.366861,bus,2,101,44
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4010_600,Giovannetti,43.705076,10.439355,bus,2,59,30
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4011_600,Bargagna 1,43.708837,10.434587,bus,1,56,30
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4012_600,Bargagna 2,43.709675,10.432248,bus,1,56,30
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4013_600,Bargagna 3,43.710899,10.428886,bus,1,56,30
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4014_600,Basilicata,43.705466,10.43207,bus,2,59,30
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4015_600,Battelli 4,43.719534,10.411044,bus,4,80,26
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4016_600,Belli,43.73895,10.39898,bus,1,43,21
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4017_600,Betti 1,43.714961,10.416787,bus,3,61,30
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4018_600,Betti 2,43.714648,10.413977,bus,1,57,30
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4019_600,Bianchi 1,43.723548,10.402156,bus,1,43,21
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4020_600,Bianchi 2,43.724853,10.402496,bus,1,43,21
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4021_600,Bianchi 3,43.725275,10.402386,bus,1,43,21
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4022_600,Bonanno 1,43.719757,10.390582,bus,9,178,72
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4023_600,Torre Di Pisa 2,43.722669,10.392086,bus,9,183,72
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4024_600,Bonanno 3,43.72088,10.3911,bus,3,84,57
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4025_600,Bonanno 4,43.718639,10.389637,bus,10,241,99
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4026_600,Bonanno 5,43.720917,10.391339,bus,3,84,57
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4027_600,Borghetto 1,43.712756,10.409697,bus,1,57,30
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4028_600,Borghetto 2,43.712116,10.412162,bus,1,57,30
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4034_600,Ospedale Cisanello - Pinchera,43.705635,10.440841,bus,2,115,60
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4037_600,Brunelleschi,43.709956,10.37,bus,2,101,44
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4038_600,Buonarroti 1,43.719659,10.407453,bus,1,43,21
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4039_600,Buonarroti 2,43.722568,10.407026,bus,1,43,21
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4040_600,Buonarroti 3,43.719905,10.407242,bus,2,113,48
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4042_600,Caduti Del Lavoro 1,43.717849,10.37864,bus,1,43,17
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4043_600,Caduti Del Lavoro 2,43.720604,10.377947,bus,1,43,17
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4044_600,Caduti Del Lavoro 3,43.723204,10.378097,bus,1,43,17
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4046_600,Caduti Di El Alamein,43.712184,10.434658,bus,2,58,30
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4047_600,Cammeo,43.724243,10.391502,bus,3,84,57
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4048_600,Capannone 1,43.722198,10.372738,bus,1,43,17
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4049_600,Capannone 2,43.719023,10.372899,bus,1,43,17
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4050_600,Cappuccini,43.705843,10.399457,bus,1,69,28
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4051_600,Cascine,43.723052,10.375547,bus,2,43,26
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4052_600,Piagge 1,43.706208,10.415392,bus,2,57,30
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4053_600,Bonaini 2,43.709666,10.404408,bus,5,261,138
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4054_600,Cascine Vecchie,43.722057,10.338012,bus,1,0,18
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4055_600,Cattaneo 1,43.707745,10.407192,bus,2,62,35
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4056_600,Cattaneo 2,43.707978,10.407233,bus,2,65,33
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4057_600,Cei,43.733254,10.408052,bus,1,43,20
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4060_600,Cisanello 1,43.709996,10.426057,bus,1,83,46
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4061_600,Cisanello 2,43.708123,10.431117,bus,1,83,46
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4063_600,Cisanello 4,43.710177,10.426189,bus,1,87,49
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4064_600,Matteucci 5,43.711125,10.422579,bus,1,87,49
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4065_600,Collodi 1,43.729006,10.399579,bus,1,43,21
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4066_600,Collodi 2,43.72912,10.39916,bus,1,43,21
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4072_600,Conte Fazio 1,43.71018,10.386979,bus,2,98,42
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4073_600,Conte Fazio 2,43.710393,10.387246,bus,2,97,42
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4074_600,Corridoni 1,43.707364,10.40374,bus,3,162,74
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4075_600,Corridoni 2,43.708279,10.401121,bus,3,162,74
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4076_600,Corridoni 3,43.70818,10.401171,bus,3,164,74
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4078_600,Crispi 1,43.711495,10.397245,bus,7,324,155
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4079_600,Crispi 2,43.713589,10.396328,bus,7,324,155
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4080_600,Bonaini 1,43.70991,10.400406,bus,3,197,103
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4083_600,Croce 1,43.710448,10.404579,bus,7,273,139
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4085_600,Cuoco,43.737694,10.398104,bus,1,43,21
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4086_600,Cuppari 1,43.707887,10.422051,bus,2,58,30
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4087_600,Cuppari 2,43.707845,10.419507,bus,2,58,30
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4090_600,Da Sangallo 1,43.710068,10.407295,bus,2,139,76
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4091_600,Da Sangallo 2,43.710172,10.407209,bus,3,201,106
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4092_600,Luzzatto,43.715686,10.421829,bus,1,1,0
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4094_600,Tonelli,43.722652,10.409855,bus,1,43,20
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4095_600,Cisanello 3,43.70886,10.429812,bus,1,87,49
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4097_600,De Amicis,43.71792,10.409772,bus,4,158,68
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4098_600,De Ruggiero 1,43.713829,10.427392,bus,2,57,30
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4099_600,De Ruggiero 2,43.714803,10.423363,bus,2,57,30
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4100_600,De Ruggiero 3,43.714489,10.424964,bus,2,58,30
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4101_600,De Ruggiero 4,43.71366,10.427539,bus,2,58,30
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4102_600,De Sanctis,43.737363,10.399887,bus,1,43,21
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4103_600,Di Simone,43.718098,10.407277,bus,3,156,68
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4104_600,Del Parlascio,43.722132,10.40183,bus,1,43,21
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4106_600,Dell'Aeroporto 1,43.702729,10.400652,bus,2,106,48
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4109_600,Dell'Aeroporto 2,43.702625,10.40078,bus,2,93,46
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4110_600,Delle Lenze 1,43.716328,10.372579,bus,1,86,34
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4111_600,Delle Lenze 2,43.714487,10.369534,bus,1,43,17
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4112_600,Delle Lenze 3,43.713689,10.364717,bus,1,43,17
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4113_600,Delle Lenze 4,43.711239,10.364221,bus,1,43,17
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4114_600,Parigi 1,43.705545,10.42943,bus,2,59,30
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4115_600,Parigi 2,43.706355,10.427801,bus,2,59,30
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4116_600,Parigi 3,43.70714,10.425974,bus,2,58,30
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4119_600,S.Giovanni Bosco 2,43.719182,10.415873,bus,4,108,33
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4120_600,S.Giovanni Bosco 1,43.718943,10.412727,bus,2,72,27
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4121_600,Scornigiana,43.688086,10.430413,bus,1,106,0
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4122_600,Donatello,43.711464,10.371775,bus,2,144,61
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4123_600,Duca D'Aosta,43.733032,10.403137,bus,1,70,26
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4124_600,Due Arni 2,43.714123,10.377323,bus,2,101,44
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4125_600,Due Arni 1,43.714104,10.37717,bus,1,58,27
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4126_600,Emilia 1,43.697688,10.41389,bus,1,59,28
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4127_600,Emilia 2,43.699183,10.413249,bus,1,57,26
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4130_600,Emilia 5,43.697927,10.413665,bus,1,57,26
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4147_600,Emilia 22,43.699224,10.413363,bus,1,59,28
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4148_600,Fermi 1,43.716464,10.394184,bus,10,236,99
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4149_600,Fermi 2,43.716778,10.392302,bus,3,142,84
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4150_600,Fermi 3,43.716356,10.394424,bus,3,142,84
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4151_600,Fibonacci,43.710571,10.407753,bus,1,58,27
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4152_600,Filzi 1,43.728866,10.403277,bus,1,43,20
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4153_600,Filzi 2,43.728788,10.405586,bus,1,43,20
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4154_600,Fiore,43.70757,10.423057,bus,2,57,30
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4155_600,Fiorentina 1,43.704816,10.411903,bus,2,65,33
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4156_600,Fiorentina 2,43.706178,10.409029,bus,2,65,33
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4158_600,Flamini 1,43.71686,10.416715,bus,6,63,30
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4159_600,Flamini 2,43.715205,10.418465,bus,5,63,30
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4160_600,Fra' Mansueto,43.706929,10.395915,bus,1,141,58
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4161_600,Gabba,43.71922,10.389334,bus,1,58,27
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4162_600,Galilei 1,43.713407,10.406927,bus,7,271,134
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4163_600,Galilei 2,43.714848,10.403595,bus,7,271,134
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4164_600,Gambacorti 1,43.715778,10.400868,bus,9,382,182
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4165_600,Gambacorti 2,43.71577,10.398609,bus,2,58,27
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4166_600,Gambacorti 3,43.715373,10.397138,bus,2,58,27
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4167_600,Garibaldi 1,43.717723,10.417488,bus,3,106,33
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4168_600,Garibaldi 2,43.716123,10.414967,bus,1,57,30
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4169_600,Garibaldi 3,43.71519,10.410641,bus,1,57,30
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4170_600,Garibaldi 4,43.714861,10.409178,bus,1,57,30
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4173_600,Gello 1,43.734958,10.409549,bus,1,16,14
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4174_600,Gello 2,43.726276,10.404505,bus,1,43,20
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4175_600,Gello 3,43.729057,10.406401,bus,3,79,26
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4176_600,Gello 4,43.730964,10.407282,bus,1,43,20
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4177_600,Gello 5,43.733325,10.408626,bus,3,52,20
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4178_600,Gello 6,43.734989,10.409701,bus,1,16,14
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4179_600,Gioberti 1,43.713437,10.413793,bus,1,57,30
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4180_600,Gioberti 2,43.715056,10.412636,bus,2,114,60
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4181_600,Giovanni Pisano,43.731296,10.40278,bus,1,43,20
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4182_600,Giusti 1,43.705019,10.401435,bus,3,164,74
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4183_600,Giusti 2,43.705076,10.401611,bus,3,162,74
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4184_600,Gobetti 1,43.728547,10.398363,bus,1,43,21
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4185_600,Gobetti 2,43.726958,10.398094,bus,1,43,21
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4186_600,Goletta,43.705508,10.396487,bus,1,72,30
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4187_600,Battelli 1,43.721707,10.412878,bus,1,1,0
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4190_600,Immaginetta 1,43.696082,10.423515,bus,1,62,29
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4191_600,Immaginetta 2,43.693632,10.424397,bus,1,62,29
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4192_600,Immaginetta 3,43.690385,10.425349,bus,1,62,29
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4193_600,Ippodromo,43.725275,10.338508,bus,1,0,9
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4237_600,Livornese 4,43.707179,10.377294,bus,2,76,30
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4239_600,Chiassatello,43.708129,10.384095,bus,2,76,30
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4241_600,Livornese 1,43.70855,10.384246,bus,2,76,37
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4244_600,Livornese 3,43.707363,10.377598,bus,2,76,37
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4245_600,Lorenzini,43.733443,10.405588,bus,1,43,20
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4246_600,Lucchese 1,43.72492,10.408444,bus,1,43,20
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4248_600,Lucchese 3,43.725276,10.405305,bus,1,43,20
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4249_600,Maccatella,43.706848,10.426239,bus,2,57,30
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4252_600,Mariscoglio 1,43.704785,10.426624,bus,2,57,30
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4253_600,Mariscoglio 2,43.704112,10.430775,bus,2,57,30
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4254_600,Martin Lutero 4,43.707456,10.438492,bus,2,143,79
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4255_600,Martin Lutero 1,43.707219,10.43839,bus,3,142,76
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4258_600,Matteotti 1,43.710292,10.41406,bus,3,145,79
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4259_600,Matteotti 2,43.71001,10.41113,bus,4,147,79
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4260_600,Matteotti 3,43.709991,10.413046,bus,2,85,46
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4261_600,Matteucci 1,43.710642,10.417867,bus,1,83,46
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4262_600,Matteucci 2,43.710977,10.421918,bus,1,83,46
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4263_600,Matteucci 3,43.710811,10.417916,bus,1,87,49
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4264_600,Mazzini 1,43.715035,10.398853,bus,7,324,155
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4265_600,Mazzini 2,43.712585,10.398447,bus,7,324,155
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4266_600,Mediceo 1,43.716029,10.402982,bus,7,271,134
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4267_600,Mediceo 2,43.714436,10.40724,bus,7,427,202
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4268_600,Ospedale Cisanello,43.705695,10.441702,bus,2,282,155
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4277_600,Michelangelo 1,43.710952,10.37238,bus,2,101,44
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4278_600,Michelangelo 2,43.710765,10.372849,bus,1,43,17
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4279_600,Montanelli 1,43.702368,10.40572,bus,1,59,28
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4280_600,Montanelli 2,43.702775,10.404773,bus,1,58,26
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4281_600,Montanelli 3,43.702133,10.405945,bus,1,58,26
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4282_600,Moruzzi - Cnr,43.718311,10.426408,bus,1,36,27
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4283_600,Cerboni,43.702873,10.403838,bus,1,59,28
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4284_600,Antoni,43.701688,10.401987,bus,1,59,28
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4285_600,Torre Di Pisa 1,43.723057,10.392244,bus,9,178,72
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4286_600,Nievo,43.737801,10.400896,bus,1,86,42
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4290_600,Pacinotti 1,43.716303,10.397387,bus,9,382,182
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4291_600,Pacinotti 2,43.716602,10.40009,bus,8,298,134
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4292_600,Pacinotti 3,43.716338,10.401844,bus,2,111,48
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4293_600,Di Padule 1,43.714496,10.428368,bus,2,58,30
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4294_600,Di Padule 2,43.712722,10.428374,bus,2,57,30
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4298_600,Paradisa 1,43.70922,10.438605,bus,2,58,30
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4299_600,Paradisa 2,43.710295,10.436701,bus,2,58,30
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4301_600,Piagge 2,43.705667,10.418667,bus,2,57,30
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4304_600,Pietrasantina 1,43.727156,10.389716,bus,4,106,51
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4305_600,Cimiteri 2,43.734952,10.384115,bus,1,84,48
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4306_600,Pietrasantina 3,43.731548,10.386799,bus,1,84,48
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4307_600,Cimiteri 1,43.733774,10.384893,bus,2,105,51
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4310_600,Pietrasantina 5,43.726893,10.389761,bus,3,110,51
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4311_600,Cimiteri 3,43.736908,10.38285,bus,2,105,51
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4312_600,Andrea Pisano 1,43.715614,10.379863,bus,2,101,44
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4313_600,Andrea Pisano 2,43.719908,10.385237,bus,1,58,27
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4314_600,Andrea Pisano 3,43.717991,10.383154,bus,1,58,27
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4315_600,Andrea Pisano 4,43.715933,10.380278,bus,1,58,27
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4316_600,Andrea Pisano 5,43.717409,10.382672,bus,1,58,27
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4317_600,Andrea Pisano 6,43.719421,10.384877,bus,1,58,27
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4318_600,Pizzarello,43.703725,10.435047,bus,2,57,30
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4319_600,Pratale 1,43.721124,10.420334,bus,2,71,27
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4320_600,Pratale 2,43.722038,10.417113,bus,2,71,27
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4321_600,Pratale 3,43.723258,10.412754,bus,1,43,20
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4323_600,Pungilupo 1,43.715124,10.429569,bus,2,58,30
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4324_600,Pungilupo 2,43.713973,10.432333,bus,2,58,30
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4325_600,Putignano 1,43.696015,10.427519,bus,1,68,57
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4326_600,Putignano 2,43.696378,10.424046,bus,1,59,28
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4327_600,Putignano 3,43.696129,10.420149,bus,1,59,28
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4328_600,Putignano 4,43.69655,10.417267,bus,1,59,28
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4329_600,Putignano 5,43.69652,10.417151,bus,1,62,29
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4330_600,Putignano 6,43.69606,10.419713,bus,1,62,29
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4331_600,Rainaldo,43.707974,10.41287,bus,2,57,30
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4333_600,Rindi 1,43.726446,10.399872,bus,1,43,21
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4334_600,Rossini 1,43.712418,10.374188,bus,2,101,44
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4335_600,Rossini 2,43.712342,10.373516,bus,1,58,27
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4336_600,Rustichello 1,43.71733,10.391385,bus,4,142,84
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4337_600,Rustichello 2,43.718066,10.390063,bus,4,142,84
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4339_600,Pardi 1,43.701257,10.397612,bus,2,106,48
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4340_600,S.Marta 2,43.716687,10.408852,bus,3,156,68
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4341_600,S.Agostino 1,43.700905,10.396241,bus,1,72,30
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4342_600,S.Agostino 2,43.701652,10.396859,bus,1,72,30
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4343_600,S.Agostino 3,43.703444,10.398164,bus,1,72,30
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4344_600,S.Biagio 1,43.704843,10.438927,bus,1,56,30
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4346_600,S.Bibbiana,43.716303,10.407114,bus,3,156,68
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4347_600,S.Caterina,43.721512,10.402806,bus,1,43,21
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4348_600,S.Ermete Ovest 2,43.70069,10.408604,bus,1,59,28
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4349_600,S.Francesco 1,43.718786,10.409691,bus,3,87,41
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4350_600,S.Francesco 2,43.718672,10.408212,bus,3,87,41
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4351_600,S.Jacopo 1,43.736362,10.391121,bus,1,84,48
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4352_600,S.Jacopo 3,43.730114,10.392721,bus,1,84,48
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4353_600,S.Jacopo 2,43.732882,10.39211,bus,1,84,48
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4355_600,Santa Maria 1,43.719543,10.397363,bus,1,54,0
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4356_600,Santa Maria 2,43.717833,10.396618,bus,1,27,0
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4357_600,Santa Maria 3,43.716928,10.396237,bus,1,27,0
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4358_600,S.Marta 1,43.715065,10.409048,bus,3,156,68
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4359_600,S.Michele 1,43.707893,10.41718,bus,2,58,30
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4360_600,S.Michele 2,43.708755,10.415085,bus,2,58,30
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4361_600,San Zeno 1,43.723128,10.40726,bus,2,113,48
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4362_600,San Zeno 2,43.721835,10.404464,bus,1,43,21
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4363_600,S.Ermete Ovest 1,43.700584,10.408507,bus,1,57,26
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4364_600,S.Paolo A Ripa D'Arno,43.712557,10.392407,bus,2,97,42
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4365_600,Simonelli - Arsenali,43.714486,10.392689,bus,1,0,0
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4368_600,Ss.Efisio E Potito,43.704727,10.39852,bus,1,72,30
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4369_600,Stampace,43.711687,10.39193,bus,8,197,57
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4375_600,Studiati,43.721922,10.41159,bus,1,43,20
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4376_600,Tealdi,43.703761,10.432331,bus,2,57,30
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4377_600,Torri 1,43.703375,10.436679,bus,1,56,30
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4378_600,Torri 2,43.703512,10.436556,bus,2,59,30
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4379_600,Valgimigli 1,43.715129,10.420166,bus,1,56,30
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4380_600,Valgimigli 2,43.715022,10.420863,bus,2,58,30
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4381_600,Valgimigli 3,43.714829,10.422351,bus,2,58,30
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4386_600,Croce 2,43.710722,10.400124,bus,7,273,139
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4387_600,Vittorio Emanuele Ii,43.711187,10.398595,bus,7,324,155
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4389_600,Battisti,43.710135,10.398089,bus,8,401,181
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4390_600,Pellico,43.710463,10.397519,bus,10,568,278
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4392_600,Viviani,43.706896,10.421353,bus,2,57,30
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4393_600,Xxiv Maggio 1,43.730215,10.400147,bus,1,43,21
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4394_600,Xxiv Maggio 2,43.732731,10.400502,bus,1,43,21
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4395_600,Xxiv Maggio 3,43.73552,10.400798,bus,1,43,21
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4396_600,Xxiv Maggio 4,43.735486,10.400677,bus,1,43,21
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4397_600,Xxiv Maggio 5,43.732978,10.40037,bus,1,43,21
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4398_600,Xxiv Maggio 6,43.731421,10.400184,bus,1,43,21
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4399_600,Zerboglio,43.711886,10.394352,bus,1,43,17
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4402_600,Park Paparelli 1,43.724004,10.412064,bus,3,177,60
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4403_600,Pietrasantina 2 - Park,43.728308,10.388991,bus,2,84,48
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4405_600,Park Pietrasantina,43.72952,10.389915,bus,3,169,96
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4425_600,Asmara 1,43.696763,10.39522,bus,1,34,18
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4426_600,Asmara 2,43.696654,10.395247,bus,1,34,18
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4427_600,Navicelli,43.692409,10.384559,bus,1,60,32
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4428_600,Asmara - Kindu 1,43.694932,10.394731,bus,1,34,18
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4429_600,Asmara - Kindu 2,43.694572,10.394723,bus,1,34,18
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4430_600,Caduti Di Sarajevo,43.695048,10.391147,bus,1,38,20
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4431_600,Roma 1,43.717159,10.395023,bus,1,27,0
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4432_600,Roma 2,43.720635,10.3957,bus,1,27,0
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4433_600,Pardi 2,43.701735,10.398004,bus,1,34,18
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4913_600,Buffalmacco,43.708636,10.367627,bus,1,116,54
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4914_600,Tiziano,43.709559,10.366262,bus,1,58,27
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4916_600,San Zeno 3,43.724015,10.408261,bus,1,43,20
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4917_600,Mariscoglio 3,43.704157,10.428817,bus,2,57,30
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4918_600,Battelli 2,43.721047,10.412462,bus,1,43,20
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4919_600,Buozzi,43.711698,10.409413,bus,1,58,27
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4920_600,Battelli 3,43.72253,10.413739,bus,1,43,20
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4921_600,Pratale 4,43.723886,10.410505,bus,1,43,20
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4922_600,Centofanti,43.719714,10.41217,bus,1,43,20
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4923_600,Rindi 2,43.726772,10.398737,bus,1,43,21
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4926_600,Lucchese 2,43.725059,10.408017,bus,1,43,20
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4928_600,Lucchese 4,43.72547,10.404945,bus,1,43,20
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4929_600,Gello 9,43.727036,10.40541,bus,1,43,20
+tld-6970,Autolinee Toscane - Urbano Pisa,PI4937_600,Volpi - Cnr,43.719965,10.420917,bus,4,107,33
+tld-6970,Autolinee Toscane - Urbano Pisa,SGT021_600,Monticelli 1,43.774912,10.432238,bus,1,18,3
+tld-6970,Autolinee Toscane - Urbano Pisa,SGT038_600,Campo,43.710305,10.482873,bus,1,38,6
+tld-6970,Autolinee Toscane - Urbano Pisa,SGT041_600,Palanche 2,43.748138,10.377392,bus,1,84,48
+tld-6970,Autolinee Toscane - Urbano Pisa,SGT053_600,Pontasserchio Banca 2,43.77949,10.400406,bus,1,1,0
+tld-6970,Autolinee Toscane - Urbano Pisa,SGT054_600,Barriera Orzignano 1,43.777091,10.42847,bus,1,18,3
+tld-6970,Autolinee Toscane - Urbano Pisa,SGT055_600,Corliano 1,43.78103,10.426475,bus,1,18,3
+tld-6970,Autolinee Toscane - Urbano Pisa,SGT056_600,Rigoli 1,43.787932,10.422468,bus,1,18,3
+tld-6970,Autolinee Toscane - Urbano Pisa,SGT057_600,Molina Di Quosa 1,43.795282,10.422552,bus,1,18,3
+tld-6970,Autolinee Toscane - Urbano Pisa,SGT058_600,Villa Dal Borgo 1,43.800696,10.420516,bus,1,18,3
+tld-6970,Autolinee Toscane - Urbano Pisa,SGT059_600,Pugnano 1,43.804799,10.419638,bus,1,18,3
+tld-6970,Autolinee Toscane - Urbano Pisa,SGT060_600,Pugnano Le Corti 1,43.807452,10.417379,bus,1,18,3
+tld-6970,Autolinee Toscane - Urbano Pisa,SGT062_600,Ripafratta 1,43.817001,10.414813,bus,1,18,3
+tld-6970,Autolinee Toscane - Urbano Pisa,SGT066_600,Ripafratta Stazione,43.821781,10.416177,bus,1,36,6
+tld-6970,Autolinee Toscane - Urbano Pisa,SGT067_600,Ripafratta 2,43.817328,10.414881,bus,1,18,3
+tld-6970,Autolinee Toscane - Urbano Pisa,SGT068_600,Ghezzano Puccini 1,43.725777,10.445739,bus,2,36,6
+tld-6970,Autolinee Toscane - Urbano Pisa,SGT069_600,Pugnano Le Corti 2,43.807238,10.417624,bus,1,18,3
+tld-6970,Autolinee Toscane - Urbano Pisa,SGT070_600,Pugnano 2,43.805198,10.419405,bus,1,18,3
+tld-6970,Autolinee Toscane - Urbano Pisa,SGT071_600,Villa Dal Borgo 2,43.801054,10.420307,bus,1,18,3
+tld-6970,Autolinee Toscane - Urbano Pisa,SGT072_600,Molina Di Quosa 2,43.795312,10.422449,bus,1,18,3
+tld-6970,Autolinee Toscane - Urbano Pisa,SGT073_600,Rigoli 2,43.788085,10.422427,bus,1,18,3
+tld-6970,Autolinee Toscane - Urbano Pisa,SGT074_600,Corliano 2,43.781119,10.426234,bus,1,18,3
+tld-6970,Autolinee Toscane - Urbano Pisa,SGT075_600,Barriera Orzignano 2,43.776931,10.428485,bus,1,18,3
+tld-6970,Autolinee Toscane - Urbano Pisa,SGT076_600,Monticelli 2,43.77496,10.432031,bus,1,18,3
+tld-6970,Autolinee Toscane - Urbano Pisa,SGT077_600,Caldaccoli 2,43.770503,10.435261,bus,1,18,3
+tld-6970,Autolinee Toscane - Urbano Pisa,SGT126_600,Gello Centro 1,43.756818,10.425213,bus,2,36,6
+tld-6970,Autolinee Toscane - Urbano Pisa,SGT128_600,Ghezzano Tempesti 2,43.722157,10.440381,bus,2,37,6
+tld-6970,Autolinee Toscane - Urbano Pisa,SGT170_600,Cascine Di Gello 1,43.745899,10.4184,bus,2,36,6
+tld-6970,Autolinee Toscane - Urbano Pisa,SGT189_600,Mezzana 2,43.723342,10.467489,bus,2,37,6
+tld-6970,Autolinee Toscane - Urbano Pisa,SGT234_600,Pappiana 2,43.779329,10.413393,bus,1,19,3
+tld-6970,Autolinee Toscane - Urbano Pisa,SGT264_600,Pontasserchio,43.779332,10.402574,bus,1,37,6
+tld-6970,Autolinee Toscane - Urbano Pisa,SGT268_600,Gello Viale 1,43.763567,10.429393,bus,1,18,3
+tld-6970,Autolinee Toscane - Urbano Pisa,SGT275_600,Mammozze 1,43.767796,10.431137,bus,1,18,3
+tld-6970,Autolinee Toscane - Urbano Pisa,SGT276_600,Pappiana Bivio 1,43.776639,10.41396,bus,1,18,3
+tld-6970,Autolinee Toscane - Urbano Pisa,SGT277_600,Pontasserchio De Gasperi Fibonacci 1,43.7832,10.408754,bus,1,18,3
+tld-6970,Autolinee Toscane - Urbano Pisa,SGT279_600,Mammozze 2,43.767373,10.431385,bus,1,19,3
+tld-6970,Autolinee Toscane - Urbano Pisa,SGT286_600,Aurelia Madonna Dell'Acqua Murella 1,43.749006,10.36343,bus,1,21,3
+tld-6970,Autolinee Toscane - Urbano Pisa,SGT287_600,Aurelia Catene 1,43.755628,10.353836,bus,1,21,3
+tld-6970,Autolinee Toscane - Urbano Pisa,SGT295_600,Palanche 1,43.744785,10.372126,bus,1,84,48
+tld-6970,Autolinee Toscane - Urbano Pisa,SGT296_600,Palanche 3,43.748825,10.380932,bus,1,84,48
+tld-6970,Autolinee Toscane - Urbano Pisa,SGT297_600,Palanche 5,43.749518,10.386346,bus,1,84,48
+tld-6970,Autolinee Toscane - Urbano Pisa,SGT298_600,Palanche 4,43.749234,10.383633,bus,1,84,48
+tld-6970,Autolinee Toscane - Urbano Pisa,SGT308_600,Pietrasantina 4,43.738663,10.381451,bus,2,105,51
+tld-6970,Autolinee Toscane - Urbano Pisa,SGT440_600,Campo Chiesa 1,43.714378,10.476835,bus,1,19,3
+tld-6970,Autolinee Toscane - Urbano Pisa,SGT458_600,Che Guevara 1,43.747821,10.38803,bus,1,84,48
+tld-6970,Autolinee Toscane - Urbano Pisa,SGT459_600,Che Guevara 2,43.739711,10.390109,bus,1,84,48
+tld-6970,Autolinee Toscane - Urbano Pisa,SGT481_600,San Giuliano Terme Luther King,43.762671,10.437286,bus,2,53,9
+tld-6970,Autolinee Toscane - Urbano Pisa,SGT482_600,San Giuliano Terme Scuole,43.761887,10.438797,bus,2,75,12
+tld-6970,Autolinee Toscane - Urbano Pisa,SGT502_600,Le Maggiola,43.738155,10.411731,bus,1,32,28
+tld-6970,Autolinee Toscane - Urbano Pisa,SGT539_600,Aurelia,43.741929,10.375287,bus,2,105,51
+tld-6970,Autolinee Toscane - Urbano Pisa,SGT578_600,Orzignano Di Vittorio 1,43.773561,10.424205,bus,1,18,3
+tld-6970,Autolinee Toscane - Urbano Pisa,SGT580_600,Pappiana Argine 2,43.7822,10.415097,bus,1,19,3
+tld-6970,Autolinee Toscane - Urbano Pisa,SGT653_600,Caldaccoli 1,43.77043,10.435668,bus,1,18,3
+tld-6970,Autolinee Toscane - Urbano Pisa,SGT661_600,Ripafratta Mulino 1,43.812747,10.412409,bus,1,18,3
+tld-6970,Autolinee Toscane - Urbano Pisa,SGT668_600,Ripafratta Mulino 2,43.812913,10.412228,bus,1,18,3
+tld-6970,Autolinee Toscane - Urbano Pisa,SGT684_600,Pontasserchio Banca 1,43.779332,10.400468,bus,1,18,3
+tld-6970,Autolinee Toscane - Urbano Pisa,SGT689_600,Mezzana Toniolo,43.723071,10.466713,bus,1,19,3
+tld-6970,Autolinee Toscane - Urbano Pisa,SGT703_600,Gello Cantone 2,43.760566,10.427436,bus,2,35,6
+tld-6970,Autolinee Toscane - Urbano Pisa,SGT704_600,Pappiana 1,43.77908,10.413657,bus,1,18,3
+tld-6970,Autolinee Toscane - Urbano Pisa,SGT705_600,Cascine Di Gello 2,43.745823,10.418232,bus,2,35,6
+tld-6970,Autolinee Toscane - Urbano Pisa,SGT706_600,Le Maggiola 2,43.738063,10.412121,bus,2,35,6
+tld-6970,Autolinee Toscane - Urbano Pisa,SGT733_600,Carducci 2,43.723988,10.420079,bus,1,34,0
+tld-6970,Autolinee Toscane - Urbano Pisa,SGT736_600,Gandhi,43.725713,10.416963,bus,1,34,0
+tld-6970,Autolinee Toscane - Urbano Pisa,SGT739_600,Colignola Paganini 1,43.726031,10.456322,bus,2,36,6
+tld-6970,Autolinee Toscane - Urbano Pisa,SGT741_600,Colignola Paganini 2,43.726127,10.45592,bus,2,37,6
+tld-6970,Autolinee Toscane - Urbano Pisa,SGT762_600,Aurelia Madonna Dell'Acqua Fossi 1,43.745859,10.368774,bus,1,21,3
+tld-6970,Autolinee Toscane - Urbano Pisa,SGT764_600,Aurelia Madonna Dell'Acqua Turati 1,43.750754,10.360524,bus,1,21,3
+tld-6970,Autolinee Toscane - Urbano Pisa,SGT766_600,Aurelia Albavola 1,43.7592,10.349935,bus,1,21,3
+tld-6970,Autolinee Toscane - Urbano Pisa,SGT787_600,Aurelia Albavola 2,43.759014,10.350005,bus,1,26,3
+tld-6970,Autolinee Toscane - Urbano Pisa,SGT788_600,Aurelia Catene 2,43.755542,10.353803,bus,1,26,3
+tld-6970,Autolinee Toscane - Urbano Pisa,SGT789_600,Aurelia Madonna Dell'Acqua Turati 2,43.751541,10.359042,bus,1,26,3
+tld-6970,Autolinee Toscane - Urbano Pisa,SGT790_600,Gello Viale 2,43.763541,10.429271,bus,1,19,3
+tld-6970,Autolinee Toscane - Urbano Pisa,SGT791_600,Aurelia Madonna Dell'Acqua Fossi 2,43.745454,10.369247,bus,1,26,3
+tld-6970,Autolinee Toscane - Urbano Pisa,SGT792_600,Pietrasantina Aurelia 2,43.741822,10.375185,bus,1,26,3
+tld-6970,Autolinee Toscane - Urbano Pisa,SGT793_600,Pietrasantina Martraverso,43.738636,10.381318,bus,1,26,3
+tld-6970,Autolinee Toscane - Urbano Pisa,SGT832_600,Carducci 1,43.726533,10.420513,bus,1,34,0
+tld-6970,Autolinee Toscane - Urbano Pisa,SGT845_600,Le Maggiola 1,43.738394,10.412521,bus,2,36,6
+tld-6970,Autolinee Toscane - Urbano Pisa,SGT846_600,Cascine Di Gello Ferrovia 1,43.750826,10.421563,bus,2,36,6
+tld-6970,Autolinee Toscane - Urbano Pisa,SGT847_600,Gello Ferrovia 1,43.753941,10.423459,bus,2,36,6
+tld-6970,Autolinee Toscane - Urbano Pisa,SGT880_600,San Giuliano Terme Stazione,43.764786,10.438169,bus,1,18,3
+tld-6970,Autolinee Toscane - Urbano Pisa,SGT882_600,Orzignano Boito 1,43.772511,10.426608,bus,1,18,3
+tld-6970,Autolinee Toscane - Urbano Pisa,SGT893_600,Pappiana Argine 1,43.782386,10.414444,bus,1,18,3
+tld-6970,Autolinee Toscane - Urbano Pisa,SGT894_600,Pontasserchio De Gasperi Fibonacci 2,43.783153,10.408975,bus,1,19,3
+tld-6970,Autolinee Toscane - Urbano Pisa,SGT895_600,Pontasserchio Teatro,43.782194,10.403029,bus,1,18,3
+tld-6970,Autolinee Toscane - Urbano Pisa,SGT899_600,La Fontina 2,43.721722,10.423325,bus,2,37,6
+tld-6970,Autolinee Toscane - Urbano Pisa,SGT901_600,Orzignano Di Vittorio 2,43.773655,10.423757,bus,1,19,3
+tld-6970,Autolinee Toscane - Urbano Pisa,SGT902_600,Orzignano Boito 2,43.772379,10.42662,bus,1,19,3
+tld-6970,Autolinee Toscane - Urbano Pisa,SGT903_600,Mezzana Parco 1,43.723211,10.470417,bus,2,17,3
+tld-6970,Autolinee Toscane - Urbano Pisa,SGT904_600,Gello Ferrovia 2,43.753624,10.423156,bus,2,35,6
+tld-6970,Autolinee Toscane - Urbano Pisa,SGT905_600,Vicarese Bartalini 1,43.722005,10.482135,bus,2,17,3
+tld-6970,Autolinee Toscane - Urbano Pisa,SGT906_600,Vicarese Bivio Gabella 1,43.72205,10.488808,bus,2,36,6
+tld-6970,Autolinee Toscane - Urbano Pisa,SGT908_600,Mezzana 1,43.723228,10.467847,bus,2,17,3
+tld-6970,Autolinee Toscane - Urbano Pisa,SGT909_600,Vicarese Bartalini 2,43.722119,10.481904,bus,2,18,3
+tld-6970,Autolinee Toscane - Urbano Pisa,SGT911_600,Mezzana Parco 2,43.723291,10.469822,bus,2,37,6
+tld-6970,Autolinee Toscane - Urbano Pisa,SGT921_600,Colignola 2,43.725091,10.462014,bus,2,37,6
+tld-6970,Autolinee Toscane - Urbano Pisa,SGT926_600,Gello Centro 2,43.756561,10.424946,bus,2,35,6
+tld-6970,Autolinee Toscane - Urbano Pisa,SGT928_600,Ghezzano Tempesti 1,43.721742,10.441216,bus,2,36,6
+tld-6970,Autolinee Toscane - Urbano Pisa,SGT935_600,La Fontina Vicarese Condotti 1,43.722802,10.4284,bus,2,36,6
+tld-6970,Autolinee Toscane - Urbano Pisa,SGT936_600,Ghezzano Ascoli 1,43.723347,10.433765,bus,2,36,6
+tld-6970,Autolinee Toscane - Urbano Pisa,SGT937_600,Ghezzano Puccini 2,43.725756,10.445565,bus,2,37,6
+tld-6970,Autolinee Toscane - Urbano Pisa,SGT940_600,Vicarese Querciole 1,43.725821,10.451129,bus,2,36,6
+tld-6970,Autolinee Toscane - Urbano Pisa,SGT941_600,Vicarese Querciole 2,43.72581,10.450933,bus,2,37,6
+tld-6970,Autolinee Toscane - Urbano Pisa,SGT942_600,Colignola 1,43.72493,10.462117,bus,2,36,6
+tld-6970,Autolinee Toscane - Urbano Pisa,SGT952_600,Ghezzano Ascoli 2,43.723452,10.433879,bus,2,37,6
+tld-6970,Autolinee Toscane - Urbano Pisa,SGT955_600,La Fontina Vicarese Condotti 2,43.722886,10.427736,bus,2,37,6
+tld-6970,Autolinee Toscane - Urbano Pisa,SGT979_600,Mezzana Toniolo Chiesa 1,43.72087,10.468349,bus,1,19,3
+tld-6970,Autolinee Toscane - Urbano Pisa,SGT980_600,Campo Copernico 1,43.715077,10.474551,bus,1,19,3
+tld-6970,Autolinee Toscane - Urbano Pisa,SGT981_600,Campo Torricelli 1,43.711602,10.477346,bus,1,38,6
+tld-6970,Autolinee Toscane - Urbano Pisa,SGT982_600,Campo Torricelli 2,43.711844,10.47691,bus,1,38,6
+tld-6970,Autolinee Toscane - Urbano Pisa,SGT988_600,Gello Cantone 1,43.760651,10.427593,bus,2,36,6
+tld-6970,Autolinee Toscane - Urbano Pisa,SGT991_600,Pappiana Bivio 2,43.77649,10.414069,bus,1,19,3
+tld-6970,Autolinee Toscane - Urbano Pisa,SGT992_600,Vicarese Bivio Gabella 2,43.722093,10.48817,bus,2,37,6
+tld-6970,Autolinee Toscane - Urbano Pisa,SGT993_600,Campo Chiesa 2,43.714177,10.476547,bus,1,19,3
+tld-6970,Autolinee Toscane - Urbano Pisa,SGT994_600,Campo Copernico 2,43.715235,10.474461,bus,1,19,3
+tld-6970,Autolinee Toscane - Urbano Pisa,SGT995_600,Mezzana Toniolo Chiesa 2,43.721068,10.468622,bus,1,19,3
+tld-6970,Autolinee Toscane - Urbano Pisa,SGT996_600,Pontasserchio Ponte,43.780309,10.400074,bus,1,18,3
+tld-6970,Autolinee Toscane - Urbano Pisa,SGT998_600,Cascine Di Gello Ferrovia 2,43.750564,10.421257,bus,2,35,6
+tld-6970,Autolinee Toscane - Urbano Pisa,SGT999_600,Pontasserchio Chiesa,43.781409,10.40323,bus,1,19,3
+tld-6970,Autolinee Toscane - Urbano Pisa,VEC010_600,Casapieri Baccanella 1,43.781789,10.398549,bus,1,21,3
+tld-6970,Autolinee Toscane - Urbano Pisa,VEC011_600,Avane 2,43.789632,10.408815,bus,1,22,3
+tld-6970,Autolinee Toscane - Urbano Pisa,VEC013_600,Avane Falcata 1,43.787945,10.405407,bus,1,21,3
+tld-6970,Autolinee Toscane - Urbano Pisa,VEC014_600,Avane 1,43.789576,10.408937,bus,1,21,3
+tld-6970,Autolinee Toscane - Urbano Pisa,VEC017_600,Avane Cafaggio 1,43.791639,10.408418,bus,1,21,3
+tld-6970,Autolinee Toscane - Urbano Pisa,VEC018_600,Avane Mascagni 1,43.79277,10.404124,bus,1,21,3
+tld-6970,Autolinee Toscane - Urbano Pisa,VEC019_600,Casapieri Cafaggio 1,43.79561,10.404087,bus,1,21,3
+tld-6970,Autolinee Toscane - Urbano Pisa,VEC021_600,Casapieri Bruceto 1,43.801331,10.398453,bus,1,21,3
+tld-6970,Autolinee Toscane - Urbano Pisa,VEC036_600,Filettole Autostrada 2,43.807576,10.398632,bus,1,21,3
+tld-6970,Autolinee Toscane - Urbano Pisa,VEC037_600,Filettole Galilei Erbosa,43.809525,10.401105,bus,1,21,3
+tld-6970,Autolinee Toscane - Urbano Pisa,VEC042_600,Migliarno Autostrada 2,43.772104,10.345121,bus,2,26,3
+tld-6970,Autolinee Toscane - Urbano Pisa,VEC071_600,Avane Falcata 2,43.787789,10.405,bus,1,22,3
+tld-6970,Autolinee Toscane - Urbano Pisa,VEC072_600,Avane Cafaggio 2,43.791538,10.408394,bus,1,22,3
+tld-6970,Autolinee Toscane - Urbano Pisa,VEC074_600,Avane Mascagni 2,43.792667,10.404339,bus,1,22,3
+tld-6970,Autolinee Toscane - Urbano Pisa,VEC087_600,Casapieri Cafaggio 2,43.79542,10.404008,bus,1,22,3
+tld-6970,Autolinee Toscane - Urbano Pisa,VEC092_600,Casapieri Bruceto 2,43.80112,10.398579,bus,1,22,3
+tld-6970,Autolinee Toscane - Urbano Pisa,VEC094_600,Filettole Autostrada 2,43.807424,10.398145,bus,1,22,3
+tld-6970,Autolinee Toscane - Urbano Pisa,VEC098_600,Filettole Gambacorti Castello,43.810442,10.400768,bus,1,22,3
+tld-6970,Autolinee Toscane - Urbano Pisa,VEC101_600,Filettole Gambacorti Galvani,43.811712,10.401344,bus,1,22,3
+tld-6970,Autolinee Toscane - Urbano Pisa,VEC105_600,Filettole Gambacorti Marconi,43.814424,10.40595,bus,1,21,3
+tld-6970,Autolinee Toscane - Urbano Pisa,VEC110_600,Filettole,43.813484,10.403741,bus,1,43,6
+tld-6970,Autolinee Toscane - Urbano Pisa,VEC185_600,Marina Di Vecchiano,43.802634,10.266038,bus,1,0,0
+tld-6970,Autolinee Toscane - Urbano Pisa,VEC191_600,Migliarino Aurelia 1,43.76506,10.341765,bus,1,21,3
+tld-6970,Autolinee Toscane - Urbano Pisa,VEC219_600,Nodica Centro 2,43.786492,10.365948,bus,2,24,3
+tld-6970,Autolinee Toscane - Urbano Pisa,VEC288_600,Migliarino Leopardi,43.769897,10.343783,bus,2,21,3
+tld-6970,Autolinee Toscane - Urbano Pisa,VEC294_600,Nodica Ballerini 1,43.785498,10.36854,bus,2,23,3
+tld-6970,Autolinee Toscane - Urbano Pisa,VEC295_600,Vecchiano Capannone 1,43.78434,10.37685,bus,2,21,3
+tld-6970,Autolinee Toscane - Urbano Pisa,VEC296_600,Vecchiano Magagna 1,43.782094,10.38215,bus,2,21,3
+tld-6970,Autolinee Toscane - Urbano Pisa,VEC297_600,Vecchiano Golena 1,43.780363,10.384037,bus,2,21,3
+tld-6970,Autolinee Toscane - Urbano Pisa,VEC298_600,Vecchiano Cave 1,43.780136,10.392344,bus,2,21,3
+tld-6970,Autolinee Toscane - Urbano Pisa,VEC368_600,Vecchiano Centro 2,43.779723,10.387846,bus,2,26,3
+tld-6970,Autolinee Toscane - Urbano Pisa,VEC483_600,Nodica Centro 1,43.786709,10.364762,bus,2,23,3
+tld-6970,Autolinee Toscane - Urbano Pisa,VEC511_600,Casapieri Baccanella 2,43.781804,10.398261,bus,1,22,3
+tld-6970,Autolinee Toscane - Urbano Pisa,VEC640_600,Nodica Cittadella Chiesa,43.787028,10.364663,bus,1,3,0
+tld-6970,Autolinee Toscane - Urbano Pisa,VEC747_600,Marina Di Vecchiano Oasi 2,43.800092,10.266702,bus,1,0,0
+tld-6970,Autolinee Toscane - Urbano Pisa,VEC748_600,Marina Di Vecchiano Rotonda 2,43.794876,10.267758,bus,1,0,0
+tld-6970,Autolinee Toscane - Urbano Pisa,VEC749_600,Case Di Marina 2,43.777821,10.279899,bus,1,0,0
+tld-6970,Autolinee Toscane - Urbano Pisa,VEC750_600,Migliarino Pini C 2,43.766902,10.331924,bus,2,2,0
+tld-6970,Autolinee Toscane - Urbano Pisa,VEC751_600,Migliarino Pini B 2,43.766345,10.335548,bus,2,2,0
+tld-6970,Autolinee Toscane - Urbano Pisa,VEC752_600,Migliarino Pini B 1,43.766509,10.33501,bus,2,2,0
+tld-6970,Autolinee Toscane - Urbano Pisa,VEC760_600,Avane Falesia 1,43.783021,10.401372,bus,1,21,3
+tld-6970,Autolinee Toscane - Urbano Pisa,VEC765_600,Migliarino Pini A 2,43.765279,10.340194,bus,2,2,0
+tld-6970,Autolinee Toscane - Urbano Pisa,VEC766_600,Migliarino Pini A 1,43.765519,10.339999,bus,2,2,0
+tld-6970,Autolinee Toscane - Urbano Pisa,VEC767_600,Migliarino Pontecorvo,43.767375,10.343887,bus,2,21,3
+tld-6970,Autolinee Toscane - Urbano Pisa,VEC768_600,Migliarno Autostrada 1,43.771894,10.345099,bus,2,21,3
+tld-6970,Autolinee Toscane - Urbano Pisa,VEC769_600,Mazzini Piaggia 1,43.774907,10.349951,bus,2,21,3
+tld-6970,Autolinee Toscane - Urbano Pisa,VEC770_600,Amedeo Argine 1,43.781578,10.35942,bus,2,21,3
+tld-6970,Autolinee Toscane - Urbano Pisa,VEC771_600,Nodica Oberdan 2,43.785231,10.361879,bus,2,26,3
+tld-6970,Autolinee Toscane - Urbano Pisa,VEC777_600,Avane Falesia 2,43.783038,10.401232,bus,1,22,3
+tld-6970,Autolinee Toscane - Urbano Pisa,VEC778_600,Vecchiano Cave 2,43.780331,10.392998,bus,2,23,3
+tld-6970,Autolinee Toscane - Urbano Pisa,VEC779_600,Vecchiano Golena 2,43.780471,10.384068,bus,2,26,3
+tld-6970,Autolinee Toscane - Urbano Pisa,VEC780_600,Vecchiano Magagna 2,43.782412,10.381812,bus,2,26,3
+tld-6970,Autolinee Toscane - Urbano Pisa,VEC781_600,Vecchiano Capannone 2,43.784503,10.376552,bus,2,26,3
+tld-6970,Autolinee Toscane - Urbano Pisa,VEC782_600,Nodica Ballerini 2,43.785366,10.369253,bus,2,24,3
+tld-6970,Autolinee Toscane - Urbano Pisa,VEC784_600,Amedeo Argine 2,43.781395,10.359134,bus,2,26,3
+tld-6970,Autolinee Toscane - Urbano Pisa,VEC785_600,Mazzini Piaggia 2,43.774881,10.349486,bus,2,26,3
+tld-6970,Autolinee Toscane - Urbano Pisa,VEC786_600,Migliarino Manzoni,43.768854,10.34357,bus,2,26,3
+tld-6970,Autolinee Toscane - Urbano Pisa,VEC892_600,Migliarino Pini C 1,43.767027,10.33169,bus,2,2,0
+tld-6970,Autolinee Toscane - Urbano Pisa,VEC893_600,Case Di Marina 1,43.777861,10.279967,bus,1,0,0
+tld-6970,Autolinee Toscane - Urbano Pisa,VEC894_600,Marina Di Vecchiano Rotonda 1,43.794961,10.26788,bus,1,0,0
+tld-6970,Autolinee Toscane - Urbano Pisa,VEC895_600,Marina Di Vecchiano Oasi 1,43.800282,10.266777,bus,1,0,0
+tld-6970,Autolinee Toscane - Urbano Pisa,VEC919_600,Nodica Oberdan 1,43.785479,10.362161,bus,2,21,3
+tld-6970,Autolinee Toscane - Urbano Pisa,VEC964_600,Nodica Capannone Scuole,43.786798,10.372488,bus,1,4,0
+tld-6970,Autolinee Toscane - Urbano Pisa,VEC968_600,Vecchiano Centro 1,43.779593,10.387951,bus,2,21,3
+tld-6970,Autolinee Toscane - Urbano Pisa,VEC991_600,Migliarino Aurelia 2,43.765349,10.341952,bus,2,26,3
+tld-6970,Autolinee Toscane - Urbano Pisa,VPI005_600,Chiesino Di Valle 2,43.683455,10.56019,bus,1,15,3
+tld-6970,Autolinee Toscane - Urbano Pisa,VPI006_600,Cucigliana Piave 2,43.684769,10.556994,bus,1,15,3
+tld-6970,Autolinee Toscane - Urbano Pisa,VPI009_600,Lugnano Nenni 2,43.686089,10.549348,bus,1,15,3
+tld-6970,Autolinee Toscane - Urbano Pisa,VPI047_600,Caprona 2,43.706269,10.505306,bus,1,17,3
+tld-6970,Autolinee Toscane - Urbano Pisa,VPI099_600,Cucigliana 2,43.685045,10.552907,bus,1,15,3
+tld-6970,Autolinee Toscane - Urbano Pisa,VPI307_600,San Giovanni Alla Vena 2,43.684582,10.577197,bus,1,15,3
+tld-6970,Autolinee Toscane - Urbano Pisa,VPI362_600,Uliveto Terme Parco Termale 2,43.692975,10.52298,bus,1,17,3
+tld-6970,Autolinee Toscane - Urbano Pisa,VPI370_600,Vicopisano 1,43.699274,10.583825,bus,1,15,3
+tld-6970,Autolinee Toscane - Urbano Pisa,VPI478_600,Lugnano Vicarese 1,43.686143,10.544898,bus,1,16,3
+tld-6970,Autolinee Toscane - Urbano Pisa,VPI501_600,Lugnano 1,43.686367,10.546734,bus,1,16,3
+tld-6970,Autolinee Toscane - Urbano Pisa,VPI508_600,Caprona Ponte 2,43.706359,10.503405,bus,1,3,0
+tld-6970,Autolinee Toscane - Urbano Pisa,VPI509_600,Caprona Ponte 1,43.706447,10.50376,bus,1,4,0
+tld-6970,Autolinee Toscane - Urbano Pisa,VPI587_600,San Giovanni Magellano Foscolo 1,43.682101,10.567768,bus,1,15,3
+tld-6970,Autolinee Toscane - Urbano Pisa,VPI656_600,Vicopisano Diaz Municipale 2,43.695594,10.583811,bus,1,15,3
+tld-6970,Autolinee Toscane - Urbano Pisa,VPI657_600,Vicopisano Diaz Municipale 1,43.695332,10.583733,bus,1,15,3
+tld-6970,Autolinee Toscane - Urbano Pisa,VPI664_600,San Giovanni Magellano Grandi 1,43.683044,10.572486,bus,1,15,3
+tld-6970,Autolinee Toscane - Urbano Pisa,VPI665_600,San Giovanni Magellano Grandi 2,43.683189,10.572882,bus,1,15,3
+tld-6970,Autolinee Toscane - Urbano Pisa,VPI702_600,Lugnano 2,43.686149,10.546442,bus,1,16,3
+tld-6970,Autolinee Toscane - Urbano Pisa,VPI737_600,Vicopisano Scuole,43.689514,10.583115,bus,1,30,6
+tld-6970,Autolinee Toscane - Urbano Pisa,VPI833_600,Vicopisano Diaz De Gasperi 1,43.692327,10.583646,bus,1,15,3
+tld-6970,Autolinee Toscane - Urbano Pisa,VPI835_600,San Giovanni Due Ponti 2,43.687263,10.579638,bus,1,15,3
+tld-6970,Autolinee Toscane - Urbano Pisa,VPI838_600,Lugnano Vicarese 2,43.686558,10.544204,bus,1,17,3
+tld-6970,Autolinee Toscane - Urbano Pisa,VPI860_600,Francesca Vicopisano 1,43.689289,10.586782,bus,1,15,3
+tld-6970,Autolinee Toscane - Urbano Pisa,VPI861_600,Francesca Vicopisano 2,43.689055,10.586634,bus,1,15,3
+tld-6970,Autolinee Toscane - Urbano Pisa,VPI862_600,Vicopisano Quattro Porte 1,43.70068,10.586849,bus,1,15,3
+tld-6970,Autolinee Toscane - Urbano Pisa,VPI868_600,Lugnano Zona Industriale 2,43.688022,10.539496,bus,1,17,3
+tld-6970,Autolinee Toscane - Urbano Pisa,VPI869_600,La Noce 2,43.690052,10.530573,bus,1,17,3
+tld-6970,Autolinee Toscane - Urbano Pisa,VPI874_600,Uliveto Terme Cave,43.694861,10.519868,bus,1,16,3
+tld-6970,Autolinee Toscane - Urbano Pisa,VPI882_600,Uliveto Terme Chiesa 2,43.697635,10.517954,bus,1,17,3
+tld-6970,Autolinee Toscane - Urbano Pisa,VPI900_600,Uliveto Terme Case Nove,43.698875,10.514331,bus,1,5,0
+tld-6970,Autolinee Toscane - Urbano Pisa,VPI907_600,San Giovanni Alla Vena 1,43.684794,10.577533,bus,1,15,3
+tld-6970,Autolinee Toscane - Urbano Pisa,VPI917_600,Vicopisano Quattro Porte 2,43.70061,10.587015,bus,1,15,3
+tld-6970,Autolinee Toscane - Urbano Pisa,VPI923_600,Cucigliana Piave 1,43.684646,10.556576,bus,1,15,3
+tld-6970,Autolinee Toscane - Urbano Pisa,VPI947_600,Caprona 1,43.705946,10.505399,bus,1,16,3
+tld-6970,Autolinee Toscane - Urbano Pisa,VPI959_600,Uliveto Terme Chiesa 1,43.69762,10.517818,bus,1,16,3
+tld-6970,Autolinee Toscane - Urbano Pisa,VPI960_600,La Noce 1,43.689803,10.531229,bus,1,16,3
+tld-6970,Autolinee Toscane - Urbano Pisa,VPI961_600,Lugnano Zona Industriale 1,43.687746,10.540212,bus,1,16,3
+tld-6970,Autolinee Toscane - Urbano Pisa,VPI962_600,Uliveto Terme Parco Termale 1,43.692975,10.522668,bus,1,16,3
+tld-6970,Autolinee Toscane - Urbano Pisa,VPI965_600,Lugnano Nenni 1,43.685934,10.549649,bus,1,15,3
+tld-6970,Autolinee Toscane - Urbano Pisa,VPI970_600,Vicopisano 2,43.69925,10.584009,bus,1,15,3
+tld-6970,Autolinee Toscane - Urbano Pisa,VPI973_600,San Giovanni Due Ponti 1,43.687451,10.580041,bus,1,15,3
+tld-6970,Autolinee Toscane - Urbano Pisa,VPI976_600,Vicopisano Diaz De Gasperi 2,43.692627,10.583722,bus,1,15,3
+tld-6970,Autolinee Toscane - Urbano Pisa,VPI977_600,Caprona Fattori 1,43.710768,10.503832,bus,1,16,3
+tld-6970,Autolinee Toscane - Urbano Pisa,VPI978_600,Chiesino Di Valle 1,43.68307,10.561074,bus,1,15,3
+tld-6970,Autolinee Toscane - Urbano Pisa,VPI990_600,Caprona Fattori 2,43.711124,10.504267,bus,1,17,3
+tld-6970,Autolinee Toscane - Urbano Pisa,VPI998_600,San Giovanni Magellano Foscolo 2,43.68209,10.567316,bus,1,15,3
+tld-6970,Autolinee Toscane - Urbano Pisa,VPI999_600,Cucigliana 1,43.684992,10.553135,bus,1,15,3
