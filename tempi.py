@@ -14,6 +14,7 @@ destinazioni più vicine in linea d'aria e si tiene la più rapida.
 """
 
 import argparse
+import re
 import csv
 import glob
 import gzip
@@ -36,6 +37,10 @@ AUTO, PIEDI = "http://localhost:5000", "http://localhost:5001"
 USCITA = os.path.join("dati", "tempi")
 CANDIDATI = 3
 MAX_PIEDI_KM = 3.0
+MAX_PIEDI_MIN = 90   # oltre (es. fiume senza ponte vicino) il percorso a piedi non ha senso pratico
+VEL_MIN_AUTO = 10    # km/h medi: sotto, il percorso passa da un traghetto (durata non nota a OSRM)
+NON_OSPEDALI = re.compile(r"dentist|odontoiatr|studio|laborator|analisi|fisioterap|veterinar|poliambulatorio|"
+                          r"centro medico|ambulatorio|radiolog|riabilitaz|rsa\b|residenza", re.I)
 
 MACROAREE = {
     "nord-ovest": "AL AT BI CN NO TO VB VC AO BG BS CO CR LC LO MB MI MN PV SO VA GE IM SP SV",
@@ -47,6 +52,7 @@ MACROAREE = {
 # servizio -> (mezzi calcolati)
 SERVIZI = {
     "stazione_treno": ("auto", "piedi"), "metro": ("auto", "piedi"), "ospedale": ("auto",),
+    "pronto_soccorso": ("auto",),
     "scuola": ("auto", "piedi"), "asilo": ("auto", "piedi"), "universita": ("auto",),
     "farmacia": ("auto", "piedi"), "supermercato": ("auto", "piedi"), "casello": ("auto",),
     "aeroporto": ("auto",), "centro_comune": ("auto", "piedi"), "fermata": ("piedi",),
@@ -118,6 +124,8 @@ def destinazioni_osm(pbf):
                 return None
             return "stazione_treno"
         if am == "hospital":
+            if NON_OSPEDALI.search(t.get("name", "")):
+                return None
             return "ospedale"
         if am == "school":
             return "scuola"
@@ -135,11 +143,17 @@ def destinazioni_osm(pbf):
             return "aeroporto"
         return None
 
+    def pronto_soccorso(t):
+        return t.get("amenity") == "hospital" and t.get("emergency") == "yes" and not NON_OSPEDALI.search(t.get("name", ""))
+
     class H(osmium.SimpleHandler):
         def node(self, n):
             c = categoria(n.tags)
             if c:
                 trovati[c].append({"nome": n.tags.get("name", ""), "lat": n.location.lat, "lon": n.location.lon})
+            if pronto_soccorso(n.tags):
+                trovati["pronto_soccorso"].append({"nome": n.tags.get("name", ""), "lat": n.location.lat,
+                                                   "lon": n.location.lon})
 
         def way(self, w):
             c = categoria(w.tags)
@@ -150,7 +164,10 @@ def destinazioni_osm(pbf):
                 except osmium.InvalidLocationError:
                     return
                 if xs:
-                    trovati[c].append({"nome": w.tags.get("name", ""), "lat": sum(ys) / len(ys), "lon": sum(xs) / len(xs)})
+                    punto = {"nome": w.tags.get("name", ""), "lat": sum(ys) / len(ys), "lon": sum(xs) / len(xs)}
+                    trovati[c].append(punto)
+                    if pronto_soccorso(w.tags):
+                        trovati["pronto_soccorso"].append(punto)
 
     H().apply_file(pbf, locations=True, idx="flex_mem")
     for c, v in trovati.items():
@@ -220,7 +237,13 @@ def calcola(zone, dest, mezzo, servizio, lotto=40):
                 if migliore is None or d < migliore[0]:
                     migliore = (d, dis[r, c], dest[int(j)])
             if migliore:
-                risultati[i] = (round(migliore[0] / 60, 1), round(migliore[1] / 1000, 2), migliore[2])
+                minuti, km = migliore[0] / 60, migliore[1] / 1000
+                if mezzo == "piedi" and minuti > MAX_PIEDI_MIN:
+                    continue
+                if mezzo == "auto" and km > 5 and km / (minuti / 60 or 1) < VEL_MIN_AUTO:
+                    risultati[i] = ("via_mare", round(km, 2), migliore[2])
+                    continue
+                risultati[i] = (round(minuti, 1), round(km, 2), migliore[2])
     return risultati
 
 
@@ -256,7 +279,9 @@ def area(nome, pbf):
             else:
                 ris = calcola(zone, dest.get(servizio, []), mezzo, servizio)
             for r, v in zip(righe, ris):
-                r[f"{servizio}_{mezzo}_min"] = v[0] if v else ""
+                r[f"{servizio}_{mezzo}_min"] = v[0] if v and v[0] != "via_mare" else ""
+                if mezzo == "auto":
+                    r[f"{servizio}_solo_via_mare"] = "si" if v and v[0] == "via_mare" else ""
                 r[f"{servizio}_{mezzo}_km"] = v[1] if v else ""
                 if mezzo == mezzi[0]:
                     r[f"{servizio}_nome"] = v[2].get("nome", "") if v else ""

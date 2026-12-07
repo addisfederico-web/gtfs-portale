@@ -38,13 +38,15 @@ Per ogni zona OMI d'Italia (circa 27.000 zone, perimetri da `omi-portale`): minu
 | `dati/tempi/tempi_zone_omi.csv` | Per zona: codice Istat, comune, zona e fascia OMI, punto di partenza, e per ogni servizio `<servizio>_auto_min`, `<servizio>_auto_km`, `<servizio>_piedi_min`, `<servizio>_piedi_km`, `<servizio>_nome` |
 | `dati/tempi/tempi_comuni.csv` | Per comune: mediana dei tempi delle sue zone e tempi dalla zona centrale (fascia B) |
 
-Servizi: `stazione_treno`, `metro`, `ospedale`, `scuola`, `asilo`, `universita`, `farmacia`, `supermercato`, `casello` (uscita autostradale), `aeroporto`, `centro_comune` (centro abitato del capoluogo comunale), `fermata` (fermata del trasporto pubblico più vicina, con mezzi e partenze feriali) e `fermata_frequente` (la più vicina con almeno 40 partenze nei giorni feriali).
+Servizi: `stazione_treno`, `metro`, `ospedale`, `pronto_soccorso`, `scuola`, `asilo`, `universita`, `farmacia`, `supermercato`, `casello` (uscita autostradale), `aeroporto`, `centro_comune` (centro abitato del capoluogo comunale), `fermata` (fermata del trasporto pubblico più vicina, con mezzi e partenze feriali) e `fermata_frequente` (la più vicina con almeno 40 partenze nei giorni feriali).
 
 Come si calcola (`tempi.py`, workflow `tempi.yml`, ogni 3 mesi):
 - partenza: un punto interno di ogni zona OMI;
 - destinazioni: OpenStreetMap (estratti Geofabrik per macroarea) e le fermate GTFS di questo repository;
 - percorsi: motore OSRM con i profili standard auto e piedi, senza traffico. Per ogni servizio si calcolano i percorsi verso le 3 destinazioni più vicine in linea d'aria e si tiene la più rapida;
-- a piedi solo entro 3 km in linea d'aria (oltre il campo resta vuoto);
+- a piedi solo entro 3 km in linea d'aria e solo se il percorso dura al massimo 90 minuti (per esempio un fiume senza ponte vicino rende il percorso inutile: il campo resta vuoto);
+- isole minori: se l'unico percorso passa da un traghetto (velocità media sotto i 10 km/h, perché OSRM non conosce la durata della traversata) il tempo resta vuoto e `<servizio>_solo_via_mare` vale `si`;
+- ospedali: in OpenStreetMap sono escluse le strutture con nomi da studio medico, laboratorio, dentista, poliambulatorio, RSA; `pronto_soccorso` sono gli ospedali con `emergency=yes`;
 - il calcolo è fatto per macroarea (nord-ovest, nord-est, centro, sud, isole): per le zone vicine al confine tra due macroaree il servizio più vicino oltre il confine non viene considerato.
 
 Fonti: OpenStreetMap © contributori (ODbL), zone OMI Agenzia delle Entrate, feed GTFS dei gestori.
