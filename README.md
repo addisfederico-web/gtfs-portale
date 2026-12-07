@@ -28,3 +28,23 @@ Costo del pieno per chi si sposta ogni giorno in auto.
 | `dati/carburanti/medie_mensili_comuni.csv` | Media mensile self service per comune e carburante |
 
 Fonte: Ministero delle Imprese e del Made in Italy, Osservatorio prezzi carburanti (IODL 2.0). Aggiornamento giornaliero (workflow `carburanti.yml`); lo storico si accumula da quando il workflow è attivo.
+
+## Tempi verso i servizi
+
+Per ogni zona OMI d'Italia (circa 27.000 zone, perimetri da `omi-portale`): minuti e km **in auto** e **a piedi** verso i servizi più vicini, calcolati sui percorsi stradali reali.
+
+| File | Contenuto |
+|---|---|
+| `dati/tempi/tempi_zone_omi.csv` | Per zona: codice Istat, comune, zona e fascia OMI, punto di partenza, e per ogni servizio `<servizio>_auto_min`, `<servizio>_auto_km`, `<servizio>_piedi_min`, `<servizio>_piedi_km`, `<servizio>_nome` |
+| `dati/tempi/tempi_comuni.csv` | Per comune: mediana dei tempi delle sue zone e tempi dalla zona centrale (fascia B) |
+
+Servizi: `stazione_treno`, `metro`, `ospedale`, `scuola`, `asilo`, `universita`, `farmacia`, `supermercato`, `casello` (uscita autostradale), `aeroporto`, `centro_comune` (centro abitato del capoluogo comunale), `fermata` (fermata del trasporto pubblico più vicina, con mezzi e partenze feriali) e `fermata_frequente` (la più vicina con almeno 40 partenze nei giorni feriali).
+
+Come si calcola (`tempi.py`, workflow `tempi.yml`, ogni 3 mesi):
+- partenza: un punto interno di ogni zona OMI;
+- destinazioni: OpenStreetMap (estratti Geofabrik per macroarea) e le fermate GTFS di questo repository;
+- percorsi: motore OSRM con i profili standard auto e piedi, senza traffico. Per ogni servizio si calcolano i percorsi verso le 3 destinazioni più vicine in linea d'aria e si tiene la più rapida;
+- a piedi solo entro 3 km in linea d'aria (oltre il campo resta vuoto);
+- il calcolo è fatto per macroarea (nord-ovest, nord-est, centro, sud, isole): per le zone vicine al confine tra due macroaree il servizio più vicino oltre il confine non viene considerato.
+
+Fonti: OpenStreetMap © contributori (ODbL), zone OMI Agenzia delle Entrate, feed GTFS dei gestori.

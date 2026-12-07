@@ -1,0 +1,110 @@
+name: Aggiorna tempi verso i servizi
+
+# Ogni 3 mesi (il giorno 8 di gennaio, aprile, luglio, ottobre): ricalcola i tempi dalle zone OMI ai servizi.
+# Un job per macroarea (estratti OpenStreetMap Geofabrik) con OSRM in locale, poi un job che unisce i risultati.
+on:
+  schedule:
+    - cron: "37 1 8 1,4,7,10 *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: tempi
+  cancel-in-progress: false
+
+jobs:
+  area:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    strategy:
+      fail-fast: false
+      matrix:
+        area: [nord-ovest, nord-est, centro, sud, isole]
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+
+      - name: Setup Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.11"
+
+      - name: Installa dipendenze Python
+        run: pip install requests numpy scipy shapely osmium
+
+      - name: Scarica OpenStreetMap (${{ matrix.area }})
+        run: |
+          mkdir -p /mnt/osm 2>/dev/null || sudo mkdir -p /mnt/osm; sudo chown "$USER" /mnt/osm
+          curl -sSfL --retry 5 -o /mnt/osm/area.osm.pbf "https://download.geofabrik.de/europe/italy/${{ matrix.area }}-latest.osm.pbf"
+          ls -lh /mnt/osm
+          mkdir -p /mnt/osm/auto /mnt/osm/piedi
+          cp /mnt/osm/area.osm.pbf /mnt/osm/auto/area.osm.pbf
+          cp /mnt/osm/area.osm.pbf /mnt/osm/piedi/area.osm.pbf
+
+      - name: Prepara OSRM (auto e piedi)
+        run: |
+          img=ghcr.io/project-osrm/osrm-backend:v5.27.1
+          docker pull -q $img
+          for m in auto piedi; do
+            prof=$([ $m = auto ] && echo car || echo foot)
+            docker run --rm -v /mnt/osm/$m:/data $img osrm-extract -p /opt/$prof.lua /data/area.osm.pbf > /tmp/osrm_$m.log 2>&1 || { tail -50 /tmp/osrm_$m.log; exit 1; }
+            docker run --rm -v /mnt/osm/$m:/data $img osrm-partition /data/area.osrm > /dev/null
+            docker run --rm -v /mnt/osm/$m:/data $img osrm-customize /data/area.osrm > /dev/null
+            rm /mnt/osm/$m/area.osm.pbf
+          done
+          docker run -d --name osrm_auto -p 5000:5000 -v /mnt/osm/auto:/data $img osrm-routed --algorithm mld --max-table-size 10000 /data/area.osrm
+          docker run -d --name osrm_piedi -p 5001:5000 -v /mnt/osm/piedi:/data $img osrm-routed --algorithm mld --max-table-size 10000 /data/area.osrm
+          for i in $(seq 1 60); do curl -s "http://localhost:5000/nearest/v1/x/12.5,41.9" >/dev/null && curl -s "http://localhost:5001/nearest/v1/x/12.5,41.9" >/dev/null && break; sleep 5; done
+          df -h /mnt
+
+      - name: Calcola i tempi
+        run: python tempi.py --area ${{ matrix.area }} --pbf /mnt/osm/area.osm.pbf
+
+      - name: Conserva il risultato
+        uses: actions/upload-artifact@v5
+        with:
+          name: tempi-${{ matrix.area }}
+          path: risultati/tempi_${{ matrix.area }}.csv.gz
+          retention-days: 7
+
+  unisci:
+    needs: area
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+
+      - name: Setup Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.11"
+
+      - name: Installa dipendenze Python
+        run: pip install requests numpy scipy shapely
+
+      - name: Recupera i risultati delle macroaree
+        uses: actions/download-artifact@v5
+        with:
+          path: risultati
+
+      - name: Unisci
+        run: python tempi.py --unisci
+
+      - name: Salva i dati
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A dati/tempi
+          if git diff --cached --quiet; then
+            echo "Nessun dato nuovo"
+            exit 0
+          fi
+          git commit -m "Tempi verso i servizi: aggiornamento $(date -u +%Y-%m-%d)"
+          for i in 1 2 3; do
+            git pull --rebase -X theirs origin "${GITHUB_REF_NAME}" && git push && exit 0
+            sleep 10
+          done
+          exit 1
