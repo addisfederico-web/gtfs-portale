@@ -61,10 +61,10 @@ mdb-3551,TEP S.p.A.,103191,Passo del Pelizzone,44.679813,9.744585,bus,1,0,0
 mdb-3551,TEP S.p.A.,103192,Passo del Pelizzone,44.680045,9.744054,bus,1,0,0
 mdb-3551,TEP S.p.A.,103193,Casali str Salso-Bardi,44.703171,9.75664,bus,1,0,0
 mdb-3551,TEP S.p.A.,103194,Casali str Salso-Bardi,44.703005,9.755837,bus,1,0,0
-mdb-3551,TEP S.p.A.,200001,Stazione ferroviaria,44.810068,10.32864,bus,8,290,118
+mdb-3551,TEP S.p.A.,200001,Stazione ferroviaria,44.810068,10.32864,bus,8,290,123
 mdb-3551,TEP S.p.A.,200002,Stazione ferroviaria,44.810114,10.328377,bus,10,286,87
 mdb-3551,TEP S.p.A.,200003,Stazione ferroviaria,44.810267,10.328714,bus,15,396,117
-mdb-3551,TEP S.p.A.,200004,Stazione ferroviaria,44.810326,10.328474,bus,14,353,170
+mdb-3551,TEP S.p.A.,200004,Stazione ferroviaria,44.810326,10.328474,bus,14,353,175
 mdb-3551,TEP S.p.A.,200011,Autostazione1,44.810763,10.328029,bus,21,93,26
 mdb-3551,TEP S.p.A.,200012,Autostazione2,44.810865,10.328071,bus,8,34,10
 mdb-3551,TEP S.p.A.,200013,Autostazione3,44.810957,10.32811,bus,13,54,8
@@ -83,28 +83,28 @@ mdb-3551,TEP S.p.A.,200111,Parma vle Toschi Pilotta,44.806219,10.32602,bus,22,76
 mdb-3551,TEP S.p.A.,200112,Parma vle Toschi Stazione,44.807735,10.327094,bus,7,9,0
 mdb-3551,TEP S.p.A.,200113,Parma pza Ghiaia,44.803453,10.324727,bus,22,76,22
 mdb-3551,TEP S.p.A.,200114,Parma pza Ghiaia,44.803392,10.324497,bus,21,62,15
-mdb-3551,TEP S.p.A.,200203,via Mazzini,44.801832,10.326269,bus,14,613,229
-mdb-3551,TEP S.p.A.,200205,via Mazzini,44.802,10.325072,bus,13,480,230
-mdb-3551,TEP S.p.A.,200211,pza Ghiaia,44.802925,10.324552,bus,21,606,219
-mdb-3551,TEP S.p.A.,200212,pza Ghiaia,44.803174,10.324477,bus,21,549,219
-mdb-3551,TEP S.p.A.,200213,Pilotta,44.805631,10.325346,bus,20,536,219
-mdb-3551,TEP S.p.A.,200215,Pilotta,44.805637,10.325658,bus,20,602,219
-mdb-3551,TEP S.p.A.,200217,vle Toschi via Bettoli,44.807836,10.326725,bus,19,481,219
-mdb-3551,TEP S.p.A.,200219,vle Toschi via Bettoli,44.807762,10.326946,bus,18,543,219
+mdb-3551,TEP S.p.A.,200203,via Mazzini,44.801832,10.326269,bus,14,613,238
+mdb-3551,TEP S.p.A.,200205,via Mazzini,44.802,10.325072,bus,13,480,239
+mdb-3551,TEP S.p.A.,200211,pza Ghiaia,44.802925,10.324552,bus,21,606,224
+mdb-3551,TEP S.p.A.,200212,pza Ghiaia,44.803174,10.324477,bus,21,549,224
+mdb-3551,TEP S.p.A.,200213,Pilotta,44.805631,10.325346,bus,20,536,224
+mdb-3551,TEP S.p.A.,200215,Pilotta,44.805637,10.325658,bus,20,602,224
+mdb-3551,TEP S.p.A.,200217,vle Toschi via Bettoli,44.807836,10.326725,bus,19,481,224
+mdb-3551,TEP S.p.A.,200219,vle Toschi via Bettoli,44.807762,10.326946,bus,18,543,224
 mdb-3551,TEP S.p.A.,200221,Teatro Regio,44.803103,10.327575,bus,4,187,77
 mdb-3551,TEP S.p.A.,200223,Teatro Regio,44.80375,10.327705,bus,4,188,77
 mdb-3551,TEP S.p.A.,200224,Oratorio dei Rossi,44.805832,10.328766,bus,4,188,77
 mdb-3551,TEP S.p.A.,200225,Oratorio dei Rossi,44.8063,10.329126,bus,4,187,77
 mdb-3551,TEP S.p.A.,200226,b.ra Garibaldi,44.807729,10.329497,bus,4,188,77
 mdb-3551,TEP S.p.A.,200227,b.ra Garibaldi,44.808107,10.329935,bus,3,180,70
-mdb-3551,TEP S.p.A.,200231,Municipio,44.801267,10.328622,bus,9,285,145
-mdb-3551,TEP S.p.A.,200233,Municipio,44.80126,10.32922,bus,10,351,144
-mdb-3551,TEP S.p.A.,200234,str Repubblica Prefettura,44.800603,10.332862,bus,10,351,144
-mdb-3551,TEP S.p.A.,200235,str Repubblica Prefettura,44.800557,10.332229,bus,9,285,145
-mdb-3551,TEP S.p.A.,200236,chiesa Santo Sepolcro,44.800088,10.335353,bus,10,351,144
-mdb-3551,TEP S.p.A.,200237,chiesa Santo Sepolcro,44.799964,10.335224,bus,9,285,145
-mdb-3551,TEP S.p.A.,200238,b.ra Repubblica,44.799502,10.337717,bus,10,351,144
-mdb-3551,TEP S.p.A.,200239,b.ra Repubblica,44.79938,10.337436,bus,9,285,145
+mdb-3551,TEP S.p.A.,200231,Municipio,44.801267,10.328622,bus,9,285,154
+mdb-3551,TEP S.p.A.,200233,Municipio,44.80126,10.32922,bus,10,351,153
+mdb-3551,TEP S.p.A.,200234,str Repubblica Prefettura,44.800603,10.332862,bus,10,351,153
+mdb-3551,TEP S.p.A.,200235,str Repubblica Prefettura,44.800557,10.332229,bus,9,285,154
+mdb-3551,TEP S.p.A.,200236,chiesa Santo Sepolcro,44.800088,10.335353,bus,10,351,153
+mdb-3551,TEP S.p.A.,200237,chiesa Santo Sepolcro,44.799964,10.335224,bus,9,285,154
+mdb-3551,TEP S.p.A.,200238,b.ra Repubblica,44.799502,10.337717,bus,10,351,153
+mdb-3551,TEP S.p.A.,200239,b.ra Repubblica,44.79938,10.337436,bus,9,285,154
 mdb-3551,TEP S.p.A.,200251,vle Toscanini,44.800291,10.323933,bus,10,330,116
 mdb-3551,TEP S.p.A.,200252,vle Toscanini,44.799348,10.324331,bus,11,328,117
 mdb-3551,TEP S.p.A.,200253,vle Basetti,44.797582,10.324482,bus,10,330,116
@@ -118,15 +118,15 @@ mdb-3551,TEP S.p.A.,200264,str Bixio str Costituente,44.800276,10.321875,bus,7,1
 mdb-3551,TEP S.p.A.,200265,str Bixio via Padre Lino,44.798397,10.320074,bus,7,195,104
 mdb-3551,TEP S.p.A.,200266,str Bixio via Padre Lino,44.798437,10.320315,bus,7,193,103
 mdb-3551,TEP S.p.A.,200267,b.ra Bixio,44.79635,10.317923,bus,9,202,105
-mdb-3551,TEP S.p.A.,200268,b.ra Bixio,44.79589,10.318339,bus,11,263,145
+mdb-3551,TEP S.p.A.,200268,b.ra Bixio,44.79589,10.318339,bus,11,263,150
 mdb-3551,TEP S.p.A.,200271,via Mantova largo Cacciari,44.808462,10.359871,bus,1,16,6
 mdb-3551,TEP S.p.A.,200272,via Mantova largo Cacciari,44.808419,10.359579,bus,1,15,6
-mdb-3551,TEP S.p.A.,200281,Chiesa dell'Annunziata,44.802589,10.322289,bus,11,335,151
-mdb-3551,TEP S.p.A.,200283,Chiesa dell'Annunziata,44.80252,10.322266,bus,10,335,152
-mdb-3551,TEP S.p.A.,200284,Ospedale Vecchio,44.803294,10.318901,bus,8,276,152
-mdb-3551,TEP S.p.A.,200285,Ospedale Vecchio,44.803498,10.318369,bus,9,276,151
-mdb-3551,TEP S.p.A.,200286,b.ra Santa Croce,44.804097,10.314927,bus,10,335,152
-mdb-3551,TEP S.p.A.,200287,b.ra Santa Croce,44.804247,10.314991,bus,11,335,151
+mdb-3551,TEP S.p.A.,200281,Chiesa dell'Annunziata,44.802589,10.322289,bus,11,335,165
+mdb-3551,TEP S.p.A.,200283,Chiesa dell'Annunziata,44.80252,10.322266,bus,10,335,166
+mdb-3551,TEP S.p.A.,200284,Ospedale Vecchio,44.803294,10.318901,bus,8,276,166
+mdb-3551,TEP S.p.A.,200285,Ospedale Vecchio,44.803498,10.318369,bus,9,276,165
+mdb-3551,TEP S.p.A.,200286,b.ra Santa Croce,44.804097,10.314927,bus,10,335,166
+mdb-3551,TEP S.p.A.,200287,b.ra Santa Croce,44.804247,10.314991,bus,11,335,165
 mdb-3551,TEP S.p.A.,200301,vle Piacenza EFSA,44.809297,10.322755,bus,12,233,86
 mdb-3551,TEP S.p.A.,200302,vle Piacenza EFSA,44.809172,10.32261,bus,7,226,90
 mdb-3551,TEP S.p.A.,200303,vle Piacenza hotel DuParc,44.808695,10.317922,bus,33,184,70
@@ -135,12 +135,12 @@ mdb-3551,TEP S.p.A.,200305,vle Piacenza sc. Bodoni,44.808446,10.31613,bus,17,126
 mdb-3551,TEP S.p.A.,200307,v. Piacenza  sc. Bodoni,44.80824,10.315722,bus,14,233,90
 mdb-3551,TEP S.p.A.,200309,vle Vittoria Santa Croce,44.80368,10.314181,bus,4,4,0
 mdb-3551,TEP S.p.A.,200310,vle dei Mille Santa Croce,44.80308,10.313365,bus,1,1,0
-mdb-3551,TEP S.p.A.,200311,vle Vittoria Santa Croce,44.803578,10.314145,bus,4,69,42
-mdb-3551,TEP S.p.A.,200313,vle dei Mille Santa Croce,44.802951,10.313341,bus,4,69,41
-mdb-3551,TEP S.p.A.,200315,vle Vittoria st Quartiere,44.800879,10.313571,bus,4,69,42
-mdb-3551,TEP S.p.A.,200317,vle dei Mille via Musini,44.799347,10.314353,bus,11,78,42
-mdb-3551,TEP S.p.A.,200319,vle Vittoria via Gulli,44.798551,10.31562,bus,4,69,42
-mdb-3551,TEP S.p.A.,200321,vle dei Mille via Abba,44.797942,10.315526,bus,4,69,41
+mdb-3551,TEP S.p.A.,200311,vle Vittoria Santa Croce,44.803578,10.314145,bus,4,69,47
+mdb-3551,TEP S.p.A.,200313,vle dei Mille Santa Croce,44.802951,10.313341,bus,4,69,46
+mdb-3551,TEP S.p.A.,200315,vle Vittoria st Quartiere,44.800879,10.313571,bus,4,69,47
+mdb-3551,TEP S.p.A.,200317,vle dei Mille via Musini,44.799347,10.314353,bus,11,78,47
+mdb-3551,TEP S.p.A.,200319,vle Vittoria via Gulli,44.798551,10.31562,bus,4,69,47
+mdb-3551,TEP S.p.A.,200321,vle dei Mille via Abba,44.797942,10.315526,bus,4,69,46
 mdb-3551,TEP S.p.A.,200324,b.ra Bixio vle Caprera,44.795541,10.31812,bus,1,1,0
 mdb-3551,TEP S.p.A.,200326,vle Caprera ple Marsala,44.794734,10.32111,bus,1,1,0
 mdb-3551,TEP S.p.A.,200327,vle Caprera,44.79501,10.321059,bus,9,16,1
@@ -197,17 +197,17 @@ mdb-3551,TEP S.p.A.,200439,ple Sant'Ilario,44.81116,10.309549,bus,2,87,70
 mdb-3551,TEP S.p.A.,200442,vle Piacenza vle Pasini,44.808103,10.312959,bus,22,99,28
 mdb-3551,TEP S.p.A.,200444,ple Pablo,44.807379,10.310534,bus,2,57,26
 mdb-3551,TEP S.p.A.,200446,vle Osacca Ospedale,44.805677,10.309863,bus,2,57,26
-mdb-3551,TEP S.p.A.,200451,v. Gramsci ple S.ta Croce,44.804744,10.312561,bus,7,266,110
-mdb-3551,TEP S.p.A.,200452,v. Gramsci ple S.ta Croce,44.804532,10.312914,bus,9,323,137
-mdb-3551,TEP S.p.A.,200453,Ospedale via Gramsci,44.805087,10.31025,bus,9,322,137
-mdb-3551,TEP S.p.A.,200455,Ospedale via Gramsci,44.805419,10.309352,bus,7,266,110
-mdb-3551,TEP S.p.A.,200458,via Gramsci v. Capelluti,44.805883,10.306009,bus,6,177,62
-mdb-3551,TEP S.p.A.,200459,via Gramsci v. Capelluti,44.806007,10.306477,bus,5,176,62
-mdb-3551,TEP S.p.A.,200461,v. Emilia Ovest Crocetta,44.807061,10.301027,bus,5,119,61
-mdb-3551,TEP S.p.A.,200462,v. Emilia Ovest Crocetta,44.806759,10.302099,bus,5,118,62
-mdb-3551,TEP S.p.A.,200463,Crocetta,44.807564,10.298006,bus,6,115,51
-mdb-3551,TEP S.p.A.,200464,Crocetta,44.808214,10.295506,bus,5,60,25
-mdb-3551,TEP S.p.A.,200465,Crocetta lgo Coen,44.808093,10.295411,bus,5,61,24
+mdb-3551,TEP S.p.A.,200451,v. Gramsci ple S.ta Croce,44.804744,10.312561,bus,7,266,119
+mdb-3551,TEP S.p.A.,200452,v. Gramsci ple S.ta Croce,44.804532,10.312914,bus,9,323,146
+mdb-3551,TEP S.p.A.,200453,Ospedale via Gramsci,44.805087,10.31025,bus,9,322,146
+mdb-3551,TEP S.p.A.,200455,Ospedale via Gramsci,44.805419,10.309352,bus,7,266,119
+mdb-3551,TEP S.p.A.,200458,via Gramsci v. Capelluti,44.805883,10.306009,bus,6,177,67
+mdb-3551,TEP S.p.A.,200459,via Gramsci v. Capelluti,44.806007,10.306477,bus,5,176,67
+mdb-3551,TEP S.p.A.,200461,v. Emilia Ovest Crocetta,44.807061,10.301027,bus,5,119,66
+mdb-3551,TEP S.p.A.,200462,v. Emilia Ovest Crocetta,44.806759,10.302099,bus,5,118,67
+mdb-3551,TEP S.p.A.,200463,Crocetta,44.807564,10.298006,bus,6,115,56
+mdb-3551,TEP S.p.A.,200464,Crocetta,44.808214,10.295506,bus,5,60,30
+mdb-3551,TEP S.p.A.,200465,Crocetta lgo Coen,44.808093,10.295411,bus,5,61,29
 mdb-3551,TEP S.p.A.,200466,San Pancrazio via Grandi,44.813645,10.271199,bus,4,18,24
 mdb-3551,TEP S.p.A.,200467,San Pancrazio via Grandi,44.813587,10.271482,bus,4,18,25
 mdb-3551,TEP S.p.A.,200469,SanPancrazio pza Faraboli,44.815205,10.269654,bus,4,9,49
@@ -220,12 +220,12 @@ mdb-3551,TEP S.p.A.,200477,via Cerati,44.810212,10.305306,bus,2,13,0
 mdb-3551,TEP S.p.A.,200478,via Cerati,44.810093,10.305251,bus,1,13,0
 mdb-3551,TEP S.p.A.,200479,via Bonomi Orti sociali,44.812707,10.302877,bus,2,13,0
 mdb-3551,TEP S.p.A.,200480,via Bonomi Orti sociali,44.812495,10.302743,bus,1,13,0
-mdb-3551,TEP S.p.A.,200481,str Abbeveratoia,44.804806,10.307592,bus,4,147,74
-mdb-3551,TEP S.p.A.,200482,str Abbeveratoia,44.804804,10.3078,bus,3,145,75
-mdb-3551,TEP S.p.A.,200483,Ospedale str Abbeveratoia,44.802395,10.306344,bus,4,147,74
-mdb-3551,TEP S.p.A.,200484,Ospedale str Abbeveratoia,44.802074,10.306424,bus,3,145,75
-mdb-3551,TEP S.p.A.,200485,via Colli parcheggio,44.799478,10.304967,bus,3,145,75
-mdb-3551,TEP S.p.A.,200486,via Colli parcheggio,44.799577,10.305122,bus,4,146,74
+mdb-3551,TEP S.p.A.,200481,str Abbeveratoia,44.804806,10.307592,bus,4,147,78
+mdb-3551,TEP S.p.A.,200482,str Abbeveratoia,44.804804,10.3078,bus,3,145,79
+mdb-3551,TEP S.p.A.,200483,Ospedale str Abbeveratoia,44.802395,10.306344,bus,4,147,78
+mdb-3551,TEP S.p.A.,200484,Ospedale str Abbeveratoia,44.802074,10.306424,bus,3,145,79
+mdb-3551,TEP S.p.A.,200485,via Colli parcheggio,44.799478,10.304967,bus,3,145,79
+mdb-3551,TEP S.p.A.,200486,via Colli parcheggio,44.799577,10.305122,bus,4,146,78
 mdb-3551,TEP S.p.A.,200487,via Fleming via Galilei,44.801597,10.304411,bus,1,55,27
 mdb-3551,TEP S.p.A.,200488,via Fleming via Galilei,44.801928,10.304542,bus,3,56,26
 mdb-3551,TEP S.p.A.,200489,via Fleming via Meucci,44.804154,10.304513,bus,1,55,27
@@ -249,14 +249,14 @@ mdb-3551,TEP S.p.A.,200516,via Riomaggiore,44.790845,10.301378,bus,1,1,0
 mdb-3551,TEP S.p.A.,200517,via Riomaggiore,44.790803,10.301253,bus,1,1,0
 mdb-3551,TEP S.p.A.,200519,via Confalonieri,44.791791,10.302705,bus,1,1,0
 mdb-3551,TEP S.p.A.,200520,via Sanremo,44.790123,10.298853,bus,1,1,0
-mdb-3551,TEP S.p.A.,200521,via Pellico v. Calatafimi,44.794882,10.304636,bus,3,91,48
+mdb-3551,TEP S.p.A.,200521,via Pellico v. Calatafimi,44.794882,10.304636,bus,3,91,52
 mdb-3551,TEP S.p.A.,200522,via Sanremo,44.789967,10.29908,bus,1,1,0
-mdb-3551,TEP S.p.A.,200523,via Pellico v. Calatafimi,44.795383,10.304768,bus,3,90,48
-mdb-3551,TEP S.p.A.,200524,Palasport,44.792969,10.304887,bus,3,90,48
-mdb-3551,TEP S.p.A.,200525,Palasport,44.792799,10.304675,bus,3,91,48
-mdb-3551,TEP S.p.A.,200526,via Pellico via Spezia,44.791029,10.304394,bus,2,90,48
-mdb-3551,TEP S.p.A.,200527,via Pellico via Spezia,44.79075,10.304041,bus,3,91,48
-mdb-3551,TEP S.p.A.,200528,via Chiavari VVFF,44.786889,10.3023,bus,3,181,96
+mdb-3551,TEP S.p.A.,200523,via Pellico v. Calatafimi,44.795383,10.304768,bus,3,90,52
+mdb-3551,TEP S.p.A.,200524,Palasport,44.792969,10.304887,bus,3,90,52
+mdb-3551,TEP S.p.A.,200525,Palasport,44.792799,10.304675,bus,3,91,52
+mdb-3551,TEP S.p.A.,200526,via Pellico via Spezia,44.791029,10.304394,bus,2,90,52
+mdb-3551,TEP S.p.A.,200527,via Pellico via Spezia,44.79075,10.304041,bus,3,91,52
+mdb-3551,TEP S.p.A.,200528,via Chiavari VVFF,44.786889,10.3023,bus,3,181,104
 mdb-3551,TEP S.p.A.,200530,vle Milazzo Molinetto,44.793609,10.314329,bus,2,61,26
 mdb-3551,TEP S.p.A.,200531,via Spezia Molinetto,44.793996,10.313483,bus,2,62,27
 mdb-3551,TEP S.p.A.,200532,via Spezia slo Salemi,44.792578,10.310777,bus,7,75,30
@@ -265,8 +265,8 @@ mdb-3551,TEP S.p.A.,200534,via Spezia via Verga,44.791562,10.308596,bus,2,61,26
 mdb-3551,TEP S.p.A.,200535,via Spezia via Verga,44.79149,10.308015,bus,3,62,27
 mdb-3551,TEP S.p.A.,200536,via Spezia via Montevideo,44.790415,10.306207,bus,2,61,26
 mdb-3551,TEP S.p.A.,200537,via Spezia via Montevideo,44.790342,10.305603,bus,3,62,27
-mdb-3551,TEP S.p.A.,200538,Marinelli via Spezia,44.788603,10.302219,bus,9,165,78
-mdb-3551,TEP S.p.A.,200539,Marinelli via Spezia,44.788965,10.30245,bus,9,167,79
+mdb-3551,TEP S.p.A.,200538,Marinelli via Spezia,44.788603,10.302219,bus,9,165,82
+mdb-3551,TEP S.p.A.,200539,Marinelli via Spezia,44.788965,10.30245,bus,9,167,83
 mdb-3551,TEP S.p.A.,200541,via Spezia str Manara,44.787802,10.300016,bus,2,62,27
 mdb-3551,TEP S.p.A.,200542,Cavagnari,44.786493,10.297779,bus,3,61,26
 mdb-3551,TEP S.p.A.,200543,Cavagnari,44.786901,10.298137,bus,2,61,27
@@ -277,9 +277,9 @@ mdb-3551,TEP S.p.A.,200547,via Spezia tangenziale,44.783693,10.29125,bus,7,74,31
 mdb-3551,TEP S.p.A.,200548,via Spezia villa Pierina,44.782185,10.288474,bus,7,74,30
 mdb-3551,TEP S.p.A.,200549,via Spezia villa Pierina,44.782191,10.287917,bus,7,74,31
 mdb-3551,TEP S.p.A.,200550,Ca Peschiere v. DeFilippo,44.793909,10.295437,bus,2,124,70
-mdb-3551,TEP S.p.A.,200551,b.ra Bixio vle Villetta,44.794986,10.317158,bus,3,70,41
+mdb-3551,TEP S.p.A.,200551,b.ra Bixio vle Villetta,44.794986,10.317158,bus,3,70,46
 mdb-3551,TEP S.p.A.,200553,vle Villetta vle Milazzo,44.794437,10.317068,bus,3,132,68
-mdb-3551,TEP S.p.A.,200555,vle Villetta  vle Milazzo,44.79311,10.315978,bus,5,140,83
+mdb-3551,TEP S.p.A.,200555,vle Villetta  vle Milazzo,44.79311,10.315978,bus,5,140,88
 mdb-3551,TEP S.p.A.,200556,vle Villetta via Stirone,44.791689,10.315462,bus,2,71,42
 mdb-3551,TEP S.p.A.,200557,vle Villetta via Stirone,44.791488,10.315074,bus,1,70,42
 mdb-3551,TEP S.p.A.,200558,Cimitero della Villetta,44.789687,10.314325,bus,2,71,42
@@ -298,15 +298,15 @@ mdb-3551,TEP S.p.A.,200574,str Farnese villa Capello,44.782511,10.308988,bus,1,6
 mdb-3551,TEP S.p.A.,200575,str Farnese,44.780611,10.307212,bus,1,69,42
 mdb-3551,TEP S.p.A.,200577,str Farnese,44.780136,10.30619,bus,1,69,41
 mdb-3551,TEP S.p.A.,200579,str Farnese capolinea,44.779166,10.304421,bus,1,52,83
-mdb-3551,TEP S.p.A.,200581,via Solari via Bezzecca,44.793663,10.318158,bus,4,68,42
-mdb-3551,TEP S.p.A.,200583,ple Fiume Villa Parma,44.791426,10.31875,bus,4,68,42
-mdb-3551,TEP S.p.A.,200585,ple Fiume Villa Parma,44.790647,10.318571,bus,4,70,41
-mdb-3551,TEP S.p.A.,200586,via Po Piccole Figlie,44.789008,10.3203,bus,4,68,42
-mdb-3551,TEP S.p.A.,200587,via Po Piccole Figlie,44.788661,10.320559,bus,4,70,41
-mdb-3551,TEP S.p.A.,200588,via Po str Navetta,44.786916,10.323169,bus,4,68,42
-mdb-3551,TEP S.p.A.,200589,via Po str Navetta,44.786687,10.323217,bus,4,70,41
-mdb-3551,TEP S.p.A.,200591,via Enza,44.78342,10.323999,bus,4,70,41
-mdb-3551,TEP S.p.A.,200592,via Enza,44.783627,10.324218,bus,4,68,42
+mdb-3551,TEP S.p.A.,200581,via Solari via Bezzecca,44.793663,10.318158,bus,4,68,47
+mdb-3551,TEP S.p.A.,200583,ple Fiume Villa Parma,44.791426,10.31875,bus,4,68,47
+mdb-3551,TEP S.p.A.,200585,ple Fiume Villa Parma,44.790647,10.318571,bus,4,70,46
+mdb-3551,TEP S.p.A.,200586,via Po Piccole Figlie,44.789008,10.3203,bus,4,68,47
+mdb-3551,TEP S.p.A.,200587,via Po Piccole Figlie,44.788661,10.320559,bus,4,70,46
+mdb-3551,TEP S.p.A.,200588,via Po str Navetta,44.786916,10.323169,bus,4,68,47
+mdb-3551,TEP S.p.A.,200589,via Po str Navetta,44.786687,10.323217,bus,4,70,46
+mdb-3551,TEP S.p.A.,200591,via Enza,44.78342,10.323999,bus,4,70,46
+mdb-3551,TEP S.p.A.,200592,via Enza,44.783627,10.324218,bus,4,68,47
 mdb-3551,TEP S.p.A.,200595,via Bonati,44.783495,10.332241,bus,1,54,0
 mdb-3551,TEP S.p.A.,200597,v Duca Alessandro v Pizzi,44.788903,10.331985,bus,1,55,0
 mdb-3551,TEP S.p.A.,200598,v Duca Alessandro v Pizzi,44.788977,10.331727,bus,4,56,0
@@ -331,8 +331,8 @@ mdb-3551,TEP S.p.A.,200618,via Montebello Posta,44.785627,10.328346,bus,4,65,35
 mdb-3551,TEP S.p.A.,200619,via Montebello Posta,44.785622,10.328786,bus,3,64,35
 mdb-3551,TEP S.p.A.,200621,st Langhirano pte Dattaro,44.783878,10.325232,bus,7,177,62
 mdb-3551,TEP S.p.A.,200622,st Langhirano pte Dattaro,44.783671,10.325234,bus,5,174,63
-mdb-3551,TEP S.p.A.,200623,st Langhirano v. Leopardi,44.781517,10.323147,bus,11,259,103
-mdb-3551,TEP S.p.A.,200624,st Langhirano v. Leopardi,44.781566,10.323405,bus,9,242,105
+mdb-3551,TEP S.p.A.,200623,st Langhirano v. Leopardi,44.781517,10.323147,bus,11,259,108
+mdb-3551,TEP S.p.A.,200624,st Langhirano v. Leopardi,44.781566,10.323405,bus,9,242,110
 mdb-3551,TEP S.p.A.,200625,str Montanara v. Zanguidi,44.780958,10.319677,bus,5,120,62
 mdb-3551,TEP S.p.A.,200626,str Montanara v. Zanguidi,44.78087,10.319382,bus,4,120,63
 mdb-3551,TEP S.p.A.,200627,str Montanara via Aleotti,44.781638,10.316032,bus,2,56,27
@@ -346,15 +346,15 @@ mdb-3551,TEP S.p.A.,200637,via Atleti Azzurri,44.775373,10.309609,bus,2,69,28
 mdb-3551,TEP S.p.A.,200638,via Atleti Azzurri,44.775545,10.30956,bus,1,69,29
 mdb-3551,TEP S.p.A.,200639,lgo De Coubertin,44.774558,10.312231,bus,2,69,55
 mdb-3551,TEP S.p.A.,200640,lgo De Cubertin,44.774302,10.312007,bus,1,43,0
-mdb-3551,TEP S.p.A.,200641,st Langhirano via Bratica,44.778079,10.322833,bus,4,70,41
-mdb-3551,TEP S.p.A.,200642,st Langhirano via Bratica,44.777831,10.322881,bus,4,68,42
-mdb-3551,TEP S.p.A.,200643,qre Cinghio pte Cinghio,44.774826,10.322385,bus,8,109,45
-mdb-3551,TEP S.p.A.,200644,qre Cinghio pte Cinghio,44.77444,10.32283,bus,7,107,46
-mdb-3551,TEP S.p.A.,200645,qre Cinghio v.Langhirano,44.772121,10.323928,bus,6,98,41
-mdb-3551,TEP S.p.A.,200646,qre Cinghio v.Langhirano,44.772329,10.324066,bus,5,94,42
-mdb-3551,TEP S.p.A.,200647,qre Bandini v.Langhirano,44.769512,10.323876,bus,9,164,45
-mdb-3551,TEP S.p.A.,200648,qre Bandini v.Langhirano,44.769554,10.324098,bus,8,161,46
-mdb-3551,TEP S.p.A.,200650,Parcheggio Sud,44.766252,10.325543,bus,5,123,34
+mdb-3551,TEP S.p.A.,200641,st Langhirano via Bratica,44.778079,10.322833,bus,4,70,46
+mdb-3551,TEP S.p.A.,200642,st Langhirano via Bratica,44.777831,10.322881,bus,4,68,47
+mdb-3551,TEP S.p.A.,200643,qre Cinghio pte Cinghio,44.774826,10.322385,bus,8,109,50
+mdb-3551,TEP S.p.A.,200644,qre Cinghio pte Cinghio,44.77444,10.32283,bus,7,107,51
+mdb-3551,TEP S.p.A.,200645,qre Cinghio v.Langhirano,44.772121,10.323928,bus,6,98,46
+mdb-3551,TEP S.p.A.,200646,qre Cinghio v.Langhirano,44.772329,10.324066,bus,5,94,47
+mdb-3551,TEP S.p.A.,200647,qre Bandini v.Langhirano,44.769512,10.323876,bus,9,164,50
+mdb-3551,TEP S.p.A.,200648,qre Bandini v.Langhirano,44.769554,10.324098,bus,8,161,51
+mdb-3551,TEP S.p.A.,200650,Parcheggio Sud,44.766252,10.325543,bus,5,123,39
 mdb-3551,TEP S.p.A.,200651,Università Farmacia,44.765151,10.317146,bus,5,127,0
 mdb-3551,TEP S.p.A.,200652,Università Farmacia,44.765005,10.318374,bus,4,108,0
 mdb-3551,TEP S.p.A.,200653,Università Fisica,44.766474,10.314755,bus,5,127,0
@@ -362,7 +362,7 @@ mdb-3551,TEP S.p.A.,200654,Università Fisica,44.766516,10.314277,bus,4,107,0
 mdb-3551,TEP S.p.A.,200655,Università Ingegneria,44.765146,10.310796,bus,5,219,0
 mdb-3551,TEP S.p.A.,200656,Università Ingegneria,44.765394,10.310524,bus,2,15,0
 mdb-3551,TEP S.p.A.,200657,Universita qre Calzetti,44.762083,10.315155,bus,2,4,0
-mdb-3551,TEP S.p.A.,200658,Via Usberti Cinema,44.766576,10.320537,bus,4,127,83
+mdb-3551,TEP S.p.A.,200658,Via Usberti Cinema,44.766576,10.320537,bus,4,127,93
 mdb-3551,TEP S.p.A.,200659,via Usberti Conad,44.766542,10.319798,bus,4,114,0
 mdb-3551,TEP S.p.A.,200660,Università CUS,44.766364,10.306949,bus,5,32,0
 mdb-3551,TEP S.p.A.,200661,via Pastrengo Posta,44.785475,10.330218,bus,3,112,27
@@ -416,41 +416,41 @@ mdb-3551,TEP S.p.A.,200714,via Puccini,44.79577,10.340129,bus,1,42,28
 mdb-3551,TEP S.p.A.,200715,ple Rolla chiesa,44.795328,10.341955,bus,1,42,28
 mdb-3551,TEP S.p.A.,200717,ple Rolla chiesa,44.795174,10.342741,bus,1,41,27
 mdb-3551,TEP S.p.A.,200718,via Jacobs,44.782849,10.334744,bus,1,109,0
-mdb-3551,TEP S.p.A.,200721,Barilla Center,44.798728,10.339393,bus,11,328,130
-mdb-3551,TEP S.p.A.,200722,Barilla Center,44.798464,10.340681,bus,11,331,129
-mdb-3551,TEP S.p.A.,200723,v. Emilia Est St Elevata,44.797389,10.343303,bus,8,270,130
-mdb-3551,TEP S.p.A.,200724,v. Emilia Est St Elevata,44.797482,10.34364,bus,8,274,129
+mdb-3551,TEP S.p.A.,200721,Barilla Center,44.798728,10.339393,bus,11,328,139
+mdb-3551,TEP S.p.A.,200722,Barilla Center,44.798464,10.340681,bus,11,331,138
+mdb-3551,TEP S.p.A.,200723,v. Emilia Est St Elevata,44.797389,10.343303,bus,8,270,139
+mdb-3551,TEP S.p.A.,200724,v. Emilia Est St Elevata,44.797482,10.34364,bus,8,274,138
 mdb-3551,TEP S.p.A.,200725,st Traversetolo v. Cenni,44.785246,10.341012,bus,2,54,27
 mdb-3551,TEP S.p.A.,200727,via Pertini Esselunga,44.781451,10.345353,bus,2,70,28
 mdb-3551,TEP S.p.A.,200728,via Pertini Esselunga,44.781606,10.345429,bus,2,70,27
 mdb-3551,TEP S.p.A.,200729,via Pertini st Budellungo,44.783872,10.347075,bus,2,70,28
 mdb-3551,TEP S.p.A.,200730,via Pertini st Budellungo,44.783843,10.346814,bus,2,70,27
-mdb-3551,TEP S.p.A.,200731,via Zarotto vle Campanini,44.795937,10.34431,bus,2,90,48
-mdb-3551,TEP S.p.A.,200732,via Zarotto vle Campanini,44.795721,10.344405,bus,3,91,48
-mdb-3551,TEP S.p.A.,200733,via Zarotto via Mascagni,44.793932,10.343443,bus,3,131,75
-mdb-3551,TEP S.p.A.,200734,via Zarotto via Mascagni,44.794096,10.343681,bus,4,133,76
-mdb-3551,TEP S.p.A.,200735,Castelletto,44.792537,10.342765,bus,3,131,75
-mdb-3551,TEP S.p.A.,200736,Castelletto,44.792609,10.342958,bus,4,133,76
-mdb-3551,TEP S.p.A.,200737,via Zarotto via Battei,44.789888,10.341558,bus,2,90,48
-mdb-3551,TEP S.p.A.,200738,via Zarotto via Battei,44.789933,10.341826,bus,2,90,48
+mdb-3551,TEP S.p.A.,200731,via Zarotto vle Campanini,44.795937,10.34431,bus,2,90,52
+mdb-3551,TEP S.p.A.,200732,via Zarotto vle Campanini,44.795721,10.344405,bus,3,91,52
+mdb-3551,TEP S.p.A.,200733,via Zarotto via Mascagni,44.793932,10.343443,bus,3,131,79
+mdb-3551,TEP S.p.A.,200734,via Zarotto via Mascagni,44.794096,10.343681,bus,4,133,80
+mdb-3551,TEP S.p.A.,200735,Castelletto,44.792537,10.342765,bus,3,131,79
+mdb-3551,TEP S.p.A.,200736,Castelletto,44.792609,10.342958,bus,4,133,80
+mdb-3551,TEP S.p.A.,200737,via Zarotto via Battei,44.789888,10.341558,bus,2,90,52
+mdb-3551,TEP S.p.A.,200738,via Zarotto via Battei,44.789933,10.341826,bus,2,90,52
 mdb-3551,TEP S.p.A.,200740,st Traversetolo v. Cenni,44.786043,10.340862,bus,1,54,27
-mdb-3551,TEP S.p.A.,200741,via Sidoli via Einstein,44.788558,10.344105,bus,2,90,48
-mdb-3551,TEP S.p.A.,200742,via Sidoli via Einstein,44.788751,10.343942,bus,3,90,48
-mdb-3551,TEP S.p.A.,200743,via Sidoli via Oradour,44.787935,10.347406,bus,2,90,48
-mdb-3551,TEP S.p.A.,200744,via Sidoli via Oradour,44.788092,10.347226,bus,3,90,48
-mdb-3551,TEP S.p.A.,200745,via Sidoli via Copernico,44.786896,10.352639,bus,2,90,48
-mdb-3551,TEP S.p.A.,200746,via Sidoli via Copernico,44.787038,10.352643,bus,3,90,48
-mdb-3551,TEP S.p.A.,200747,via Sidoli via Del Campo,44.786158,10.35644,bus,2,90,48
-mdb-3551,TEP S.p.A.,200748,via Sidoli via Del Campo,44.786351,10.35636,bus,3,90,48
-mdb-3551,TEP S.p.A.,200749,via Sidoli via 24 Maggio,44.785487,10.35979,bus,2,90,48
-mdb-3551,TEP S.p.A.,200750,via Sidoli via 24 Maggio,44.785668,10.359726,bus,4,91,48
-mdb-3551,TEP S.p.A.,200751,via Sidoli via Euclide,44.785003,10.362357,bus,2,90,48
-mdb-3551,TEP S.p.A.,200752,via Sidoli via Euclide,44.785119,10.362695,bus,4,91,48
-mdb-3551,TEP S.p.A.,200753,via Muratori,44.785747,10.364953,bus,4,91,48
-mdb-3551,TEP S.p.A.,200754,via Muratori,44.785851,10.365207,bus,2,90,48
-mdb-3551,TEP S.p.A.,200755,via Giovenale,44.788247,10.36605,bus,4,91,48
-mdb-3551,TEP S.p.A.,200756,via Giovenale,44.787968,10.366096,bus,2,90,48
-mdb-3551,TEP S.p.A.,200757,via Orazio ple Sallustio,44.788967,10.363819,bus,2,180,96
+mdb-3551,TEP S.p.A.,200741,via Sidoli via Einstein,44.788558,10.344105,bus,2,90,52
+mdb-3551,TEP S.p.A.,200742,via Sidoli via Einstein,44.788751,10.343942,bus,3,90,52
+mdb-3551,TEP S.p.A.,200743,via Sidoli via Oradour,44.787935,10.347406,bus,2,90,52
+mdb-3551,TEP S.p.A.,200744,via Sidoli via Oradour,44.788092,10.347226,bus,3,90,52
+mdb-3551,TEP S.p.A.,200745,via Sidoli via Copernico,44.786896,10.352639,bus,2,90,52
+mdb-3551,TEP S.p.A.,200746,via Sidoli via Copernico,44.787038,10.352643,bus,3,90,52
+mdb-3551,TEP S.p.A.,200747,via Sidoli via Del Campo,44.786158,10.35644,bus,2,90,52
+mdb-3551,TEP S.p.A.,200748,via Sidoli via Del Campo,44.786351,10.35636,bus,3,90,52
+mdb-3551,TEP S.p.A.,200749,via Sidoli via 24 Maggio,44.785487,10.35979,bus,2,90,52
+mdb-3551,TEP S.p.A.,200750,via Sidoli via 24 Maggio,44.785668,10.359726,bus,4,91,52
+mdb-3551,TEP S.p.A.,200751,via Sidoli via Euclide,44.785003,10.362357,bus,2,90,52
+mdb-3551,TEP S.p.A.,200752,via Sidoli via Euclide,44.785119,10.362695,bus,4,91,52
+mdb-3551,TEP S.p.A.,200753,via Muratori,44.785747,10.364953,bus,4,91,52
+mdb-3551,TEP S.p.A.,200754,via Muratori,44.785851,10.365207,bus,2,90,52
+mdb-3551,TEP S.p.A.,200755,via Giovenale,44.788247,10.36605,bus,4,91,52
+mdb-3551,TEP S.p.A.,200756,via Giovenale,44.787968,10.366096,bus,2,90,52
+mdb-3551,TEP S.p.A.,200757,via Orazio ple Sallustio,44.788967,10.363819,bus,2,180,104
 mdb-3551,TEP S.p.A.,200760,v. Casa Bianca v. Zarotto,44.791551,10.344275,bus,2,43,28
 mdb-3551,TEP S.p.A.,200761,v. Casa Bianca v. Zarotto,44.791181,10.345439,bus,1,41,27
 mdb-3551,TEP S.p.A.,200762,v. Casa Bianca v. Boves,44.790852,10.347796,bus,2,43,28
@@ -483,18 +483,18 @@ mdb-3551,TEP S.p.A.,200791,via De Chirico,44.783547,10.368096,bus,1,83,28
 mdb-3551,TEP S.p.A.,200795,v. 24 Maggio v. Budellungo,44.781822,10.35729,bus,1,41,27
 mdb-3551,TEP S.p.A.,200797,pza Maestri,44.78503,10.337841,bus,3,77,35
 mdb-3551,TEP S.p.A.,200799,v. 24 Maggio v. Budellungo,44.781755,10.357532,bus,2,111,56
-mdb-3551,TEP S.p.A.,200800,v. Emilia Est v. Cimarosa,44.796309,10.347105,bus,5,122,62
-mdb-3551,TEP S.p.A.,200801,v. Emilia Est v. Cimarosa,44.796323,10.346532,bus,5,119,62
-mdb-3551,TEP S.p.A.,200802,Arco di San Lazzaro,44.795419,10.349723,bus,5,175,62
-mdb-3551,TEP S.p.A.,200803,Arco di San Lazzaro,44.795278,10.349559,bus,6,175,62
-mdb-3551,TEP S.p.A.,200804,v. Emilia Est v. Cassio,44.79453,10.352325,bus,3,118,62
-mdb-3551,TEP S.p.A.,200805,v. Emilia Est v. Cassio,44.79433,10.352333,bus,4,118,62
-mdb-3551,TEP S.p.A.,200806,v. Emilia Est v. Lisoni,44.793554,10.355138,bus,3,118,62
-mdb-3551,TEP S.p.A.,200807,v. Emilia Est v. Lisoni,44.793313,10.35536,bus,4,118,62
-mdb-3551,TEP S.p.A.,200808,San Lazzaro Rocca,44.79233,10.358722,bus,6,175,62
-mdb-3551,TEP S.p.A.,200809,San Lazzaro Rocca,44.79239,10.357964,bus,7,176,62
-mdb-3551,TEP S.p.A.,200810,San Lazzaro chiesa,44.79147,10.361325,bus,2,63,35
-mdb-3551,TEP S.p.A.,200811,San Lazzaro chiesa,44.791229,10.36152,bus,2,63,35
+mdb-3551,TEP S.p.A.,200800,v. Emilia Est v. Cimarosa,44.796309,10.347105,bus,5,122,67
+mdb-3551,TEP S.p.A.,200801,v. Emilia Est v. Cimarosa,44.796323,10.346532,bus,5,119,67
+mdb-3551,TEP S.p.A.,200802,Arco di San Lazzaro,44.795419,10.349723,bus,5,175,67
+mdb-3551,TEP S.p.A.,200803,Arco di San Lazzaro,44.795278,10.349559,bus,6,175,67
+mdb-3551,TEP S.p.A.,200804,v. Emilia Est v. Cassio,44.79453,10.352325,bus,3,118,67
+mdb-3551,TEP S.p.A.,200805,v. Emilia Est v. Cassio,44.79433,10.352333,bus,4,118,67
+mdb-3551,TEP S.p.A.,200806,v. Emilia Est v. Lisoni,44.793554,10.355138,bus,3,118,67
+mdb-3551,TEP S.p.A.,200807,v. Emilia Est v. Lisoni,44.793313,10.35536,bus,4,118,67
+mdb-3551,TEP S.p.A.,200808,San Lazzaro Rocca,44.79233,10.358722,bus,6,175,67
+mdb-3551,TEP S.p.A.,200809,San Lazzaro Rocca,44.79239,10.357964,bus,7,176,67
+mdb-3551,TEP S.p.A.,200810,San Lazzaro chiesa,44.79147,10.361325,bus,2,63,40
+mdb-3551,TEP S.p.A.,200811,San Lazzaro chiesa,44.791229,10.36152,bus,2,63,40
 mdb-3551,TEP S.p.A.,200813,San Lazzaro capolinea,44.790623,10.362967,bus,3,120,22
 mdb-3551,TEP S.p.A.,200814,via Passo del Bratello,44.792844,10.361358,bus,1,55,27
 mdb-3551,TEP S.p.A.,200815,via Passo del Bratello,44.792976,10.36164,bus,1,55,27
@@ -562,9 +562,9 @@ mdb-3551,TEP S.p.A.,200899,via Mazzacavallo,44.822934,10.340342,bus,1,56,28
 mdb-3551,TEP S.p.A.,200900,via Mazzacavallo,44.823091,10.340376,bus,1,56,28
 mdb-3551,TEP S.p.A.,200901,via Trento / v Palermo,44.810387,10.330563,bus,2,56,29
 mdb-3551,TEP S.p.A.,200902,via Trento  v Palermo,44.810247,10.330322,bus,2,57,28
-mdb-3551,TEP S.p.A.,200905,via Trento Borsari,44.812636,10.331054,bus,7,224,104
+mdb-3551,TEP S.p.A.,200905,via Trento Borsari,44.812636,10.331054,bus,7,224,109
 mdb-3551,TEP S.p.A.,200906,via Cagliari,44.814538,10.329555,bus,1,27,0
-mdb-3551,TEP S.p.A.,200907,via Trento Madonnina,44.813705,10.331023,bus,8,223,104
+mdb-3551,TEP S.p.A.,200907,via Trento Madonnina,44.813705,10.331023,bus,8,223,109
 mdb-3551,TEP S.p.A.,200908,via Cagliari,44.814408,10.329652,bus,2,27,0
 mdb-3551,TEP S.p.A.,200909,via Milano via Cagliari,44.815343,10.32738,bus,1,27,0
 mdb-3551,TEP S.p.A.,200910,via Milano via Cagliari,44.815246,10.327211,bus,1,27,0
@@ -585,15 +585,15 @@ mdb-3551,TEP S.p.A.,200924,Viale Europa Bormioli,44.81668,10.325035,bus,1,13,0
 mdb-3551,TEP S.p.A.,200925,via Palermo via Trieste,44.808004,10.339979,bus,2,76,34
 mdb-3551,TEP S.p.A.,200927,via Palermo via Verona,44.80863,10.337022,bus,2,152,69
 mdb-3551,TEP S.p.A.,200930,v. Paradigna stab. Chiesi,44.836492,10.343496,bus,1,112,56
-mdb-3551,TEP S.p.A.,200931,San Leonardo,44.814497,10.331261,bus,4,121,70
-mdb-3551,TEP S.p.A.,200932,v. San Leonardo v. Corini,44.815633,10.331108,bus,4,120,69
-mdb-3551,TEP S.p.A.,200933,v. San Leonardo v. Corini,44.816028,10.33127,bus,4,121,70
-mdb-3551,TEP S.p.A.,200935,v. San Leonardo Bormioli,44.818348,10.332443,bus,8,138,73
-mdb-3551,TEP S.p.A.,200936,v. San Leonardo Bormioli,44.818482,10.332424,bus,8,135,72
-mdb-3551,TEP S.p.A.,200937,v. San Leonardo v. Guerci,44.820254,10.333826,bus,4,121,70
-mdb-3551,TEP S.p.A.,200938,v. San Leonardo v. Guerci,44.82016,10.333493,bus,4,120,69
-mdb-3551,TEP S.p.A.,200939,Centro Torri,44.823986,10.336353,bus,4,121,70
-mdb-3551,TEP S.p.A.,200940,Centro Torri,44.823909,10.33602,bus,4,120,69
+mdb-3551,TEP S.p.A.,200931,San Leonardo,44.814497,10.331261,bus,4,121,75
+mdb-3551,TEP S.p.A.,200932,v. San Leonardo v. Corini,44.815633,10.331108,bus,4,120,74
+mdb-3551,TEP S.p.A.,200933,v. San Leonardo v. Corini,44.816028,10.33127,bus,4,121,75
+mdb-3551,TEP S.p.A.,200935,v. San Leonardo Bormioli,44.818348,10.332443,bus,8,138,78
+mdb-3551,TEP S.p.A.,200936,v. San Leonardo Bormioli,44.818482,10.332424,bus,8,135,77
+mdb-3551,TEP S.p.A.,200937,v. San Leonardo v. Guerci,44.820254,10.333826,bus,4,121,75
+mdb-3551,TEP S.p.A.,200938,v. San Leonardo v. Guerci,44.82016,10.333493,bus,4,120,74
+mdb-3551,TEP S.p.A.,200939,Centro Torri,44.823986,10.336353,bus,4,121,75
+mdb-3551,TEP S.p.A.,200940,Centro Torri,44.823909,10.33602,bus,4,120,74
 mdb-3551,TEP S.p.A.,200941,v. San Leonardo slo Negri,44.826855,10.337644,bus,3,65,42
 mdb-3551,TEP S.p.A.,200942,v. San Leonardo slo Negri,44.826555,10.337222,bus,3,64,41
 mdb-3551,TEP S.p.A.,200943,v. San Leonardo v. Serao,44.830559,10.339051,bus,3,65,42
@@ -1164,12 +1164,12 @@ mdb-3551,TEP S.p.A.,202005,Parma v. Gramsci v. Capelluti,44.806066,10.306508,bus
 mdb-3551,TEP S.p.A.,202006,Parma v. Gramsci v. Capelluti,44.805833,10.305987,bus,8,38,9
 mdb-3551,TEP S.p.A.,202007,Parma Crocetta v. Emilia O.,44.808308,10.295541,bus,6,30,8
 mdb-3551,TEP S.p.A.,202008,Parcheggio Ovest,44.809732,10.285053,bus,2,4,25
-mdb-3551,TEP S.p.A.,202009,via Emilia Ovest via Pini,44.808959,10.291816,bus,5,60,25
-mdb-3551,TEP S.p.A.,202010,Parcheggio Ovest,44.809685,10.285287,bus,3,4,24
-mdb-3551,TEP S.p.A.,202011,via Emilia O. Villa Maria,44.809494,10.289212,bus,11,90,33
-mdb-3551,TEP S.p.A.,202012,via Emilia O. Villa Maria,44.808963,10.291041,bus,11,90,32
-mdb-3551,TEP S.p.A.,202013,via Emilia O. gas metano,44.810127,10.286094,bus,4,60,25
-mdb-3551,TEP S.p.A.,202014,via Emilia O. gas metano,44.809845,10.286841,bus,11,90,32
+mdb-3551,TEP S.p.A.,202009,via Emilia Ovest via Pini,44.808959,10.291816,bus,5,60,30
+mdb-3551,TEP S.p.A.,202010,Parcheggio Ovest,44.809685,10.285287,bus,3,4,34
+mdb-3551,TEP S.p.A.,202011,via Emilia O. Villa Maria,44.809494,10.289212,bus,11,90,38
+mdb-3551,TEP S.p.A.,202012,via Emilia O. Villa Maria,44.808963,10.291041,bus,11,90,37
+mdb-3551,TEP S.p.A.,202013,via Emilia O. gas metano,44.810127,10.286094,bus,4,60,30
+mdb-3551,TEP S.p.A.,202014,via Emilia O. gas metano,44.809845,10.286841,bus,11,90,37
 mdb-3551,TEP S.p.A.,202015,Emilia O. fdo Maghenzani,44.811132,10.281294,bus,10,89,33
 mdb-3551,TEP S.p.A.,202016,Emilia O. fdo Maghenzani,44.810608,10.282881,bus,10,88,32
 mdb-3551,TEP S.p.A.,202017,SanPancrazio Campi Stuard,44.812187,10.276049,bus,5,60,25
@@ -4301,17 +4301,17 @@ mdb-3551,TEP S.p.A.,208334,Sorbolo via Mascagni,44.847943,10.444493,bus,2,17,0
 mdb-3551,TEP S.p.A.,208335,Sorbolo via Mascagni,44.848735,10.441708,bus,2,16,0
 mdb-3551,TEP S.p.A.,208336,Sorbolo via Mascagni,44.848545,10.441759,bus,2,17,0
 mdb-3551,TEP S.p.A.,208337,Sorbolo via Gruppini,44.847594,10.439484,bus,2,31,0
-mdb-3551,TEP S.p.A.,208347,San Lazzaro Dadaumpa,44.788789,10.368624,bus,5,62,25
-mdb-3551,TEP S.p.A.,208348,San Lazzaro Dadaumpa,44.788879,10.368842,bus,5,60,23
+mdb-3551,TEP S.p.A.,208347,San Lazzaro Dadaumpa,44.788789,10.368624,bus,5,62,30
+mdb-3551,TEP S.p.A.,208348,San Lazzaro Dadaumpa,44.788879,10.368842,bus,5,60,28
 mdb-3551,TEP S.p.A.,208349,San Lazzaro v Emilia,44.790467,10.363424,bus,1,1,0
 mdb-3551,TEP S.p.A.,208350,San Lazzaro v Emilia,44.790946,10.363168,bus,2,2,0
-mdb-3551,TEP S.p.A.,208351,San Lazzaro,44.790571,10.36346,bus,5,61,25
-mdb-3551,TEP S.p.A.,208352,San Lazzaro,44.790856,10.363116,bus,4,58,23
-mdb-3551,TEP S.p.A.,208353,San Lazzaro Torricella,44.787296,10.373059,bus,5,62,25
-mdb-3551,TEP S.p.A.,208354,San Lazzaro Torricella,44.787424,10.373055,bus,5,60,23
-mdb-3551,TEP S.p.A.,208355,San Lazzaro ex Salamini,44.785518,10.378302,bus,5,62,25
-mdb-3551,TEP S.p.A.,208356,San Lazzaro ex Salamini,44.78571,10.378128,bus,5,60,23
-mdb-3551,TEP S.p.A.,208357,Parcheggio Est via Emilia,44.784597,10.381108,bus,3,57,21
+mdb-3551,TEP S.p.A.,208351,San Lazzaro,44.790571,10.36346,bus,5,61,30
+mdb-3551,TEP S.p.A.,208352,San Lazzaro,44.790856,10.363116,bus,4,58,28
+mdb-3551,TEP S.p.A.,208353,San Lazzaro Torricella,44.787296,10.373059,bus,5,62,30
+mdb-3551,TEP S.p.A.,208354,San Lazzaro Torricella,44.787424,10.373055,bus,5,60,28
+mdb-3551,TEP S.p.A.,208355,San Lazzaro ex Salamini,44.785518,10.378302,bus,5,62,30
+mdb-3551,TEP S.p.A.,208356,San Lazzaro ex Salamini,44.78571,10.378128,bus,5,60,28
+mdb-3551,TEP S.p.A.,208357,Parcheggio Est via Emilia,44.784597,10.381108,bus,3,57,26
 mdb-3551,TEP S.p.A.,208358,Case Crostolo Cantoniera,44.784352,10.382272,bus,4,30,20
 mdb-3551,TEP S.p.A.,208359,Case Crostolo,44.782219,10.388047,bus,4,29,21
 mdb-3551,TEP S.p.A.,208360,Case Crostolo,44.782416,10.387926,bus,4,30,20
@@ -4464,7 +4464,7 @@ mdb-3551,TEP S.p.A.,208653,Cornocchio San Donnino,44.824419,10.312933,bus,1,3,0
 mdb-3551,TEP S.p.A.,208654,Cornocchio San Donnino,44.824949,10.312388,bus,1,4,0
 mdb-3551,TEP S.p.A.,208690,Aeroporto Giuseppe Verdi,44.821472,10.297864,bus,1,55,41
 mdb-3551,TEP S.p.A.,208699,Baganzola Fiere di Parma,44.846938,10.290228,bus,2,135,0
-mdb-3551,TEP S.p.A.,208700,Parcheggio Est,44.784429,10.38019,bus,4,35,7
+mdb-3551,TEP S.p.A.,208700,Parcheggio Est,44.784429,10.38019,bus,4,35,12
 mdb-3551,TEP S.p.A.,208907,Parma v. Trento Madonnina,44.813716,10.330846,bus,2,1,1
 mdb-3551,TEP S.p.A.,208908,Parma San Leonardo,44.815628,10.330994,bus,4,15,3
 mdb-3551,TEP S.p.A.,208909,Parma San Leonardo,44.814501,10.331351,bus,5,17,4

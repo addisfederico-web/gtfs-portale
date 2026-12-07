@@ -2231,7 +2231,7 @@ mdb-3576,START Romagna S.p.A.,fc:3969,36 Pinzon-Bacci,44.12366,12.49375,bus,1,1,
 mdb-3576,START Romagna S.p.A.,fc:397,P. Ospedaletto,44.09996,12.34414,bus,2,26,0
 mdb-3576,START Romagna S.p.A.,fc:3970,Bragozzo-Ravenna,44.13893,12.4663,bus,1,2,0
 mdb-3576,START Romagna S.p.A.,fc:3971,Andrea Doria,44.13687,12.47144,bus,1,1,0
-mdb-3576,START Romagna S.p.A.,fc:3972,44 Carducci,44.14143,12.46822,bus,1,2,0
+mdb-3576,START Romagna S.p.A.,fc:3972,44 Carducci,44.14143,12.46822,bus,2,37,21
 mdb-3576,START Romagna S.p.A.,fc:3973,37 Col. Ticino,44.12533,12.49168,bus,1,2,0
 mdb-3576,START Romagna S.p.A.,fc:3974,Pisani-Dandolo,44.13833,12.47336,bus,1,2,0
 mdb-3576,START Romagna S.p.A.,fc:3975,Pisani-Italico,44.13418,12.47785,bus,1,2,0
@@ -2246,7 +2246,7 @@ mdb-3576,START Romagna S.p.A.,fc:3982,44 Pinzon Porto,44.14159,12.46825,bus,1,1,
 mdb-3576,START Romagna S.p.A.,fc:3983,38 Case ANEP,44.12794,12.48894,bus,1,2,0
 mdb-3576,START Romagna S.p.A.,fc:3984,36 Pinzon-Bacci,44.12308,12.49412,bus,1,2,0
 mdb-3576,START Romagna S.p.A.,fc:3985,Parco del Gelso,44.13491,12.47025,bus,1,1,0
-mdb-3576,START Romagna S.p.A.,fc:3986,Bragozzo-Proper.,44.13974,12.46747,bus,1,2,0
+mdb-3576,START Romagna S.p.A.,fc:3986,Bragozzo-Proper.,44.13974,12.46747,bus,2,37,21
 mdb-3576,START Romagna S.p.A.,fc:3987,Bragozzo-Proper.,44.13968,12.46758,bus,1,1,0
 mdb-3576,START Romagna S.p.A.,fc:3988,Bragozzo-Ravenna,44.13894,12.4666,bus,1,1,0
 mdb-3576,START Romagna S.p.A.,fc:3989,Andera Doria,44.13711,12.47177,bus,1,2,0

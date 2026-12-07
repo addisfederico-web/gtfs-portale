@@ -5,7 +5,7 @@ mdb-1059,Autolinee Varesine,Lombardy / Varese,2026-11-19,2027-06-08,1758,,2026-1
 mdb-1062,Automobilistico,Veneto / Venice,2026-12-07,2027-01-10,2206,,2026-12-06
 mdb-1063,Azienda del Consorzio Trasporti Veneziano (ACTV) Navigazione,Veneto / Cavallino-Treporti,2026-11-20,2026-12-23,139,https://actv.avmspa.it/it/content/catalogo-dei-dati-metadati-e-banche-dati-actv,2026-12-06
 mdb-1068,Toremar Toscana Regionale Marittima,Tuscany / Isola del Giglio,2026-01-14,2026-12-31,10,,2026-12-06
-mdb-1294,Roma Servizi per la Mobilità,Lazio / Rome,2026-11-30,2027-01-06,8336,https://romamobilita.it/it/tecnologie/open-data/dataset,2026-12-06
+mdb-1294,Roma Servizi per la Mobilità,Lazio / Rome,2026-11-30,2027-01-06,8336,https://romamobilita.it/it/tecnologie/open-data/dataset,2026-12-07
 mdb-1319,Trenitalia,Liguria / Genoa,2026-01-15,2026-12-12,313,http://www.opendefinition.org/licenses/cc-by,2026-12-06
 mdb-2008,ASPO Olbia,Sardinia / Olbia,2026-10-27,2026-12-31,422,https://www.sardegnamobilita.it/open-data,2026-12-06
 mdb-2020,STP Brindisi,Apulia / Ostuni,2026-12-01,2026-12-31,58,https://www.stpbrindisi.it/index.php/linee-e-orari/open-data-esercizio,2026-12-06
@@ -13,28 +13,28 @@ mdb-2021,STP Brindisi,Apulia / Brindisi,2026-12-01,2026-12-31,798,https://www.st
 mdb-2022,STP Brindisi,Apulia / Brindisi,2026-12-01,2026-12-31,355,https://www.stpbrindisi.it/index.php/linee-e-orari/open-data-esercizio,2026-12-06
 mdb-2023,STP Brindisi,Apulia / Francavilla Fontana,2026-12-01,2026-12-31,62,https://www.stpbrindisi.it/index.php/linee-e-orari/open-data-esercizio,2026-12-06
 mdb-2666,Azienda Trasporti MIlanesi (ATM),Lombardy / Milan,2026-12-01,2027-01-04,4913,https://dati.comune.milano.it/dataset/ds929-orari-del-trasporto-pubblico-locale-nel-comune-di-milano-in-formato-gtfs,2026-12-06
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,Calabria / Rende,1970-01-01,2027-12-31,6243,https://dati.regione.calabria.it/catalogo/percorsi-linee-trasporto-pubblico/,2026-12-06
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,Calabria / Rende,1970-01-01,2027-12-31,6243,https://dati.regione.calabria.it/catalogo/percorsi-linee-trasporto-pubblico/,2026-12-07
 mdb-2687,Gruppo Torinese Trasporti (GTT),Piemont / Agliè,2026-10-22,2027-01-31,7054,https://www.gtt.to.it/gtt_gtfs_license.html,2026-12-06
 mdb-2993,ASARA GIUSEPPE EREDI AUTOSERVIZI S.R.L.,Sardinia / Quartu Sant'Aleni/Quartu Sant'Elena,2026-01-01,2027-06-30,1973,,2026-12-06
 mdb-3041,Trasporto Passeggeri Emilia-Romagna,Emilia-Romagna / Bologna,2025-12-23,2026-12-31,3,https://solweb.tper.it/web/tools/open-data/open-data.aspx,2026-12-06
-mdb-3386,Cotral S.p.A.,Lazio / Rome,2026-11-30,2027-01-03,13614,https://proxy.busone.app/cotral/readme,2026-12-06
-mdb-3548,Azienda del Consorzio Trasporti Veneziano (ACTV) Navigazione,Veneto / Cavallino-Treporti,2026-09-12,2026-12-13,142,https://proxy.busone.app/actv-nav/readme,2026-12-06
-mdb-3551,TEP S.p.A.,Emilia-Romagna / Parma,2026-10-07,2027-06-05,4600,https://proxy.busone.app/tep/readme,2026-12-06
-mdb-3554,SETA S.p.A. - Modena,Emilia-Romagna / Baiso,2026-11-03,2026-12-23,4770,https://proxy.busone.app/seta-mo/readme,2026-12-06
-mdb-3557,SETA S.p.A. - Reggio Emilia,Emilia-Romagna / Albinea,2026-11-03,2026-12-23,3153,https://proxy.busone.app/seta-re/readme,2026-12-06
-mdb-3560,SETA S.p.A. - Piacenza,Emilia-Romagna / Agazzano,2026-11-03,2026-12-23,1761,https://proxy.busone.app/seta-pc/readme,2026-12-06
-mdb-3563,Autolinee Toscane S.p.A.,Tuscany / Florence,2026-12-05,2026-12-25,33713,https://proxy.busone.app/toscana/readme,2026-12-06
-mdb-3566,TPL FVG,Friuli-Venezia Giulia / Trieste,2026-11-02,2027-02-28,7944,https://proxy.busone.app/TPLFVG/readme,2026-12-06
-mdb-3569,TRENITALIA S.p.A.,,2026-10-17,2027-12-11,1909,https://proxy.busone.app/trenitalia/readme,2026-12-06
-mdb-3571,Italo,Calabria / Villa San Giovanni,2026-12-04,2027-06-12,68,https://proxy.busone.app/italo/readme,2026-12-06
-mdb-3573,STA - Südtiroler Transportstrukturen AG,Trentino-Alto Adige/Südtirol / Bolzano - Bozen,2025-12-14,2027-08-31,6335,https://proxy.busone.app/sta/readme,2026-12-06
-mdb-3576,START Romagna S.p.A.,Emilia-Romagna / Ravenna,2026-11-18,2027-01-03,8446,https://proxy.busone.app/start/readme,2026-12-06
-mdb-3579,AMTAB S.p.A.,Apulia / Bari,2026-11-30,2026-12-22,1107,https://proxy.busone.app/amtab/readme,2026-12-06
-mdb-3582,Trentino trasporti S.p.A.,Lombardy / Anfo,2026-09-10,2027-06-25,3973,https://proxy.busone.app/trentino/readme,2026-12-06
-mdb-3584,Busitalia Veneto S.p.A.,Veneto / Padua,2026-11-23,2027-01-04,3877,https://proxy.busone.app/biv/readme,2026-12-06
-mdb-3587,Gruppo Torinese Trasporti (GTT),Piemont / Turin,2026-12-04,2027-12-31,7025,https://proxy.busone.app/gtt/readme,2026-12-06
-mdb-3590,Azienda del Consorzio Trasporti Veneziano (ACTV) Automobilistico,Veneto / Venice,2026-09-07,2026-12-13,2207,https://proxy.busone.app/actv-aut/readme,2026-12-06
-mdb-3659,STC Società Trasporti Cerignola,Apulia / Cerignola,2026-10-01,2027-12-31,41,https://creativecommons.org/licenses/by/4.0/,2026-12-06
+mdb-3386,Cotral S.p.A.,Lazio / Rome,2026-11-30,2027-01-03,13614,https://proxy.busone.app/cotral/readme,2026-12-07
+mdb-3548,Azienda del Consorzio Trasporti Veneziano (ACTV) Navigazione,Veneto / Cavallino-Treporti,2026-09-12,2026-12-14,142,https://proxy.busone.app/actv-nav/readme,2026-12-07
+mdb-3551,TEP S.p.A.,Emilia-Romagna / Parma,2026-10-07,2027-06-05,4600,https://proxy.busone.app/tep/readme,2026-12-07
+mdb-3554,SETA S.p.A. - Modena,Emilia-Romagna / Baiso,2026-11-03,2026-12-23,4770,https://proxy.busone.app/seta-mo/readme,2026-12-07
+mdb-3557,SETA S.p.A. - Reggio Emilia,Emilia-Romagna / Albinea,2026-11-03,2026-12-23,3153,https://proxy.busone.app/seta-re/readme,2026-12-07
+mdb-3560,SETA S.p.A. - Piacenza,Emilia-Romagna / Agazzano,2026-11-03,2026-12-23,1761,https://proxy.busone.app/seta-pc/readme,2026-12-07
+mdb-3563,Autolinee Toscane S.p.A.,Tuscany / Florence,2026-12-06,2026-12-26,33717,https://proxy.busone.app/toscana/readme,2026-12-07
+mdb-3566,TPL FVG,Friuli-Venezia Giulia / Trieste,2026-11-02,2027-02-28,7944,https://proxy.busone.app/TPLFVG/readme,2026-12-07
+mdb-3569,TRENITALIA S.p.A.,,2026-10-17,2027-12-11,1909,https://proxy.busone.app/trenitalia/readme,2026-12-07
+mdb-3571,Italo,Calabria / Villa San Giovanni,2026-12-05,2027-06-12,68,https://proxy.busone.app/italo/readme,2026-12-07
+mdb-3573,STA - Südtiroler Transportstrukturen AG,Trentino-Alto Adige/Südtirol / Bolzano - Bozen,2025-12-14,2027-08-31,6335,https://proxy.busone.app/sta/readme,2026-12-07
+mdb-3576,START Romagna S.p.A.,Emilia-Romagna / Ravenna,2026-11-18,2027-01-03,8446,https://proxy.busone.app/start/readme,2026-12-07
+mdb-3579,AMTAB S.p.A.,Apulia / Bari,2026-11-30,2026-12-22,1107,https://proxy.busone.app/amtab/readme,2026-12-07
+mdb-3582,Trentino trasporti S.p.A.,Lombardy / Anfo,2026-09-10,2027-06-25,3973,https://proxy.busone.app/trentino/readme,2026-12-07
+mdb-3584,Busitalia Veneto S.p.A.,Veneto / Padua,2026-11-23,2027-01-05,3877,https://proxy.busone.app/biv/readme,2026-12-07
+mdb-3587,Gruppo Torinese Trasporti (GTT),Piemont / Turin,2026-12-04,2027-12-31,7025,https://proxy.busone.app/gtt/readme,2026-12-07
+mdb-3590,Azienda del Consorzio Trasporti Veneziano (ACTV) Automobilistico,Veneto / Venice,2026-09-07,2026-12-14,2207,https://proxy.busone.app/actv-aut/readme,2026-12-07
+mdb-3659,STC Società Trasporti Cerignola,Apulia / Cerignola,2026-10-01,2027-12-31,41,https://creativecommons.org/licenses/by/4.0/,2026-12-07
 mdb-3718,Trenitalia,Lazio / Rome,2026-11-21,2027-12-11,1940,,2026-12-06
 mdb-3719,Italo - Nuovo Trasporto Viaggiatori,Lazio / Rome,2026-11-21,2027-02-02,63,,2026-12-06
 mdb-3722,Comune di Marsala,Sicily / Marsala,2026-11-02,2027-06-13,572,,2026-12-06
@@ -48,7 +48,7 @@ mdb-978,Trentino Trasporti SpA (TT),Trentino-Alto Adige/Südtirol / Trento,2026-
 mdb-991,ATP Nuoro,Sardinia / Nùgoro/Nuoro,2026-01-01,2026-12-31,315,https://creativecommons.org/licenses/by/4.0/deed.it,2026-12-06
 tld-47,"Azienda Napoletana Mobilità, Trenitalia",Campania / Naples,2026-12-07,2026-12-31,2369,,2026-12-06
 tld-4833,"Ente Autonomo Volturno  S.r.l., Prova",Campania / Naples,2025-09-15,2030-12-31,4210,,2026-12-06
-tld-576,CTM SpA Cagliari,Sardinia / Cagliari - Casteddu,2026-12-06,2027-01-31,967,,2026-12-06
+tld-576,CTM SpA Cagliari,Sardinia / Cagliari - Casteddu,2026-12-07,2027-01-31,967,,2026-12-07
 tld-6952,Autolinee Toscane - ExtraUrbano Arezzo,Tuscany / Arezzo,2026-03-25,2026-12-31,3300,,2026-12-06
 tld-6953,Autolinee Toscane - ExtraUrbano Firenze,Tuscany / Florence,2026-03-24,2026-12-31,3128,,2026-12-06
 tld-6955,Autolinee Toscane - ExtraUrbano Siena,Tuscany / Siena,2026-03-25,2026-12-31,2977,,2026-12-06

@@ -56,9 +56,9 @@ mdb-3563,Autolinee Toscane S.p.A.,134694,BIVIO POGGIO ALLA MALVA 1,43.783028,11.
 mdb-3563,Autolinee Toscane S.p.A.,134697,BIVIO POGGIO ALLA MALVA 3,43.777655,11.062413,bus,1,6,0
 mdb-3563,Autolinee Toscane S.p.A.,134699,ROMA FERRONI,43.779097,11.097805,bus,1,24,12
 mdb-3563,Autolinee Toscane S.p.A.,134700,PRATO DI ROSELLO,43.779932,11.046402,bus,1,6,0
-mdb-3563,Autolinee Toscane S.p.A.,134701,ROMA MUNICIPIO,43.782043,11.09796,bus,1,24,3
+mdb-3563,Autolinee Toscane S.p.A.,134701,ROMA MUNICIPIO,43.782043,11.09796,bus,1,24,12
 mdb-3563,Autolinee Toscane S.p.A.,134702,MILTON,43.78442,11.255838,bus,4,290,149
-mdb-3563,Autolinee Toscane S.p.A.,134703,ROMA BEATA GIOVANNA,43.784755,11.097185,bus,1,24,3
+mdb-3563,Autolinee Toscane S.p.A.,134703,ROMA BEATA GIOVANNA,43.784755,11.097185,bus,1,24,12
 mdb-3563,Autolinee Toscane S.p.A.,134708,MACELLI ROMA,43.786058,11.097707,bus,1,24,12
 mdb-3563,Autolinee Toscane S.p.A.,134709,VENTI SETTEMBRE SCUOLE,43.78505,11.093748,bus,1,24,12
 mdb-3563,Autolinee Toscane S.p.A.,134716,PISTOIESE DEI SODI,43.808332,11.096143,bus,2,30,6
@@ -844,7 +844,7 @@ mdb-3563,Autolinee Toscane S.p.A.,135580,LA GHIFFA 1,43.984995,11.0944,bus,1,11,
 mdb-3563,Autolinee Toscane S.p.A.,135583,CARMIGNANELLO,44.004513,11.139508,bus,1,25,8
 mdb-3563,Autolinee Toscane S.p.A.,135584,ROCCA CERBAIA 2,44.009048,11.14257,bus,1,25,8
 mdb-3563,Autolinee Toscane S.p.A.,135588,DE GASPERI SCUOLE,43.784943,11.093952,bus,1,24,12
-mdb-3563,Autolinee Toscane S.p.A.,135589,ARGINE STRADA,43.785075,11.097747,bus,1,14,16
+mdb-3563,Autolinee Toscane S.p.A.,135589,ARGINE STRADA,43.785075,11.097747,bus,1,14,7
 mdb-3563,Autolinee Toscane S.p.A.,135591,IL PUCCI 2,44.016623,11.142708,bus,1,25,8
 mdb-3563,Autolinee Toscane S.p.A.,135592,LA GACCIA 2,44.020462,11.139845,bus,1,25,8
 mdb-3563,Autolinee Toscane S.p.A.,135593,MONTEPIANO,44.09104,11.160447,bus,1,13,6
@@ -1652,7 +1652,7 @@ mdb-3563,Autolinee Toscane S.p.A.,136603,MONTELUPO Scuole Baccio,43.728942,11.01
 mdb-3563,Autolinee Toscane S.p.A.,136604,STRADA PROVINCIALE PANTANETO LIPPIANO 1,43.478242,12.12673,bus,1,2,0
 mdb-3563,Autolinee Toscane S.p.A.,136611,via Gattaiola Capolinea,43.828283,10.469348,bus,1,6,0
 mdb-3563,Autolinee Toscane S.p.A.,136689,IOLO Cimitero,43.863857,11.04717,bus,1,0,0
-mdb-3563,Autolinee Toscane S.p.A.,136717,FUCINI ARTISTICO,43.718208,10.954398,bus,2,0,1
+mdb-3563,Autolinee Toscane S.p.A.,136717,FUCINI ARTISTICO,43.718208,10.954398,bus,2,0,0
 mdb-3563,Autolinee Toscane S.p.A.,136719,VIA AMOROSA DIR. TORRITA,43.186747,11.739092,bus,1,1,0
 mdb-3563,Autolinee Toscane S.p.A.,136720,VIA AMOROSA DIR. MADONNINO DEI MONTI,43.187068,11.739222,bus,1,1,0
 mdb-3563,Autolinee Toscane S.p.A.,136721,LATERETO ASCIONE,43.513747,11.70893,bus,1,3,0
@@ -1805,7 +1805,7 @@ mdb-3563,Autolinee Toscane S.p.A.,136914,PISTOIESE PIAGGE,43.792993,11.170978,bu
 mdb-3563,Autolinee Toscane S.p.A.,136915,PISTOIESE BROZZI,43.792962,11.168505,bus,3,128,91
 mdb-3563,Autolinee Toscane S.p.A.,136916,PISTOIESE SAN MARTINO,43.793238,11.163065,bus,3,128,91
 mdb-3563,Autolinee Toscane S.p.A.,136917,PISTOIESE CAMPANIA,43.792955,11.163958,bus,1,77,40
-mdb-3563,Autolinee Toscane S.p.A.,136918,BROZZI SALA,43.793935,11.172832,bus,2,0,18
+mdb-3563,Autolinee Toscane S.p.A.,136918,BROZZI SALA,43.793935,11.172832,bus,2,0,0
 mdb-3563,Autolinee Toscane S.p.A.,136919,PISTOIESE FOSSO SECCO,43.793947,11.155422,bus,2,80,40
 mdb-3563,Autolinee Toscane S.p.A.,136920,BARACCA ALLORI,43.794207,11.210042,bus,4,231,118
 mdb-3563,Autolinee Toscane S.p.A.,136921,BRUNO BUONARROTI,43.8156,11.138623,bus,3,70,38
@@ -2060,12 +2060,12 @@ mdb-3563,Autolinee Toscane S.p.A.,137212,via Querce civ.905,43.880313,10.491027,
 mdb-3563,Autolinee Toscane S.p.A.,137213,via Querce civ.570,43.877658,10.493385,bus,1,10,0
 mdb-3563,Autolinee Toscane S.p.A.,137214,Via Bandettini,43.83636,10.495785,bus,5,81,22
 mdb-3563,Autolinee Toscane S.p.A.,137215,via S.Alessio trav. 1,43.859697,10.496795,bus,1,9,0
-mdb-3563,Autolinee Toscane S.p.A.,137216,Via Vittorio Emanuele,43.842242,10.497367,bus,2,76,24
-mdb-3563,Autolinee Toscane S.p.A.,137217,Viale Carducci,43.838747,10.49802,bus,7,152,41
+mdb-3563,Autolinee Toscane S.p.A.,137216,Via Vittorio Emanuele,43.842242,10.497367,bus,2,6,24
+mdb-3563,Autolinee Toscane S.p.A.,137217,Viale Carducci,43.838747,10.49802,bus,9,289,41
 mdb-3563,Autolinee Toscane S.p.A.,137218,San Concordio,43.832115,10.498072,bus,4,121,39
 mdb-3563,Autolinee Toscane S.p.A.,137219,Via Aurelia Sud fr. civ.487,43.8371,10.2858,bus,2,17,5
 mdb-3563,Autolinee Toscane S.p.A.,137220,San Concordio Chiesa,43.835557,10.499697,bus,4,80,22
-mdb-3563,Autolinee Toscane S.p.A.,137221,S.Girolamo,43.84063,10.50276,bus,3,288,116
+mdb-3563,Autolinee Toscane S.p.A.,137221,S.Girolamo,43.84063,10.50276,bus,3,151,116
 mdb-3563,Autolinee Toscane S.p.A.,137222,Passerella,43.83766,10.503208,bus,22,484,141
 mdb-3563,Autolinee Toscane S.p.A.,137223,Via Barsanti e Matteucci,43.849418,10.504738,bus,13,52,0
 mdb-3563,Autolinee Toscane S.p.A.,137224,via S.Alessio civ.42,43.8577,10.50484,bus,1,9,0
@@ -2158,11 +2158,11 @@ mdb-3563,Autolinee Toscane S.p.A.,137310,Via Delle Rose,43.844525,10.490693,bus,
 mdb-3563,Autolinee Toscane S.p.A.,137311,via del Giardino,43.825802,10.493102,bus,2,10,0
 mdb-3563,Autolinee Toscane S.p.A.,137312,v.le San Concordio ang.Giardino,43.82516,10.494932,bus,2,33,3
 mdb-3563,Autolinee Toscane S.p.A.,137313,Viale Carducci,43.839207,10.496982,bus,8,154,41
-mdb-3563,Autolinee Toscane S.p.A.,137314,Via Vittorio Emanuele,43.842313,10.497382,bus,2,76,24
+mdb-3563,Autolinee Toscane S.p.A.,137314,Via Vittorio Emanuele,43.842313,10.497382,bus,3,145,24
 mdb-3563,Autolinee Toscane S.p.A.,137315,Via Bandettini,43.836455,10.497948,bus,5,81,22
-mdb-3563,Autolinee Toscane S.p.A.,137316,Piazza Napoleone,43.84181,10.502228,bus,3,288,116
+mdb-3563,Autolinee Toscane S.p.A.,137316,Piazza Napoleone,43.84181,10.502228,bus,3,151,116
 mdb-3563,Autolinee Toscane S.p.A.,137317,Via Guidiccioni,43.836277,10.502787,bus,4,74,20
-mdb-3563,Autolinee Toscane S.p.A.,137318,Via del Peso,43.83946,10.503127,bus,5,244,93
+mdb-3563,Autolinee Toscane S.p.A.,137318,Via del Peso,43.83946,10.503127,bus,5,107,93
 mdb-3563,Autolinee Toscane S.p.A.,137319,Tre Cancelli,43.869328,10.507043,bus,4,23,0
 mdb-3563,Autolinee Toscane S.p.A.,137320,Ponte Freddana,43.86469,10.508708,bus,7,31,0
 mdb-3563,Autolinee Toscane S.p.A.,137321,via Ludovica civ.399,43.867318,10.51153,bus,2,7,0
@@ -2180,7 +2180,7 @@ mdb-3563,Autolinee Toscane S.p.A.,137332,via Brennero ang.Salicchi,43.85517,10.5
 mdb-3563,Autolinee Toscane S.p.A.,137333,Viale Giusti,43.839372,10.510798,bus,19,240,37
 mdb-3563,Autolinee Toscane S.p.A.,137334,Viale Marti fr. Ex casina Rossa,43.84971,10.511992,bus,16,172,37
 mdb-3563,Autolinee Toscane S.p.A.,137335,Brennero - Salicchi,43.857583,10.513362,bus,7,50,2
-mdb-3563,Autolinee Toscane S.p.A.,137336,via delle Ville chiesa,43.853292,10.514458,bus,3,8,35
+mdb-3563,Autolinee Toscane S.p.A.,137336,via delle Ville chiesa,43.853292,10.514458,bus,3,8,0
 mdb-3563,Autolinee Toscane S.p.A.,137337,S. Angelo 1,43.847793,10.468018,bus,1,34,12
 mdb-3563,Autolinee Toscane S.p.A.,137338,via del Brennero loc.Berti,43.78546,10.468565,bus,1,24,3
 mdb-3563,Autolinee Toscane S.p.A.,137339,via S.Alessio bar Tambellini,43.862492,10.471897,bus,1,9,0
@@ -2208,13 +2208,13 @@ mdb-3563,Autolinee Toscane S.p.A.,137360,via Querce civ.246,43.875523,10.495257,
 mdb-3563,Autolinee Toscane S.p.A.,137361,Guamo,43.815917,10.49656,bus,1,44,0
 mdb-3563,Autolinee Toscane S.p.A.,137362,San Concordio 3,43.834355,10.499115,bus,4,80,22
 mdb-3563,Autolinee Toscane S.p.A.,137363,via S.Alessio Immaginetta,43.85923,10.499505,bus,1,9,0
-mdb-3563,Autolinee Toscane S.p.A.,137364,C. del Prete 2,43.848208,10.499568,bus,10,95,34
+mdb-3563,Autolinee Toscane S.p.A.,137364,C. del Prete 2,43.848208,10.499568,bus,10,97,34
 mdb-3563,Autolinee Toscane S.p.A.,137365,via della Billona,43.8732,10.502105,bus,1,7,0
 mdb-3563,Autolinee Toscane S.p.A.,137366,Urbiciani,43.833107,10.505587,bus,1,40,17
 mdb-3563,Autolinee Toscane S.p.A.,137367,Trav. Passamonti,43.83372,10.506062,bus,1,40,17
 mdb-3563,Autolinee Toscane S.p.A.,137368,Arrigoni 2,43.839955,10.506263,bus,2,99,35
 mdb-3563,Autolinee Toscane S.p.A.,137369,via Camaiore parcheggio,43.859435,10.506462,bus,7,31,0
-mdb-3563,Autolinee Toscane S.p.A.,137370,Piazza Santa Maria,43.84756,10.506752,bus,1,67,34
+mdb-3563,Autolinee Toscane S.p.A.,137370,Piazza Santa Maria,43.84756,10.506752,bus,1,0,34
 mdb-3563,Autolinee Toscane S.p.A.,137371,via Camaiore,43.867747,10.50805,bus,1,12,0
 mdb-3563,Autolinee Toscane S.p.A.,137372,Porta San Gervasio,43.842587,10.509683,bus,2,99,35
 mdb-3563,Autolinee Toscane S.p.A.,137373,Quercia 2,43.850142,10.512763,bus,1,80,35
@@ -2312,12 +2312,12 @@ mdb-3563,Autolinee Toscane S.p.A.,137465,Massa Pisana,43.81062,10.486077,bus,1,2
 mdb-3563,Autolinee Toscane S.p.A.,137466,via Querce civ.1895,43.881915,10.488658,bus,1,10,0
 mdb-3563,Autolinee Toscane S.p.A.,137467,Tagliate Cimitero,43.848883,10.496123,bus,13,99,34
 mdb-3563,Autolinee Toscane S.p.A.,137468,via S.Alessio civ.499,43.858872,10.499607,bus,1,9,0
-mdb-3563,Autolinee Toscane S.p.A.,137469,Viale Carducci,43.83802,10.500288,bus,20,267,48
+mdb-3563,Autolinee Toscane S.p.A.,137469,Viale Carducci,43.83802,10.500288,bus,22,404,48
 mdb-3563,Autolinee Toscane S.p.A.,137470,Tofanelli,43.832225,10.504533,bus,1,40,17
 mdb-3563,Autolinee Toscane S.p.A.,137471,via Camaiore,43.859172,10.506612,bus,5,29,0
 mdb-3563,Autolinee Toscane S.p.A.,137472,v.le Marconi ang.Don A.Mei,43.844447,10.516132,bus,15,86,2
 mdb-3563,Autolinee Toscane S.p.A.,137473,v.le Marconi ang.Stadio,43.846458,10.516193,bus,4,35,0
-mdb-3563,Autolinee Toscane S.p.A.,137474,Bellaria,43.855907,10.519252,bus,3,8,35
+mdb-3563,Autolinee Toscane S.p.A.,137474,Bellaria,43.855907,10.519252,bus,3,8,0
 mdb-3563,Autolinee Toscane S.p.A.,137475,Via di Tiglio,43.841225,10.520808,bus,4,97,24
 mdb-3563,Autolinee Toscane S.p.A.,137476,via Romana ang. Alighieri,43.844782,10.525665,bus,4,50,6
 mdb-3563,Autolinee Toscane S.p.A.,137477,via Ludovica civ.1166,43.91847,10.52734,bus,3,10,0
@@ -2337,7 +2337,7 @@ mdb-3563,Autolinee Toscane S.p.A.,137490,Sant'Anna Chiesa,43.84285,10.49183,bus,
 mdb-3563,Autolinee Toscane S.p.A.,137491,Sant'Anna Chiesa,43.842947,10.49201,bus,12,146,35
 mdb-3563,Autolinee Toscane S.p.A.,137492,via Gardenie,43.828087,10.492258,bus,2,10,0
 mdb-3563,Autolinee Toscane S.p.A.,137493,via Ronco,43.82956,10.493898,bus,2,10,0
-mdb-3563,Autolinee Toscane S.p.A.,137494,Viale Papi,43.843815,10.49406,bus,12,30,0
+mdb-3563,Autolinee Toscane S.p.A.,137494,Viale Papi,43.843815,10.49406,bus,13,97,0
 mdb-3563,Autolinee Toscane S.p.A.,137495,Pensilina Palatucci,43.845915,10.49426,bus,1,136,68
 mdb-3563,Autolinee Toscane S.p.A.,137496,Pontetetto Chiesa,43.82336,10.494565,bus,1,18,0
 mdb-3563,Autolinee Toscane S.p.A.,137497,P.le Boccherini,43.842333,10.494717,bus,9,28,0
@@ -2353,8 +2353,8 @@ mdb-3563,Autolinee Toscane S.p.A.,137506,p.za Aldo Moro Medie,43.83383,10.501682
 mdb-3563,Autolinee Toscane S.p.A.,137507,via della Formica civ.338,43.8331,10.503298,bus,1,1,0
 mdb-3563,Autolinee Toscane S.p.A.,137508,via della Formica ang.Tofanelli,43.833502,10.503578,bus,2,33,3
 mdb-3563,Autolinee Toscane S.p.A.,137509,via S.Alessio civ.99,43.857393,10.504568,bus,1,9,0
-mdb-3563,Autolinee Toscane S.p.A.,137510,Carlo del Prete,43.848305,10.50588,bus,18,218,34
-mdb-3563,Autolinee Toscane S.p.A.,137511,S.Maria 1,43.847398,10.506765,bus,1,69,34
+mdb-3563,Autolinee Toscane S.p.A.,137510,Carlo del Prete,43.848305,10.50588,bus,18,220,34
+mdb-3563,Autolinee Toscane S.p.A.,137511,S.Maria 1,43.847398,10.506765,bus,1,0,34
 mdb-3563,Autolinee Toscane S.p.A.,137512,via B.go Giannotti Croce,43.851632,10.50717,bus,7,37,0
 mdb-3563,Autolinee Toscane S.p.A.,137513,via B.go Giannotti Ristorante Pergola,43.85394,10.507478,bus,7,37,0
 mdb-3563,Autolinee Toscane S.p.A.,137514,Della Rosa,43.841332,10.507537,bus,1,80,35
@@ -2368,7 +2368,7 @@ mdb-3563,Autolinee Toscane S.p.A.,137521,Ponte Freddana,43.865595,10.51008,bus,2
 mdb-3563,Autolinee Toscane S.p.A.,137522,Ponte Freddana,43.866035,10.510192,bus,3,8,0
 mdb-3563,Autolinee Toscane S.p.A.,137523,via Jacopo della Quercia,43.852593,10.512882,bus,3,10,0
 mdb-3563,Autolinee Toscane S.p.A.,137524,via Jacopo Quercia,43.852708,10.513352,bus,2,8,0
-mdb-3563,Autolinee Toscane S.p.A.,137525,via delle Ville chiesa,43.853253,10.51404,bus,4,10,35
+mdb-3563,Autolinee Toscane S.p.A.,137525,via delle Ville chiesa,43.853253,10.51404,bus,4,10,0
 mdb-3563,Autolinee Toscane S.p.A.,137526,via Squaglia ang.Bastia,43.834577,10.514895,bus,2,20,0
 mdb-3563,Autolinee Toscane S.p.A.,137527,Pacini 2,43.841737,10.515153,bus,19,223,37
 mdb-3563,Autolinee Toscane S.p.A.,137528,v.le Marconi ang.Castracani,43.84408,10.516167,bus,14,86,2
@@ -2376,17 +2376,17 @@ mdb-3563,Autolinee Toscane S.p.A.,137530,Viale Castracani,43.84419,10.517005,bus
 mdb-3563,Autolinee Toscane S.p.A.,137531,Viale Cadorna,43.842523,10.517735,bus,7,100,24
 mdb-3563,Autolinee Toscane S.p.A.,137532,viale Castracani,43.84448,10.51774,bus,5,72,11
 mdb-3563,Autolinee Toscane S.p.A.,137533,via Tiglio ang.Romana,43.843618,10.518482,bus,3,21,0
-mdb-3563,Autolinee Toscane S.p.A.,137534,Bellaria,43.855985,10.518835,bus,4,10,35
+mdb-3563,Autolinee Toscane S.p.A.,137534,Bellaria,43.855985,10.518835,bus,4,10,0
 mdb-3563,Autolinee Toscane S.p.A.,137535,via Ludovica loc.Montebelletti,43.870817,10.519,bus,3,8,0
 mdb-3563,Autolinee Toscane S.p.A.,137536,San Quirico Di Moriano,43.885787,10.519202,bus,3,8,0
 mdb-3563,Autolinee Toscane S.p.A.,137537,via Ludovica loc.Montebelletti,43.87065,10.519308,bus,2,7,0
-mdb-3563,Autolinee Toscane S.p.A.,137538,Bellaria,43.85693,10.51982,bus,5,22,35
+mdb-3563,Autolinee Toscane S.p.A.,137538,Bellaria,43.85693,10.51982,bus,5,22,0
 mdb-3563,Autolinee Toscane S.p.A.,137539,via Mugnano poste,43.831993,10.519942,bus,2,20,0
-mdb-3563,Autolinee Toscane S.p.A.,137540,Bellaria,43.857388,10.520328,bus,4,21,35
+mdb-3563,Autolinee Toscane S.p.A.,137540,Bellaria,43.857388,10.520328,bus,4,21,0
 mdb-3563,Autolinee Toscane S.p.A.,137541,Cantoni,43.860037,10.521197,bus,2,13,0
 mdb-3563,Autolinee Toscane S.p.A.,137542,Via Morianese bivio Mammoli,43.895937,10.523915,bus,2,7,0
-mdb-3563,Autolinee Toscane S.p.A.,137543,via SS.Annunziata pass.livello,43.858225,10.524002,bus,2,6,35
-mdb-3563,Autolinee Toscane S.p.A.,137544,via SS.Annunziata pass.livello,43.858333,10.52407,bus,2,6,35
+mdb-3563,Autolinee Toscane S.p.A.,137543,via SS.Annunziata pass.livello,43.858225,10.524002,bus,2,6,0
+mdb-3563,Autolinee Toscane S.p.A.,137544,via SS.Annunziata pass.livello,43.858333,10.52407,bus,2,6,0
 mdb-3563,Autolinee Toscane S.p.A.,137545,via Acquacalda ang.Pasquinelli,43.864508,10.524822,bus,2,13,0
 mdb-3563,Autolinee Toscane S.p.A.,137546,via Acquacalda ang.Pasquinelli,43.8646,10.52529,bus,1,13,0
 mdb-3563,Autolinee Toscane S.p.A.,137547,via Romana ang. Alighieri,43.844867,10.525623,bus,2,49,6
@@ -2475,7 +2475,7 @@ mdb-3563,Autolinee Toscane S.p.A.,137629,Del Biscione,43.845892,10.508512,bus,1,
 mdb-3563,Autolinee Toscane S.p.A.,137630,Brennero - Salicchi,43.857522,10.512925,bus,8,47,2
 mdb-3563,Autolinee Toscane S.p.A.,137631,via Morianese Villa Gemignani,43.879692,10.520765,bus,3,8,0
 mdb-3563,Autolinee Toscane S.p.A.,137632,via Acquacalda Canovetta,43.86114,10.52149,bus,2,13,0
-mdb-3563,Autolinee Toscane S.p.A.,137633,Pesciatina 12,43.851232,10.523162,bus,1,80,0
+mdb-3563,Autolinee Toscane S.p.A.,137633,Pesciatina 12,43.851232,10.523162,bus,1,80,35
 mdb-3563,Autolinee Toscane S.p.A.,137634,via Chiesa bar,43.876675,10.531632,bus,1,12,0
 mdb-3563,Autolinee Toscane S.p.A.,137635,via Capannoresi ang.Ville,43.868802,10.5386,bus,1,6,0
 mdb-3563,Autolinee Toscane S.p.A.,137636,via S.Pancrazio civ.580,43.907815,10.539922,bus,1,1,0
@@ -2491,9 +2491,9 @@ mdb-3563,Autolinee Toscane S.p.A.,137645,Via di Tiglio,43.841362,10.52097,bus,5,
 mdb-3563,Autolinee Toscane S.p.A.,137646,via Acquacalda Canovetta,43.861302,10.521825,bus,1,13,0
 mdb-3563,Autolinee Toscane S.p.A.,137647,via Mattei,43.83435,10.521913,bus,1,38,0
 mdb-3563,Autolinee Toscane S.p.A.,137648,v.le Castracani civ.812,43.848145,10.523588,bus,5,72,11
-mdb-3563,Autolinee Toscane S.p.A.,137649,Pesciatina 3,43.851452,10.525013,bus,1,80,0
+mdb-3563,Autolinee Toscane S.p.A.,137649,Pesciatina 3,43.851452,10.525013,bus,1,80,35
 mdb-3563,Autolinee Toscane S.p.A.,137650,Via Dante Alighieri,43.847212,10.525213,bus,1,28,6
-mdb-3563,Autolinee Toscane S.p.A.,137651,Martiri delle Foibe,43.854295,10.52611,bus,1,80,70
+mdb-3563,Autolinee Toscane S.p.A.,137651,Martiri delle Foibe,43.854295,10.52611,bus,1,80,35
 mdb-3563,Autolinee Toscane S.p.A.,137652,via Ludovica scuole elem.,43.915888,10.526698,bus,3,10,0
 mdb-3563,Autolinee Toscane S.p.A.,137653,Via Piaggia Rotonda Itis,43.841567,10.528423,bus,2,69,24
 mdb-3563,Autolinee Toscane S.p.A.,137654,Itis Lucca,43.843627,10.528665,bus,3,8,0
@@ -2579,11 +2579,11 @@ mdb-3563,Autolinee Toscane S.p.A.,137733,San Lazzaro,43.82913,10.49676,bus,3,43,
 mdb-3563,Autolinee Toscane S.p.A.,137734,Via S.Alessio bivio C.Anziani,43.859925,10.496955,bus,1,9,0
 mdb-3563,Autolinee Toscane S.p.A.,137735,via Camaiore officina Elletre,43.871093,10.49905,bus,2,12,0
 mdb-3563,Autolinee Toscane S.p.A.,137736,Tagliate Parcheggio,43.85017,10.500238,bus,1,69,34
-mdb-3563,Autolinee Toscane S.p.A.,137737,Piazza San Salvatore,43.844127,10.502513,bus,1,136,68
-mdb-3563,Autolinee Toscane S.p.A.,137738,Battisti,43.845013,10.503218,bus,1,136,68
+mdb-3563,Autolinee Toscane S.p.A.,137737,Piazza San Salvatore,43.844127,10.502513,bus,1,0,68
+mdb-3563,Autolinee Toscane S.p.A.,137738,Battisti,43.845013,10.503218,bus,1,0,68
 mdb-3563,Autolinee Toscane S.p.A.,137739,Via delle Tagliate di S.Marco,43.850705,10.504045,bus,1,69,34
-mdb-3563,Autolinee Toscane S.p.A.,137740,San Frediano 2,43.846317,10.505077,bus,1,67,34
-mdb-3563,Autolinee Toscane S.p.A.,137741,San Frediano 1,43.846248,10.505237,bus,1,69,34
+mdb-3563,Autolinee Toscane S.p.A.,137740,San Frediano 2,43.846317,10.505077,bus,1,0,34
+mdb-3563,Autolinee Toscane S.p.A.,137741,San Frediano 1,43.846248,10.505237,bus,1,0,34
 mdb-3563,Autolinee Toscane S.p.A.,137742,Stazione FS Lucca,43.838205,10.50645,bus,17,152,13
 mdb-3563,Autolinee Toscane S.p.A.,137743,Loc. Carasciale,44.16586,10.34676,bus,1,2,0
 mdb-3563,Autolinee Toscane S.p.A.,137744,via Bordogna Carabinieri,43.840847,10.415252,bus,1,20,3
@@ -2615,16 +2615,16 @@ mdb-3563,Autolinee Toscane S.p.A.,137769,Del Brennero,43.854183,10.508763,bus,1,
 mdb-3563,Autolinee Toscane S.p.A.,137770,S.Nicolao,43.843978,10.509358,bus,1,80,35
 mdb-3563,Autolinee Toscane S.p.A.,137771,Roosevelt 2,43.850508,10.513795,bus,1,80,35
 mdb-3563,Autolinee Toscane S.p.A.,137772,via Ospedale ITC,43.849702,10.51536,bus,2,8,0
-mdb-3563,Autolinee Toscane S.p.A.,137773,via Bianchini - Campo di Marte,43.85069,10.51546,bus,4,90,0
+mdb-3563,Autolinee Toscane S.p.A.,137773,via Bianchini - Campo di Marte,43.85069,10.51546,bus,4,90,35
 mdb-3563,Autolinee Toscane S.p.A.,137774,via Salicchi Safil,43.857845,10.515567,bus,1,12,0
-mdb-3563,Autolinee Toscane S.p.A.,137775,via Bianchini - Campo di Marte,43.850658,10.515717,bus,3,88,0
+mdb-3563,Autolinee Toscane S.p.A.,137775,via Bianchini - Campo di Marte,43.850658,10.515717,bus,3,88,35
 mdb-3563,Autolinee Toscane S.p.A.,137776,via Salicchi Safil,43.857278,10.516655,bus,1,13,0
 mdb-3563,Autolinee Toscane S.p.A.,137777,via Vitali ang.Nottolini,43.832368,10.517202,bus,2,20,0
-mdb-3563,Autolinee Toscane S.p.A.,137778,Pelliccia ex Ospedale,43.849597,10.517323,bus,1,80,0
-mdb-3563,Autolinee Toscane S.p.A.,137779,Pelliccia ex Ospedale,43.849672,10.517328,bus,2,82,0
+mdb-3563,Autolinee Toscane S.p.A.,137778,Pelliccia ex Ospedale,43.849597,10.517323,bus,1,80,35
+mdb-3563,Autolinee Toscane S.p.A.,137779,Pelliccia ex Ospedale,43.849672,10.517328,bus,2,82,35
 mdb-3563,Autolinee Toscane S.p.A.,137780,via Salicchi ang.Ville,43.856488,10.518527,bus,1,13,0
-mdb-3563,Autolinee Toscane S.p.A.,137781,Via Gianni ex Ospedale,43.849462,10.519383,bus,1,80,0
-mdb-3563,Autolinee Toscane S.p.A.,137782,Via Gianni ex Ospedale,43.849542,10.519805,bus,1,80,0
+mdb-3563,Autolinee Toscane S.p.A.,137781,Via Gianni ex Ospedale,43.849462,10.519383,bus,1,80,35
+mdb-3563,Autolinee Toscane S.p.A.,137782,Via Gianni ex Ospedale,43.849542,10.519805,bus,1,80,35
 mdb-3563,Autolinee Toscane S.p.A.,137783,via Romana ang.Bongi,43.844605,10.52322,bus,2,2,0
 mdb-3563,Autolinee Toscane S.p.A.,137784,Via Morianese bivio Mammoli,43.896587,10.524138,bus,3,8,0
 mdb-3563,Autolinee Toscane S.p.A.,137785,San Pietro a Vico,43.870405,10.534317,bus,2,13,0
@@ -2665,7 +2665,7 @@ mdb-3563,Autolinee Toscane S.p.A.,137820,via Mutigliano,43.881748,10.4841,bus,2,
 mdb-3563,Autolinee Toscane S.p.A.,137821,via Cavalletti ang.Tirassegno,43.847865,10.48621,bus,1,6,0
 mdb-3563,Autolinee Toscane S.p.A.,137822,via Savonarola,43.83132,10.499317,bus,2,10,0
 mdb-3563,Autolinee Toscane S.p.A.,137823,San Francesco,43.845057,10.50963,bus,1,80,35
-mdb-3563,Autolinee Toscane S.p.A.,137824,Pesciatina 1,43.851202,10.5233,bus,1,80,0
+mdb-3563,Autolinee Toscane S.p.A.,137824,Pesciatina 1,43.851202,10.5233,bus,1,80,35
 mdb-3563,Autolinee Toscane S.p.A.,137825,Saltocchio Immagine civ.243,43.904047,10.539515,bus,1,1,0
 mdb-3563,Autolinee Toscane S.p.A.,137826,via Capannoresi ang.Marzi,43.864205,10.542008,bus,1,6,0
 mdb-3563,Autolinee Toscane S.p.A.,137827,via Romana civ.1986,43.843953,10.542818,bus,2,47,6
@@ -2674,7 +2674,7 @@ mdb-3563,Autolinee Toscane S.p.A.,137829,via Rimembranza civ.4,43.894263,10.5559
 mdb-3563,Autolinee Toscane S.p.A.,137830,via Madonna civ.1,43.846343,10.570747,bus,2,33,6
 mdb-3563,Autolinee Toscane S.p.A.,137831,via Morianese scuole elementari,43.892123,10.520663,bus,3,8,0
 mdb-3563,Autolinee Toscane S.p.A.,137832,via Romana civ.2699,43.844328,10.521337,bus,3,21,0
-mdb-3563,Autolinee Toscane S.p.A.,137833,Pesciatina 10,43.85154,10.524962,bus,1,80,0
+mdb-3563,Autolinee Toscane S.p.A.,137833,Pesciatina 10,43.85154,10.524962,bus,1,80,35
 mdb-3563,Autolinee Toscane S.p.A.,137834,Via Dante Alighieri,43.847588,10.525097,bus,2,29,6
 mdb-3563,Autolinee Toscane S.p.A.,137835,Pesciatina 8,43.851622,10.528303,bus,1,80,35
 mdb-3563,Autolinee Toscane S.p.A.,137836,Via Piaggia Rotonda Itis,43.842155,10.529253,bus,1,69,24
@@ -4208,19 +4208,19 @@ mdb-3563,Autolinee Toscane S.p.A.,139497,CHIANTIGIANA LONGO,43.737658,11.2974,bu
 mdb-3563,Autolinee Toscane S.p.A.,139498,LANDUCCI FRA' PAOLO SARPI,43.772317,11.278457,bus,1,133,59
 mdb-3563,Autolinee Toscane S.p.A.,139499,PISANA VILLA STROZZI,43.772343,11.230123,bus,2,135,59
 mdb-3563,Autolinee Toscane S.p.A.,139500,MEZZETTA NENCIONI,43.77244,11.294367,bus,1,8,0
-mdb-3563,Autolinee Toscane S.p.A.,139501,CAMPO D'ARRIGO DE AMICIS,43.772483,11.283168,bus,3,80,79
+mdb-3563,Autolinee Toscane S.p.A.,139501,CAMPO D'ARRIGO DE AMICIS,43.772483,11.283168,bus,3,80,44
 mdb-3563,Autolinee Toscane S.p.A.,139502,VECCHIETTI,43.772537,11.252882,bus,3,201,86
 mdb-3563,Autolinee Toscane S.p.A.,139503,SANT'EGIDIO,43.772563,11.260615,bus,4,349,194
-mdb-3563,Autolinee Toscane S.p.A.,139504,LUNGO L'AFFRICO,43.772827,11.284952,bus,5,244,138
+mdb-3563,Autolinee Toscane S.p.A.,139504,LUNGO L'AFFRICO,43.772827,11.284952,bus,5,244,103
 mdb-3563,Autolinee Toscane S.p.A.,139505,SANTA MARIA MAGGIORE,43.77301,11.252782,bus,2,351,207
 mdb-3563,Autolinee Toscane S.p.A.,139506,SANTA MARIA AL PIGNONE,43.773397,11.235408,bus,3,267,149
 mdb-3563,Autolinee Toscane S.p.A.,139507,SCUOLE MEZZETTA,43.773647,11.290788,bus,1,4,0
 mdb-3563,Autolinee Toscane S.p.A.,139508,FRANCAVILLA,43.774082,11.224073,bus,2,135,58
 mdb-3563,Autolinee Toscane S.p.A.,139509,VANNI GADDI,43.774132,11.23264,bus,3,203,102
 mdb-3563,Autolinee Toscane S.p.A.,139511,COLONNA LICEO MICHELANGIOLO,43.77432,11.265502,bus,7,488,270
-mdb-3563,Autolinee Toscane S.p.A.,139512,CAMPO D'ARRIGO RUBIERI,43.774533,11.281293,bus,3,80,79
-mdb-3563,Autolinee Toscane S.p.A.,139513,SEGNI,43.775038,11.271703,bus,20,401,216
-mdb-3563,Autolinee Toscane S.p.A.,139514,MALTA COSTOLI,43.775045,11.284083,bus,3,50,5
+mdb-3563,Autolinee Toscane S.p.A.,139512,CAMPO D'ARRIGO RUBIERI,43.774533,11.281293,bus,3,80,44
+mdb-3563,Autolinee Toscane S.p.A.,139513,SEGNI,43.775038,11.271703,bus,17,401,210
+mdb-3563,Autolinee Toscane S.p.A.,139514,MALTA COSTOLI,43.775045,11.284083,bus,3,50,40
 mdb-3563,Autolinee Toscane S.p.A.,139515,CHIANTIGIANA CIRCOLO,43.740417,11.293355,bus,4,98,64
 mdb-3563,Autolinee Toscane S.p.A.,139516,MAZZINI MASACCIO,43.775937,11.274802,bus,3,137,82
 mdb-3563,Autolinee Toscane S.p.A.,139517,SCALA ORTI ORICELLARI,43.775958,11.245098,bus,6,504,286
@@ -4274,9 +4274,9 @@ mdb-3563,Autolinee Toscane S.p.A.,139575,LANDUCCI DA BISTICCI,43.77218,11.278552
 mdb-3563,Autolinee Toscane S.p.A.,139576,LEOPARDI GRAMSCI,43.772437,11.270493,bus,25,740,381
 mdb-3563,Autolinee Toscane S.p.A.,139577,LUNGARNO DI SANTA ROSA,43.77259,11.23843,bus,3,267,149
 mdb-3563,Autolinee Toscane S.p.A.,139578,SCALA SANTA MARIA NOVELLA,43.773435,11.248503,bus,3,199,84
-mdb-3563,Autolinee Toscane S.p.A.,139579,DE AMICIS TORRETTA,43.773048,11.284692,bus,7,247,138
+mdb-3563,Autolinee Toscane S.p.A.,139579,DE AMICIS TORRETTA,43.773048,11.284692,bus,7,247,103
 mdb-3563,Autolinee Toscane S.p.A.,139580,SANTA MARIA NUOVA,43.773472,11.259062,bus,4,349,194
-mdb-3563,Autolinee Toscane S.p.A.,139581,CAMPO D'ARRIGO TORRETTA,43.773528,11.282312,bus,4,80,79
+mdb-3563,Autolinee Toscane S.p.A.,139581,CAMPO D'ARRIGO TORRETTA,43.773528,11.282312,bus,4,80,44
 mdb-3563,Autolinee Toscane S.p.A.,139582,D'ANNUNZIO LUNGO L'AFFRICO,43.774807,11.287713,bus,4,246,103
 mdb-3563,Autolinee Toscane S.p.A.,139583,D'ANNUNZIO RAMAZZINI,43.774922,11.288435,bus,3,243,103
 mdb-3563,Autolinee Toscane S.p.A.,139584,MANNI GIGNORO,43.775597,11.300762,bus,1,76,44
@@ -4335,7 +4335,7 @@ mdb-3563,Autolinee Toscane S.p.A.,139642,D'ANNUNZIO PRESIDIO ASL,43.775522,11.29
 mdb-3563,Autolinee Toscane S.p.A.,139643,COLONNA MUSEO ARCHEOLOGICO,43.776035,11.262205,bus,4,227,123
 mdb-3563,Autolinee Toscane S.p.A.,139644,D'ANNUNZIO SALVI CRISTIANI,43.776333,11.293505,bus,4,160,85
 mdb-3563,Autolinee Toscane S.p.A.,139645,D'ANNUNZIO FALCUCCI,43.776522,11.293493,bus,4,157,84
-mdb-3563,Autolinee Toscane S.p.A.,139646,FANTI CIALDINI,43.776725,11.2863,bus,3,52,6
+mdb-3563,Autolinee Toscane S.p.A.,139646,FANTI CIALDINI,43.776725,11.2863,bus,3,52,41
 mdb-3563,Autolinee Toscane S.p.A.,139648,SAN MARCO VECCHIO FS,43.788935,11.267717,bus,3,121,45
 mdb-3563,Autolinee Toscane S.p.A.,139649,ROMITO TANUCCI,43.789902,11.244092,bus,3,153,102
 mdb-3563,Autolinee Toscane S.p.A.,139650,MASSAIO PONTE DI MEZZO,43.790892,11.23811,bus,2,211,125
@@ -4489,15 +4489,15 @@ mdb-3563,Autolinee Toscane S.p.A.,139809,OSMA PARCHEGGIO,43.73247,11.305337,bus,
 mdb-3563,Autolinee Toscane S.p.A.,139810,DI ANTELLA PONTE A NICCHERI,43.73326,11.299022,bus,4,91,48
 mdb-3563,Autolinee Toscane S.p.A.,139811,CHIANTIGIANA BELMONTE,43.733808,11.296968,bus,5,92,50
 mdb-3563,Autolinee Toscane S.p.A.,139812,MATTONAIA,43.77319,11.268863,bus,4,227,123
-mdb-3563,Autolinee Toscane S.p.A.,139813,MALTA FANTI,43.774872,11.283723,bus,3,52,6
+mdb-3563,Autolinee Toscane S.p.A.,139813,MALTA FANTI,43.774872,11.283723,bus,3,52,41
 mdb-3563,Autolinee Toscane S.p.A.,139814,RONDINELLA FRULLANI,43.77517,11.29212,bus,1,134,59
 mdb-3563,Autolinee Toscane S.p.A.,139815,D'ANNUNZIO RONDINELLA,43.77554,11.291443,bus,2,109,44
 mdb-3563,Autolinee Toscane S.p.A.,139816,STAZIONE SCALETTE,43.77542,11.248012,bus,8,679,351
 mdb-3563,Autolinee Toscane S.p.A.,139817,COLONNA PERGOLA,43.775512,11.263133,bus,7,488,270
-mdb-3563,Autolinee Toscane S.p.A.,139818,MALTA TOTI,43.775962,11.281697,bus,3,52,6
+mdb-3563,Autolinee Toscane S.p.A.,139818,MALTA TOTI,43.775962,11.281697,bus,3,52,41
 mdb-3563,Autolinee Toscane S.p.A.,139819,CAMPO D'ARRIGO PUCCIONI,43.77614,11.279788,bus,4,80,44
-mdb-3563,Autolinee Toscane S.p.A.,139820,MALTA PUCCIONI,43.776295,11.28099,bus,3,50,5
-mdb-3563,Autolinee Toscane S.p.A.,139822,FANTI PISCINA COSTOLI,43.776468,11.285863,bus,3,50,5
+mdb-3563,Autolinee Toscane S.p.A.,139820,MALTA PUCCIONI,43.776295,11.28099,bus,3,50,40
+mdb-3563,Autolinee Toscane S.p.A.,139822,FANTI PISCINA COSTOLI,43.776468,11.285863,bus,3,50,40
 mdb-3563,Autolinee Toscane S.p.A.,139823,FANTI STADIO RIDOLFI,43.778178,11.27887,bus,5,130,84
 mdb-3563,Autolinee Toscane S.p.A.,139824,VERGA TOZZI,43.778588,11.297953,bus,1,259,136
 mdb-3563,Autolinee Toscane S.p.A.,139826,BOCCACCIO CALANDRINO,43.788563,11.270802,bus,3,106,30
@@ -4697,7 +4697,7 @@ mdb-3563,Autolinee Toscane S.p.A.,140167,PITTI,43.766092,11.250235,bus,3,121,84
 mdb-3563,Autolinee Toscane S.p.A.,140168,MAGLIABECHI,43.768047,11.261602,bus,1,64,47
 mdb-3563,Autolinee Toscane S.p.A.,140169,GALLERIA DEGLI UFFIZI,43.768558,11.256675,bus,1,86,49
 mdb-3563,Autolinee Toscane S.p.A.,140170,ALEARDI BURCHIELLO,43.768672,11.23697,bus,1,68,44
-mdb-3563,Autolinee Toscane S.p.A.,140171,ARIOSTO DELL'ORTO,43.768845,11.239578,bus,7,186,109
+mdb-3563,Autolinee Toscane S.p.A.,140171,ARIOSTO DELL'ORTO,43.768845,11.239578,bus,6,186,109
 mdb-3563,Autolinee Toscane S.p.A.,140172,PIAZZA SAURO,43.769337,11.246615,bus,5,184,110
 mdb-3563,Autolinee Toscane S.p.A.,140173,PIERACCINI PARCHEGGIO,43.805192,11.248642,bus,3,149,65
 mdb-3563,Autolinee Toscane S.p.A.,140174,DEL CANTONE MAIORANA,43.805383,11.17678,bus,2,9,0
@@ -6532,7 +6532,7 @@ mdb-3563,Autolinee Toscane S.p.A.,142155,PISPINI,43.31787,11.33975,bus,5,80,34
 mdb-3563,Autolinee Toscane S.p.A.,142156,CARPINETA,43.318562,11.42921,bus,3,23,4
 mdb-3563,Autolinee Toscane S.p.A.,142157,LOGGE DEL PAPA,43.318978,11.333203,bus,1,1,0
 mdb-3563,Autolinee Toscane S.p.A.,142158,SIENA-P.za SAN DOMENICO,43.320258,11.326337,bus,25,217,82
-mdb-3563,Autolinee Toscane S.p.A.,142159,VENETO,43.320675,11.322653,bus,21,145,44
+mdb-3563,Autolinee Toscane S.p.A.,142159,VENETO,43.320675,11.322653,bus,21,145,46
 mdb-3563,Autolinee Toscane S.p.A.,142160,RAVACCIANO,43.321887,11.343,bus,2,57,28
 mdb-3563,Autolinee Toscane S.p.A.,142161,PESCAIA,43.321957,11.316767,bus,16,127,47
 mdb-3563,Autolinee Toscane S.p.A.,142162,RISALITA SAN FRANCESCO,43.323435,11.335812,bus,21,128,39
@@ -6904,7 +6904,7 @@ mdb-3563,Autolinee Toscane S.p.A.,142576,PONTE DI ROMANA,43.316875,11.337802,bus
 mdb-3563,Autolinee Toscane S.p.A.,142577,SIENA - TOSELLI [P],43.317065,11.354292,bus,4,16,36
 mdb-3563,Autolinee Toscane S.p.A.,142578,CASONE,43.317695,11.316485,bus,12,108,47
 mdb-3563,Autolinee Toscane S.p.A.,142579,BIVIO BUSSETO,43.321537,11.34942,bus,6,33,13
-mdb-3563,Autolinee Toscane S.p.A.,142580,FORTEZZA MEDICEA,43.322828,11.321802,bus,22,148,44
+mdb-3563,Autolinee Toscane S.p.A.,142580,FORTEZZA MEDICEA,43.322828,11.321802,bus,22,148,46
 mdb-3563,Autolinee Toscane S.p.A.,142581,CASABIANCA,43.3229,11.392022,bus,1,2,0
 mdb-3563,Autolinee Toscane S.p.A.,142582,CASABIANCA,43.323083,11.39217,bus,1,1,0
 mdb-3563,Autolinee Toscane S.p.A.,142583,BIVIO LIPPO VANNI,43.323792,11.339082,bus,2,29,14
@@ -7137,7 +7137,7 @@ mdb-3563,Autolinee Toscane S.p.A.,142825,V.le Italia Passaggio a Livello,43.3547
 mdb-3563,Autolinee Toscane S.p.A.,142826,V. Paltratico Km.38,43.45459,10.442142,bus,2,5,0
 mdb-3563,Autolinee Toscane S.p.A.,142827,MONTALBUCCIO Circolo,43.315447,11.290835,bus,1,2,0
 mdb-3563,Autolinee Toscane S.p.A.,142828,V. Campilunghi Casa Vacanze,43.316543,10.478353,bus,1,1,0
-mdb-3563,Autolinee Toscane S.p.A.,142829,V. Del Montanini 27A,43.317505,10.51753,bus,4,8,0
+mdb-3563,Autolinee Toscane S.p.A.,142829,V. Del Montanini 27A,43.317505,10.51753,bus,4,4,0
 mdb-3563,Autolinee Toscane S.p.A.,142830,V. Campilunghi  Camping Mare Blu,43.317708,10.476033,bus,1,2,0
 mdb-3563,Autolinee Toscane S.p.A.,142831,GALLORI,43.31776,11.313623,bus,2,30,15
 mdb-3563,Autolinee Toscane S.p.A.,142832,ZANI,43.318628,11.352267,bus,5,83,13
@@ -7508,7 +7508,7 @@ mdb-3563,Autolinee Toscane S.p.A.,143339,FERRAIA,43.655413,11.517572,bus,1,5,0
 mdb-3563,Autolinee Toscane S.p.A.,143340,MONTANINO BIVIO MOLINO,43.659437,11.487,bus,1,1,0
 mdb-3563,Autolinee Toscane S.p.A.,143346,GIGLI 12,43.315132,11.342405,bus,6,49,14
 mdb-3563,Autolinee Toscane S.p.A.,143347,DUE PONTI,43.315992,11.356458,bus,1,1,0
-mdb-3563,Autolinee Toscane S.p.A.,143348,V. Curtatone 12,43.31632,10.520517,bus,4,7,0
+mdb-3563,Autolinee Toscane S.p.A.,143348,V. Curtatone 12,43.31632,10.520517,bus,4,4,0
 mdb-3563,Autolinee Toscane S.p.A.,143349,V. Campilunghi Casa Vacanze,43.31647,10.478362,bus,1,2,0
 mdb-3563,Autolinee Toscane S.p.A.,143350,SANTA REGINA,43.316843,11.363095,bus,1,2,0
 mdb-3563,Autolinee Toscane S.p.A.,143351,PIAZZA DEL MERCATO,43.317127,11.332875,bus,5,153,94
@@ -7905,7 +7905,7 @@ mdb-3563,Autolinee Toscane S.p.A.,143966,RONCO,43.855925,11.381483,bus,4,5,3
 mdb-3563,Autolinee Toscane S.p.A.,143974,Via Pastore,43.863757,10.26966,bus,2,30,32
 mdb-3563,Autolinee Toscane S.p.A.,143975,via Aurelia Sud ang.Pecchi,43.86623,10.262178,bus,4,47,37
 mdb-3563,Autolinee Toscane S.p.A.,143976,Via della Foce,43.866265,10.253273,bus,13,116,68
-mdb-3563,Autolinee Toscane S.p.A.,143977,San Francesco,43.866752,10.249932,bus,6,87,70
+mdb-3563,Autolinee Toscane S.p.A.,143977,San Francesco,43.866752,10.249932,bus,5,87,70
 mdb-3563,Autolinee Toscane S.p.A.,143978,LE CROCI,43.867693,11.343473,bus,1,8,1
 mdb-3563,Autolinee Toscane S.p.A.,143979,TOBINO,43.871012,10.268095,bus,8,111,70
 mdb-3563,Autolinee Toscane S.p.A.,143986,BIVIO PATERNO,43.89673,11.282907,bus,2,41,3
@@ -8060,7 +8060,7 @@ mdb-3563,Autolinee Toscane S.p.A.,144192,Marina Vecchia/Dorsale,44.022148,10.117
 mdb-3563,Autolinee Toscane S.p.A.,144193,Oliveti/Massa Avenza,44.023245,10.107265,bus,1,1,0
 mdb-3563,Autolinee Toscane S.p.A.,144194,Martini/Spallanzani,44.024632,10.142582,bus,1,7,0
 mdb-3563,Autolinee Toscane S.p.A.,144195,Massa Avenza Cantoniera,44.024805,10.100972,bus,3,7,0
-mdb-3563,Autolinee Toscane S.p.A.,144196,XX Settembre Petacchi,44.052093,10.059595,bus,7,46,13
+mdb-3563,Autolinee Toscane S.p.A.,144196,XX Settembre Petacchi,44.052093,10.059595,bus,7,46,47
 mdb-3563,Autolinee Toscane S.p.A.,144197,Campo D'Appio/Podenzana,44.052342,10.050505,bus,4,16,0
 mdb-3563,Autolinee Toscane S.p.A.,144198,Campo D'Appio/Podenzana,44.052557,10.050725,bus,6,18,6
 mdb-3563,Autolinee Toscane S.p.A.,144199,Galilei/Covetta,44.053305,10.040663,bus,5,19,6
@@ -8172,7 +8172,7 @@ mdb-3563,Autolinee Toscane S.p.A.,144347,Antona 2,44.057493,10.181623,bus,1,8,2
 mdb-3563,Autolinee Toscane S.p.A.,144348,Ronchi Lungomare,43.996317,10.117747,bus,1,9,0
 mdb-3563,Autolinee Toscane S.p.A.,144349,Via Aurelia - Cimitero,43.884057,10.246537,bus,6,56,23
 mdb-3563,Autolinee Toscane S.p.A.,144351,FONTEBUONA 2,43.877668,11.290897,bus,2,41,3
-mdb-3563,Autolinee Toscane S.p.A.,144352,Via Petacchi Ponte FS,44.05221,10.060253,bus,7,82,34
+mdb-3563,Autolinee Toscane S.p.A.,144352,Via Petacchi Ponte FS,44.05221,10.060253,bus,7,82,0
 mdb-3563,Autolinee Toscane S.p.A.,144353,Provinciale/Filattiera,44.053425,10.053868,bus,3,30,6
 mdb-3563,Autolinee Toscane S.p.A.,144354,Bertuccelli,44.054338,10.18607,bus,1,8,2
 mdb-3563,Autolinee Toscane S.p.A.,144355,Antona 1,44.056033,10.181882,bus,1,8,2
@@ -8240,7 +8240,7 @@ mdb-3563,Autolinee Toscane S.p.A.,144431,Via Mattei/Via Pontremoli,44.01523,10.0
 mdb-3563,Autolinee Toscane S.p.A.,144440,via F.Filzi ang.Rosselli,43.859097,10.25863,bus,1,3,0
 mdb-3563,Autolinee Toscane S.p.A.,144441,Via Baracca,43.859255,10.256953,bus,2,15,9
 mdb-3563,Autolinee Toscane S.p.A.,144442,Via N.Pisano,43.85978,10.261645,bus,3,41,30
-mdb-3563,Autolinee Toscane S.p.A.,144443,Via Petacchi Ponte FS,44.052202,10.06047,bus,3,77,34
+mdb-3563,Autolinee Toscane S.p.A.,144443,Via Petacchi Ponte FS,44.052202,10.06047,bus,3,77,0
 mdb-3563,Autolinee Toscane S.p.A.,144444,SS1/Provinciale Nazzano,44.052452,10.071605,bus,2,32,7
 mdb-3563,Autolinee Toscane S.p.A.,144445,Campo D'Appio/Mulazzo,44.055103,10.046332,bus,6,18,6
 mdb-3563,Autolinee Toscane S.p.A.,144446,XX Settembre Molina,44.057895,10.066257,bus,8,154,47
@@ -8422,7 +8422,7 @@ mdb-3563,Autolinee Toscane S.p.A.,144682,SAN MICHELE,44.047505,11.259575,bus,3,8
 mdb-3563,Autolinee Toscane S.p.A.,144683,Castagnetola Presepe,44.047823,10.140752,bus,1,6,2
 mdb-3563,Autolinee Toscane S.p.A.,144684,Covetta/Bigioni,44.050165,10.04921,bus,1,2,0
 mdb-3563,Autolinee Toscane S.p.A.,144685,MONTECARELLI,44.050768,11.261252,bus,3,8,0
-mdb-3563,Autolinee Toscane S.p.A.,144686,Avenza FS,44.051195,10.06232,bus,7,97,34
+mdb-3563,Autolinee Toscane S.p.A.,144686,Avenza FS,44.051195,10.06232,bus,7,97,0
 mdb-3563,Autolinee Toscane S.p.A.,144687,Altagnana Villette,44.051293,10.171175,bus,1,8,2
 mdb-3563,Autolinee Toscane S.p.A.,144688,GALLIANO IL MONTE,44.011522,11.28776,bus,4,18,1
 mdb-3563,Autolinee Toscane S.p.A.,144689,GREZZANO 1,44.0102,11.404088,bus,2,11,0
@@ -8449,7 +8449,7 @@ mdb-3563,Autolinee Toscane S.p.A.,144720,Castagnetola Presepe,44.047898,10.14070
 mdb-3563,Autolinee Toscane S.p.A.,144721,Lavacchio,44.04859,10.142087,bus,1,6,2
 mdb-3563,Autolinee Toscane S.p.A.,144723,Lavacchio,44.048723,10.141847,bus,1,6,2
 mdb-3563,Autolinee Toscane S.p.A.,144724,Lavacchio Curvone,44.049438,10.140783,bus,1,6,2
-mdb-3563,Autolinee Toscane S.p.A.,144725,Avenza Via Toniolo,44.049583,10.060015,bus,5,83,35
+mdb-3563,Autolinee Toscane S.p.A.,144725,Avenza Via Toniolo,44.049583,10.060015,bus,5,83,0
 mdb-3563,Autolinee Toscane S.p.A.,144726,Galilei/Battilana,44.049942,10.036288,bus,4,16,0
 mdb-3563,Autolinee Toscane S.p.A.,144727,Bargana,44.050098,10.143632,bus,1,6,2
 mdb-3563,Autolinee Toscane S.p.A.,144728,Foce Mirteto Alto,44.050892,10.12815,bus,2,19,2
@@ -8481,7 +8481,7 @@ mdb-3563,Autolinee Toscane S.p.A.,144759,SS1 Candia,44.039698,10.094065,bus,2,38
 mdb-3563,Autolinee Toscane S.p.A.,144760,Colombo/Parma,44.039778,10.033863,bus,4,70,28
 mdb-3563,Autolinee Toscane S.p.A.,144761,VIA PARMA/VIA GENOVA,44.040057,10.033822,bus,1,24,12
 mdb-3563,Autolinee Toscane S.p.A.,144762,SS1/Pomezia,44.040153,10.1315,bus,4,38,7
-mdb-3563,Autolinee Toscane S.p.A.,144763,Capitan Fiorillo,44.040955,10.04472,bus,2,13,0
+mdb-3563,Autolinee Toscane S.p.A.,144763,Capitan Fiorillo,44.040955,10.04472,bus,2,13,6
 mdb-3563,Autolinee Toscane S.p.A.,144764,Polla di Tommaso,44.044022,10.162952,bus,1,8,2
 mdb-3563,Autolinee Toscane S.p.A.,144765,Via Bassa Tambura Pesa,44.045755,10.151555,bus,3,23,6
 mdb-3563,Autolinee Toscane S.p.A.,144766,Piazza Lucetti,44.046143,10.063505,bus,1,2,0
@@ -8510,7 +8510,7 @@ mdb-3563,Autolinee Toscane S.p.A.,144789,Castagnara,44.042203,10.117667,bus,1,4,
 mdb-3563,Autolinee Toscane S.p.A.,144790,Bertoloni/Bassa,44.043107,10.047397,bus,2,13,6
 mdb-3563,Autolinee Toscane S.p.A.,144791,Marinella Ponte,44.04717,10.0198,bus,2,18,0
 mdb-3563,Autolinee Toscane S.p.A.,144792,Bertoloni/Covetta,44.04747,10.052723,bus,1,11,0
-mdb-3563,Autolinee Toscane S.p.A.,144793,Avenza Via G.Pietro,44.048882,10.059832,bus,6,91,34
+mdb-3563,Autolinee Toscane S.p.A.,144793,Avenza Via G.Pietro,44.048882,10.059832,bus,6,91,0
 mdb-3563,Autolinee Toscane S.p.A.,144794,Bargana,44.050208,10.143597,bus,1,6,2
 mdb-3563,Autolinee Toscane S.p.A.,144795,Altagnana Villette,44.051413,10.171162,bus,1,8,2
 mdb-3563,Autolinee Toscane S.p.A.,144796,Via Repubblica/Via Romana,44.01414,10.132783,bus,2,7,0
@@ -8523,7 +8523,7 @@ mdb-3563,Autolinee Toscane S.p.A.,144802,Doganella,44.045387,10.052293,bus,7,100
 mdb-3563,Autolinee Toscane S.p.A.,144803,Bargana 1,44.048607,10.145823,bus,1,6,2
 mdb-3563,Autolinee Toscane S.p.A.,144804,Eni Station,44.04986,10.074812,bus,2,33,7
 mdb-3563,Autolinee Toscane S.p.A.,144805,Viale Monzoni,44.049982,10.052022,bus,5,46,6
-mdb-3563,Autolinee Toscane S.p.A.,144806,Avenza Centrale,44.050063,10.057578,bus,12,136,47
+mdb-3563,Autolinee Toscane S.p.A.,144806,Avenza Centrale,44.050063,10.057578,bus,12,136,48
 mdb-3563,Autolinee Toscane S.p.A.,144807,Verrazzano/Cadorna,44.033517,10.050643,bus,6,33,13
 mdb-3563,Autolinee Toscane S.p.A.,144808,Campo D'Appio COOP,44.051455,10.052497,bus,6,18,6
 mdb-3563,Autolinee Toscane S.p.A.,144809,Nazzano,44.051565,10.07126,bus,2,38,7
@@ -8535,7 +8535,7 @@ mdb-3563,Autolinee Toscane S.p.A.,144819,MONTECARELLI 1,44.043213,11.258898,bus,
 mdb-3563,Autolinee Toscane S.p.A.,144821,SAN MICHELE,44.047327,11.259258,bus,3,9,0
 mdb-3563,Autolinee Toscane S.p.A.,144822,Bargana 2,44.048782,10.145683,bus,1,6,2
 mdb-3563,Autolinee Toscane S.p.A.,144823,Via Antona Capannelle,44.048907,10.16825,bus,1,8,2
-mdb-3563,Autolinee Toscane S.p.A.,144824,Avenza FS,44.051545,10.06176,bus,3,77,34
+mdb-3563,Autolinee Toscane S.p.A.,144824,Avenza FS,44.051545,10.06176,bus,3,77,0
 mdb-3563,Autolinee Toscane S.p.A.,144837,MOLIN DEL PIANO CASE POPOLARI,43.813148,11.404533,bus,4,22,0
 mdb-3563,Autolinee Toscane S.p.A.,144838,MOLINO BIVIO VARIANTE,43.813927,11.397112,bus,4,14,4
 mdb-3563,Autolinee Toscane S.p.A.,144840,FERRUCCI BACCANO,43.808053,11.310227,bus,2,14,4
@@ -8779,7 +8779,7 @@ mdb-3563,Autolinee Toscane S.p.A.,145210,Molicciara,44.082177,10.008805,bus,3,22
 mdb-3563,Autolinee Toscane S.p.A.,145211,Bivio Case Popolari Miseglia,44.083152,10.109235,bus,1,9,2
 mdb-3563,Autolinee Toscane S.p.A.,145212,Colonnata,44.086167,10.15566,bus,1,18,4
 mdb-3563,Autolinee Toscane S.p.A.,145213,Cimitero Marcognano,44.087215,10.102602,bus,2,8,2
-mdb-3563,Autolinee Toscane S.p.A.,145214,XX Settembre Petacchi,44.052057,10.059735,bus,10,51,13
+mdb-3563,Autolinee Toscane S.p.A.,145214,XX Settembre Petacchi,44.052057,10.059735,bus,10,51,47
 mdb-3563,Autolinee Toscane S.p.A.,145215,Campo d'Appio ITIS,44.053733,10.047693,bus,4,16,0
 mdb-3563,Autolinee Toscane S.p.A.,145216,Bergiola Chiesa,44.054005,10.144387,bus,1,12,4
 mdb-3563,Autolinee Toscane S.p.A.,145217,Via Perla/Via Acquafiora,44.05679,10.08946,bus,1,27,0
@@ -8975,7 +8975,7 @@ mdb-3563,Autolinee Toscane S.p.A.,145443,Club Nautico,44.037125,10.040558,bus,5,
 mdb-3563,Autolinee Toscane S.p.A.,145444,VIA PARMA/VIA GENOVA,44.04014,10.033752,bus,1,22,0
 mdb-3563,Autolinee Toscane S.p.A.,145445,Massa Via XXVII Aprile,44.040177,10.141743,bus,4,31,8
 mdb-3563,Autolinee Toscane S.p.A.,145446,SS1 Alberghiero,44.040252,10.122665,bus,3,34,7
-mdb-3563,Autolinee Toscane S.p.A.,145447,Via Muttini Scuole,44.04053,10.042357,bus,2,13,0
+mdb-3563,Autolinee Toscane S.p.A.,145447,Via Muttini Scuole,44.04053,10.042357,bus,2,13,6
 mdb-3563,Autolinee Toscane S.p.A.,145448,Via Cavallotti,44.041555,10.038312,bus,2,13,6
 mdb-3563,Autolinee Toscane S.p.A.,145449,Parma/Cavallotti,44.04202,10.035075,bus,1,12,6
 mdb-3563,Autolinee Toscane S.p.A.,145451,Avenza Centrale,44.050272,10.057557,bus,7,101,41
@@ -10237,8 +10237,8 @@ mdb-3563,Autolinee Toscane S.p.A.,146884,SANTOMORO Frantoio,43.96734,10.967302,b
 mdb-3563,Autolinee Toscane S.p.A.,146885,"Via Lungagna, 5",43.902545,10.933935,bus,1,1,0
 mdb-3563,Autolinee Toscane S.p.A.,146886,"Via Lungagna, 5",43.902705,10.933812,bus,1,1,0
 mdb-3563,Autolinee Toscane S.p.A.,146887,Panorama,43.939922,10.941118,bus,1,2,0
-mdb-3563,Autolinee Toscane S.p.A.,146888,Parcheggio Stadio,43.943112,10.91572,bus,1,88,14
-mdb-3563,Autolinee Toscane S.p.A.,146889,Via delle Olimpiadi (Stadio),43.940425,10.9161,bus,1,44,7
+mdb-3563,Autolinee Toscane S.p.A.,146888,Parcheggio Stadio,43.943112,10.91572,bus,1,88,58
+mdb-3563,Autolinee Toscane S.p.A.,146889,Via delle Olimpiadi (Stadio),43.940425,10.9161,bus,1,44,29
 mdb-3563,Autolinee Toscane S.p.A.,146890,Via Romito e Serpe,43.902425,10.960803,bus,1,3,0
 mdb-3563,Autolinee Toscane S.p.A.,146892,Via Pratese (sottopasso Via Erbosa),43.928067,10.924037,bus,3,41,6
 mdb-3563,Autolinee Toscane S.p.A.,146893,PONTENUOVO Scuole,43.941647,10.958305,bus,5,36,8
@@ -10404,7 +10404,7 @@ mdb-3563,Autolinee Toscane S.p.A.,147055,Via Valdibrana (Via Boldini),43.945013,
 mdb-3563,Autolinee Toscane S.p.A.,147056,Via Valdibrana (Via Boldini),43.944822,10.91083,bus,2,54,29
 mdb-3563,Autolinee Toscane S.p.A.,147057,Parco della Rana,43.942425,10.911462,bus,1,10,0
 mdb-3563,Autolinee Toscane S.p.A.,147058,Parco della Rana,43.942107,10.911435,bus,1,10,0
-mdb-3563,Autolinee Toscane S.p.A.,147059,Via Donatori del Sangue,43.940277,10.913047,bus,2,54,7
+mdb-3563,Autolinee Toscane S.p.A.,147059,Via Donatori del Sangue,43.940277,10.913047,bus,2,54,29
 mdb-3563,Autolinee Toscane S.p.A.,147060,Via del Villone (Giudice di Pace),43.939903,10.912398,bus,2,54,29
 mdb-3563,Autolinee Toscane S.p.A.,147061,Tiro a Segno Nazionale,43.938402,10.91312,bus,2,54,29
 mdb-3563,Autolinee Toscane S.p.A.,147062,Via del Villone (Via dei Macelli),43.938727,10.912278,bus,2,54,29
@@ -10741,7 +10741,7 @@ mdb-3563,Autolinee Toscane S.p.A.,147427,P.za San Bartolomeo,43.934412,10.91988,
 mdb-3563,Autolinee Toscane S.p.A.,147428,San Marco (Via Argonauti),43.936392,10.921747,bus,1,43,28
 mdb-3563,Autolinee Toscane S.p.A.,147429,San Marco (Via di Mezzo),43.937295,10.922887,bus,1,43,28
 mdb-3563,Autolinee Toscane S.p.A.,147430,San Marco (Rotatoria),43.937908,10.923665,bus,1,43,28
-mdb-3563,Autolinee Toscane S.p.A.,147431,Via delle Olimpiadi (Stadio),43.940453,10.916267,bus,1,44,7
+mdb-3563,Autolinee Toscane S.p.A.,147431,Via delle Olimpiadi (Stadio),43.940453,10.916267,bus,1,44,29
 mdb-3563,Autolinee Toscane S.p.A.,147432,V.le Arcadia (Cimiteri),43.937262,10.924745,bus,2,10,0
 mdb-3563,Autolinee Toscane S.p.A.,147433,Via Pratese (Poste),43.928117,10.927383,bus,2,36,6
 mdb-3563,Autolinee Toscane S.p.A.,147434,Via Pratese (Poste),43.928257,10.927143,bus,2,39,6
@@ -11240,7 +11240,7 @@ mdb-3563,Autolinee Toscane S.p.A.,147956,SAN PAOLO 6,43.88345,11.074358,bus,1,1,
 mdb-3563,Autolinee Toscane S.p.A.,147957,ZIPOLI,43.884242,11.07955,bus,1,1,0
 mdb-3563,Autolinee Toscane S.p.A.,147958,ALESSANDRIA,43.871733,11.088168,bus,1,40,15
 mdb-3563,Autolinee Toscane S.p.A.,147978,Monsummano Terme (Terminal),43.875488,10.812037,bus,1,0,0
-mdb-3563,Autolinee Toscane S.p.A.,147980,VIA G.MATTEOTTI Provvisoria,43.780712,11.098117,bus,1,0,9
+mdb-3563,Autolinee Toscane S.p.A.,147980,VIA G.MATTEOTTI Provvisoria,43.780712,11.098117,bus,1,0,0
 mdb-3563,Autolinee Toscane S.p.A.,147985,SAN LUCA,43.689578,11.256697,bus,3,38,5
 mdb-3563,Autolinee Toscane S.p.A.,147986,V. delle Sorgenti,43.567357,10.361182,bus,1,10,3
 mdb-3563,Autolinee Toscane S.p.A.,147987,Cisternino,43.56913,10.363812,bus,1,10,3
@@ -11343,7 +11343,7 @@ mdb-3563,Autolinee Toscane S.p.A.,148225,Bivio Messino,43.521082,11.540183,bus,1
 mdb-3563,Autolinee Toscane S.p.A.,148226,Bivio Messino,43.521252,11.540628,bus,1,10,0
 mdb-3563,Autolinee Toscane S.p.A.,148259,Terrinca,44.01733,10.270795,bus,1,7,0
 mdb-3563,Autolinee Toscane S.p.A.,148260,LUCCA Piazzale Verdi,43.842962,10.496718,bus,1,1,0
-mdb-3563,Autolinee Toscane S.p.A.,148261,LUCCA Piazzale Verdi,43.842772,10.497302,bus,3,58,0
+mdb-3563,Autolinee Toscane S.p.A.,148261,LUCCA Piazzale Verdi,43.842772,10.497302,bus,6,264,0
 mdb-3563,Autolinee Toscane S.p.A.,148289,BERTINI 2,43.963583,11.10262,bus,1,13,0
 mdb-3563,Autolinee Toscane S.p.A.,148290,Via Valiani n. 29 VALPRINT,43.504417,11.60352,bus,3,8,0
 mdb-3563,Autolinee Toscane S.p.A.,148291,Via Valiani n.14 LEM,43.505538,11.60527,bus,3,8,0
@@ -14257,13 +14257,13 @@ mdb-3563,Autolinee Toscane S.p.A.,151456,VIA T. ROMAGNOLA SUD FR.66,43.721567,10
 mdb-3563,Autolinee Toscane S.p.A.,151457,VIA T.ROMAGNOLA 23,43.720937,10.964342,bus,1,26,4
 mdb-3563,Autolinee Toscane S.p.A.,151458,VIA MASINI,43.722198,10.956573,bus,5,61,11
 mdb-3563,Autolinee Toscane S.p.A.,151459,"via Gramsci, fr.53",43.836167,10.712237,bus,1,10,0
-mdb-3563,Autolinee Toscane S.p.A.,151460,MASINI 6,43.72172,10.95114,bus,4,59,11
-mdb-3563,Autolinee Toscane S.p.A.,151461,PIAZZA GRAMSCI,43.72163,10.950045,bus,6,117,18
-mdb-3563,Autolinee Toscane S.p.A.,151462,VIA ROMA,43.719263,10.948892,bus,7,112,15
+mdb-3563,Autolinee Toscane S.p.A.,151460,MASINI 6,43.72172,10.95114,bus,4,59,13
+mdb-3563,Autolinee Toscane S.p.A.,151461,PIAZZA GRAMSCI,43.72163,10.950045,bus,6,117,21
+mdb-3563,Autolinee Toscane S.p.A.,151462,VIA ROMA,43.719263,10.948892,bus,7,112,21
 mdb-3563,Autolinee Toscane S.p.A.,151463,VIA TOSCO ROMAGNOLA SUD,43.723222,10.98457,bus,1,26,4
 mdb-3563,Autolinee Toscane S.p.A.,151464,VIA T.ROMAGNOLA FR. VIA PRATELLA,43.725567,10.988237,bus,1,26,4
 mdb-3563,Autolinee Toscane S.p.A.,151465,TOSCO-ROMAGNOLA INCROCIO GIRO MURA,43.72099,10.961462,bus,1,26,4
-mdb-3563,Autolinee Toscane S.p.A.,151466,VERDI 2,43.716847,10.94843,bus,8,92,18
+mdb-3563,Autolinee Toscane S.p.A.,151466,VERDI 2,43.716847,10.94843,bus,8,92,16
 mdb-3563,Autolinee Toscane S.p.A.,151467,EMPOLI Stazione,43.716068,10.949423,bus,2,70,8
 mdb-3563,Autolinee Toscane S.p.A.,151468,EMPOLI P.ZA GUIDO GUERRA,43.722997,10.947127,bus,1,26,4
 mdb-3563,Autolinee Toscane S.p.A.,151469,EMPOLI Via Roma,43.71917,10.948803,bus,1,26,2
@@ -14384,10 +14384,10 @@ mdb-3563,Autolinee Toscane S.p.A.,151583,FIBBIANA SS 67,43.721338,10.96891,bus,2
 mdb-3563,Autolinee Toscane S.p.A.,151584,VIA T.ROMAGNOLA 26,43.720892,10.964587,bus,2,27,4
 mdb-3563,Autolinee Toscane S.p.A.,151585,PONTORME,43.72093,10.959428,bus,3,33,4
 mdb-3563,Autolinee Toscane S.p.A.,151586,SAN CRISPINO Bivio,43.799827,10.880838,bus,2,16,4
-mdb-3563,Autolinee Toscane S.p.A.,151587,PIAZZA DELLA VITTORIA,43.720038,10.94964,bus,8,124,15
-mdb-3563,Autolinee Toscane S.p.A.,151588,ROSSELLI,43.720197,10.951523,bus,5,66,8
+mdb-3563,Autolinee Toscane S.p.A.,151587,PIAZZA DELLA VITTORIA,43.720038,10.94964,bus,8,124,21
+mdb-3563,Autolinee Toscane S.p.A.,151588,ROSSELLI,43.720197,10.951523,bus,5,66,11
 mdb-3563,Autolinee Toscane S.p.A.,151589,VIA CARRUCCI,43.720457,10.955828,bus,5,66,11
-mdb-3563,Autolinee Toscane S.p.A.,151590,EMPOLI P.ZA GUIDO GUERRA,43.723105,10.947263,bus,4,21,6
+mdb-3563,Autolinee Toscane S.p.A.,151590,EMPOLI P.ZA GUIDO GUERRA,43.723105,10.947263,bus,4,21,5
 mdb-3563,Autolinee Toscane S.p.A.,151591,EMPOLI P.ZA GUIDO GUERRA,43.722885,10.947278,bus,4,43,8
 mdb-3563,Autolinee Toscane S.p.A.,151592,MAZZINI,43.722385,10.946888,bus,3,37,7
 mdb-3563,Autolinee Toscane S.p.A.,151593,PIAZZA MATTEOTTI,43.722215,10.94468,bus,3,37,7
@@ -14445,9 +14445,9 @@ mdb-3563,Autolinee Toscane S.p.A.,151644,MARTIGNANA,43.677205,10.986495,bus,1,5,
 mdb-3563,Autolinee Toscane S.p.A.,151645,CORSINI Bivio,43.827217,10.849017,bus,4,14,0
 mdb-3563,Autolinee Toscane S.p.A.,151646,MARTIGNANA,43.677228,10.986555,bus,1,5,0
 mdb-3563,Autolinee Toscane S.p.A.,151647,FABIANI,43.716575,10.947503,bus,4,26,0
-mdb-3563,Autolinee Toscane S.p.A.,151648,EMPOLI SCUOLE Via Fucini,43.718218,10.954348,bus,6,25,3
+mdb-3563,Autolinee Toscane S.p.A.,151648,EMPOLI SCUOLE Via Fucini,43.718218,10.954348,bus,6,25,0
 mdb-3563,Autolinee Toscane S.p.A.,151649,BRUSCIANA 3,43.679303,10.916335,bus,1,2,0
-mdb-3563,Autolinee Toscane S.p.A.,151650,FUCINI GEOMETRI,43.71804,10.95145,bus,7,25,3
+mdb-3563,Autolinee Toscane S.p.A.,151650,FUCINI GEOMETRI,43.71804,10.95145,bus,7,25,0
 mdb-3563,Autolinee Toscane S.p.A.,151651,BRUSCIANA 3,43.679432,10.916228,bus,1,2,0
 mdb-3563,Autolinee Toscane S.p.A.,151652,SANZIO 3,43.716203,10.938517,bus,9,72,9
 mdb-3563,Autolinee Toscane S.p.A.,151653,VIA DEI CAPPUCCINI,43.711743,10.948055,bus,2,14,0
@@ -14552,15 +14552,15 @@ mdb-3563,Autolinee Toscane S.p.A.,151751,SALAIOLA 2,43.688288,10.944122,bus,1,8,
 mdb-3563,Autolinee Toscane S.p.A.,151752,MONTERAPPOLI,43.683503,10.944935,bus,1,8,0
 mdb-3563,Autolinee Toscane S.p.A.,151753,MONTERAPPOLI 10,43.683718,10.945427,bus,1,8,0
 mdb-3563,Autolinee Toscane S.p.A.,151754,LARCIANO Via Giacomo Matteotti,43.82488,10.871133,bus,4,14,0
-mdb-3563,Autolinee Toscane S.p.A.,151755,MONTERAPPOLI 3,43.679637,10.943358,bus,1,8,0
-mdb-3563,Autolinee Toscane S.p.A.,151756,MONTERAPPOLI,43.679728,10.943575,bus,1,8,0
-mdb-3563,Autolinee Toscane S.p.A.,151757,MONTERAPPOLI 5,43.677472,10.942302,bus,1,8,0
-mdb-3563,Autolinee Toscane S.p.A.,151758,MONTERAPPOLI 6,43.677505,10.942395,bus,1,8,0
-mdb-3563,Autolinee Toscane S.p.A.,151759,MONTERAPPOLI 7,43.676497,10.942063,bus,1,8,0
-mdb-3563,Autolinee Toscane S.p.A.,151760,MONTERAPPOLI 4,43.676378,10.942298,bus,1,8,0
-mdb-3563,Autolinee Toscane S.p.A.,151761,MONTERAPPOLI Pieve,43.67561,10.943127,bus,1,8,0
-mdb-3563,Autolinee Toscane S.p.A.,151762,MONTERAPPOLI Pieve,43.675525,10.943223,bus,1,8,0
-mdb-3563,Autolinee Toscane S.p.A.,151763,MONTERAPPOLI Cimitero,43.674262,10.946025,bus,1,8,0
+mdb-3563,Autolinee Toscane S.p.A.,151755,MONTERAPPOLI 3,43.679637,10.943358,bus,1,5,0
+mdb-3563,Autolinee Toscane S.p.A.,151756,MONTERAPPOLI,43.679728,10.943575,bus,1,5,0
+mdb-3563,Autolinee Toscane S.p.A.,151757,MONTERAPPOLI 5,43.677472,10.942302,bus,1,5,0
+mdb-3563,Autolinee Toscane S.p.A.,151758,MONTERAPPOLI 6,43.677505,10.942395,bus,1,5,0
+mdb-3563,Autolinee Toscane S.p.A.,151759,MONTERAPPOLI 7,43.676497,10.942063,bus,1,5,0
+mdb-3563,Autolinee Toscane S.p.A.,151760,MONTERAPPOLI 4,43.676378,10.942298,bus,1,5,0
+mdb-3563,Autolinee Toscane S.p.A.,151761,MONTERAPPOLI Pieve,43.67561,10.943127,bus,1,5,0
+mdb-3563,Autolinee Toscane S.p.A.,151762,MONTERAPPOLI Pieve,43.675525,10.943223,bus,1,5,0
+mdb-3563,Autolinee Toscane S.p.A.,151763,MONTERAPPOLI Cimitero,43.674262,10.946025,bus,1,5,0
 mdb-3563,Autolinee Toscane S.p.A.,151764,CASCIALLA  1,43.671002,10.945878,bus,1,4,0
 mdb-3563,Autolinee Toscane S.p.A.,151765,LARCIANO Via Giacomo Matteotti,43.824988,10.8712,bus,4,21,5
 mdb-3563,Autolinee Toscane S.p.A.,151766,CASCIALLA  2,43.67102,10.945958,bus,1,4,0
@@ -17582,11 +17582,15 @@ mdb-3563,Autolinee Toscane S.p.A.,154914,PIAN DI DOCCIA,44.056158,10.808557,bus,
 mdb-3563,Autolinee Toscane S.p.A.,154915,PRATORSI Bivio,44.056332,10.816665,bus,1,14,8
 mdb-3563,Autolinee Toscane S.p.A.,154916,PRATORSI Bivio,44.056203,10.816195,bus,2,15,8
 mdb-3563,Autolinee Toscane S.p.A.,154917,GAVINANA,44.05582,10.819917,bus,1,14,8
-mdb-3563,Autolinee Toscane S.p.A.,154918,GAVINANA Porta Apiciana,44.055873,10.821707,bus,1,14,8
+mdb-3563,Autolinee Toscane S.p.A.,154918,GAVINANA Porta Apiciana,44.055873,10.821707,bus,2,29,16
+mdb-3563,Autolinee Toscane S.p.A.,154919,GAVINANA Porta Apiciana,44.056077,10.822507,bus,2,15,8
 mdb-3563,Autolinee Toscane S.p.A.,154920,GAVINANA Via Maresca,44.05413,10.824322,bus,1,14,8
+mdb-3563,Autolinee Toscane S.p.A.,154921,GAVINANA Cimitero,44.054285,10.826952,bus,2,15,8
 mdb-3563,Autolinee Toscane S.p.A.,154922,GAVINANA Bivio Maresca,44.05367,10.828572,bus,1,14,8
 mdb-3563,Autolinee Toscane S.p.A.,154923,CHIESINA PONZIANI Bivio,43.831352,10.834282,bus,3,28,5
+mdb-3563,Autolinee Toscane S.p.A.,154924,GAVINANA Bivio Maresca,44.053968,10.82851,bus,2,15,8
 mdb-3563,Autolinee Toscane S.p.A.,154925,POGGIOLINO,44.049363,10.83836,bus,2,15,8
+mdb-3563,Autolinee Toscane S.p.A.,154926,POGGIOLINO,44.049737,10.837733,bus,2,15,8
 mdb-3563,Autolinee Toscane S.p.A.,154927,MARESCA Cimitero,44.050377,10.85051,bus,2,15,8
 mdb-3563,Autolinee Toscane S.p.A.,154928,MARESCA Via del Podere,44.048307,10.85356,bus,2,15,8
 mdb-3563,Autolinee Toscane S.p.A.,154929,BIBBIENA STAZIONE,43.693508,11.809747,bus,8,100,14
@@ -17596,6 +17600,7 @@ mdb-3563,Autolinee Toscane S.p.A.,154932,CAMPOTIZZORO Via della Repubblica,44.04
 mdb-3563,Autolinee Toscane S.p.A.,154933,PONTEPETRI Bivio Pracchia,44.03848,10.883292,bus,2,17,8
 mdb-3563,Autolinee Toscane S.p.A.,154934,REDOLE PETRUCCI,44.041192,10.88621,bus,2,17,8
 mdb-3563,Autolinee Toscane S.p.A.,154935,MONSUMMANO Via Cavour,43.872495,10.81065,bus,4,48,10
+mdb-3563,Autolinee Toscane S.p.A.,154936,GAVINANA Rio Peciano,44.053488,10.835382,bus,2,15,8
 mdb-3563,Autolinee Toscane S.p.A.,154937,PRUNETTA Giardini,44.007335,10.805718,bus,1,4,3
 mdb-3563,Autolinee Toscane S.p.A.,154938,PRUNETTA Giardini,44.00717,10.805555,bus,1,4,3
 mdb-3563,Autolinee Toscane S.p.A.,154939,COLLI Bivio,44.055513,10.813998,bus,2,15,8
@@ -17603,9 +17608,10 @@ mdb-3563,Autolinee Toscane S.p.A.,154941,COLLI Bivio,44.055662,10.814003,bus,2,1
 mdb-3563,Autolinee Toscane S.p.A.,154942,GAVINANA Rio Peciano,44.053465,10.83523,bus,1,14,8
 mdb-3563,Autolinee Toscane S.p.A.,154943,Statale Abetone e Brennero (Cava),44.089193,10.759672,bus,2,9,3
 mdb-3563,Autolinee Toscane S.p.A.,154944,Statale Abetone e Brennero (Cava),44.088698,10.76056,bus,3,10,3
+mdb-3563,Autolinee Toscane S.p.A.,154945,GAVINANA Via della Stazione,44.054298,10.822597,bus,2,15,8
 mdb-3563,Autolinee Toscane S.p.A.,154946,BARDALONE Coop,44.037582,10.854618,bus,1,15,6
 mdb-3563,Autolinee Toscane S.p.A.,154947,MONSUMMANO Terminal,43.875522,10.812033,bus,5,141,22
-mdb-3563,Autolinee Toscane S.p.A.,154948,GAVINANA ex Stazione,44.052703,10.821473,bus,2,8,5
+mdb-3563,Autolinee Toscane S.p.A.,154948,GAVINANA ex Stazione,44.052703,10.821473,bus,2,15,8
 mdb-3563,Autolinee Toscane S.p.A.,154949,PONTEPETRI,44.037975,10.88173,bus,2,30,14
 mdb-3563,Autolinee Toscane S.p.A.,154950,VILLAGGIO ORLANDO,44.037832,10.872618,bus,2,30,14
 mdb-3563,Autolinee Toscane S.p.A.,154951,CAMPOTIZZORO,44.038217,10.867272,bus,2,30,14
@@ -18183,7 +18189,7 @@ mdb-3563,Autolinee Toscane S.p.A.,155588,Ceparana Zona Industriale,44.167395,9.8
 mdb-3563,Autolinee Toscane S.p.A.,155589,Gragnana,44.100328,10.085067,bus,1,11,2
 mdb-3563,Autolinee Toscane S.p.A.,155590,Noceto,44.103813,10.077322,bus,1,5,2
 mdb-3563,Autolinee Toscane S.p.A.,155591,Marciaso Bivio,44.121612,10.054322,bus,1,3,0
-mdb-3563,Autolinee Toscane S.p.A.,155592,Liceo Linguistico,44.041567,10.043783,bus,2,1,6
+mdb-3563,Autolinee Toscane S.p.A.,155592,Liceo Linguistico,44.041567,10.043783,bus,2,1,0
 mdb-3563,Autolinee Toscane S.p.A.,155593,Serricciolo Bivio,44.203455,10.029493,bus,2,7,0
 mdb-3563,Autolinee Toscane S.p.A.,155594,Noceto Bivio,44.110883,10.076717,bus,1,11,2
 mdb-3563,Autolinee Toscane S.p.A.,155595,Covetta/Bigioni,44.050305,10.04922,bus,1,2,0
@@ -20435,9 +20441,9 @@ mdb-3563,Autolinee Toscane S.p.A.,158390,Viale Kennedy,43.909738,10.22229,bus,2,
 mdb-3563,Autolinee Toscane S.p.A.,158391,via Pedona,43.918903,10.293992,bus,1,3,0
 mdb-3563,Autolinee Toscane S.p.A.,158392,Via Sarzanese 174,43.925468,10.265235,bus,4,21,0
 mdb-3563,Autolinee Toscane S.p.A.,158394,Piazza Romboni,43.936118,10.307367,bus,1,9,0
-mdb-3563,Autolinee Toscane S.p.A.,158395,Camaiore - P.za Romboni,43.93657,10.307458,bus,7,106,20
-mdb-3563,Autolinee Toscane S.p.A.,158396,Camaiore - Via Oberdan,43.938215,10.301232,bus,7,48,10
-mdb-3563,Autolinee Toscane S.p.A.,158397,Via Oberdan Ospedale,43.937502,10.302918,bus,7,48,10
+mdb-3563,Autolinee Toscane S.p.A.,158395,Camaiore - P.za Romboni,43.93657,10.307458,bus,7,2,20
+mdb-3563,Autolinee Toscane S.p.A.,158396,Camaiore - Via Oberdan,43.938215,10.301232,bus,7,66,10
+mdb-3563,Autolinee Toscane S.p.A.,158397,Via Oberdan Ospedale,43.937502,10.302918,bus,7,66,10
 mdb-3563,Autolinee Toscane S.p.A.,158398,Camaiore - Via Oberdan,43.938938,10.3,bus,4,35,10
 mdb-3563,Autolinee Toscane S.p.A.,158399,Via Italica fronte 541 bivio Capezzano,43.924622,10.265607,bus,3,32,10
 mdb-3563,Autolinee Toscane S.p.A.,158400,Via Italica fr.451,43.918265,10.257272,bus,3,32,10
@@ -22091,7 +22097,7 @@ mdb-3563,Autolinee Toscane S.p.A.,160256,RISTORANTE PITENA,43.519688,11.517187,b
 mdb-3563,Autolinee Toscane S.p.A.,160257,MERCATALE CROCIFISSO,43.484602,11.563418,bus,1,4,0
 mdb-3563,Autolinee Toscane S.p.A.,160258,MERCATALE CROCEFISSO NC135,43.485263,11.562897,bus,1,6,0
 mdb-3563,Autolinee Toscane S.p.A.,160259,STRADA PROVINCIALE 16,43.497348,11.565682,bus,1,4,0
-mdb-3563,Autolinee Toscane S.p.A.,160260,SAMBUCA CARAPELLI,43.574368,11.21115,bus,3,16,1
+mdb-3563,Autolinee Toscane S.p.A.,160260,SAMBUCA CARAPELLI,43.574368,11.21115,bus,3,16,4
 mdb-3563,Autolinee Toscane S.p.A.,160261,VIA DI NOFERI NC.94,43.496787,11.56538,bus,1,6,0
 mdb-3563,Autolinee Toscane S.p.A.,160262,STRADA PROVINCIALE 16,43.499932,11.564705,bus,1,6,0
 mdb-3563,Autolinee Toscane S.p.A.,160263,VIA DI NOFERI ANG. VIA RENDOLA OLIVIERI,43.49992,11.56483,bus,1,4,0
@@ -22100,7 +22106,7 @@ mdb-3563,Autolinee Toscane S.p.A.,160265,VIA DI NOFERI NC.59,43.502647,11.564243
 mdb-3563,Autolinee Toscane S.p.A.,160266,VIA DI MERCATALE,43.507958,11.563503,bus,1,6,0
 mdb-3563,Autolinee Toscane S.p.A.,160267,IL PINO,43.518055,11.565147,bus,1,6,0
 mdb-3563,Autolinee Toscane S.p.A.,160268,IL PINO,43.517977,11.565243,bus,1,4,0
-mdb-3563,Autolinee Toscane S.p.A.,160269,SAMBUCA CARAPELLI,43.574125,11.211435,bus,3,22,3
+mdb-3563,Autolinee Toscane S.p.A.,160269,SAMBUCA CARAPELLI,43.574125,11.211435,bus,3,22,4
 mdb-3563,Autolinee Toscane S.p.A.,160270,VIA DI MERCATALE NC.16,43.511162,11.563905,bus,1,4,0
 mdb-3563,Autolinee Toscane S.p.A.,160271,VIA DI NOFERI ANGOLO VIA DEI NOCI,43.511117,11.563842,bus,1,6,0
 mdb-3563,Autolinee Toscane S.p.A.,160272,SOTTOPASSO PESTELLO,43.520802,11.567342,bus,1,9,0
@@ -22110,19 +22116,19 @@ mdb-3563,Autolinee Toscane S.p.A.,160275,SOTTOPASSO F.S.,43.524978,11.563968,bus
 mdb-3563,Autolinee Toscane S.p.A.,160276,SOTTOPASSO F.S.,43.525208,11.563923,bus,1,10,0
 mdb-3563,Autolinee Toscane S.p.A.,160277,CIMITERO,43.524413,11.560455,bus,1,10,0
 mdb-3563,Autolinee Toscane S.p.A.,160278,CIMITERO,43.524365,11.560568,bus,1,9,0
-mdb-3563,Autolinee Toscane S.p.A.,160279,SAMBUCA Z. INDUSTRIALE 4,43.576147,11.209778,bus,3,22,3
+mdb-3563,Autolinee Toscane S.p.A.,160279,SAMBUCA Z. INDUSTRIALE 4,43.576147,11.209778,bus,3,22,4
 mdb-3563,Autolinee Toscane S.p.A.,160280,BIVIO LA SELVA,43.521063,11.534625,bus,1,10,0
 mdb-3563,Autolinee Toscane S.p.A.,160281,BIVIO LA SELVA,43.520345,11.535552,bus,1,10,0
 mdb-3563,Autolinee Toscane S.p.A.,160282,CHIESA,43.515693,11.5632,bus,1,6,0
 mdb-3563,Autolinee Toscane S.p.A.,160283,CHIESA,43.515615,11.563342,bus,1,4,0
-mdb-3563,Autolinee Toscane S.p.A.,160284,SAMBUCA  Z. INDUSTRIALE 4,43.575987,11.209878,bus,3,16,1
+mdb-3563,Autolinee Toscane S.p.A.,160284,SAMBUCA  Z. INDUSTRIALE 4,43.575987,11.209878,bus,3,16,4
 mdb-3563,Autolinee Toscane S.p.A.,160285,VIA DI TERRANUOVA NC.85,43.537335,11.562868,bus,2,2,0
-mdb-3563,Autolinee Toscane S.p.A.,160286,SAMBUCA Z. INDUSTRIALE 3,43.580873,11.205122,bus,3,16,1
+mdb-3563,Autolinee Toscane S.p.A.,160286,SAMBUCA Z. INDUSTRIALE 3,43.580873,11.205122,bus,3,16,4
 mdb-3563,Autolinee Toscane S.p.A.,160287,VIA DI TERRANUOVA NC.1,43.535917,11.560855,bus,2,3,0
 mdb-3563,Autolinee Toscane S.p.A.,160288,VIA DI TERRANUOVA NC.98,43.537745,11.563068,bus,4,5,0
 mdb-3563,Autolinee Toscane S.p.A.,160289,VIA DI TERRANUOVA NC.2,43.53585,11.560605,bus,8,3,0
 mdb-3563,Autolinee Toscane S.p.A.,160290,V.LE GIACOMO LEOPARDI (DIR. OSPEDALE),43.542827,11.558173,bus,1,1,0
-mdb-3563,Autolinee Toscane S.p.A.,160291,SAMBUCA Z. INDUSTRIALE 3,43.580845,11.205218,bus,3,22,3
+mdb-3563,Autolinee Toscane S.p.A.,160291,SAMBUCA Z. INDUSTRIALE 3,43.580845,11.205218,bus,3,22,4
 mdb-3563,Autolinee Toscane S.p.A.,160292,V.LE GIACOMO LEOPARDI (DIR. TERRANUOVA),43.542732,11.558177,bus,1,1,0
 mdb-3563,Autolinee Toscane S.p.A.,160293,MONTEVARCHI HOTEL DELTA,43.528203,11.566567,bus,11,52,0
 mdb-3563,Autolinee Toscane S.p.A.,160294,PIAZZALE ALLENDE,43.53058,11.56854,bus,11,30,0
@@ -22131,12 +22137,12 @@ mdb-3563,Autolinee Toscane S.p.A.,160296,VIALE MATTEOTTI ASL,43.528513,11.572417
 mdb-3563,Autolinee Toscane S.p.A.,160297,LEVANE COOP,43.501367,11.619393,bus,5,65,0
 mdb-3563,Autolinee Toscane S.p.A.,160298,LEVANE VIA ARNO,43.499193,11.618635,bus,4,32,0
 mdb-3563,Autolinee Toscane S.p.A.,160299,VIA DELLA LAMA DIR LEVANELLA,43.512525,11.598803,bus,2,5,0
-mdb-3563,Autolinee Toscane S.p.A.,160300,SAMBUCA Z. INDUSTRIALE 2,43.584368,11.202685,bus,3,22,3
+mdb-3563,Autolinee Toscane S.p.A.,160300,SAMBUCA Z. INDUSTRIALE 2,43.584368,11.202685,bus,3,22,4
 mdb-3563,Autolinee Toscane S.p.A.,160301,VIA DELLA LAMA DIR PONTE LEONARDO,43.512212,11.598987,bus,2,3,0
 mdb-3563,Autolinee Toscane S.p.A.,160302,MONTEVARCHI LICEO,43.53105,11.576745,bus,1,7,0
 mdb-3563,Autolinee Toscane S.p.A.,160303,MONTEVARCHI VASCA,43.52137,11.570512,bus,1,1,0
 mdb-3563,Autolinee Toscane S.p.A.,160304,CINEMA GUERRA,43.521998,11.567518,bus,1,1,0
-mdb-3563,Autolinee Toscane S.p.A.,160311,SAMBUCA Z. INDUSTRIALE 2,43.584212,11.202678,bus,3,16,1
+mdb-3563,Autolinee Toscane S.p.A.,160311,SAMBUCA Z. INDUSTRIALE 2,43.584212,11.202678,bus,3,16,4
 mdb-3563,Autolinee Toscane S.p.A.,160314,BANCA FIDEURAM,43.52176,11.572168,bus,2,3,0
 mdb-3563,Autolinee Toscane S.p.A.,160315,DOGANA,43.524573,11.570013,bus,2,3,0
 mdb-3563,Autolinee Toscane S.p.A.,160316,MONTEVARCHI HOTEL DELTA,43.528187,11.566583,bus,1,3,0
@@ -22144,15 +22150,15 @@ mdb-3563,Autolinee Toscane S.p.A.,160317,PIAZZALE ALLENDE POSTE lato centro,43.5
 mdb-3563,Autolinee Toscane S.p.A.,160318,VIA DELLA FARNIA COOP,43.535673,11.563632,bus,2,30,0
 mdb-3563,Autolinee Toscane S.p.A.,160319,Viale Matteotti Asl,43.528512,11.572417,bus,2,32,0
 mdb-3563,Autolinee Toscane S.p.A.,160320,Viale Matteotti nc 20,43.528377,11.571822,bus,2,31,0
-mdb-3563,Autolinee Toscane S.p.A.,160322,SAMBUCA Z. INDUSTRIALE 1,43.588923,11.20112,bus,3,22,3
-mdb-3563,Autolinee Toscane S.p.A.,160333,SAMBUCA Z. INDUSTRIALE 1,43.588838,11.201068,bus,3,16,1
-mdb-3563,Autolinee Toscane S.p.A.,160342,PONTE NUOVO DISTRIBUTORE,43.591478,11.199872,bus,3,22,3
-mdb-3563,Autolinee Toscane S.p.A.,160343,PONTE NUOVO DISTRIBUTORE,43.591038,11.199933,bus,3,16,1
+mdb-3563,Autolinee Toscane S.p.A.,160322,SAMBUCA Z. INDUSTRIALE 1,43.588923,11.20112,bus,3,22,4
+mdb-3563,Autolinee Toscane S.p.A.,160333,SAMBUCA Z. INDUSTRIALE 1,43.588838,11.201068,bus,3,16,4
+mdb-3563,Autolinee Toscane S.p.A.,160342,PONTE NUOVO DISTRIBUTORE,43.591478,11.199872,bus,3,22,4
+mdb-3563,Autolinee Toscane S.p.A.,160343,PONTE NUOVO DISTRIBUTORE,43.591038,11.199933,bus,3,16,4
 mdb-3563,Autolinee Toscane S.p.A.,160344,CAVRIGLIA 03,43.516648,11.493852,bus,1,1,0
-mdb-3563,Autolinee Toscane S.p.A.,160345,BIVIO BADIA PASSIGNANO,43.576047,11.214967,bus,3,21,3
-mdb-3563,Autolinee Toscane S.p.A.,160346,BIVIO BADIA A PASSIGNANO,43.576107,11.215052,bus,3,14,1
-mdb-3563,Autolinee Toscane S.p.A.,160347,SAMBUCA CAMPO SPORTIVO,43.571522,11.215705,bus,4,31,4
-mdb-3563,Autolinee Toscane S.p.A.,160348,SAMBUCA CAMPO SPORTIVO,43.571683,11.216182,bus,3,14,1
+mdb-3563,Autolinee Toscane S.p.A.,160345,BIVIO BADIA PASSIGNANO,43.576047,11.214967,bus,3,21,4
+mdb-3563,Autolinee Toscane S.p.A.,160346,BIVIO BADIA A PASSIGNANO,43.576107,11.215052,bus,3,14,4
+mdb-3563,Autolinee Toscane S.p.A.,160347,SAMBUCA CAMPO SPORTIVO,43.571522,11.215705,bus,4,31,5
+mdb-3563,Autolinee Toscane S.p.A.,160348,SAMBUCA CAMPO SPORTIVO,43.571683,11.216182,bus,3,14,4
 mdb-3563,Autolinee Toscane S.p.A.,160349,VIA F.LLI CERVI NC.13,43.565467,11.537568,bus,4,3,0
 mdb-3563,Autolinee Toscane S.p.A.,160350,DISTILLERIE,43.547858,11.540868,bus,1,1,0
 mdb-3563,Autolinee Toscane S.p.A.,160351,TAVARNELLE CENTRO PER FIRENZE,43.561935,11.172197,bus,4,31,4
@@ -22173,7 +22179,7 @@ mdb-3563,Autolinee Toscane S.p.A.,160365,VIALE EUROPA NC.22,43.548425,11.58281,b
 mdb-3563,Autolinee Toscane S.p.A.,160366,VIALE EUROPA 13/A,43.548522,11.582865,bus,4,6,0
 mdb-3563,Autolinee Toscane S.p.A.,160367,VIALE EUROPA DI FRONTE NC.12/A,43.548295,11.580525,bus,3,6,0
 mdb-3563,Autolinee Toscane S.p.A.,160368,VIA PONTE MOCARINI 694,43.543743,11.570395,bus,5,9,0
-mdb-3563,Autolinee Toscane S.p.A.,160369,SALUMI CHIANTI,43.577913,11.207585,bus,3,16,1
+mdb-3563,Autolinee Toscane S.p.A.,160369,SALUMI CHIANTI,43.577913,11.207585,bus,3,16,4
 mdb-3563,Autolinee Toscane S.p.A.,160370,SP.11 LOC. LE COSTE DIR TERRANUOVA,43.543428,11.57133,bus,4,6,0
 mdb-3563,Autolinee Toscane S.p.A.,160371,VIA POGGILUPI 130 (NOVAUTO),43.547273,11.568313,bus,5,5,0
 mdb-3563,Autolinee Toscane S.p.A.,160372,VIA POGGILUPI MOTEL,43.548792,11.564355,bus,5,5,0
@@ -22181,7 +22187,7 @@ mdb-3563,Autolinee Toscane S.p.A.,160373,TERRANUOVA POGGILUPI STAB.PRADA,43.5504
 mdb-3563,Autolinee Toscane S.p.A.,160374,VIA POGGILUPI 1594 (TERMOLANA),43.552225,11.55273,bus,4,3,0
 mdb-3563,Autolinee Toscane S.p.A.,160375,SP.11 LOC. LE COSTE DIR P.TE LEONARDO,43.541242,11.570668,bus,2,3,0
 mdb-3563,Autolinee Toscane S.p.A.,160376,POGGIO ALLA CROCE,43.649833,11.392353,bus,3,4,0
-mdb-3563,Autolinee Toscane S.p.A.,160377,SALUMI CHIANTI,43.578057,11.207618,bus,3,22,3
+mdb-3563,Autolinee Toscane S.p.A.,160377,SALUMI CHIANTI,43.578057,11.207618,bus,3,22,4
 mdb-3563,Autolinee Toscane S.p.A.,160378,TAVARNELLE V. IV NOVEMBRE,43.558675,11.17104,bus,3,22,4
 mdb-3563,Autolinee Toscane S.p.A.,160379,TAVARNELLE VIALE II GIUGNO 1,43.560213,11.17152,bus,3,22,4
 mdb-3563,Autolinee Toscane S.p.A.,160380,CALENZANO CASELLO A1,43.849997,11.169337,bus,1,4,0
@@ -22832,7 +22838,7 @@ mdb-3563,Autolinee Toscane S.p.A.,161209,CASTELFIORENTINO (VIA DI VITTORIO),43.6
 mdb-3563,Autolinee Toscane S.p.A.,161210,CASTELFIORENTINO (VIA BUSTICHINI),43.60105,10.96557,bus,3,16,0
 mdb-3563,Autolinee Toscane S.p.A.,161211,V. CALAMANDREI 152 ANG V. PASTORE,43.462117,11.838767,bus,3,40,12
 mdb-3563,Autolinee Toscane S.p.A.,161212,CASTELFIORENTINO (VIALE ROOSWELT),43.6032,10.965157,bus,4,17,0
-mdb-3563,Autolinee Toscane S.p.A.,161214,MASINI 4,43.722,10.954318,bus,3,59,8
+mdb-3563,Autolinee Toscane S.p.A.,161214,MASINI 4,43.722,10.954318,bus,3,59,11
 mdb-3563,Autolinee Toscane S.p.A.,161215,EMPOLI Stazione,43.716323,10.950813,bus,1,22,0
 mdb-3563,Autolinee Toscane S.p.A.,161216,EMPOLI Stazione,43.71634,10.95094,bus,1,26,2
 mdb-3563,Autolinee Toscane S.p.A.,161218,MONTEBORO 1,43.685298,10.909617,bus,1,10,0
@@ -24353,16 +24359,16 @@ mdb-3563,Autolinee Toscane S.p.A.,162935,USCITA SUPERSTRADA,43.625742,11.184265,
 mdb-3563,Autolinee Toscane S.p.A.,162936,CALZAIOLO 1,43.634003,11.179127,bus,4,19,4
 mdb-3563,Autolinee Toscane S.p.A.,162937,CALZAIOLO 1,43.634013,11.179008,bus,4,21,4
 mdb-3563,Autolinee Toscane S.p.A.,162938,MONTE DI SASSI,43.625677,11.184433,bus,3,16,4
-mdb-3563,Autolinee Toscane S.p.A.,162939,BARGINO-ANTINORI,43.611538,11.19208,bus,3,16,1
-mdb-3563,Autolinee Toscane S.p.A.,162940,PALAGINA,43.620577,11.187212,bus,3,23,3
-mdb-3563,Autolinee Toscane S.p.A.,162941,PALAGINA,43.62052,11.187377,bus,3,16,1
-mdb-3563,Autolinee Toscane S.p.A.,162942,BARGINO,43.616372,11.19006,bus,3,16,1
-mdb-3563,Autolinee Toscane S.p.A.,162943,BARGINO,43.61642,11.189908,bus,3,23,3
-mdb-3563,Autolinee Toscane S.p.A.,162944,BARGINO FORNACE,43.61014,11.192725,bus,3,21,3
-mdb-3563,Autolinee Toscane S.p.A.,162945,BARGINO FORNACE,43.609675,11.193255,bus,3,14,1
-mdb-3563,Autolinee Toscane S.p.A.,162946,OLMO 2,43.601757,11.196525,bus,3,21,3
-mdb-3563,Autolinee Toscane S.p.A.,162947,OLMO 2,43.601648,11.196783,bus,3,14,1
-mdb-3563,Autolinee Toscane S.p.A.,162948,LE MASSE,43.594942,11.202093,bus,4,22,4
+mdb-3563,Autolinee Toscane S.p.A.,162939,BARGINO-ANTINORI,43.611538,11.19208,bus,3,16,4
+mdb-3563,Autolinee Toscane S.p.A.,162940,PALAGINA,43.620577,11.187212,bus,3,23,4
+mdb-3563,Autolinee Toscane S.p.A.,162941,PALAGINA,43.62052,11.187377,bus,3,16,4
+mdb-3563,Autolinee Toscane S.p.A.,162942,BARGINO,43.616372,11.19006,bus,3,16,4
+mdb-3563,Autolinee Toscane S.p.A.,162943,BARGINO,43.61642,11.189908,bus,3,23,4
+mdb-3563,Autolinee Toscane S.p.A.,162944,BARGINO FORNACE,43.61014,11.192725,bus,3,21,4
+mdb-3563,Autolinee Toscane S.p.A.,162945,BARGINO FORNACE,43.609675,11.193255,bus,3,14,4
+mdb-3563,Autolinee Toscane S.p.A.,162946,OLMO 2,43.601757,11.196525,bus,3,21,4
+mdb-3563,Autolinee Toscane S.p.A.,162947,OLMO 2,43.601648,11.196783,bus,3,14,4
+mdb-3563,Autolinee Toscane S.p.A.,162948,LE MASSE,43.594942,11.202093,bus,4,22,5
 mdb-3563,Autolinee Toscane S.p.A.,162949,POGGIO DEGLI SCOPETI,43.695018,11.202455,bus,2,7,3
 mdb-3563,Autolinee Toscane S.p.A.,162950,SCOPETI,43.687698,11.202202,bus,2,7,3
 mdb-3563,Autolinee Toscane S.p.A.,162951,S. ANDREA IN PERCUSSINA,43.683465,11.197855,bus,2,7,3
@@ -24422,7 +24428,7 @@ mdb-3563,Autolinee Toscane S.p.A.,163004,MERCATALE VAL DI PESA,43.634375,11.2333
 mdb-3563,Autolinee Toscane S.p.A.,163005,QUATTRO STRADE,43.621922,11.244822,bus,4,11,3
 mdb-3563,Autolinee Toscane S.p.A.,163006,SAN FABIANO,43.62003,11.251365,bus,4,21,6
 mdb-3563,Autolinee Toscane S.p.A.,163007,MONTEFIRIDOLFI,43.612075,11.214032,bus,4,8,0
-mdb-3563,Autolinee Toscane S.p.A.,163008,ANTINORI,43.611413,11.192033,bus,3,23,3
+mdb-3563,Autolinee Toscane S.p.A.,163008,ANTINORI,43.611413,11.192033,bus,3,23,4
 mdb-3563,Autolinee Toscane S.p.A.,163009,FORNACELLE,43.627055,11.241312,bus,4,11,3
 mdb-3563,Autolinee Toscane S.p.A.,163010,BORROMEO LA COSTA,43.65077,11.181082,bus,6,24,4
 mdb-3563,Autolinee Toscane S.p.A.,163011,BORROMEO MEZZASTRADA,43.64611,11.17756,bus,7,23,4
@@ -24463,20 +24469,20 @@ mdb-3563,Autolinee Toscane S.p.A.,163045,BORROMEO MEZZASTRADA,43.646073,11.17736
 mdb-3563,Autolinee Toscane S.p.A.,163046,GENTILINO,43.666443,11.180967,bus,6,9,0
 mdb-3563,Autolinee Toscane S.p.A.,163047,CAPOLINEA BARDELLA,43.665222,11.179707,bus,6,10,0
 mdb-3563,Autolinee Toscane S.p.A.,163048,SAN CASCIANO BIVIO MERCATALE,43.655377,11.187435,bus,10,68,14
-mdb-3563,Autolinee Toscane S.p.A.,163049,SAMBUCA CASINE,43.588453,11.207952,bus,3,21,3
-mdb-3563,Autolinee Toscane S.p.A.,163050,SAMBUCA CASINE,43.588415,11.208088,bus,3,14,1
+mdb-3563,Autolinee Toscane S.p.A.,163049,SAMBUCA CASINE,43.588453,11.207952,bus,3,21,4
+mdb-3563,Autolinee Toscane S.p.A.,163050,SAMBUCA CASINE,43.588415,11.208088,bus,3,14,4
 mdb-3563,Autolinee Toscane S.p.A.,163051,SAN CASCIANO MONTOPOLO,43.662097,11.188762,bus,6,13,0
 mdb-3563,Autolinee Toscane S.p.A.,163052,SAN CASCIANO COOP,43.66268,11.18584,bus,8,11,1
 mdb-3563,Autolinee Toscane S.p.A.,163053,SAN CASCIANO COOP,43.662517,11.185987,bus,6,13,0
 mdb-3563,Autolinee Toscane S.p.A.,163054,BORROMEO LA COSTA,43.650782,11.181185,bus,7,23,4
-mdb-3563,Autolinee Toscane S.p.A.,163055,PALAGINA 1,43.605438,11.19448,bus,3,21,3
-mdb-3563,Autolinee Toscane S.p.A.,163056,PALAGINA 1,43.60581,11.194562,bus,3,14,1
+mdb-3563,Autolinee Toscane S.p.A.,163055,PALAGINA 1,43.605438,11.19448,bus,3,21,4
+mdb-3563,Autolinee Toscane S.p.A.,163056,PALAGINA 1,43.60581,11.194562,bus,3,14,4
 mdb-3563,Autolinee Toscane S.p.A.,163057,CAPPUCCINI,43.65414,11.194363,bus,4,17,5
 mdb-3563,Autolinee Toscane S.p.A.,163058,SAN CASCIANO PISCINA,43.653973,11.194107,bus,3,17,5
 mdb-3563,Autolinee Toscane S.p.A.,163059,BIVIO VIA GRAMSCI,43.655447,11.189847,bus,4,17,5
 mdb-3563,Autolinee Toscane S.p.A.,163060,PASSERAIA,43.691177,11.18162,bus,1,12,0
 mdb-3563,Autolinee Toscane S.p.A.,163061,PASSERAIA,43.691037,11.181642,bus,1,14,0
-mdb-3563,Autolinee Toscane S.p.A.,163062,LE MASSE,43.59497,11.202207,bus,3,14,1
+mdb-3563,Autolinee Toscane S.p.A.,163062,LE MASSE,43.59497,11.202207,bus,3,14,4
 mdb-3563,Autolinee Toscane S.p.A.,163063,BIVIO MONTEFIRIDOLFI,43.63643,11.222807,bus,3,18,5
 mdb-3563,Autolinee Toscane S.p.A.,163064,QUATTRO STRADE,43.621965,11.244897,bus,2,10,3
 mdb-3563,Autolinee Toscane S.p.A.,163065,MERCATALE LA FORNACE,43.636125,11.222268,bus,1,1,0
@@ -24556,8 +24562,8 @@ mdb-3563,Autolinee Toscane S.p.A.,163168,ANTIPORTO,43.328855,11.321967,bus,2,22,
 mdb-3563,Autolinee Toscane S.p.A.,163169,ANTIPORTO,43.32869,11.322035,bus,2,22,10
 mdb-3563,Autolinee Toscane S.p.A.,163170,P.CAMOLLIA,43.32797,11.324295,bus,2,22,10
 mdb-3563,Autolinee Toscane S.p.A.,163171,SIENA-BIVIO MONTLUC.,43.325738,11.32525,bus,2,22,10
-mdb-3563,Autolinee Toscane S.p.A.,163172,SIENA-V LE V.VENETO N.5,43.320673,11.322653,bus,2,22,5
-mdb-3563,Autolinee Toscane S.p.A.,163173,SIENA-P.za SAN DOMENICO,43.320257,11.326337,bus,2,22,5
+mdb-3563,Autolinee Toscane S.p.A.,163172,SIENA-V LE V.VENETO N.5,43.320673,11.322653,bus,2,22,10
+mdb-3563,Autolinee Toscane S.p.A.,163173,SIENA-P.za SAN DOMENICO,43.320257,11.326337,bus,2,22,10
 mdb-3563,Autolinee Toscane S.p.A.,163174,FONTEBECCI,43.342317,11.305877,bus,2,22,10
 mdb-3563,Autolinee Toscane S.p.A.,163175,RASSINA PAESE PIAZZA MAZZINI NC.28,43.652142,11.834847,bus,1,10,0
 mdb-3563,Autolinee Toscane S.p.A.,163176,T.FIORENTINA,43.336847,11.307512,bus,2,22,10
@@ -25715,19 +25721,19 @@ mdb-3563,Autolinee Toscane S.p.A.,164737,EMPOLI Stazione,43.716355,10.950815,bus
 mdb-3563,Autolinee Toscane S.p.A.,164738,STAFFOLI,43.753505,10.701713,bus,3,9,0
 mdb-3563,Autolinee Toscane S.p.A.,164739,SANTA MARIA A MONTE COSTA 2,43.697223,10.695848,bus,3,29,2
 mdb-3563,Autolinee Toscane S.p.A.,164740,CERRETTI MARIANI 1,43.722177,10.70184,bus,1,2,0
-mdb-3563,Autolinee Toscane S.p.A.,164741,VILLINO 1,43.708047,10.666095,bus,3,5,2
-mdb-3563,Autolinee Toscane S.p.A.,164742,FANFANO 1,43.704615,10.671635,bus,3,5,2
-mdb-3563,Autolinee Toscane S.p.A.,164743,STROZZI 1,43.702728,10.67914,bus,3,5,2
-mdb-3563,Autolinee Toscane S.p.A.,164744,TREBBIO 1,43.703313,10.684248,bus,3,5,2
+mdb-3563,Autolinee Toscane S.p.A.,164741,VILLINO 1,43.708047,10.666095,bus,3,5,0
+mdb-3563,Autolinee Toscane S.p.A.,164742,FANFANO 1,43.704615,10.671635,bus,3,5,0
+mdb-3563,Autolinee Toscane S.p.A.,164743,STROZZI 1,43.702728,10.67914,bus,3,5,0
+mdb-3563,Autolinee Toscane S.p.A.,164744,TREBBIO 1,43.703313,10.684248,bus,3,5,0
 mdb-3563,Autolinee Toscane S.p.A.,164745,PREGIUNTINO VILLA,43.705247,10.688383,bus,1,2,0
 mdb-3563,Autolinee Toscane S.p.A.,164746,BINDONE 1,43.71072,10.697572,bus,1,2,0
 mdb-3563,Autolinee Toscane S.p.A.,164747,PREGIUNTINO 1,43.70791,10.69163,bus,1,2,0
 mdb-3563,Autolinee Toscane S.p.A.,164748,TERRAFINO 2,43.702368,10.908285,bus,2,16,0
 mdb-3563,Autolinee Toscane S.p.A.,164749,CERRETTI MARRACCIO 1,43.727788,10.701693,bus,1,2,0
-mdb-3563,Autolinee Toscane S.p.A.,164750,SANTA MARIA A MONTE,43.698867,10.690938,bus,3,33,0
-mdb-3563,Autolinee Toscane S.p.A.,164751,SANTA MARIA A MONTE COSTA 1,43.697258,10.695577,bus,3,28,0
+mdb-3563,Autolinee Toscane S.p.A.,164750,SANTA MARIA A MONTE,43.698867,10.690938,bus,3,33,2
+mdb-3563,Autolinee Toscane S.p.A.,164751,SANTA MARIA A MONTE COSTA 1,43.697258,10.695577,bus,3,28,2
 mdb-3563,Autolinee Toscane S.p.A.,164752,CERRETTI BONCI 1,43.716708,10.703273,bus,1,2,0
-mdb-3563,Autolinee Toscane S.p.A.,164753,SAN SEBASTIANO,43.702073,10.687228,bus,3,27,0
+mdb-3563,Autolinee Toscane S.p.A.,164753,SAN SEBASTIANO,43.702073,10.687228,bus,3,27,2
 mdb-3563,Autolinee Toscane S.p.A.,164754,SAN MICHELE,43.700095,10.690643,bus,3,29,2
 mdb-3563,Autolinee Toscane S.p.A.,164755,PONTICELLI CAMPO SPORTIVO,43.695205,10.699832,bus,2,6,0
 mdb-3563,Autolinee Toscane S.p.A.,164756,CERRETTI MAMELI 1,43.725035,10.702558,bus,1,2,0
@@ -25740,10 +25746,10 @@ mdb-3563,Autolinee Toscane S.p.A.,164762,CERRETTI MARIANI 2,43.722255,10.701763,
 mdb-3563,Autolinee Toscane S.p.A.,164763,CERRETTI BONCI 2,43.716638,10.703197,bus,1,3,0
 mdb-3563,Autolinee Toscane S.p.A.,164764,BINDONE 2,43.710692,10.697395,bus,1,3,0
 mdb-3563,Autolinee Toscane S.p.A.,164765,PREGIUNTINO 2,43.707673,10.691498,bus,1,3,0
-mdb-3563,Autolinee Toscane S.p.A.,164766,TREBBIO 2,43.703518,10.684702,bus,3,4,0
-mdb-3563,Autolinee Toscane S.p.A.,164767,STROZZI 2,43.702732,10.678213,bus,3,4,2
-mdb-3563,Autolinee Toscane S.p.A.,164768,FANFANO 2,43.705162,10.671222,bus,3,4,2
-mdb-3563,Autolinee Toscane S.p.A.,164769,VILLINO 2,43.708085,10.666257,bus,3,4,2
+mdb-3563,Autolinee Toscane S.p.A.,164766,TREBBIO 2,43.703518,10.684702,bus,2,4,0
+mdb-3563,Autolinee Toscane S.p.A.,164767,STROZZI 2,43.702732,10.678213,bus,3,4,0
+mdb-3563,Autolinee Toscane S.p.A.,164768,FANFANO 2,43.705162,10.671222,bus,3,4,0
+mdb-3563,Autolinee Toscane S.p.A.,164769,VILLINO 2,43.708085,10.666257,bus,3,4,0
 mdb-3563,Autolinee Toscane S.p.A.,164770,CASINO 1,43.715707,10.921732,bus,2,19,0
 mdb-3563,Autolinee Toscane S.p.A.,164772,EMPOLI VITTORIA,43.719928,10.949693,bus,2,19,0
 mdb-3563,Autolinee Toscane S.p.A.,164773,FUCECCHIO GIUGGIOLO 2,43.724195,10.803932,bus,3,28,1
@@ -25847,17 +25853,17 @@ mdb-3563,Autolinee Toscane S.p.A.,164870,VIA CIMABUE 22,43.456253,11.89191,bus,1
 mdb-3563,Autolinee Toscane S.p.A.,164871,VIA CIMABUE 64,43.458037,11.891895,bus,1,42,13
 mdb-3563,Autolinee Toscane S.p.A.,164872,V. RISTORO 79 ANG VIA GIAMBOLOGNA,43.457988,11.889335,bus,1,42,13
 mdb-3563,Autolinee Toscane S.p.A.,164873,VIA RISTORO 35,43.45902,11.887647,bus,1,42,13
-mdb-3563,Autolinee Toscane S.p.A.,164874,V.LE BUOZZI - CIMITERO,43.464212,11.887667,bus,1,24,0
-mdb-3563,Autolinee Toscane S.p.A.,164875,V.LE BUOZZI OPP 5 - PRATO,43.465485,11.88505,bus,1,24,0
+mdb-3563,Autolinee Toscane S.p.A.,164874,V.LE BUOZZI - CIMITERO,43.464212,11.887667,bus,1,24,2
+mdb-3563,Autolinee Toscane S.p.A.,164875,V.LE BUOZZI OPP 5 - PRATO,43.465485,11.88505,bus,1,24,2
 mdb-3563,Autolinee Toscane S.p.A.,164876,VIA RISTORO OPP 8 - LARGO CAMPIONI,43.46004,11.886702,bus,1,42,13
 mdb-3563,Autolinee Toscane S.p.A.,164877,BADICORTE NC. 3,43.325295,11.7804,bus,1,9,0
-mdb-3563,Autolinee Toscane S.p.A.,164878,VIA RICASOLI (DUOMO/MUNICIPIO),43.4669,11.882478,bus,1,24,0
+mdb-3563,Autolinee Toscane S.p.A.,164878,VIA RICASOLI (DUOMO/MUNICIPIO),43.4669,11.882478,bus,1,24,2
 mdb-3563,Autolinee Toscane S.p.A.,164879,VIA BENVENUTI 8,43.473533,11.877935,bus,1,42,13
 mdb-3563,Autolinee Toscane S.p.A.,164880,VIA LIGURIA 9,43.473802,11.874412,bus,1,42,13
-mdb-3563,Autolinee Toscane S.p.A.,164881,PIAZZA SAN DOMENICO,43.468705,11.881918,bus,1,24,0
-mdb-3563,Autolinee Toscane S.p.A.,164882,VIA PADRE CAPRARA,43.470692,11.880812,bus,1,24,0
+mdb-3563,Autolinee Toscane S.p.A.,164881,PIAZZA SAN DOMENICO,43.468705,11.881918,bus,1,24,2
+mdb-3563,Autolinee Toscane S.p.A.,164882,VIA PADRE CAPRARA,43.470692,11.880812,bus,1,24,2
 mdb-3563,Autolinee Toscane S.p.A.,164883,CHIANCIANO-V.DI VITTORIO,43.049938,11.818147,bus,1,9,0
-mdb-3563,Autolinee Toscane S.p.A.,164884,PORTA SAN CLEMENTE,43.47128,11.87978,bus,1,24,0
+mdb-3563,Autolinee Toscane S.p.A.,164884,PORTA SAN CLEMENTE,43.47128,11.87978,bus,1,24,2
 mdb-3563,Autolinee Toscane S.p.A.,164885,VIA LIGURIA OPP 9,43.473755,11.874485,bus,1,42,13
 mdb-3563,Autolinee Toscane S.p.A.,164886,VIA BENVENUTI 19,43.473323,11.8778,bus,1,42,13
 mdb-3563,Autolinee Toscane S.p.A.,164887,VIA RISTORO 8 - LARGO CAMPIONI,43.45989,11.886412,bus,1,42,13
@@ -26958,7 +26964,7 @@ mdb-3563,Autolinee Toscane S.p.A.,166383,S.C. GRAGNONE OPP 18/C,43.427505,11.899
 mdb-3563,Autolinee Toscane S.p.A.,166384,S.C. GRAGNONE 57,43.431482,11.895572,bus,1,11,4
 mdb-3563,Autolinee Toscane S.p.A.,166385,BAGNORO 1 - SCUOLE ELEMENTARI,43.434335,11.892767,bus,1,11,4
 mdb-3563,Autolinee Toscane S.p.A.,166386,VIA GAMURRINI 24 - ARCHI,43.46773,11.892395,bus,2,54,18
-mdb-3563,Autolinee Toscane S.p.A.,166387,V. MONTEFELTRO 6/C,43.47265,11.885428,bus,2,28,0
+mdb-3563,Autolinee Toscane S.p.A.,166387,V. MONTEFELTRO 6/C,43.47265,11.885428,bus,2,28,9
 mdb-3563,Autolinee Toscane S.p.A.,166388,V. MONTEFELTRO 42 - PONTE LANINO,43.475588,11.885648,bus,2,28,9
 mdb-3563,Autolinee Toscane S.p.A.,166389,V. MONTEFELTRO 44 - DISTRIBUTORE AGIP,43.47868,11.885883,bus,2,28,9
 mdb-3563,Autolinee Toscane S.p.A.,166390,VIA TARLATI 3 - VILL. ORIENTE,43.469592,11.88817,bus,2,96,31
@@ -26966,7 +26972,7 @@ mdb-3563,Autolinee Toscane S.p.A.,166391,COLONNA DEL GRILLO,43.33012,11.553872,b
 mdb-3563,Autolinee Toscane S.p.A.,166392,V. MONTEFELTRO 50 ANG V. FONTEBRANDA,43.480837,11.886035,bus,2,28,9
 mdb-3563,Autolinee Toscane S.p.A.,166393,V. MONTEFELTRO 54/E,43.484023,11.886273,bus,2,28,9
 mdb-3563,Autolinee Toscane S.p.A.,166394,V. MONTEFELTRO 60 - CA' DE CIO,43.487337,11.886527,bus,2,28,9
-mdb-3563,Autolinee Toscane S.p.A.,166395,V. MONTEFELTRO 2 - CATONA,43.470925,11.885303,bus,2,28,0
+mdb-3563,Autolinee Toscane S.p.A.,166395,V. MONTEFELTRO 2 - CATONA,43.470925,11.885303,bus,2,28,9
 mdb-3563,Autolinee Toscane S.p.A.,166396,CA' DE CIO - EDILIZIA ARETINA,43.48976,11.886745,bus,2,28,9
 mdb-3563,Autolinee Toscane S.p.A.,166397,SP TREGOZZANO 83 V. SCOLARI,43.510243,11.888192,bus,1,14,5
 mdb-3563,Autolinee Toscane S.p.A.,166398,MAESTÀ DI TREGOZZANO 77,43.512957,11.888382,bus,1,14,5
@@ -27002,7 +27008,7 @@ mdb-3563,Autolinee Toscane S.p.A.,166428,VIA MONTEFELTRO 44 - PISCINA FLORIDA,43
 mdb-3563,Autolinee Toscane S.p.A.,166429,CA' DE CIO - FRONTE CHIESA,43.489358,11.886613,bus,1,13,4
 mdb-3563,Autolinee Toscane S.p.A.,166430,V. MONTEFELTRO OPP 42 - PONTE LANINO,43.475117,11.885478,bus,2,27,8
 mdb-3563,Autolinee Toscane S.p.A.,166431,CAVERNANO 31,43.062145,11.831143,bus,1,7,0
-mdb-3563,Autolinee Toscane S.p.A.,166432,V. MONTEFELTRO 57 - CATONA,43.472437,11.885338,bus,2,27,4
+mdb-3563,Autolinee Toscane S.p.A.,166432,V. MONTEFELTRO 57 - CATONA,43.472437,11.885338,bus,2,27,8
 mdb-3563,Autolinee Toscane S.p.A.,166434,V. TARLATI 80 - CATONA,43.470277,11.885648,bus,2,54,17
 mdb-3563,Autolinee Toscane S.p.A.,166435,V. MONTEFELTRO 235 - CA' DE CIO,43.487048,11.88643,bus,1,13,4
 mdb-3563,Autolinee Toscane S.p.A.,166436,VIA TARLATI 3 - VILL. ORIENTE,43.469532,11.88819,bus,2,54,17
@@ -27544,31 +27550,31 @@ mdb-3563,Autolinee Toscane S.p.A.,167056,SANTO PIETRO MOCHI 1,43.569547,10.66003
 mdb-3563,Autolinee Toscane S.p.A.,167057,QUARRATA 1,43.577055,10.647005,bus,2,7,1
 mdb-3563,Autolinee Toscane S.p.A.,167058,PIAN DI CASCINA 1,43.572835,10.634897,bus,2,7,1
 mdb-3563,Autolinee Toscane S.p.A.,167059,SANTO PIETRO COMMERCIO 1,43.571385,10.666482,bus,2,8,1
-mdb-3563,Autolinee Toscane S.p.A.,167060,CAPANNE 1,43.676028,10.733838,bus,1,11,0
+mdb-3563,Autolinee Toscane S.p.A.,167060,CAPANNE 1,43.676028,10.733838,bus,1,11,1
 mdb-3563,Autolinee Toscane S.p.A.,167063,CAPANNOLI CASTELLO,43.581072,10.676363,bus,1,5,1
 mdb-3563,Autolinee Toscane S.p.A.,167064,TRIPALLE 1,43.572578,10.54499,bus,2,8,2
 mdb-3563,Autolinee Toscane S.p.A.,167065,SIBERIA B 2,43.582428,10.552227,bus,1,1,0
 mdb-3563,Autolinee Toscane S.p.A.,167066,LA TANA 2,43.587848,10.556902,bus,1,1,0
 mdb-3563,Autolinee Toscane S.p.A.,167067,BIVIO SIBERIA 2,43.589352,10.55999,bus,1,1,0
 mdb-3563,Autolinee Toscane S.p.A.,167068,LE LAME B 2,43.593663,10.556032,bus,1,1,0
-mdb-3563,Autolinee Toscane S.p.A.,167069,CENAIA MUNICIPALE 2,43.603533,10.53931,bus,2,1,1
+mdb-3563,Autolinee Toscane S.p.A.,167069,CENAIA MUNICIPALE 2,43.603533,10.53931,bus,2,1,0
 mdb-3563,Autolinee Toscane S.p.A.,167070,CASTEL DEL BOSCO 1,43.667293,10.706672,bus,1,10,1
-mdb-3563,Autolinee Toscane S.p.A.,167071,CENAIA,43.6066,10.537263,bus,3,10,0
+mdb-3563,Autolinee Toscane S.p.A.,167071,CENAIA,43.6066,10.537263,bus,3,10,2
 mdb-3563,Autolinee Toscane S.p.A.,167072,CRESPINA CAMPO SPORTIVO,43.572595,10.566212,bus,1,13,4
 mdb-3563,Autolinee Toscane S.p.A.,167074,LE LAME A 2,43.595663,10.553432,bus,1,1,0
-mdb-3563,Autolinee Toscane S.p.A.,167075,LE LAME A 1,43.595412,10.553622,bus,2,1,2
+mdb-3563,Autolinee Toscane S.p.A.,167075,LE LAME A 1,43.595412,10.553622,bus,2,1,0
 mdb-3563,Autolinee Toscane S.p.A.,167076,I GREPPIOLI 1,43.529388,10.538505,bus,1,9,0
-mdb-3563,Autolinee Toscane S.p.A.,167077,CENAIA CIMITERO 1,43.607512,10.528015,bus,2,10,0
-mdb-3563,Autolinee Toscane S.p.A.,167078,CENAIA DI VITTORIO 1,43.606667,10.539685,bus,3,12,0
+mdb-3563,Autolinee Toscane S.p.A.,167077,CENAIA CIMITERO 1,43.607512,10.528015,bus,2,10,2
+mdb-3563,Autolinee Toscane S.p.A.,167078,CENAIA DI VITTORIO 1,43.606667,10.539685,bus,3,12,2
 mdb-3563,Autolinee Toscane S.p.A.,167079,LA LECCIA 1,43.608672,10.523102,bus,1,8,2
 mdb-3563,Autolinee Toscane S.p.A.,167080,LORENZANA,43.53582,10.534572,bus,1,13,0
-mdb-3563,Autolinee Toscane S.p.A.,167081,CENAIA MUNICIPALE 1,43.602948,10.540678,bus,2,1,2
+mdb-3563,Autolinee Toscane S.p.A.,167081,CENAIA MUNICIPALE 1,43.602948,10.540678,bus,2,1,0
 mdb-3563,Autolinee Toscane S.p.A.,167082,CASTEL DEL BOSCO CHIESA 1,43.663983,10.702303,bus,1,10,1
-mdb-3563,Autolinee Toscane S.p.A.,167083,LE LAME B 1,43.593543,10.556007,bus,2,1,2
-mdb-3563,Autolinee Toscane S.p.A.,167084,BIVIO SIBERIA 1,43.588875,10.560188,bus,2,1,2
+mdb-3563,Autolinee Toscane S.p.A.,167083,LE LAME B 1,43.593543,10.556007,bus,2,1,0
+mdb-3563,Autolinee Toscane S.p.A.,167084,BIVIO SIBERIA 1,43.588875,10.560188,bus,2,1,0
 mdb-3563,Autolinee Toscane S.p.A.,167085,LA TANA 1,43.587953,10.556895,bus,1,1,0
 mdb-3563,Autolinee Toscane S.p.A.,167086,LA CAPANNINA 1,43.577833,10.552462,bus,1,1,0
-mdb-3563,Autolinee Toscane S.p.A.,167087,CENAIA OVEST 1,43.606302,10.533275,bus,3,11,0
+mdb-3563,Autolinee Toscane S.p.A.,167087,CENAIA OVEST 1,43.606302,10.533275,bus,3,11,2
 mdb-3563,Autolinee Toscane S.p.A.,167088,TRIPALLE CHIESA 1,43.572682,10.547292,bus,2,8,2
 mdb-3563,Autolinee Toscane S.p.A.,167089,SIBERIA B 1,43.582213,10.551928,bus,1,1,0
 mdb-3563,Autolinee Toscane S.p.A.,167090,MOLINO DELL'ISOLA 2,43.544595,10.525138,bus,1,5,0
@@ -27585,11 +27591,11 @@ mdb-3563,Autolinee Toscane S.p.A.,167100,BOTTEGHINO,43.571778,10.539895,bus,3,8,
 mdb-3563,Autolinee Toscane S.p.A.,167101,CRESPINA FONTANELLO 2,43.571063,10.56432,bus,1,6,2
 mdb-3563,Autolinee Toscane S.p.A.,167102,BOTTEGHINO,43.57162,10.53949,bus,2,9,2
 mdb-3563,Autolinee Toscane S.p.A.,167103,ORCINA 1,43.609298,10.527338,bus,1,2,0
-mdb-3563,Autolinee Toscane S.p.A.,167104,CAPANNE SCUOLE 1,43.675172,10.730963,bus,1,11,0
-mdb-3563,Autolinee Toscane S.p.A.,167105,CENAIA DI VITTORIO 2,43.606567,10.540343,bus,3,10,0
-mdb-3563,Autolinee Toscane S.p.A.,167106,VOLPAIA 2,43.602245,10.564047,bus,3,10,0
+mdb-3563,Autolinee Toscane S.p.A.,167104,CAPANNE SCUOLE 1,43.675172,10.730963,bus,1,11,1
+mdb-3563,Autolinee Toscane S.p.A.,167105,CENAIA DI VITTORIO 2,43.606567,10.540343,bus,3,10,2
+mdb-3563,Autolinee Toscane S.p.A.,167106,VOLPAIA 2,43.602245,10.564047,bus,3,10,2
 mdb-3563,Autolinee Toscane S.p.A.,167107,LA CAPANNINA 2,43.577513,10.552562,bus,1,1,0
-mdb-3563,Autolinee Toscane S.p.A.,167108,CENAIA OVEST 2,43.606318,10.53379,bus,3,10,0
+mdb-3563,Autolinee Toscane S.p.A.,167108,CENAIA OVEST 2,43.606318,10.53379,bus,3,10,2
 mdb-3563,Autolinee Toscane S.p.A.,167109,CENAIA CIMITERO 2,43.607375,10.528098,bus,3,10,2
 mdb-3563,Autolinee Toscane S.p.A.,167110,LA LECCIA 2,43.608555,10.523375,bus,1,8,2
 mdb-3563,Autolinee Toscane S.p.A.,167111,I PUNTONI 2,43.609313,10.518522,bus,1,8,2
@@ -27598,7 +27604,7 @@ mdb-3563,Autolinee Toscane S.p.A.,167113,LAURA 2,43.543995,10.526198,bus,1,6,0
 mdb-3563,Autolinee Toscane S.p.A.,167114,LORENZANA IL POZZO,43.536685,10.531882,bus,1,8,0
 mdb-3563,Autolinee Toscane S.p.A.,167115,SIBERIA A 2,43.583082,10.554232,bus,1,1,0
 mdb-3563,Autolinee Toscane S.p.A.,167116,SIBERIA A 1,43.583345,10.554427,bus,1,1,0
-mdb-3563,Autolinee Toscane S.p.A.,167117,CENAIA,43.606687,10.537532,bus,3,12,0
+mdb-3563,Autolinee Toscane S.p.A.,167117,CENAIA,43.606687,10.537532,bus,3,12,2
 mdb-3563,Autolinee Toscane S.p.A.,167118,LAVORIA,43.617477,10.527773,bus,1,2,0
 mdb-3563,Autolinee Toscane S.p.A.,167119,LE COLOMBAIE,43.525057,10.535947,bus,1,9,0
 mdb-3563,Autolinee Toscane S.p.A.,167120,LORENZANA CIANGHEROTTI,43.531653,10.535152,bus,1,9,0
@@ -27606,7 +27612,7 @@ mdb-3563,Autolinee Toscane S.p.A.,167121,VICARELLO VECCHIO 1,43.617265,10.463488
 mdb-3563,Autolinee Toscane S.p.A.,167122,EMILIA MARCACCI 2,43.621943,10.463353,bus,1,17,2
 mdb-3563,Autolinee Toscane S.p.A.,167123,COLLESALVETTI REPUBBLICA 1,43.588595,10.476753,bus,3,9,2
 mdb-3563,Autolinee Toscane S.p.A.,167124,COLLESALVETTI GARIBALDI 1,43.586402,10.478372,bus,3,9,2
-mdb-3563,Autolinee Toscane S.p.A.,167125,CAPANNE SCUOLE 2,43.675153,10.730715,bus,1,14,0
+mdb-3563,Autolinee Toscane S.p.A.,167125,CAPANNE SCUOLE 2,43.675153,10.730715,bus,1,14,1
 mdb-3563,Autolinee Toscane S.p.A.,167126,COLLESALVETTI MADONNINA 2,43.591688,10.475785,bus,3,22,2
 mdb-3563,Autolinee Toscane S.p.A.,167127,COLLESALVETTI MADONNINA 1,43.591285,10.475747,bus,3,10,2
 mdb-3563,Autolinee Toscane S.p.A.,167128,GUINCERI 1,43.610643,10.477717,bus,1,8,2
@@ -27894,7 +27900,7 @@ mdb-3563,Autolinee Toscane S.p.A.,167413,MOLINO NUOVO 2,43.410895,11.068538,bus,
 mdb-3563,Autolinee Toscane S.p.A.,167414,SAN GIUSEPPE 2,43.408612,11.054355,bus,1,4,1
 mdb-3563,Autolinee Toscane S.p.A.,167415,BIVIO MONTEGABBRO 2,43.403477,11.037703,bus,1,4,1
 mdb-3563,Autolinee Toscane S.p.A.,167416,CAMPIGLIA,43.414695,11.079642,bus,1,4,1
-mdb-3563,Autolinee Toscane S.p.A.,167417,CAPANNE 2,43.676628,10.73682,bus,1,14,0
+mdb-3563,Autolinee Toscane S.p.A.,167417,CAPANNE 2,43.676628,10.73682,bus,1,14,1
 mdb-3563,Autolinee Toscane S.p.A.,167418,COLLE PORTA NUOVA,43.421448,11.111388,bus,1,4,1
 mdb-3563,Autolinee Toscane S.p.A.,167419,EMPOLI LUCCHESE,43.720178,10.927948,bus,1,12,0
 mdb-3563,Autolinee Toscane S.p.A.,167420,EMPOLI GIOTTO,43.72194,10.938815,bus,1,12,0
@@ -27931,7 +27937,7 @@ mdb-3563,Autolinee Toscane S.p.A.,167450,CASE LAURA 2,43.562995,10.535553,bus,1,
 mdb-3563,Autolinee Toscane S.p.A.,167451,POGGIO D'ORO 2,43.607588,10.502208,bus,1,8,2
 mdb-3563,Autolinee Toscane S.p.A.,167452,BIVIO MONTALTO 1,43.573715,10.525688,bus,3,9,2
 mdb-3563,Autolinee Toscane S.p.A.,167453,CORAZZANO 2,43.621267,10.867603,bus,1,4,0
-mdb-3563,Autolinee Toscane S.p.A.,167454,PONTE CHIECINA 2,43.67296,10.726592,bus,1,18,0
+mdb-3563,Autolinee Toscane S.p.A.,167454,PONTE CHIECINA 2,43.67296,10.726592,bus,1,18,1
 mdb-3563,Autolinee Toscane S.p.A.,167455,FAUGLIA BOCCI 1,43.570663,10.520202,bus,3,9,2
 mdb-3563,Autolinee Toscane S.p.A.,167456,FAUGLIA BOCCI 2,43.570503,10.519787,bus,3,11,2
 mdb-3563,Autolinee Toscane S.p.A.,167457,GALLENO,43.77445,10.718412,bus,2,5,0
@@ -28135,7 +28141,7 @@ mdb-3563,Autolinee Toscane S.p.A.,167658,PONSACCO GRAMSCI C 1,43.609597,10.63247
 mdb-3563,Autolinee Toscane S.p.A.,167659,PONSACCO GRAMSCI B 1,43.612312,10.632518,bus,1,8,2
 mdb-3563,Autolinee Toscane S.p.A.,167660,PONSACCO GRAMSCI A 1,43.61635,10.633055,bus,1,8,2
 mdb-3563,Autolinee Toscane S.p.A.,167661,PONSACCO LIVORNESE 2,43.613447,10.62389,bus,4,17,4
-mdb-3563,Autolinee Toscane S.p.A.,167662,PONSACCO RIMEMBRANZA,43.61831,10.631047,bus,8,45,8
+mdb-3563,Autolinee Toscane S.p.A.,167662,PONSACCO RIMEMBRANZA,43.61831,10.631047,bus,8,45,6
 mdb-3563,Autolinee Toscane S.p.A.,167663,PONSACCO SAURO 2,43.616048,10.626428,bus,4,17,4
 mdb-3563,Autolinee Toscane S.p.A.,167664,CANTEO 1,43.211777,10.79786,bus,2,5,0
 mdb-3563,Autolinee Toscane S.p.A.,167665,CANTEO 2,43.211862,10.798097,bus,2,5,0
@@ -28545,7 +28551,7 @@ mdb-3563,Autolinee Toscane S.p.A.,168083,LAVORIA,43.617145,10.527728,bus,1,1,0
 mdb-3563,Autolinee Toscane S.p.A.,168084,MAGGIOLINA 2,43.641302,10.603932,bus,1,1,0
 mdb-3563,Autolinee Toscane S.p.A.,168085,CRESPINA PINUCCI,43.577893,10.559987,bus,1,2,0
 mdb-3563,Autolinee Toscane S.p.A.,168086,CRESPINA PINUCCI,43.577758,10.560275,bus,1,3,0
-mdb-3563,Autolinee Toscane S.p.A.,168087,ORCINA 2,43.609155,10.527028,bus,2,1,2
+mdb-3563,Autolinee Toscane S.p.A.,168087,ORCINA 2,43.609155,10.527028,bus,2,1,0
 mdb-3563,Autolinee Toscane S.p.A.,168088,CRESPINA PARCHI 1,43.571832,10.564087,bus,1,7,2
 mdb-3563,Autolinee Toscane S.p.A.,168089,LANG 1,43.571475,10.55232,bus,1,7,2
 mdb-3563,Autolinee Toscane S.p.A.,168090,CRESPINA CIMITERO 1,43.569208,10.56272,bus,1,7,2
@@ -32735,7 +32741,7 @@ mdb-3563,Autolinee Toscane S.p.A.,173229,SANTOMATO,43.937378,10.991588,bus,4,34,
 mdb-3563,Autolinee Toscane S.p.A.,173230,GAVINANA ex Stazione,44.052445,10.821443,bus,1,1,0
 mdb-3563,Autolinee Toscane S.p.A.,173231,Località Capannuccia direzione Figline,43.703393,11.307315,bus,1,6,0
 mdb-3563,Autolinee Toscane S.p.A.,173232,Località Capannuccia direzione Firenze,43.703893,11.307477,bus,1,5,0
-mdb-3563,Autolinee Toscane S.p.A.,173233,PRATO Stazione FS,43.878795,11.10868,bus,4,84,0
+mdb-3563,Autolinee Toscane S.p.A.,173233,PRATO Stazione FS,43.878795,11.10868,bus,4,84,42
 mdb-3563,Autolinee Toscane S.p.A.,173236,Piazzale Aurelio Melizio,43.00772,11.952058,bus,1,8,0
 mdb-3563,Autolinee Toscane S.p.A.,173237,Via Pier de Forrest,43.010347,11.953465,bus,1,8,0
 mdb-3563,Autolinee Toscane S.p.A.,173240,PRATO Stazione FS,43.87864,11.10845,bus,1,119,29
@@ -32749,7 +32755,7 @@ mdb-3563,Autolinee Toscane S.p.A.,173247,PRATO Stazione FS,43.877782,11.10932,bu
 mdb-3563,Autolinee Toscane S.p.A.,173248,BIVIO GIARDINO DIREZIONE TREBBIO,43.56414,12.138182,bus,2,7,0
 mdb-3563,Autolinee Toscane S.p.A.,173249,VIA DEL FRANTOIO COOP,43.576082,12.126907,bus,1,5,0
 mdb-3563,Autolinee Toscane S.p.A.,173250,PRATO Stazione FS,43.878895,11.108367,bus,2,72,38
-mdb-3563,Autolinee Toscane S.p.A.,173251,PRATO Stazione FS,43.878962,11.108463,bus,3,86,0
+mdb-3563,Autolinee Toscane S.p.A.,173251,PRATO Stazione FS,43.878962,11.108463,bus,3,86,28
 mdb-3563,Autolinee Toscane S.p.A.,173252,PRATO Stazione FS,43.877537,11.10895,bus,1,51,16
 mdb-3563,Autolinee Toscane S.p.A.,173835,Capolinea Provvisorio Settignano,43.782732,11.320662,bus,2,53,44
 mdb-3563,Autolinee Toscane S.p.A.,173841,CASTELL'AZZARA,42.773292,11.697933,bus,1,1,0
@@ -33682,7 +33688,7 @@ mdb-3563,Autolinee Toscane S.p.A.,175216,CASANUOVA 2,44.08892,11.37305,bus,1,2,0
 mdb-3563,Autolinee Toscane S.p.A.,175217,CASANUOVA 3,44.08825,11.37194,bus,1,2,0
 mdb-3563,Autolinee Toscane S.p.A.,175218,SIGLIOLA 2,44.103267,11.351593,bus,1,1,0
 mdb-3563,Autolinee Toscane S.p.A.,175219,Antella.,43.726858,11.320705,bus,1,4,0
-mdb-3563,Autolinee Toscane S.p.A.,175223,capolinea PIC,43.935882,10.306465,bus,7,0,0
+mdb-3563,Autolinee Toscane S.p.A.,175223,capolinea PIC,43.935882,10.306465,bus,7,104,0
 mdb-3563,Autolinee Toscane S.p.A.,175228,POMARANCE FARMACIA,43.299337,10.870662,bus,2,0,0
 mdb-3563,Autolinee Toscane S.p.A.,175238,ANTELLA..,43.726708,11.32073,bus,1,29,10
 mdb-3563,Autolinee Toscane S.p.A.,175240,Provvisoria Via della Tura 2,43.733245,10.621373,bus,1,6,0
@@ -33704,11 +33710,9 @@ mdb-3563,Autolinee Toscane S.p.A.,175265,Statale 439 direzione Massa Marittima,4
 mdb-3563,Autolinee Toscane S.p.A.,175268,PROVVISORIA SEGNI,43.775097,11.271573,bus,1,1,0
 mdb-3563,Autolinee Toscane S.p.A.,175269,FERMATA SEGNI,43.77514,11.271415,bus,1,1,3
 mdb-3563,Autolinee Toscane S.p.A.,175270,FERMATA SEGNI 1,43.775012,11.271563,bus,1,1,2
-mdb-3563,Autolinee Toscane S.p.A.,175271,BUOZZI STAZIONE Provvisoria,43.879053,11.107602,bus,5,0,70
-mdb-3563,Autolinee Toscane S.p.A.,175282,PONSACCO SAURO CIV. 20,43.619537,10.62981,bus,4,17,2
+mdb-3563,Autolinee Toscane S.p.A.,175271,BUOZZI STAZIONE Provvisoria,43.879053,11.107602,bus,2,0,0
+mdb-3563,Autolinee Toscane S.p.A.,175282,PONSACCO SAURO CIV. 20,43.619537,10.62981,bus,4,17,0
 mdb-3563,Autolinee Toscane S.p.A.,175283,PONSACCO SAURO 20,43.619573,10.629822,bus,2,3,0
 mdb-3563,Autolinee Toscane S.p.A.,175285,"LS - Empoli, Autostazione",43.716227,10.950105,bus,1,0,0
 mdb-3563,Autolinee Toscane S.p.A.,175287,FORNACETTE FERMATA PROVVISORIA,43.617958,11.133085,bus,1,2,0
-mdb-3563,Autolinee Toscane S.p.A.,175288,QUERCIONE (S. P. CERTALDINESE I)   SN,43.60836,11.12213,bus,1,0,0
 mdb-3563,Autolinee Toscane S.p.A.,175289,PIAZZALE CADUTI NEI LAGER,43.645908,11.073272,bus,1,2,0
-mdb-3563,Autolinee Toscane S.p.A.,175290,Ex Stazione (direzione San Marcello),44.052637,10.821667,bus,1,7,3
