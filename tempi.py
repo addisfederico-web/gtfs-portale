@@ -28,6 +28,7 @@ from collections import defaultdict
 
 import numpy as np
 import requests
+import urllib3
 from scipy.spatial import cKDTree
 from shapely.geometry import shape
 
@@ -59,6 +60,9 @@ SERVIZI = {
 }
 
 s = requests.Session()
+# ripete le richieste interrotte (connessione chiusa dal server, errori 5xx) prima di arrendersi
+s.mount("https://", requests.adapters.HTTPAdapter(max_retries=urllib3.util.Retry(
+    total=6, backoff_factor=5, status_forcelist=(429, 500, 502, 503, 504), allowed_methods=None)))
 
 
 # ---------------------------------------------------------------- dati di partenza
