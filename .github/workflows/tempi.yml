@@ -37,7 +37,7 @@ jobs:
       - name: Scarica OpenStreetMap (${{ matrix.area }})
         run: |
           mkdir -p /mnt/osm 2>/dev/null || sudo mkdir -p /mnt/osm; sudo chown "$USER" /mnt/osm
-          curl -sSfL --retry 5 -o /mnt/osm/area.osm.pbf "https://download.geofabrik.de/europe/italy/${{ matrix.area }}-latest.osm.pbf"
+          curl -sSfL --retry 8 --retry-all-errors --retry-delay 30 -o /mnt/osm/area.osm.pbf "https://download.geofabrik.de/europe/italy/${{ matrix.area }}-latest.osm.pbf"
           ls -lh /mnt/osm
           mkdir -p /mnt/osm/auto /mnt/osm/piedi
           cp /mnt/osm/area.osm.pbf /mnt/osm/auto/area.osm.pbf
