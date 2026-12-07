@@ -45,7 +45,7 @@ Come si calcola (`tempi.py`, workflow `tempi.yml`, ogni 3 mesi):
 - destinazioni: OpenStreetMap (estratti Geofabrik per macroarea) e le fermate GTFS di questo repository;
 - percorsi: motore OSRM con i profili standard auto e piedi, senza traffico. Per ogni servizio si calcolano i percorsi verso le 3 destinazioni più vicine in linea d'aria e si tiene la più rapida;
 - a piedi solo entro 3 km in linea d'aria e solo se il percorso dura al massimo 90 minuti (per esempio un fiume senza ponte vicino rende il percorso inutile: il campo resta vuoto);
-- isole minori: se l'unico percorso passa da un traghetto (velocità media sotto i 10 km/h, perché OSRM non conosce la durata della traversata) il tempo resta vuoto e `<servizio>_solo_via_mare` vale `si`;
+- isole minori: i tempi in auto sono calcolati senza traghetti (la durata delle traversate in OpenStreetMap non è affidabile); se un servizio si raggiunge solo col traghetto il tempo resta vuoto e `<servizio>_solo_via_mare` vale `si`;
 - ospedali: in OpenStreetMap sono escluse le strutture con nomi da studio medico, laboratorio, dentista, poliambulatorio, RSA; `pronto_soccorso` sono gli ospedali con `emergency=yes`;
 - il calcolo è fatto per macroarea (nord-ovest, nord-est, centro, sud, isole): per le zone vicine al confine tra due macroaree il servizio più vicino oltre il confine non viene considerato.
 

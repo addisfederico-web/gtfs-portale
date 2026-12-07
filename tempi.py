@@ -38,7 +38,6 @@ USCITA = os.path.join("dati", "tempi")
 CANDIDATI = 3
 MAX_PIEDI_KM = 3.0
 MAX_PIEDI_MIN = 90   # oltre (es. fiume senza ponte vicino) il percorso a piedi non ha senso pratico
-VEL_MIN_AUTO = 10    # km/h medi: sotto, il percorso passa da un traghetto (durata non nota a OSRM)
 NON_OSPEDALI = re.compile(r"dentist|odontoiatr|studio|laborator|analisi|fisioterap|veterinar|poliambulatorio|"
                           r"centro medico|ambulatorio|radiolog|riabilitaz|rsa\b|residenza", re.I)
 
@@ -182,8 +181,8 @@ def xyz(lat, lon):
     return np.column_stack([np.cos(la) * np.cos(lo), np.cos(la) * np.sin(lo), np.sin(la)])
 
 
-def tabella(server, origini, destinazioni):
-    """Durate (s) e distanze (m) da OSRM: matrice origini x destinazioni."""
+def tabella(server, origini, destinazioni, escludi=None):
+    """Durate (s) e distanze (m) da OSRM: matrice origini x destinazioni (escludi="ferry": senza traghetti)."""
     coord = ";".join(f"{p['lon']:.6f},{p['lat']:.6f}" for p in origini + destinazioni)
     n = len(origini)
     sorg = ";".join(str(i) for i in range(n))
@@ -191,8 +190,10 @@ def tabella(server, origini, destinazioni):
     url = f"{server}/table/v1/x/{coord}"
     for tentativo in range(3):
         try:
-            r = s.get(url, params={"sources": sorg, "destinations": dest, "annotations": "duration,distance"},
-                      timeout=600)
+            parametri = {"sources": sorg, "destinations": dest, "annotations": "duration,distance"}
+            if escludi:
+                parametri["exclude"] = escludi
+            r = s.get(url, params=parametri, timeout=600)
             j = r.json()
             if j.get("code") == "Ok":
                 return np.array(j["durations"], dtype=float), np.array(j["distances"], dtype=float)
@@ -227,21 +228,33 @@ def calcola(zone, dest, mezzo, servizio, lotto=40):
         dur, dis = tabella(server, [zone[i] for i in blocco], [dest[j] for j in cand])
         if dur is None:
             continue
-        for r, i in enumerate(blocco):
+        # in auto: percorsi senza traghetti (la durata dei traghetti in OSM non è affidabile); se un servizio
+        # si raggiunge solo col traghetto (isole minori) viene segnalato come "via_mare" senza minuti
+        dur_t, dis_t = (tabella(server, [zone[i] for i in blocco], [dest[j] for j in cand], "ferry")
+                        if mezzo == "auto" else (None, None))
+        if mezzo == "auto" and dur_t is None:
+            continue
+
+        def piu_vicino(r, i, durate, distanze):
             migliore = None
             for j in idx[i]:
-                c = posizione[int(j)]
-                d = dur[r, c]
-                if d is None or (isinstance(d, float) and math.isnan(d)):
+                d = durate[r, posizione[int(j)]]
+                if d is None or math.isnan(d):
                     continue
                 if migliore is None or d < migliore[0]:
-                    migliore = (d, dis[r, c], dest[int(j)])
+                    migliore = (d, distanze[r, posizione[int(j)]], dest[int(j)])
+            return migliore
+
+        for r, i in enumerate(blocco):
+            migliore = piu_vicino(r, i, dur_t, dis_t) if mezzo == "auto" else piu_vicino(r, i, dur, dis)
+            if migliore is None and mezzo == "auto":
+                via_mare = piu_vicino(r, i, dur, dis)
+                if via_mare:
+                    risultati[i] = ("via_mare", round(via_mare[1] / 1000, 2), via_mare[2])
+                continue
             if migliore:
                 minuti, km = migliore[0] / 60, migliore[1] / 1000
                 if mezzo == "piedi" and minuti > MAX_PIEDI_MIN:
-                    continue
-                if mezzo == "auto" and km > 5 and km / (minuti / 60 or 1) < VEL_MIN_AUTO:
-                    risultati[i] = ("via_mare", round(km, 2), migliore[2])
                     continue
                 risultati[i] = (round(minuti, 1), round(km, 2), migliore[2])
     return risultati
