@@ -570,7 +570,7 @@ mdb-3587,Gruppo Torinese Trasporti (GTT),1526,Fermata 2379 - BARICCO,45.01878,7.
 mdb-3587,Gruppo Torinese Trasporti (GTT),1527,Fermata 238 - CARMAGNOLA,45.08513,7.68914,bus|tram,3,171,80
 mdb-3587,Gruppo Torinese Trasporti (GTT),1528,Fermata 2380 - BARICCO,45.01897,7.73809,bus,1,18,16
 mdb-3587,Gruppo Torinese Trasporti (GTT),1529,Fermata 2381 - BIVIO PECETTO,45.01625,7.74148,bus,1,18,17
-mdb-3587,Gruppo Torinese Trasporti (GTT),153,Fermata 1129 - ALLIANZ STADIUM CAP,45.11185,7.63902,bus,1,0,50
+mdb-3587,Gruppo Torinese Trasporti (GTT),153,Fermata 1129 - ALLIANZ STADIUM CAP,45.11185,7.63902,bus,1,0,0
 mdb-3587,Gruppo Torinese Trasporti (GTT),1530,Fermata 2382 - BIVIO PECETTO,45.01617,7.74128,bus,1,18,16
 mdb-3587,Gruppo Torinese Trasporti (GTT),1531,Fermata 2383 - CIMITERO,45.01347,7.74123,bus,1,37,33
 mdb-3587,Gruppo Torinese Trasporti (GTT),1533,Fermata 2385 - TROFARELLO,45.01006,7.74144,bus,1,19,17
@@ -759,8 +759,8 @@ mdb-3587,Gruppo Torinese Trasporti (GTT),1713,Fermata 2552 - CASALE,45.07842,7.7
 mdb-3587,Gruppo Torinese Trasporti (GTT),1714,Fermata 2553 - DALLE BANDE NERE,45.07956,7.73475,bus,2,24,6
 mdb-3587,Gruppo Torinese Trasporti (GTT),1716,Fermata 2555 - PRUNOTTO,45.00169,7.63644,bus,6,109,52
 mdb-3587,Gruppo Torinese Trasporti (GTT),1717,Fermata 2556 - DEL PASCOLO,44.99795,7.6434,bus,2,53,23
-mdb-3587,Gruppo Torinese Trasporti (GTT),1718,Fermata 2557 - SAN MATTEO,44.99748,7.64673,bus,1,41,12
-mdb-3587,Gruppo Torinese Trasporti (GTT),1719,Fermata 2558 - PONCHIELLI,44.99959,7.64361,bus,1,41,12
+mdb-3587,Gruppo Torinese Trasporti (GTT),1718,Fermata 2557 - SAN MATTEO,44.99748,7.64673,bus,1,0,12
+mdb-3587,Gruppo Torinese Trasporti (GTT),1719,Fermata 2558 - PONCHIELLI,44.99959,7.64361,bus,1,0,12
 mdb-3587,Gruppo Torinese Trasporti (GTT),172,Fermata 1146 - SECRETO,45.10369,7.65094,bus,1,42,0
 mdb-3587,Gruppo Torinese Trasporti (GTT),1720,Fermata 2559 - PUGLIA,45.10838,7.72843,bus,2,67,41
 mdb-3587,Gruppo Torinese Trasporti (GTT),1721,Fermata 256 - LEGNANO,45.06073,7.67144,bus|tram,7,419,212
@@ -1291,10 +1291,10 @@ mdb-3587,Gruppo Torinese Trasporti (GTT),2208,Fermata 3008 - PIETRE,45.08807,7.5
 mdb-3587,Gruppo Torinese Trasporti (GTT),2209,Fermata 3009 - PIETRE,45.08808,7.52361,bus,3,63,19
 mdb-3587,Gruppo Torinese Trasporti (GTT),221,Fermata 1191 - BELGIOIOSO,45.1114,7.6982,bus,2,59,41
 mdb-3587,Gruppo Torinese Trasporti (GTT),2210,Fermata 301 - ORBASSANO C.11,45.03223,7.61774,bus,10,246,128
-mdb-3587,Gruppo Torinese Trasporti (GTT),2211,Fermata 3010 - MARTINETTO,45.08518,7.65582,bus|tram,5,243,180
-mdb-3587,Gruppo Torinese Trasporti (GTT),2212,Fermata 3011 - MARTINETTO,45.08536,7.6561,bus|tram,3,168,146
-mdb-3587,Gruppo Torinese Trasporti (GTT),2213,Fermata 3012 - OSPEDALE MARIA VITTORIA,45.08173,7.65579,bus|tram,3,167,145
-mdb-3587,Gruppo Torinese Trasporti (GTT),2214,Fermata 3013 - OSPEDALE MARIA VITTORIA,45.08181,7.65603,bus|tram,3,168,146
+mdb-3587,Gruppo Torinese Trasporti (GTT),2211,Fermata 3010 - MARTINETTO,45.08518,7.65582,bus|tram,5,243,155
+mdb-3587,Gruppo Torinese Trasporti (GTT),2212,Fermata 3011 - MARTINETTO,45.08536,7.6561,bus|tram,3,168,121
+mdb-3587,Gruppo Torinese Trasporti (GTT),2213,Fermata 3012 - OSPEDALE MARIA VITTORIA,45.08173,7.65579,bus|tram,3,167,120
+mdb-3587,Gruppo Torinese Trasporti (GTT),2214,Fermata 3013 - OSPEDALE MARIA VITTORIA,45.08181,7.65603,bus|tram,3,168,121
 mdb-3587,Gruppo Torinese Trasporti (GTT),2215,Fermata 3014 - EINAUDI EST,44.96815,7.77481,bus,4,140,47
 mdb-3587,Gruppo Torinese Trasporti (GTT),2216,Fermata 3015 - ROBOTTI CAP,45.09193,7.52348,bus,1,36,16
 mdb-3587,Gruppo Torinese Trasporti (GTT),2217,Fermata 3016 - BALDISSERA NORD,45.09067,7.67757,bus,8,316,171
@@ -1403,17 +1403,17 @@ mdb-3587,Gruppo Torinese Trasporti (GTT),231,Fermata 1200 - VERCELLI N.168,45.10
 mdb-3587,Gruppo Torinese Trasporti (GTT),2310,Fermata 3100 - REVIGLIASCO N.253,45.01073,7.73226,bus,1,19,16
 mdb-3587,Gruppo Torinese Trasporti (GTT),2311,Fermata 3101 - GORREE,45.00709,7.73113,bus,1,19,17
 mdb-3587,Gruppo Torinese Trasporti (GTT),2312,Fermata 3102 - GORREE,45.00709,7.73098,bus,1,19,16
-mdb-3587,Gruppo Torinese Trasporti (GTT),2313,Fermata 3103 - TOSCANINI,45.0019,7.64521,bus,4,64,40
+mdb-3587,Gruppo Torinese Trasporti (GTT),2313,Fermata 3103 - TOSCANINI,45.0019,7.64521,bus,5,105,40
 mdb-3587,Gruppo Torinese Trasporti (GTT),2314,Fermata 3104 - AMENDOLA,44.99764,7.63692,bus,1,3,0
-mdb-3587,Gruppo Torinese Trasporti (GTT),2315,Fermata 3105 - GALVANI,45.00203,7.65036,bus,4,97,60
-mdb-3587,Gruppo Torinese Trasporti (GTT),2318,Fermata 3106 - PACINOTTI,45.00213,7.65487,bus,4,97,60
+mdb-3587,Gruppo Torinese Trasporti (GTT),2315,Fermata 3105 - GALVANI,45.00203,7.65036,bus,5,138,60
+mdb-3587,Gruppo Torinese Trasporti (GTT),2318,Fermata 3106 - PACINOTTI,45.00213,7.65487,bus,5,138,60
 mdb-3587,Gruppo Torinese Trasporti (GTT),232,Fermata 1201 - GOTTARDO,45.10061,7.69379,bus,2,55,41
 mdb-3587,Gruppo Torinese Trasporti (GTT),2321,Fermata 3107 - PALERMO,44.99857,7.65889,bus,2,14,10
 mdb-3587,Gruppo Torinese Trasporti (GTT),2322,Fermata 3108 - CAGLIARI,44.99851,7.65554,bus,2,14,10
 mdb-3587,Gruppo Torinese Trasporti (GTT),2324,Fermata 311 - PITAGORA,45.04063,7.63523,bus,5,107,53
 mdb-3587,Gruppo Torinese Trasporti (GTT),2325,Fermata 3110 - DEL CRESTO,45.0577,7.74577,bus,1,72,37
 mdb-3587,Gruppo Torinese Trasporti (GTT),2326,Fermata 3111 - PASCOLO,44.99684,7.64065,bus,1,3,0
-mdb-3587,Gruppo Torinese Trasporti (GTT),2327,Fermata 3112 - STUPINIGI,45.00178,7.63974,bus,5,68,40
+mdb-3587,Gruppo Torinese Trasporti (GTT),2327,Fermata 3112 - STUPINIGI,45.00178,7.63974,bus,6,109,40
 mdb-3587,Gruppo Torinese Trasporti (GTT),2328,Fermata 3113 - REVIGLIASCO N.176,45.00374,7.72815,bus,1,19,17
 mdb-3587,Gruppo Torinese Trasporti (GTT),2329,Fermata 3114 - REVIGLIASCO N.187,45.00452,7.72906,bus,1,19,16
 mdb-3587,Gruppo Torinese Trasporti (GTT),233,Fermata 1202 - RONDISSONE,45.09814,7.69283,bus,2,55,41
@@ -1592,7 +1592,7 @@ mdb-3587,Gruppo Torinese Trasporti (GTT),25,Fermata 1016 - CROCE,45.01811,7.6442
 mdb-3587,Gruppo Torinese Trasporti (GTT),250,Fermata 1218 - BOLZANO CAP,45.07338,7.66795,bus,2,134,80
 mdb-3587,Gruppo Torinese Trasporti (GTT),2500,Fermata 3285 - DUCA DEGLI ABRUZZI,45.06503,7.66406,bus,2,99,66
 mdb-3587,Gruppo Torinese Trasporti (GTT),2501,Fermata 3286 - FERRUCCI,45.07102,7.65604,bus|tram,3,248,166
-mdb-3587,Gruppo Torinese Trasporti (GTT),2502,Fermata 3287 - FERRUCCI,45.07071,7.65645,bus|tram,4,247,174
+mdb-3587,Gruppo Torinese Trasporti (GTT),2502,Fermata 3287 - FERRUCCI,45.07071,7.65645,bus|tram,4,247,167
 mdb-3587,Gruppo Torinese Trasporti (GTT),2503,Fermata 3288 - DELLA PRONDA,45.06522,7.60847,bus,1,68,41
 mdb-3587,Gruppo Torinese Trasporti (GTT),2504,Fermata 3289 - SAN GREGORIO MAGNO,45.06828,7.60089,bus,2,129,88
 mdb-3587,Gruppo Torinese Trasporti (GTT),2505,Fermata 329 - CABOTO,45.05434,7.66325,bus,4,238,146
@@ -1606,7 +1606,7 @@ mdb-3587,Gruppo Torinese Trasporti (GTT),2511,Fermata 3295 - CASTAGNEVIZZA,45.07
 mdb-3587,Gruppo Torinese Trasporti (GTT),2512,Fermata 3296 - GALIMBERTI,45.06357,7.56479,bus,1,60,46
 mdb-3587,Gruppo Torinese Trasporti (GTT),2513,Fermata 3298 - VILLASTELLONE,44.99919,7.69816,bus,5,165,97
 mdb-3587,Gruppo Torinese Trasporti (GTT),2514,Fermata 3299 - VILLASTELLONE,44.99936,7.69799,bus,4,157,90
-mdb-3587,Gruppo Torinese Trasporti (GTT),2515,Fermata 33 - GALILEO FERRARIS,45.06595,7.6697,bus|tram,3,165,121
+mdb-3587,Gruppo Torinese Trasporti (GTT),2515,Fermata 33 - GALILEO FERRARIS,45.06595,7.6697,bus|tram,3,165,114
 mdb-3587,Gruppo Torinese Trasporti (GTT),2516,Fermata 330 - CABOTO,45.0543,7.66297,bus,4,234,145
 mdb-3587,Gruppo Torinese Trasporti (GTT),2517,Fermata 3300 - MOLINETTE EST,45.04211,7.6775,bus,1,65,51
 mdb-3587,Gruppo Torinese Trasporti (GTT),2518,Fermata 3301 - MARINAI D'ITALIA,45.04423,7.6817,bus,1,65,51
@@ -1821,7 +1821,7 @@ mdb-3587,Gruppo Torinese Trasporti (GTT),2719,Fermata 3497 - LARGO TOSCANA,45.09
 mdb-3587,Gruppo Torinese Trasporti (GTT),272,Fermata 1239 - ZARA,45.03933,7.68179,bus,3,179,92
 mdb-3587,Gruppo Torinese Trasporti (GTT),2720,Fermata 3498 - CERTOSA,45.08248,7.57484,bus,5,118,71
 mdb-3587,Gruppo Torinese Trasporti (GTT),2721,Fermata 3499 - TIRRENO CAP,45.06409,7.6081,bus,1,147,95
-mdb-3587,Gruppo Torinese Trasporti (GTT),2722,Fermata 35 - RE UMBERTO,45.064,7.67515,bus|tram,7,384,219
+mdb-3587,Gruppo Torinese Trasporti (GTT),2722,Fermata 35 - RE UMBERTO,45.064,7.67515,bus|tram,7,384,212
 mdb-3587,Gruppo Torinese Trasporti (GTT),2723,Fermata 350 - MASSARI CAP,45.10647,7.68047,bus,2,212,144
 mdb-3587,Gruppo Torinese Trasporti (GTT),2724,Fermata 3500 - MARCO POLO,45.11007,7.55133,bus,1,41,36
 mdb-3587,Gruppo Torinese Trasporti (GTT),2725,Fermata 3501 - RIVOLI NORD,45.07614,7.64355,bus,2,104,56
@@ -1943,7 +1943,7 @@ mdb-3587,Gruppo Torinese Trasporti (GTT),284,Fermata 125 - LANCIA,45.06213,7.635
 mdb-3587,Gruppo Torinese Trasporti (GTT),2840,Fermata 387 - CAPRERA,45.04783,7.65246,bus|tram,2,132,71
 mdb-3587,Gruppo Torinese Trasporti (GTT),2841,Fermata 388 - SEBASTOPOLI,45.04412,7.64956,bus|tram,2,132,72
 mdb-3587,Gruppo Torinese Trasporti (GTT),2842,Fermata 389 - SEBASTOPOLI,45.04341,7.64931,bus|tram,2,132,71
-mdb-3587,Gruppo Torinese Trasporti (GTT),2843,Fermata 39 - PORTA NUOVA,45.06256,7.67898,bus|tram,13,605,404
+mdb-3587,Gruppo Torinese Trasporti (GTT),2843,Fermata 39 - PORTA NUOVA,45.06256,7.67898,bus|tram,13,605,397
 mdb-3587,Gruppo Torinese Trasporti (GTT),2844,Fermata 390 - FILADELFIA,45.04148,7.64765,bus|tram,2,132,72
 mdb-3587,Gruppo Torinese Trasporti (GTT),2845,Fermata 391 - FILADELFIA,45.04087,7.64751,bus|tram,2,132,71
 mdb-3587,Gruppo Torinese Trasporti (GTT),2846,Fermata 392 - SAN MARINO,45.03758,7.64489,bus|tram,2,132,72
@@ -2089,8 +2089,8 @@ mdb-3587,Gruppo Torinese Trasporti (GTT),2997,Fermata 452 - RISORGIMENTO,45.0796
 mdb-3587,Gruppo Torinese Trasporti (GTT),2998,Fermata 453 - RISORGIMENTO,45.07974,7.65231,tram,1,140,85
 mdb-3587,Gruppo Torinese Trasporti (GTT),30,Fermata 1020 - SETTE COMUNI,45.01726,7.65176,bus,3,132,80
 mdb-3587,Gruppo Torinese Trasporti (GTT),300,Fermata 1258 - QUERCE,45.12963,7.71026,bus,3,39,44
-mdb-3587,Gruppo Torinese Trasporti (GTT),3001,Fermata 456 - FABRIZI,45.0802,7.6562,bus|tram,4,306,228
-mdb-3587,Gruppo Torinese Trasporti (GTT),3002,Fermata 457 - FABRIZI,45.07997,7.65602,bus|tram,4,307,230
+mdb-3587,Gruppo Torinese Trasporti (GTT),3001,Fermata 456 - FABRIZI,45.0802,7.6562,bus|tram,4,306,203
+mdb-3587,Gruppo Torinese Trasporti (GTT),3002,Fermata 457 - FABRIZI,45.07997,7.65602,bus|tram,4,307,205
 mdb-3587,Gruppo Torinese Trasporti (GTT),3003,Fermata 458 - OSPEDALE MARIA VITTORIA,45.08117,7.65678,bus|tram,2,206,134
 mdb-3587,Gruppo Torinese Trasporti (GTT),3004,Fermata 459 - OSPEDALE MARIA VITTORIA,45.08111,7.65703,bus|tram,2,205,137
 mdb-3587,Gruppo Torinese Trasporti (GTT),3005,Fermata 46 - NIZZA,45.05182,7.67481,bus,4,11,4
@@ -2189,7 +2189,7 @@ mdb-3587,Gruppo Torinese Trasporti (GTT),3101,Fermata 5088 - ALLAMANO CAP,45.052
 mdb-3587,Gruppo Torinese Trasporti (GTT),3102,Fermata 5089 - PLAVA CAP,45.02307,7.60802,bus,1,6,0
 mdb-3587,Gruppo Torinese Trasporti (GTT),3103,Fermata 509 - MALONE,45.11002,7.77424,bus,2,169,103
 mdb-3587,Gruppo Torinese Trasporti (GTT),3104,Fermata 5090 - STAZIONE LINGOTTO CAP,45.02564,7.65678,bus,2,30,4
-mdb-3587,Gruppo Torinese Trasporti (GTT),3105,Fermata 5093 - BUONARROTI,45.00196,7.64717,bus,2,15,10
+mdb-3587,Gruppo Torinese Trasporti (GTT),3105,Fermata 5093 - BUONARROTI,45.00196,7.64717,bus,3,56,10
 mdb-3587,Gruppo Torinese Trasporti (GTT),3106,Fermata 5094 - TAZZOLI,45.02893,7.64184,bus,1,3,0
 mdb-3587,Gruppo Torinese Trasporti (GTT),3107,Fermata 5096 - PITAGORA,45.0018,7.64669,bus,1,4,0
 mdb-3587,Gruppo Torinese Trasporti (GTT),3108,Fermata 5097 - LEVI,45.04702,7.58225,bus,3,22,0
@@ -2253,11 +2253,11 @@ mdb-3587,Gruppo Torinese Trasporti (GTT),3162,Fermata 552 - GERMANASCA,45.06519,
 mdb-3587,Gruppo Torinese Trasporti (GTT),3164,Fermata 553 - FERRUCCI,45.0656,7.65579,bus,1,3,0
 mdb-3587,Gruppo Torinese Trasporti (GTT),3165,Fermata 554 - FERRUCCI,45.06559,7.65634,bus,1,3,0
 mdb-3587,Gruppo Torinese Trasporti (GTT),3166,Fermata 555 - BIXIO,45.06752,7.65853,bus,1,3,0
-mdb-3587,Gruppo Torinese Trasporti (GTT),3167,Fermata 557 - PALAGIUSTIZIA,45.06933,7.66034,bus|tram,4,247,174
+mdb-3587,Gruppo Torinese Trasporti (GTT),3167,Fermata 557 - PALAGIUSTIZIA,45.06933,7.66034,bus|tram,4,247,167
 mdb-3587,Gruppo Torinese Trasporti (GTT),3168,Fermata 558 - PALAGIUSTIZIA,45.06957,7.66008,bus|tram,3,248,166
-mdb-3587,Gruppo Torinese Trasporti (GTT),3169,Fermata 559 - INGHILTERRA,45.06861,7.66231,bus,2,7,10
+mdb-3587,Gruppo Torinese Trasporti (GTT),3169,Fermata 559 - INGHILTERRA,45.06861,7.66231,bus,2,7,3
 mdb-3587,Gruppo Torinese Trasporti (GTT),317,Fermata 1273 - ABBADIA DI STURA,45.12324,7.70798,bus,3,39,44
-mdb-3587,Gruppo Torinese Trasporti (GTT),3171,Fermata 561 - VINZAGLIO,45.06744,7.66555,bus|tram,4,165,125
+mdb-3587,Gruppo Torinese Trasporti (GTT),3171,Fermata 561 - VINZAGLIO,45.06744,7.66555,bus|tram,4,165,118
 mdb-3587,Gruppo Torinese Trasporti (GTT),3172,Fermata 562 - VINZAGLIO,45.06762,7.66555,bus|tram,2,165,113
 mdb-3587,Gruppo Torinese Trasporti (GTT),3173,Fermata 563 - VITTORIO VENETO NORD,45.0657,7.69563,bus|tram,6,307,187
 mdb-3587,Gruppo Torinese Trasporti (GTT),3174,Fermata 564 - SANTA GIULIA,45.06915,7.7001,bus|tram,4,312,177
@@ -2296,7 +2296,7 @@ mdb-3587,Gruppo Torinese Trasporti (GTT),3204,Fermata 592 - SABOTINO CAP,45.0644
 mdb-3587,Gruppo Torinese Trasporti (GTT),3205,Fermata 593 - VIGONE,45.0667,7.6512,tram,1,84,63
 mdb-3587,Gruppo Torinese Trasporti (GTT),3206,Fermata 594 - ADRIANO OVEST,45.0696,7.65383,tram,1,84,63
 mdb-3587,Gruppo Torinese Trasporti (GTT),3207,Fermata 595 - ADRIANO,45.07268,7.65589,bus|tram,3,249,177
-mdb-3587,Gruppo Torinese Trasporti (GTT),3209,Fermata 597 - BERNINI,45.07729,7.65639,bus|tram,3,168,164
+mdb-3587,Gruppo Torinese Trasporti (GTT),3209,Fermata 597 - BERNINI,45.07729,7.65639,bus|tram,3,168,121
 mdb-3587,Gruppo Torinese Trasporti (GTT),321,Fermata 1277 - VERCELLI,45.1168,7.70568,bus,7,136,46
 mdb-3587,Gruppo Torinese Trasporti (GTT),3211,Fermata 60 - TESTONA,45.01925,7.66421,bus,4,89,5
 mdb-3587,Gruppo Torinese Trasporti (GTT),3212,Fermata 600 - AUDITORIUM,45.07086,7.69206,bus,4,246,170
@@ -2525,9 +2525,9 @@ mdb-3587,Gruppo Torinese Trasporti (GTT),3424,Fermata 640 - REGINA MARGHERITA,45
 mdb-3587,Gruppo Torinese Trasporti (GTT),3425,Fermata 641 - DON CAUSTICO,45.06577,7.56441,bus,5,105,71
 mdb-3587,Gruppo Torinese Trasporti (GTT),3426,Fermata 642 - PERGOLESI,45.09299,7.71442,bus,5,252,153
 mdb-3587,Gruppo Torinese Trasporti (GTT),3427,Fermata 643 - PERGOLESI,45.09309,7.71484,bus,5,255,160
-mdb-3587,Gruppo Torinese Trasporti (GTT),3428,Fermata 644 - BERNINI,45.077,7.6562,bus|tram,3,167,145
+mdb-3587,Gruppo Torinese Trasporti (GTT),3428,Fermata 644 - BERNINI,45.077,7.6562,bus|tram,3,167,120
 mdb-3587,Gruppo Torinese Trasporti (GTT),343,Fermata 1298 - XVIII DICEMBRE,45.07429,7.6681,bus,11,206,133
-mdb-3587,Gruppo Torinese Trasporti (GTT),3430,Fermata 646 - ADRIANO,45.07246,7.65561,bus|tram,4,246,178
+mdb-3587,Gruppo Torinese Trasporti (GTT),3430,Fermata 646 - ADRIANO,45.07246,7.65561,bus|tram,4,246,171
 mdb-3587,Gruppo Torinese Trasporti (GTT),3431,Fermata 648 - VINADIO,45.06899,7.6529,tram,1,83,62
 mdb-3587,Gruppo Torinese Trasporti (GTT),3432,Fermata 649 - SABOTINO NORD,45.06512,7.64974,tram,1,83,62
 mdb-3587,Gruppo Torinese Trasporti (GTT),3433,Fermata 65 - FINALMARINA,45.03226,7.66959,bus,5,160,47
@@ -2823,16 +2823,16 @@ mdb-3587,Gruppo Torinese Trasporti (GTT),3714,Fermata 891 - IV NOVEMBRE - STAZIO
 mdb-3587,Gruppo Torinese Trasporti (GTT),3715,Fermata 892 - VITTORIO VENETO,44.99494,7.64676,bus,3,51,28
 mdb-3587,Gruppo Torinese Trasporti (GTT),3716,Fermata 893 - VITTORIO VENETO,44.99489,7.6469,bus,5,139,72
 mdb-3587,Gruppo Torinese Trasporti (GTT),3717,Fermata 894 - TOTI,44.99674,7.64901,bus,2,4,1
-mdb-3587,Gruppo Torinese Trasporti (GTT),3718,Fermata 895 - DIAZ,44.99767,7.65028,bus,4,98,60
+mdb-3587,Gruppo Torinese Trasporti (GTT),3718,Fermata 895 - DIAZ,44.99767,7.65028,bus,5,139,60
 mdb-3587,Gruppo Torinese Trasporti (GTT),3719,Fermata 896 - PARRI,45.08458,7.56594,bus,1,73,46
 mdb-3587,Gruppo Torinese Trasporti (GTT),372,Fermata 1325 - STURA C.2,45.10848,7.71415,bus,5,56,0
 mdb-3587,Gruppo Torinese Trasporti (GTT),3720,Fermata 897 - ALPIGNANO,45.08326,7.56476,bus,1,73,46
 mdb-3587,Gruppo Torinese Trasporti (GTT),3721,Fermata 898 - I MAGGIO,44.99909,7.65188,bus,2,4,1
-mdb-3587,Gruppo Torinese Trasporti (GTT),3722,Fermata 899 - I MAGGIO,44.99875,7.65169,bus,4,96,60
+mdb-3587,Gruppo Torinese Trasporti (GTT),3722,Fermata 899 - I MAGGIO,44.99875,7.65169,bus,5,137,60
 mdb-3587,Gruppo Torinese Trasporti (GTT),3723,Fermata 9 - RUBIANA,45.07527,7.63894,bus,2,3,2
 mdb-3587,Gruppo Torinese Trasporti (GTT),3724,Fermata 90 - ROCCAVIONE,45.1044,7.67758,bus,2,106,59
 mdb-3587,Gruppo Torinese Trasporti (GTT),3725,Fermata 900 - CROCIERA,45.0015,7.65486,bus,3,7,1
-mdb-3587,Gruppo Torinese Trasporti (GTT),3726,Fermata 901 - CROCIERA,45.00094,7.65433,bus,2,83,50
+mdb-3587,Gruppo Torinese Trasporti (GTT),3726,Fermata 901 - CROCIERA,45.00094,7.65433,bus,3,124,50
 mdb-3587,Gruppo Torinese Trasporti (GTT),3729,Fermata 9015 - REGGIA,45.13718,7.62581,bus,2,12,10
 mdb-3587,Gruppo Torinese Trasporti (GTT),373,Fermata 1326 - PUGLIA C.4,45.10733,7.72567,bus,5,58,0
 mdb-3587,Gruppo Torinese Trasporti (GTT),3730,Fermata 9019 - XX SETTEMBRE,45.06899,7.68117,bus,1,45,21
@@ -4253,7 +4253,7 @@ mdb-3587,Gruppo Torinese Trasporti (GTT),5676,Fermata 15185 - VICO (CIRCONV./SCU
 mdb-3587,Gruppo Torinese Trasporti (GTT),5677,Fermata 15188 - VICO (REG. CAMPER),45.49024,7.79046,bus,1,4,0
 mdb-3587,Gruppo Torinese Trasporti (GTT),5678,Fermata 15191 - BROSSO (REG.BATTAGLIA/CAMPO SPORTIVO),45.48638,7.79836,bus,1,4,0
 mdb-3587,Gruppo Torinese Trasporti (GTT),5679,Fermata 15192 - BROSSO (SP.66/V. SAPEL),45.48934,7.80146,bus,1,4,0
-mdb-3587,Gruppo Torinese Trasporti (GTT),568,Fermata 1505 - MARMOLADA SUD,45.05364,7.65003,bus,5,140,53
+mdb-3587,Gruppo Torinese Trasporti (GTT),568,Fermata 1505 - MARMOLADA SUD,45.05364,7.65003,bus,4,140,53
 mdb-3587,Gruppo Torinese Trasporti (GTT),5680,Fermata 15194 - BROSSO,45.49255,7.8035,bus,1,8,0
 mdb-3587,Gruppo Torinese Trasporti (GTT),5681,Fermata 15197 - SILVA,45.3915,7.78562,bus,3,5,0
 mdb-3587,Gruppo Torinese Trasporti (GTT),5682,Fermata 15200 - SILVA (BIVIO),45.39121,7.79154,bus,3,5,0
@@ -5579,7 +5579,7 @@ mdb-3587,Gruppo Torinese Trasporti (GTT),6955,Fermata 23341 - ROSTA (CORSO MONCE
 mdb-3587,Gruppo Torinese Trasporti (GTT),6956,Fermata 23344 - ROSTA (CORSO MONCENISIO / STRADA DELLA RISERA),45.08438,7.4675,bus,1,14,4
 mdb-3587,Gruppo Torinese Trasporti (GTT),6958,Fermata 23350 - FERRIERA (CORSO TORINO - DISTRIBUTORE),45.08341,7.43216,bus,3,18,4
 mdb-3587,Gruppo Torinese Trasporti (GTT),6959,Fermata 23353 - FERRIERA (C.SO SUSA 5/V. GATTA),45.08322,7.42602,bus,3,19,4
-mdb-3587,Gruppo Torinese Trasporti (GTT),696,Fermata 1623 - GRADISCA,45.05315,7.64507,bus,2,51,0
+mdb-3587,Gruppo Torinese Trasporti (GTT),696,Fermata 1623 - GRADISCA,45.05315,7.64507,bus,1,51,0
 mdb-3587,Gruppo Torinese Trasporti (GTT),6960,Fermata 23356 - FERRIERA (TEKSID),45.08311,7.42182,bus,2,16,4
 mdb-3587,Gruppo Torinese Trasporti (GTT),6961,Fermata 23357 - AVIGLIANA (V. FALCONE-CASA CANTONIERA),45.08473,7.40728,bus,2,16,4
 mdb-3587,Gruppo Torinese Trasporti (GTT),6962,Fermata 23359 - AVIGLIANA (CORSO TORINO - DISTRIBUTORE),45.08486,7.40436,bus,1,14,4
@@ -6197,7 +6197,7 @@ mdb-3587,Gruppo Torinese Trasporti (GTT),7596,Fermata 26535 - SAN DAMIANO (AL PI
 mdb-3587,Gruppo Torinese Trasporti (GTT),7597,Fermata 26538 - SAN DAMIANO (SCUOLE MEDIE),44.83499,8.06127,bus,1,2,0
 mdb-3587,Gruppo Torinese Trasporti (GTT),7598,Fermata 26544 - SAN DAMIANO (STIZZA),44.85402,8.04987,bus,1,3,0
 mdb-3587,Gruppo Torinese Trasporti (GTT),7599,Fermata 26553 - PRANZALITO,45.40912,7.81151,bus,1,4,0
-mdb-3587,Gruppo Torinese Trasporti (GTT),76,Fermata 1063 - XXV APRILE,45.00129,7.64091,bus,1,41,12
+mdb-3587,Gruppo Torinese Trasporti (GTT),76,Fermata 1063 - XXV APRILE,45.00129,7.64091,bus,1,0,12
 mdb-3587,Gruppo Torinese Trasporti (GTT),760,Fermata 1682 - ARSENALE,45.06556,7.67718,bus|tram,3,242,142
 mdb-3587,Gruppo Torinese Trasporti (GTT),7600,Fermata 26556 - ROBELLA (V. VERDINA BASSA),45.08639,8.11123,bus,1,9,0
 mdb-3587,Gruppo Torinese Trasporti (GTT),7604,Fermata 26610 - MURISENGO (LOC. MONDRINO),45.08637,8.12182,bus,1,9,0
@@ -6471,7 +6471,7 @@ mdb-3587,Gruppo Torinese Trasporti (GTT),7864,Fermata 33772 - FROSSASCO (BIVIO),
 mdb-3587,Gruppo Torinese Trasporti (GTT),7865,Fermata 34251 - RIVARA (P.ZA BARBACANIA),45.33291,7.62346,bus,1,3,0
 mdb-3587,Gruppo Torinese Trasporti (GTT),7867,Fermata 34648 - MURISENGO,45.08125,8.13506,bus,1,2,0
 mdb-3587,Gruppo Torinese Trasporti (GTT),7868,Fermata 34855 - FRINCO (BV. MOLINASSO),45.00898,8.18263,bus,1,4,0
-mdb-3587,Gruppo Torinese Trasporti (GTT),787,Fermata 171 - SANSOVINO,45.10176,7.64011,bus|tram,2,79,85
+mdb-3587,Gruppo Torinese Trasporti (GTT),787,Fermata 171 - SANSOVINO,45.10176,7.64011,bus|tram,2,79,60
 mdb-3587,Gruppo Torinese Trasporti (GTT),7870,Fermata 40121 - CHI - SS 25 48,45.1062,7.31803,bus,2,5,0
 mdb-3587,Gruppo Torinese Trasporti (GTT),7871,Fermata 41033 - RIVALBA (BIVIO),45.11204,7.88563,bus,1,5,0
 mdb-3587,Gruppo Torinese Trasporti (GTT),7873,Fermata 41055 - VINOVO (VILLAGGIO DEGA / V. STUPINIGI),44.97384,7.61631,bus,1,1,0
@@ -6519,7 +6519,7 @@ mdb-3587,Gruppo Torinese Trasporti (GTT),796,Fermata 1719 - BORSI,45.09547,7.653
 mdb-3587,Gruppo Torinese Trasporti (GTT),7967,Fermata 3595 - RIVOLI (OSPEDALE RIVOLI),45.0594,7.52062,bus,1,16,0
 mdb-3587,Gruppo Torinese Trasporti (GTT),7968,Fermata 8162 - TORINO (ROCCAVIONE),45.10479,7.67693,bus,1,3,0
 mdb-3587,Gruppo Torinese Trasporti (GTT),7969,Fermata 8163 - TORINO (CASTELDELFINO),45.10515,7.67126,bus,1,3,0
-mdb-3587,Gruppo Torinese Trasporti (GTT),797,Fermata 172 - SANSOVINO,45.10161,7.64097,bus|tram,2,83,88
+mdb-3587,Gruppo Torinese Trasporti (GTT),797,Fermata 172 - SANSOVINO,45.10161,7.64097,bus|tram,2,83,63
 mdb-3587,Gruppo Torinese Trasporti (GTT),7970,Fermata 8164 - TORINO (ROCCAVIONE),45.10424,7.67637,bus,1,3,0
 mdb-3587,Gruppo Torinese Trasporti (GTT),7972,Fermata 14016 - RIVOLI (V. RIVALTA 89),45.04653,7.52154,bus,1,33,6
 mdb-3587,Gruppo Torinese Trasporti (GTT),7973,Fermata 24016 - RIVOLI (V. RIVALTA 89),45.04647,7.52168,bus,1,34,6
@@ -6571,7 +6571,7 @@ mdb-3587,Gruppo Torinese Trasporti (GTT),8063,Fermata 5056 - LIEBHERR,45.10368,7
 mdb-3587,Gruppo Torinese Trasporti (GTT),8064,Fermata 5062 - ELBI,45.10374,7.59894,bus,1,45,24
 mdb-3587,Gruppo Torinese Trasporti (GTT),8065,Fermata 5064 - SPAGNA N.4,45.10014,7.58926,bus,1,45,24
 mdb-3587,Gruppo Torinese Trasporti (GTT),807,Fermata 1729 - GALVANI,45.08106,7.66267,bus,3,126,73
-mdb-3587,Gruppo Torinese Trasporti (GTT),808,Fermata 173 - CINCINNATO,45.1006,7.64441,bus|tram,2,79,85
+mdb-3587,Gruppo Torinese Trasporti (GTT),808,Fermata 173 - CINCINNATO,45.1006,7.64441,bus|tram,2,79,60
 mdb-3587,Gruppo Torinese Trasporti (GTT),8081,Fermata 3615 - PONTE CAVALIERI TEMPLARI,45.0022,7.67686,bus,4,178,54
 mdb-3587,Gruppo Torinese Trasporti (GTT),8087,Fermata 3621 - POLO SANITARIO CAP,45.11867,7.61463,bus,1,42,0
 mdb-3587,Gruppo Torinese Trasporti (GTT),809,Fermata 1730 - GALVANI,45.08125,7.6625,bus,3,120,72
@@ -6608,7 +6608,7 @@ mdb-3587,Gruppo Torinese Trasporti (GTT),8143,Fermata 3623 - VENTIMIGLIA CAP,45.
 mdb-3587,Gruppo Torinese Trasporti (GTT),815,Fermata 1737 - PEPE,45.11973,7.65488,bus,1,58,47
 mdb-3587,Gruppo Torinese Trasporti (GTT),816,Fermata 1738 - DESTEFANIS,45.11804,7.65673,bus,1,58,45
 mdb-3587,Gruppo Torinese Trasporti (GTT),817,Fermata 1739 - DESTEFANIS,45.1179,7.65715,bus,1,58,47
-mdb-3587,Gruppo Torinese Trasporti (GTT),818,Fermata 174 - CINCINNATO,45.10029,7.6458,bus|tram,2,83,88
+mdb-3587,Gruppo Torinese Trasporti (GTT),818,Fermata 174 - CINCINNATO,45.10029,7.6458,bus|tram,2,83,63
 mdb-3587,Gruppo Torinese Trasporti (GTT),819,Fermata 1740 - BRAMAFAME,45.11558,7.65808,bus,1,58,45
 mdb-3587,Gruppo Torinese Trasporti (GTT),82,Fermata 1069 - CESANA,45.00714,7.62411,bus,3,45,22
 mdb-3587,Gruppo Torinese Trasporti (GTT),820,Fermata 1741 - BRAMAFAME,45.11584,7.65819,bus,1,58,47
@@ -6619,7 +6619,7 @@ mdb-3587,Gruppo Torinese Trasporti (GTT),824,Fermata 1745 - SOSTEGNO,45.08026,7.
 mdb-3587,Gruppo Torinese Trasporti (GTT),826,Fermata 1747 - CARRERA,45.08031,7.62719,bus,1,46,0
 mdb-3587,Gruppo Torinese Trasporti (GTT),827,Fermata 1748 - STAMPINI SUD,45.10835,7.66263,bus,2,103,67
 mdb-3587,Gruppo Torinese Trasporti (GTT),828,Fermata 1749 - STAMPINI,45.10845,7.66258,bus,1,59,48
-mdb-3587,Gruppo Torinese Trasporti (GTT),829,Fermata 175 - LOMBARDIA,45.09938,7.64863,bus|tram,2,79,85
+mdb-3587,Gruppo Torinese Trasporti (GTT),829,Fermata 175 - LOMBARDIA,45.09938,7.64863,bus|tram,2,79,60
 mdb-3587,Gruppo Torinese Trasporti (GTT),83,Fermata 107 - APPIO CLAUDIO,45.08578,7.65029,bus,2,103,56
 mdb-3587,Gruppo Torinese Trasporti (GTT),830,Fermata 1750 - LULLI,45.10813,7.66621,bus,1,42,19
 mdb-3587,Gruppo Torinese Trasporti (GTT),831,Fermata 1751 - LULLI,45.10824,7.66605,bus,1,41,18
@@ -6664,7 +6664,7 @@ mdb-3587,Gruppo Torinese Trasporti (GTT),8393,Fermata 3675 - AMENDOLA CAP,44.995
 mdb-3587,Gruppo Torinese Trasporti (GTT),8395,Fermata 3677 - PARTIGIANI CAP,45.09279,7.5714,bus,1,79,51
 mdb-3587,Gruppo Torinese Trasporti (GTT),8396,Fermata 3678 - PARTIGIANI CAP,45.0928,7.57189,bus,1,124,95
 mdb-3587,Gruppo Torinese Trasporti (GTT),84,Fermata 1070 - CESANA,45.00701,7.62401,bus,3,45,22
-mdb-3587,Gruppo Torinese Trasporti (GTT),840,Fermata 176 - LOMBARDIA,45.09908,7.65009,bus|tram,2,83,88
+mdb-3587,Gruppo Torinese Trasporti (GTT),840,Fermata 176 - LOMBARDIA,45.09908,7.65009,bus|tram,2,83,63
 mdb-3587,Gruppo Torinese Trasporti (GTT),841,Fermata 1760 - BRIN,45.09387,7.67099,bus,4,158,95
 mdb-3587,Gruppo Torinese Trasporti (GTT),842,Fermata 1761 - BRIN,45.09397,7.67113,bus,4,156,95
 mdb-3587,Gruppo Torinese Trasporti (GTT),843,Fermata 1762 - MORTARA,45.09117,7.67041,bus,4,158,95
@@ -6676,7 +6676,7 @@ mdb-3587,Gruppo Torinese Trasporti (GTT),848,Fermata 1767 - FRANCIA,45.0751,7.62
 mdb-3587,Gruppo Torinese Trasporti (GTT),849,Fermata 1768 - PACCHIOTTI EST,45.07836,7.62667,bus,1,46,0
 mdb-3587,Gruppo Torinese Trasporti (GTT),85,Fermata 1071 - POLIAMBULATORI,45.00052,7.63201,bus,4,131,81
 mdb-3587,Gruppo Torinese Trasporti (GTT),850,Fermata 1769 - MEISINO,45.08705,7.73156,bus,2,81,58
-mdb-3587,Gruppo Torinese Trasporti (GTT),851,Fermata 177 - BORSI,45.09809,7.65321,bus|tram,2,79,85
+mdb-3587,Gruppo Torinese Trasporti (GTT),851,Fermata 177 - BORSI,45.09809,7.65321,bus|tram,2,79,60
 mdb-3587,Gruppo Torinese Trasporti (GTT),852,Fermata 1770 - CAFASSO CAP,45.08627,7.73298,bus,2,162,115
 mdb-3587,Gruppo Torinese Trasporti (GTT),8523,Fermata 16445 - VILLASTELLONE (V. CARIGNANO 19),44.9236,7.73624,bus,1,8,0
 mdb-3587,Gruppo Torinese Trasporti (GTT),8524,Fermata 30006 - AVIGLIANA - STAZIONE FERROVIARIA - MOVICENTRO,45.08608,7.40045,bus,1,1,0
@@ -6750,7 +6750,7 @@ mdb-3587,Gruppo Torinese Trasporti (GTT),8611,"Fermata 55429 - SAN GIORIO DI SUS
 mdb-3587,Gruppo Torinese Trasporti (GTT),8612,Fermata 55430 - SAN GIORIO - BALMETTA,45.12569,7.1737,bus,1,10,0
 mdb-3587,Gruppo Torinese Trasporti (GTT),8613,"Fermata 55431 - SAN GIORIO DI SUSA, BORGATA BALMA",45.12471,7.17005,bus,1,9,0
 mdb-3587,Gruppo Torinese Trasporti (GTT),8614,Fermata 55432 - SAN GIORIO - BALMETTA,45.12576,7.17379,bus,1,9,0
-mdb-3587,Gruppo Torinese Trasporti (GTT),862,Fermata 178 - BORSI,45.09804,7.65373,bus|tram,2,83,88
+mdb-3587,Gruppo Torinese Trasporti (GTT),862,Fermata 178 - BORSI,45.09804,7.65373,bus|tram,2,83,63
 mdb-3587,Gruppo Torinese Trasporti (GTT),8624,Fermata 55776 - GRUGLIASCO - C.A.A.T.,45.04784,7.57791,bus,1,21,0
 mdb-3587,Gruppo Torinese Trasporti (GTT),8625,Fermata 55780 - ORBASSANO (INTERPORTO SITO NORD),45.04387,7.56765,bus,1,4,0
 mdb-3587,Gruppo Torinese Trasporti (GTT),8626,Fermata 55786 - ORBASSANO (SITO INTERPORTO),45.03562,7.5633,bus,1,4,0
@@ -6807,7 +6807,7 @@ mdb-3587,Gruppo Torinese Trasporti (GTT),8723,Fermata 3691 - PELLICO,45.14173,7.
 mdb-3587,Gruppo Torinese Trasporti (GTT),8726,Fermata 3694 - POLO SANITARIO,45.11928,7.61256,bus,1,26,0
 mdb-3587,Gruppo Torinese Trasporti (GTT),8727,Fermata 3695 - GRAMSCI CAP,45.10267,7.55057,bus,1,26,0
 mdb-3587,Gruppo Torinese Trasporti (GTT),8728,Fermata 3696 - PELLICO,45.14188,7.54624,bus,1,13,0
-mdb-3587,Gruppo Torinese Trasporti (GTT),873,Fermata 179 - LARGO TOSCANA,45.09703,7.65694,bus|tram,2,84,87
+mdb-3587,Gruppo Torinese Trasporti (GTT),873,Fermata 179 - LARGO TOSCANA,45.09703,7.65694,bus|tram,2,84,62
 mdb-3587,Gruppo Torinese Trasporti (GTT),8730,Fermata 3698 - OROPA,45.13594,7.57643,bus,1,13,0
 mdb-3587,Gruppo Torinese Trasporti (GTT),8731,Fermata 3699 - MISTERLETTA,45.14097,7.56319,bus,1,13,0
 mdb-3587,Gruppo Torinese Trasporti (GTT),8732,Fermata 3700 - BOVETTI,45.14227,7.53467,bus,1,26,0
@@ -6855,7 +6855,7 @@ mdb-3587,Gruppo Torinese Trasporti (GTT),8842,Fermata 8328 - AIMERITO,44.9508,7.
 mdb-3587,Gruppo Torinese Trasporti (GTT),8843,Fermata 13803 - PINEROLO (V.DANTE - V. DUCA AOSTA),44.89204,7.33181,bus,1,3,0
 mdb-3587,Gruppo Torinese Trasporti (GTT),8844,Fermata 23734 - PISCINA (VIA UMBERTO I  CIV 10),44.92117,7.42448,bus,1,2,0
 mdb-3587,Gruppo Torinese Trasporti (GTT),8845,Fermata 11341 - CALUSO (STAZIONE),45.30344,7.90245,bus,1,4,0
-mdb-3587,Gruppo Torinese Trasporti (GTT),885,Fermata 180 - LARGO TOSCANA,45.09653,7.65902,bus|tram,3,171,147
+mdb-3587,Gruppo Torinese Trasporti (GTT),885,Fermata 180 - LARGO TOSCANA,45.09653,7.65902,bus|tram,3,171,122
 mdb-3587,Gruppo Torinese Trasporti (GTT),8853,Fermata 3742 - BIXIO CAP,45.06904,7.65559,bus,1,90,45
 mdb-3587,Gruppo Torinese Trasporti (GTT),8854,Fermata 3743 - MANIN CAP,45.07177,7.70284,bus,1,90,45
 mdb-3587,Gruppo Torinese Trasporti (GTT),8855,Fermata 3744 - LOMBARDIA CAP,45.14588,7.78541,bus,1,16,0
@@ -6913,7 +6913,7 @@ mdb-3587,Gruppo Torinese Trasporti (GTT),8966,Fermata 17093 - ASTI (VIA CONTE VE
 mdb-3587,Gruppo Torinese Trasporti (GTT),8967,Fermata 17094 - ASTI (CORSO VOLTA),44.90525,8.21233,bus,1,3,0
 mdb-3587,Gruppo Torinese Trasporti (GTT),8968,Fermata 17096 - ASTI (ANTICHE MURA),44.90347,8.1983,bus,1,3,0
 mdb-3587,Gruppo Torinese Trasporti (GTT),8969,Fermata 40569 - ASTI (STRADA FORTINO),44.90707,8.20694,bus,1,3,0
-mdb-3587,Gruppo Torinese Trasporti (GTT),897,Fermata 181 - LARGO BORGARO,45.09551,7.66236,bus|tram,3,166,144
+mdb-3587,Gruppo Torinese Trasporti (GTT),897,Fermata 181 - LARGO BORGARO,45.09551,7.66236,bus|tram,3,166,119
 mdb-3587,Gruppo Torinese Trasporti (GTT),898,Fermata 1810 - CASALBORGONE,45.06777,7.71211,bus,3,154,89
 mdb-3587,Gruppo Torinese Trasporti (GTT),899,Fermata 1811 - BORROMINI,45.06748,7.71002,bus,2,148,80
 mdb-3587,Gruppo Torinese Trasporti (GTT),9,Fermata 1001 - INDUNO,45.03663,7.61929,bus,3,102,0
@@ -6926,7 +6926,7 @@ mdb-3587,Gruppo Torinese Trasporti (GTT),904,Fermata 1816 - CARDINAL MAURIZIO,45
 mdb-3587,Gruppo Torinese Trasporti (GTT),905,Fermata 1817 - GRAN MADRE,45.06309,7.69866,bus,1,77,43
 mdb-3587,Gruppo Torinese Trasporti (GTT),906,Fermata 1818 - GRAN MADRE,45.06332,7.69932,bus,1,76,44
 mdb-3587,Gruppo Torinese Trasporti (GTT),907,Fermata 1819 - KENNEDY N.3,44.95698,7.59112,bus,1,4,0
-mdb-3587,Gruppo Torinese Trasporti (GTT),908,Fermata 182 - LARGO BORGARO,45.09492,7.6631,bus|tram,3,165,143
+mdb-3587,Gruppo Torinese Trasporti (GTT),908,Fermata 182 - LARGO BORGARO,45.09492,7.6631,bus|tram,3,165,118
 mdb-3587,Gruppo Torinese Trasporti (GTT),909,Fermata 1820 - MADDALENA N.44,45.02134,7.72723,bus,1,18,16
 mdb-3587,Gruppo Torinese Trasporti (GTT),91,Fermata 1077 - BISCARETTI,45.02001,7.63246,bus,11,294,158
 mdb-3587,Gruppo Torinese Trasporti (GTT),910,Fermata 1821 - PONTE XI SETTEMBRE,45.10399,7.76707,bus,1,82,45
@@ -6935,7 +6935,7 @@ mdb-3587,Gruppo Torinese Trasporti (GTT),912,Fermata 1823 - SAGNA,45.01603,7.738
 mdb-3587,Gruppo Torinese Trasporti (GTT),913,Fermata 1827 - ALLAMANO,45.0512,7.62947,bus,4,117,88
 mdb-3587,Gruppo Torinese Trasporti (GTT),914,Fermata 1828 - FILADELFIA,45.0479,7.62964,bus,4,117,88
 mdb-3587,Gruppo Torinese Trasporti (GTT),915,Fermata 1829 - CARRERA EST,45.07999,7.62766,bus,1,46,0
-mdb-3587,Gruppo Torinese Trasporti (GTT),916,Fermata 183 - PIERO DELLA FRANCESCA,45.09218,7.66274,bus|tram,3,166,144
+mdb-3587,Gruppo Torinese Trasporti (GTT),916,Fermata 183 - PIERO DELLA FRANCESCA,45.09218,7.66274,bus|tram,3,166,119
 mdb-3587,Gruppo Torinese Trasporti (GTT),917,Fermata 1830 - VITTORIO EMANUELE II CAP,45.06207,7.68068,bus,1,153,87
 mdb-3587,Gruppo Torinese Trasporti (GTT),92,Fermata 1078 - BISCARETTI,45.01909,7.63079,bus,7,273,145
 mdb-3587,Gruppo Torinese Trasporti (GTT),920,Fermata 1834 - FERRARA N.47,45.1075,7.6272,bus,2,51,35
@@ -6944,7 +6944,7 @@ mdb-3587,Gruppo Torinese Trasporti (GTT),922,Fermata 1836 - PRIMULE NORD,45.1062
 mdb-3587,Gruppo Torinese Trasporti (GTT),923,Fermata 1837 - PRIMULE NORD,45.10637,7.62458,bus,2,53,34
 mdb-3587,Gruppo Torinese Trasporti (GTT),924,Fermata 1838 - MUGHETTI OVEST,45.10397,7.62684,bus,3,118,79
 mdb-3587,Gruppo Torinese Trasporti (GTT),925,Fermata 1839 - MOLISE,45.09924,7.6368,bus,3,140,76
-mdb-3587,Gruppo Torinese Trasporti (GTT),926,Fermata 184 - PIERO DELLA FRANCESCA,45.09149,7.66249,bus|tram,3,165,143
+mdb-3587,Gruppo Torinese Trasporti (GTT),926,Fermata 184 - PIERO DELLA FRANCESCA,45.09149,7.66249,bus|tram,3,165,118
 mdb-3587,Gruppo Torinese Trasporti (GTT),927,Fermata 1840 - MOLISE,45.0994,7.63658,bus,3,139,76
 mdb-3587,Gruppo Torinese Trasporti (GTT),928,Fermata 1841 - CIRENE,45.09634,7.63413,bus,4,180,100
 mdb-3587,Gruppo Torinese Trasporti (GTT),929,Fermata 1842 - CIRENE,45.09594,7.63353,bus,4,183,99
@@ -6956,7 +6956,7 @@ mdb-3587,Gruppo Torinese Trasporti (GTT),933,Fermata 1846 - SERVAIS,45.08433,7.6
 mdb-3587,Gruppo Torinese Trasporti (GTT),934,Fermata 1847 - BIANCHI,45.08245,7.62448,bus,3,140,76
 mdb-3587,Gruppo Torinese Trasporti (GTT),935,Fermata 1848 - BIANCHI,45.08162,7.62364,bus,3,139,76
 mdb-3587,Gruppo Torinese Trasporti (GTT),936,Fermata 1849 - CARRERA,45.08047,7.62337,bus,3,140,76
-mdb-3587,Gruppo Torinese Trasporti (GTT),937,Fermata 185 - OSPEDALE AMEDEO DI SAVOIA,45.08926,7.65932,bus|tram,3,166,144
+mdb-3587,Gruppo Torinese Trasporti (GTT),937,Fermata 185 - OSPEDALE AMEDEO DI SAVOIA,45.08926,7.65932,bus|tram,3,166,119
 mdb-3587,Gruppo Torinese Trasporti (GTT),938,Fermata 1850 - CARRERA,45.07928,7.62159,bus,3,139,76
 mdb-3587,Gruppo Torinese Trasporti (GTT),939,Fermata 1851 - PACCHIOTTI,45.07791,7.62125,bus,3,140,76
 mdb-3587,Gruppo Torinese Trasporti (GTT),94,Fermata 10793 - SAN MAURO (SAMBUY),45.11522,7.78209,bus,2,38,7
@@ -6968,7 +6968,7 @@ mdb-3587,Gruppo Torinese Trasporti (GTT),944,Fermata 1856 - CHAMBERY,45.06958,7.
 mdb-3587,Gruppo Torinese Trasporti (GTT),945,Fermata 1857 - PRONDA,45.06776,7.62034,bus,3,134,49
 mdb-3587,Gruppo Torinese Trasporti (GTT),946,Fermata 1858 - PRONDA,45.06787,7.6207,bus,3,134,49
 mdb-3587,Gruppo Torinese Trasporti (GTT),947,Fermata 1859 - MONGINEVRO,45.06409,7.6234,bus,3,134,49
-mdb-3587,Gruppo Torinese Trasporti (GTT),948,Fermata 186 - OSPEDALE AMEDEO DI SAVOIA,45.08894,7.65896,bus|tram,3,165,143
+mdb-3587,Gruppo Torinese Trasporti (GTT),948,Fermata 186 - OSPEDALE AMEDEO DI SAVOIA,45.08894,7.65896,bus|tram,3,165,118
 mdb-3587,Gruppo Torinese Trasporti (GTT),949,Fermata 1860 - MONGINEVRO,45.0641,7.62382,bus,3,134,49
 mdb-3587,Gruppo Torinese Trasporti (GTT),95,Fermata 10796 - CASTIGLIONE (MOLINO),45.11719,7.79473,bus,2,42,7
 mdb-3587,Gruppo Torinese Trasporti (GTT),950,Fermata 1862 - DON MURIALDO,45.06903,7.52118,bus,5,103,67

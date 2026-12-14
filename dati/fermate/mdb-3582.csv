@@ -1,6 +1,6 @@
 id_feed,gestore,id_fermata,nome,lat,lon,mezzi,linee,partenze_feriale,partenze_domenica
-mdb-3582,Trentino trasporti S.p.A.,e1,Trento. Autostaz. Dante,46.070785,11.118457,bus,26,404,108
-mdb-3582,Trentino trasporti S.p.A.,e10,Castello di F. Via Stazione,46.28207,11.428963,bus,4,40,32
+mdb-3582,Trentino trasporti S.p.A.,e1,Trento. Autostaz. Dante,46.070785,11.118457,bus,26,402,110
+mdb-3582,Trentino trasporti S.p.A.,e10,Castello di F. Via Stazione,46.28207,11.428963,bus,4,39,32
 mdb-3582,Trentino trasporti S.p.A.,e100,Cembra,46.174957,11.22171,bus,3,14,2
 mdb-3582,Trentino trasporti S.p.A.,e1000,Castello T. Distributore,46.068608,11.625938,bus,2,23,6
 mdb-3582,Trentino trasporti S.p.A.,e1001,Castello T.-Via Baili,46.064293,11.628875,bus,2,23,6
@@ -50,46 +50,46 @@ mdb-3582,Trentino trasporti S.p.A.,e1042,Vigalzano. Via Del Sgualdi,46.07979,11.
 mdb-3582,Trentino trasporti S.p.A.,e1043,Canzolino. Via Pianezze,46.081872,11.222565,bus,2,32,6
 mdb-3582,Trentino trasporti S.p.A.,e1044,Canzolino. Scuole,46.083822,11.219082,bus,1,18,0
 mdb-3582,Trentino trasporti S.p.A.,e1046,Madrano. Albergo,46.085561,11.21496,bus,1,18,0
-mdb-3582,Trentino trasporti S.p.A.,e1048,S.Martino di Castrozza,46.262155,11.80428,bus,4,20,11
-mdb-3582,Trentino trasporti S.p.A.,e1049,S.Martino di C. Htl Cristallo,46.258682,11.802416,bus,4,9,7
+mdb-3582,Trentino trasporti S.p.A.,e1048,S.Martino di Castrozza,46.262155,11.80428,bus,4,19,11
+mdb-3582,Trentino trasporti S.p.A.,e1049,S.Martino di C. Htl Cristallo,46.258682,11.802416,bus,4,8,7
 mdb-3582,Trentino trasporti S.p.A.,e105,Faver. Ufficio Postale,46.183756,11.24075,bus,2,21,5
-mdb-3582,Trentino trasporti S.p.A.,e1050,Impianti Tognola,46.254707,11.800059,bus,4,9,7
-mdb-3582,Trentino trasporti S.p.A.,e1051,Valmesta,46.226903,11.808954,bus,4,9,7
-mdb-3582,Trentino trasporti S.p.A.,e1052,Siror. Nolesca,46.189812,11.825374,bus,4,9,7
-mdb-3582,Trentino trasporti S.p.A.,e1053,Siror,46.187091,11.830574,bus,6,16,7
-mdb-3582,Trentino trasporti S.p.A.,e1054,Tressane,46.179404,11.832395,bus,6,17,7
-mdb-3582,Trentino trasporti S.p.A.,e1055,Fiera di P. Via Roma 2,46.177619,11.831448,bus,8,23,7
-mdb-3582,Trentino trasporti S.p.A.,e1056,Fiera di Primiero,46.174314,11.828596,bus,10,62,18
-mdb-3582,Trentino trasporti S.p.A.,e1057,Transacqua. Viale Piave 129,46.171332,11.824349,bus,5,18,9
-mdb-3582,Trentino trasporti S.p.A.,e1058,Sorive,46.160057,11.819873,bus,5,18,9
-mdb-3582,Trentino trasporti S.p.A.,e1059,Mezzano. Salgetti,46.156245,11.814588,bus,5,18,9
+mdb-3582,Trentino trasporti S.p.A.,e1050,Impianti Tognola,46.254707,11.800059,bus,4,8,7
+mdb-3582,Trentino trasporti S.p.A.,e1051,Valmesta,46.226903,11.808954,bus,4,8,7
+mdb-3582,Trentino trasporti S.p.A.,e1052,Siror. Nolesca,46.189812,11.825374,bus,4,8,7
+mdb-3582,Trentino trasporti S.p.A.,e1053,Siror,46.187091,11.830574,bus,6,15,7
+mdb-3582,Trentino trasporti S.p.A.,e1054,Tressane,46.179404,11.832395,bus,6,16,7
+mdb-3582,Trentino trasporti S.p.A.,e1055,Fiera di P. Via Roma 2,46.177619,11.831448,bus,8,22,7
+mdb-3582,Trentino trasporti S.p.A.,e1056,Fiera di Primiero,46.174314,11.828596,bus,10,61,18
+mdb-3582,Trentino trasporti S.p.A.,e1057,Transacqua. Viale Piave 129,46.171332,11.824349,bus,5,17,9
+mdb-3582,Trentino trasporti S.p.A.,e1058,Sorive,46.160057,11.819873,bus,5,17,9
+mdb-3582,Trentino trasporti S.p.A.,e1059,Mezzano. Salgetti,46.156245,11.814588,bus,5,17,9
 mdb-3582,Trentino trasporti S.p.A.,e106,Faver. Loc. Portegnago,46.197033,11.246629,bus,2,21,5
-mdb-3582,Trentino trasporti S.p.A.,e1060,Mezzano,46.154594,11.805969,bus,6,22,9
-mdb-3582,Trentino trasporti S.p.A.,e1061,Imer. Via Nazionale 1,46.15203,11.800775,bus,6,22,9
-mdb-3582,Trentino trasporti S.p.A.,e1062,Imer,46.150665,11.794425,bus,6,22,9
-mdb-3582,Trentino trasporti S.p.A.,e1063,Masi di Imer,46.145287,11.785762,bus,6,21,9
-mdb-3582,Trentino trasporti S.p.A.,e1064,S.Silvestro,46.131493,11.768948,bus,4,12,6
-mdb-3582,Trentino trasporti S.p.A.,e1065,Pontet,46.106843,11.774053,bus,4,12,6
-mdb-3582,Trentino trasporti S.p.A.,e1066,Port,46.0924,11.761685,bus,4,12,6
-mdb-3582,Trentino trasporti S.p.A.,e1067,Val Rosna,46.083783,11.764424,bus,4,12,6
-mdb-3582,Trentino trasporti S.p.A.,e1069,Ponte Oltra,46.060537,11.7632,bus,4,12,6
+mdb-3582,Trentino trasporti S.p.A.,e1060,Mezzano,46.154594,11.805969,bus,6,21,9
+mdb-3582,Trentino trasporti S.p.A.,e1061,Imer. Via Nazionale 1,46.15203,11.800775,bus,6,21,9
+mdb-3582,Trentino trasporti S.p.A.,e1062,Imer,46.150665,11.794425,bus,6,21,9
+mdb-3582,Trentino trasporti S.p.A.,e1063,Masi di Imer,46.145287,11.785762,bus,6,20,9
+mdb-3582,Trentino trasporti S.p.A.,e1064,S.Silvestro,46.131493,11.768948,bus,4,11,6
+mdb-3582,Trentino trasporti S.p.A.,e1065,Pontet,46.106843,11.774053,bus,4,11,6
+mdb-3582,Trentino trasporti S.p.A.,e1066,Port,46.0924,11.761685,bus,4,11,6
+mdb-3582,Trentino trasporti S.p.A.,e1067,Val Rosna,46.083783,11.764424,bus,4,11,6
+mdb-3582,Trentino trasporti S.p.A.,e1069,Ponte Oltra,46.060537,11.7632,bus,4,11,6
 mdb-3582,Trentino trasporti S.p.A.,e107,Valda. Capitello,46.20707,11.262063,bus,2,20,5
-mdb-3582,Trentino trasporti S.p.A.,e1070,Fontane di Lamon,46.036419,11.761568,bus,4,12,6
-mdb-3582,Trentino trasporti S.p.A.,e1071,Ponte Serra,46.029635,11.762561,bus,4,12,6
-mdb-3582,Trentino trasporti S.p.A.,e1072,Fonzaso. Pedesalto,46.021119,11.781456,bus,3,11,6
-mdb-3582,Trentino trasporti S.p.A.,e1073,Fonzaso,46.016527,11.802215,bus,3,11,6
-mdb-3582,Trentino trasporti S.p.A.,e1074,Arten,46.008261,11.831183,bus,3,16,7
-mdb-3582,Trentino trasporti S.p.A.,e1075,S.Lucia,46.003162,11.840778,bus,3,16,7
-mdb-3582,Trentino trasporti S.p.A.,e1076,Feltre-Via Dante Gelateria,46.019147,11.893482,bus,3,16,7
-mdb-3582,Trentino trasporti S.p.A.,e1078,Feltre. Ospedale,46.021857,11.908003,bus,4,17,7
-mdb-3582,Trentino trasporti S.p.A.,e1079,Feltre. Staz. Fs,46.012752,11.910845,bus,4,17,7
+mdb-3582,Trentino trasporti S.p.A.,e1070,Fontane di Lamon,46.036419,11.761568,bus,4,11,6
+mdb-3582,Trentino trasporti S.p.A.,e1071,Ponte Serra,46.029635,11.762561,bus,4,11,6
+mdb-3582,Trentino trasporti S.p.A.,e1072,Fonzaso. Pedesalto,46.021119,11.781456,bus,3,10,6
+mdb-3582,Trentino trasporti S.p.A.,e1073,Fonzaso,46.016527,11.802215,bus,3,10,6
+mdb-3582,Trentino trasporti S.p.A.,e1074,Arten,46.008261,11.831183,bus,3,15,7
+mdb-3582,Trentino trasporti S.p.A.,e1075,S.Lucia,46.003162,11.840778,bus,3,15,7
+mdb-3582,Trentino trasporti S.p.A.,e1076,Feltre-Via Dante Gelateria,46.019147,11.893482,bus,3,15,7
+mdb-3582,Trentino trasporti S.p.A.,e1078,Feltre. Ospedale,46.021857,11.908003,bus,4,16,7
+mdb-3582,Trentino trasporti S.p.A.,e1079,Feltre. Staz. Fs,46.012752,11.910845,bus,4,16,7
 mdb-3582,Trentino trasporti S.p.A.,e108,Valda,46.206785,11.266459,bus,2,20,5
-mdb-3582,Trentino trasporti S.p.A.,e1080,Feltre-Staz. Fs,46.012495,11.910299,bus,4,19,8
-mdb-3582,Trentino trasporti S.p.A.,e1081,S.Lucia,46.003278,11.840809,bus,3,17,8
-mdb-3582,Trentino trasporti S.p.A.,e1082,Arten,46.008711,11.831529,bus,4,23,11
+mdb-3582,Trentino trasporti S.p.A.,e1080,Feltre-Staz. Fs,46.012495,11.910299,bus,4,17,8
+mdb-3582,Trentino trasporti S.p.A.,e1081,S.Lucia,46.003278,11.840809,bus,3,15,8
+mdb-3582,Trentino trasporti S.p.A.,e1082,Arten,46.008711,11.831529,bus,4,20,11
 mdb-3582,Trentino trasporti S.p.A.,e1083,Ponte Oltra,46.060444,11.76255,bus,4,14,6
 mdb-3582,Trentino trasporti S.p.A.,e1085,Masi di Imer,46.14537,11.786076,bus,6,24,8
-mdb-3582,Trentino trasporti S.p.A.,e1087,Imer,46.150564,11.79451,bus,7,27,8
+mdb-3582,Trentino trasporti S.p.A.,e1087,Imer,46.150564,11.79451,bus,7,26,8
 mdb-3582,Trentino trasporti S.p.A.,e1088,Mezzano,46.154453,11.806208,bus,7,27,8
 mdb-3582,Trentino trasporti S.p.A.,e1089,Mezzano. Salgetti,46.156401,11.815192,bus,7,26,8
 mdb-3582,Trentino trasporti S.p.A.,e109,Grumes,46.221664,11.293926,bus,2,13,2
@@ -97,13 +97,13 @@ mdb-3582,Trentino trasporti S.p.A.,e1090,Siror,46.186858,11.83037,bus,7,22,7
 mdb-3582,Trentino trasporti S.p.A.,e1091,Impianti Tognola,46.254567,11.800636,bus,3,10,4
 mdb-3582,Trentino trasporti S.p.A.,e1092,S.Martino di C. Htl Cristallo,46.258587,11.802593,bus,3,10,4
 mdb-3582,Trentino trasporti S.p.A.,e1093,Canal S. Bovo,46.154986,11.733008,bus,5,12,2
-mdb-3582,Trentino trasporti S.p.A.,e1094,Canal S.Bovo. Somprà,46.159544,11.727574,bus,4,19,4
-mdb-3582,Trentino trasporti S.p.A.,e1095,Pianazzi Bivio,46.162107,11.722753,bus,4,20,4
+mdb-3582,Trentino trasporti S.p.A.,e1094,Canal S.Bovo. Somprà,46.159544,11.727574,bus,4,18,4
+mdb-3582,Trentino trasporti S.p.A.,e1095,Pianazzi Bivio,46.162107,11.722753,bus,4,19,4
 mdb-3582,Trentino trasporti S.p.A.,e1096,Ronco Fosse,46.153343,11.719639,bus,2,8,0
 mdb-3582,Trentino trasporti S.p.A.,e1097,Ronco. Bivio Pugnai,46.149556,11.719945,bus,2,8,0
 mdb-3582,Trentino trasporti S.p.A.,e1098,Ronco. Bivio Gasperoi,46.141881,11.717184,bus,2,8,0
 mdb-3582,Trentino trasporti S.p.A.,e1099,Ronco Chiesa,46.141564,11.714631,bus,2,8,0
-mdb-3582,Trentino trasporti S.p.A.,e11,Castello di Fiemme,46.281012,11.434818,bus,6,50,36
+mdb-3582,Trentino trasporti S.p.A.,e11,Castello di Fiemme,46.281012,11.434818,bus,6,49,36
 mdb-3582,Trentino trasporti S.p.A.,e110,Grauno,46.229416,11.29825,bus,1,16,5
 mdb-3582,Trentino trasporti S.p.A.,e1102,Caldonazzo. Staz. Fs,45.997137,11.264699,bus,2,11,2
 mdb-3582,Trentino trasporti S.p.A.,e1103,Levico Terme. Staz. Fs,46.00588,11.305006,bus,3,21,2
@@ -151,7 +151,7 @@ mdb-3582,Trentino trasporti S.p.A.,e1142,Linfano. Bivio,45.876823,10.869927,bus,
 mdb-3582,Trentino trasporti S.p.A.,e1143,Riva Del G. Htl Brione,45.879954,10.856248,bus,4,46,21
 mdb-3582,Trentino trasporti S.p.A.,e1144,Riva Del G. Htl Du Lac,45.883036,10.85264,bus,3,31,15
 mdb-3582,Trentino trasporti S.p.A.,e1145,Riva Del G. Via D.Chiesa,45.888705,10.846074,bus,12,131,49
-mdb-3582,Trentino trasporti S.p.A.,e1146,Riva Del G.Autostazione,45.892201,10.845283,bus,12,170,59
+mdb-3582,Trentino trasporti S.p.A.,e1146,Riva Del G.Autostazione,45.892201,10.845283,bus,12,169,59
 mdb-3582,Trentino trasporti S.p.A.,e1147,Riva Del G. Viale Trento,45.895382,10.85006,bus,4,41,19
 mdb-3582,Trentino trasporti S.p.A.,e1149,Riva Del G. S.Nazzaro,45.899783,10.855659,bus,5,43,18
 mdb-3582,Trentino trasporti S.p.A.,e115,Stramentizzo. Bivio,46.266506,11.406481,bus,1,13,4
@@ -207,7 +207,7 @@ mdb-3582,Trentino trasporti S.p.A.,e1196,Mis,46.20714,11.927146,bus,2,12,0
 mdb-3582,Trentino trasporti S.p.A.,e1197,Mis di Mezzo,46.205716,11.928989,bus,1,6,0
 mdb-3582,Trentino trasporti S.p.A.,e1198,Mis di Sotto,46.203519,11.930091,bus,1,6,0
 mdb-3582,Trentino trasporti S.p.A.,e1199,Sagron,46.195005,11.94335,bus,1,6,0
-mdb-3582,Trentino trasporti S.p.A.,e12,Cavalese. Bivio Carano,46.287418,11.441658,bus,6,61,40
+mdb-3582,Trentino trasporti S.p.A.,e12,Cavalese. Bivio Carano,46.287418,11.441658,bus,6,60,40
 mdb-3582,Trentino trasporti S.p.A.,e1200,Bellamonte. Albergo Zaluna,46.314592,11.647132,bus,1,6,0
 mdb-3582,Trentino trasporti S.p.A.,e1201,Bellamonte,46.312914,11.662979,bus,1,6,0
 mdb-3582,Trentino trasporti S.p.A.,e1202,Bellamonte. Htl Torretta,46.311061,11.674493,bus,1,6,0
@@ -226,31 +226,31 @@ mdb-3582,Trentino trasporti S.p.A.,e1213,S.Martino di C. Htl Belvedere,46.264317
 mdb-3582,Trentino trasporti S.p.A.,e1218,Paneveggio,46.306572,11.738977,bus,1,2,0
 mdb-3582,Trentino trasporti S.p.A.,e1219,Passo Rolle. Segg.Segantini,46.297926,11.789057,bus,1,2,0
 mdb-3582,Trentino trasporti S.p.A.,e1221,Lausen,46.150391,11.734723,bus,5,12,2
-mdb-3582,Trentino trasporti S.p.A.,e1224,Caoria. Ex Bar Cauriol,46.19486,11.680888,bus,4,12,4
+mdb-3582,Trentino trasporti S.p.A.,e1224,Caoria. Ex Bar Cauriol,46.19486,11.680888,bus,4,11,4
 mdb-3582,Trentino trasporti S.p.A.,e1225,Caoria. Ponte Valsorda,46.197166,11.678888,bus,4,6,2
-mdb-3582,Trentino trasporti S.p.A.,e1226,Caoria,46.198014,11.675727,bus,4,12,4
-mdb-3582,Trentino trasporti S.p.A.,e1227,Lausen,46.149482,11.734704,bus,4,16,2
-mdb-3582,Trentino trasporti S.p.A.,e1229,Bivio Prade,46.151489,11.741636,bus,1,12,0
+mdb-3582,Trentino trasporti S.p.A.,e1226,Caoria,46.198014,11.675727,bus,4,11,4
+mdb-3582,Trentino trasporti S.p.A.,e1227,Lausen,46.149482,11.734704,bus,4,15,2
+mdb-3582,Trentino trasporti S.p.A.,e1229,Bivio Prade,46.151489,11.741636,bus,1,11,0
 mdb-3582,Trentino trasporti S.p.A.,e123,Molina di Fiemme. Via Segherie,46.27241,11.424118,bus,2,11,4
-mdb-3582,Trentino trasporti S.p.A.,e1230,Berni,46.156639,11.745887,bus,1,9,0
-mdb-3582,Trentino trasporti S.p.A.,e1231,Prade,46.157317,11.740532,bus,1,9,0
-mdb-3582,Trentino trasporti S.p.A.,e1232,Cicona,46.162909,11.744178,bus,1,9,0
-mdb-3582,Trentino trasporti S.p.A.,e1233,Zortea,46.16272,11.750153,bus,1,9,0
-mdb-3582,Trentino trasporti S.p.A.,e1234,Zortea. Loc. Mureri,46.164875,11.75745,bus,1,9,0
-mdb-3582,Trentino trasporti S.p.A.,e1235,Barbine,46.15784,11.754326,bus,1,9,0
-mdb-3582,Trentino trasporti S.p.A.,e1236,Passo Gobbera. F.Mazuca,46.150303,11.751114,bus,1,9,0
+mdb-3582,Trentino trasporti S.p.A.,e1230,Berni,46.156639,11.745887,bus,1,8,0
+mdb-3582,Trentino trasporti S.p.A.,e1231,Prade,46.157317,11.740532,bus,1,8,0
+mdb-3582,Trentino trasporti S.p.A.,e1232,Cicona,46.162909,11.744178,bus,1,8,0
+mdb-3582,Trentino trasporti S.p.A.,e1233,Zortea,46.16272,11.750153,bus,1,8,0
+mdb-3582,Trentino trasporti S.p.A.,e1234,Zortea. Loc. Mureri,46.164875,11.75745,bus,1,8,0
+mdb-3582,Trentino trasporti S.p.A.,e1235,Barbine,46.15784,11.754326,bus,1,8,0
+mdb-3582,Trentino trasporti S.p.A.,e1236,Passo Gobbera. F.Mazuca,46.150303,11.751114,bus,1,8,0
 mdb-3582,Trentino trasporti S.p.A.,e1237,Passo Gobbera,46.148013,11.756866,bus,1,4,0
-mdb-3582,Trentino trasporti S.p.A.,e1238,Passo Gobbera,46.147634,11.75765,bus,1,5,0
-mdb-3582,Trentino trasporti S.p.A.,e1239,Canal S. Bovo,46.154706,11.733033,bus,4,14,2
+mdb-3582,Trentino trasporti S.p.A.,e1238,Passo Gobbera,46.147634,11.75765,bus,1,4,0
+mdb-3582,Trentino trasporti S.p.A.,e1239,Canal S. Bovo,46.154706,11.733033,bus,4,13,2
 mdb-3582,Trentino trasporti S.p.A.,e124,Grumes,46.221406,11.294187,bus,1,8,3
-mdb-3582,Trentino trasporti S.p.A.,e1240,Caoria. Ponte Valsorda,46.197184,11.678526,bus,3,6,2
+mdb-3582,Trentino trasporti S.p.A.,e1240,Caoria. Ponte Valsorda,46.197184,11.678526,bus,3,5,2
 mdb-3582,Trentino trasporti S.p.A.,e1242,Cavalese. Htl Coronelle,46.294817,11.454257,bus,2,11,4
 mdb-3582,Trentino trasporti S.p.A.,e1243,Daiano. Parco Giochi,46.300108,11.450117,bus,2,5,4
 mdb-3582,Trentino trasporti S.p.A.,e1244,Daiano,46.30088,11.447866,bus,2,12,4
 mdb-3582,Trentino trasporti S.p.A.,e1245,Varena. Pizz. La Cantinetta,46.302823,11.454017,bus,2,19,4
 mdb-3582,Trentino trasporti S.p.A.,e1246,Varena. Alb. Alpino,46.303569,11.456154,bus,2,19,4
 mdb-3582,Trentino trasporti S.p.A.,e1247,Varena,46.305516,11.458112,bus,2,12,4
-mdb-3582,Trentino trasporti S.p.A.,e1248,Trento. Via Valsugana,46.069121,11.136316,bus,6,58,13
+mdb-3582,Trentino trasporti S.p.A.,e1248,Trento. Via Valsugana,46.069121,11.136316,bus,6,57,13
 mdb-3582,Trentino trasporti S.p.A.,e1249,Cirè,46.077707,11.205955,bus,4,53,16
 mdb-3582,Trentino trasporti S.p.A.,e125,Faver,46.18119,11.236667,bus,1,8,3
 mdb-3582,Trentino trasporti S.p.A.,e1250,Roveda. Maso Puech Pote,46.074385,11.287903,bus,1,9,0
@@ -409,24 +409,24 @@ mdb-3582,Trentino trasporti S.p.A.,e1583,Fontanedo,45.979181,10.666826,bus,1,17,
 mdb-3582,Trentino trasporti S.p.A.,e1584,Lardaro,45.96938,10.660892,bus,1,17,8
 mdb-3582,Trentino trasporti S.p.A.,e1585,Forti di Lardaro,45.962752,10.658038,bus,2,18,8
 mdb-3582,Trentino trasporti S.p.A.,e1586,Strada,45.944283,10.642771,bus,2,19,8
-mdb-3582,Trentino trasporti S.p.A.,e1587,Pieve di Bono,45.938969,10.638638,bus,3,21,8
+mdb-3582,Trentino trasporti S.p.A.,e1587,Pieve di Bono,45.938969,10.638638,bus,3,20,8
 mdb-3582,Trentino trasporti S.p.A.,e1588,Agrone,45.954528,10.650078,bus,2,19,8
-mdb-3582,Trentino trasporti S.p.A.,e1589,Pieve di Bono. Tratt.Borel,45.935768,10.639059,bus,3,20,8
-mdb-3582,Trentino trasporti S.p.A.,e1592,Cologna di P.Bono,45.931354,10.637449,bus,3,20,8
-mdb-3582,Trentino trasporti S.p.A.,e1593,Cimego. Centrale Enel,45.924617,10.632708,bus,3,20,8
-mdb-3582,Trentino trasporti S.p.A.,e1594,Ponte Cimego,45.915355,10.621384,bus,3,20,8
-mdb-3582,Trentino trasporti S.p.A.,e1595,Cimego,45.911925,10.6144,bus,3,21,8
-mdb-3582,Trentino trasporti S.p.A.,e1596,Cimego Quartinago,45.91062,10.611835,bus,3,37,16
-mdb-3582,Trentino trasporti S.p.A.,e1597,Cimego-Bar Porte,45.904467,10.608408,bus,2,19,8
-mdb-3582,Trentino trasporti S.p.A.,e1598,Condino. Alb.Condino,45.891405,10.60156,bus,2,19,8
-mdb-3582,Trentino trasporti S.p.A.,e1599,Condino,45.88902,10.59961,bus,2,19,8
-mdb-3582,Trentino trasporti S.p.A.,e16,Cavalese. Autostazione,46.290897,11.46619,bus,10,138,63
-mdb-3582,Trentino trasporti S.p.A.,e1600,Condino. Case Itea,45.884991,10.596494,bus,2,19,8
-mdb-3582,Trentino trasporti S.p.A.,e1601,Condino. Cartiere,45.880387,10.592588,bus,2,19,8
-mdb-3582,Trentino trasporti S.p.A.,e1602,Condino. Carpenteria,45.874622,10.588411,bus,2,19,8
-mdb-3582,Trentino trasporti S.p.A.,e1603,Ca' Rossa. Dfr.Bar Ristoro,45.854843,10.566903,bus,2,19,8
-mdb-3582,Trentino trasporti S.p.A.,e1604,Storo-Hotel Al Melograno,45.850409,10.57488,bus,2,19,8
-mdb-3582,Trentino trasporti S.p.A.,e1605,Storo,45.848807,10.578087,bus,2,5,0
+mdb-3582,Trentino trasporti S.p.A.,e1589,Pieve di Bono. Tratt.Borel,45.935768,10.639059,bus,3,19,8
+mdb-3582,Trentino trasporti S.p.A.,e1592,Cologna di P.Bono,45.931354,10.637449,bus,3,19,8
+mdb-3582,Trentino trasporti S.p.A.,e1593,Cimego. Centrale Enel,45.924617,10.632708,bus,3,19,8
+mdb-3582,Trentino trasporti S.p.A.,e1594,Ponte Cimego,45.915355,10.621384,bus,3,19,8
+mdb-3582,Trentino trasporti S.p.A.,e1595,Cimego,45.911925,10.6144,bus,3,20,8
+mdb-3582,Trentino trasporti S.p.A.,e1596,Cimego Quartinago,45.91062,10.611835,bus,3,36,16
+mdb-3582,Trentino trasporti S.p.A.,e1597,Cimego-Bar Porte,45.904467,10.608408,bus,2,18,8
+mdb-3582,Trentino trasporti S.p.A.,e1598,Condino. Alb.Condino,45.891405,10.60156,bus,2,18,8
+mdb-3582,Trentino trasporti S.p.A.,e1599,Condino,45.88902,10.59961,bus,2,18,8
+mdb-3582,Trentino trasporti S.p.A.,e16,Cavalese. Autostazione,46.290897,11.46619,bus,10,137,63
+mdb-3582,Trentino trasporti S.p.A.,e1600,Condino. Case Itea,45.884991,10.596494,bus,2,18,8
+mdb-3582,Trentino trasporti S.p.A.,e1601,Condino. Cartiere,45.880387,10.592588,bus,2,18,8
+mdb-3582,Trentino trasporti S.p.A.,e1602,Condino. Carpenteria,45.874622,10.588411,bus,2,18,8
+mdb-3582,Trentino trasporti S.p.A.,e1603,Ca' Rossa. Dfr.Bar Ristoro,45.854843,10.566903,bus,2,18,8
+mdb-3582,Trentino trasporti S.p.A.,e1604,Storo-Hotel Al Melograno,45.850409,10.57488,bus,2,18,8
+mdb-3582,Trentino trasporti S.p.A.,e1605,Storo,45.848807,10.578087,bus,2,4,0
 mdb-3582,Trentino trasporti S.p.A.,e1606,Storo-Al Melograno,45.85017,10.575221,bus,2,17,8
 mdb-3582,Trentino trasporti S.p.A.,e1608,Ca' Rossa,45.852439,10.565999,bus,2,18,8
 mdb-3582,Trentino trasporti S.p.A.,e1609,Darzo-Stork Club,45.849191,10.55967,bus,2,18,8
@@ -513,41 +513,41 @@ mdb-3582,Trentino trasporti S.p.A.,e1697,Spera,46.070412,11.508852,bus,2,11,0
 mdb-3582,Trentino trasporti S.p.A.,e1698,Strigno-Loc. Colle,46.067494,11.515868,bus,2,11,0
 mdb-3582,Trentino trasporti S.p.A.,e1699,Samone,46.081222,11.52194,bus,2,16,0
 mdb-3582,Trentino trasporti S.p.A.,e17,Tesero. Giardino Dolomiti,46.292467,11.484689,bus,3,19,10
-mdb-3582,Trentino trasporti S.p.A.,e1700,Riva Del G. Bivio Val Ledro,45.894755,10.842614,bus,4,32,5
-mdb-3582,Trentino trasporti S.p.A.,e1701,Pregasina Bivio,45.864433,10.812753,bus,1,25,5
+mdb-3582,Trentino trasporti S.p.A.,e1700,Riva Del G. Bivio Val Ledro,45.894755,10.842614,bus,4,31,5
+mdb-3582,Trentino trasporti S.p.A.,e1701,Pregasina Bivio,45.864433,10.812753,bus,1,24,5
 mdb-3582,Trentino trasporti S.p.A.,e1702,Pregasina,45.851215,10.824946,bus,1,6,0
 mdb-3582,Trentino trasporti S.p.A.,e1703,Biacesa,45.865049,10.805388,bus,1,10,3
-mdb-3582,Trentino trasporti S.p.A.,e1704,Prè,45.866332,10.788168,bus,2,20,5
+mdb-3582,Trentino trasporti S.p.A.,e1704,Prè,45.866332,10.788168,bus,2,19,5
 mdb-3582,Trentino trasporti S.p.A.,e1705,Barcesino,45.870892,10.781511,bus,1,10,3
 mdb-3582,Trentino trasporti S.p.A.,e1706,Molina di Ledro,45.871761,10.772215,bus,1,10,3
 mdb-3582,Trentino trasporti S.p.A.,e1707,Molina di Ledro-Lago,45.873682,10.766712,bus,1,10,3
 mdb-3582,Trentino trasporti S.p.A.,e1708,Mezzolago,45.881039,10.750446,bus,1,10,3
-mdb-3582,Trentino trasporti S.p.A.,e1709,Pieve di Ledro,45.889221,10.730941,bus,2,21,5
-mdb-3582,Trentino trasporti S.p.A.,e1710,Bezzecca. Vigili Del Fuoco,45.893203,10.723837,bus,2,21,5
-mdb-3582,Trentino trasporti S.p.A.,e1711,Bezzecca. Scuole,45.894713,10.720104,bus,2,21,5
-mdb-3582,Trentino trasporti S.p.A.,e1712,Locca,45.900292,10.72551,bus,1,14,4
-mdb-3582,Trentino trasporti S.p.A.,e1713,Enguiso,45.905794,10.729219,bus,1,14,4
-mdb-3582,Trentino trasporti S.p.A.,e1714,Lenzumo,45.912385,10.726404,bus,1,14,4
-mdb-3582,Trentino trasporti S.p.A.,e1715,Lenzumo-Bar Taverna,45.913164,10.72846,bus,1,14,4
-mdb-3582,Trentino trasporti S.p.A.,e1716,Enguiso,45.906,10.729023,bus,1,14,4
-mdb-3582,Trentino trasporti S.p.A.,e1717,Locca,45.900427,10.725553,bus,1,14,4
-mdb-3582,Trentino trasporti S.p.A.,e1719,Tiarno di Sotto. Bivio,45.893014,10.705842,bus,1,21,5
-mdb-3582,Trentino trasporti S.p.A.,e1721,Tiarno di Sotto,45.893419,10.68673,bus,1,21,5
-mdb-3582,Trentino trasporti S.p.A.,e1722,Tiarno di Sotto. Garage,45.892869,10.680696,bus,2,22,5
+mdb-3582,Trentino trasporti S.p.A.,e1709,Pieve di Ledro,45.889221,10.730941,bus,2,20,5
+mdb-3582,Trentino trasporti S.p.A.,e1710,Bezzecca. Vigili Del Fuoco,45.893203,10.723837,bus,2,20,5
+mdb-3582,Trentino trasporti S.p.A.,e1711,Bezzecca. Scuole,45.894713,10.720104,bus,2,20,5
+mdb-3582,Trentino trasporti S.p.A.,e1712,Locca,45.900292,10.72551,bus,1,13,4
+mdb-3582,Trentino trasporti S.p.A.,e1713,Enguiso,45.905794,10.729219,bus,1,13,4
+mdb-3582,Trentino trasporti S.p.A.,e1714,Lenzumo,45.912385,10.726404,bus,1,13,4
+mdb-3582,Trentino trasporti S.p.A.,e1715,Lenzumo-Bar Taverna,45.913164,10.72846,bus,1,13,4
+mdb-3582,Trentino trasporti S.p.A.,e1716,Enguiso,45.906,10.729023,bus,1,13,4
+mdb-3582,Trentino trasporti S.p.A.,e1717,Locca,45.900427,10.725553,bus,1,13,4
+mdb-3582,Trentino trasporti S.p.A.,e1719,Tiarno di Sotto. Bivio,45.893014,10.705842,bus,1,20,5
+mdb-3582,Trentino trasporti S.p.A.,e1721,Tiarno di Sotto,45.893419,10.68673,bus,1,20,5
+mdb-3582,Trentino trasporti S.p.A.,e1722,Tiarno di Sotto. Garage,45.892869,10.680696,bus,2,21,5
 mdb-3582,Trentino trasporti S.p.A.,e1723,Tiarno di Sopra. Cooperativa,45.891253,10.674897,bus,1,11,3
 mdb-3582,Trentino trasporti S.p.A.,e1724,Tiarno di Sopra,45.889929,10.671905,bus,1,13,3
 mdb-3582,Trentino trasporti S.p.A.,e1725,Tiarno di Sopra. Mariani,45.882517,10.666038,bus,1,5,0
-mdb-3582,Trentino trasporti S.p.A.,e1726,Ampola Agritur,45.875781,10.658551,bus,2,9,0
-mdb-3582,Trentino trasporti S.p.A.,e1727,Tremalzo Bivio,45.86406,10.645286,bus,2,9,0
-mdb-3582,Trentino trasporti S.p.A.,e1728,Storo Strada V.Di Ledro Civ.7,45.846511,10.582364,bus,2,9,0
-mdb-3582,Trentino trasporti S.p.A.,e1729,Tiarno di Sopra-Mariani,45.882639,10.666287,bus,2,4,0
-mdb-3582,Trentino trasporti S.p.A.,e1730,Tiarno di Sopra,45.890019,10.671908,bus,1,12,2
-mdb-3582,Trentino trasporti S.p.A.,e1731,Mezzolago,45.880745,10.750804,bus,2,11,2
-mdb-3582,Trentino trasporti S.p.A.,e1732,Molina di Ledro-Lago,45.873879,10.766534,bus,1,10,2
-mdb-3582,Trentino trasporti S.p.A.,e1733,Molina di Ledro,45.871873,10.771779,bus,2,10,2
-mdb-3582,Trentino trasporti S.p.A.,e1734,Barcesino,45.871071,10.779829,bus,2,10,2
-mdb-3582,Trentino trasporti S.p.A.,e1735,Biacesa,45.864938,10.80495,bus,1,9,2
-mdb-3582,Trentino trasporti S.p.A.,e1736,Tiarno di Sopra-Cooperativa,45.891119,10.674815,bus,1,10,2
+mdb-3582,Trentino trasporti S.p.A.,e1726,Ampola Agritur,45.875781,10.658551,bus,2,8,0
+mdb-3582,Trentino trasporti S.p.A.,e1727,Tremalzo Bivio,45.86406,10.645286,bus,2,8,0
+mdb-3582,Trentino trasporti S.p.A.,e1728,Storo Strada V.Di Ledro Civ.7,45.846511,10.582364,bus,2,8,0
+mdb-3582,Trentino trasporti S.p.A.,e1729,Tiarno di Sopra-Mariani,45.882639,10.666287,bus,2,3,0
+mdb-3582,Trentino trasporti S.p.A.,e1730,Tiarno di Sopra,45.890019,10.671908,bus,1,11,2
+mdb-3582,Trentino trasporti S.p.A.,e1731,Mezzolago,45.880745,10.750804,bus,2,10,2
+mdb-3582,Trentino trasporti S.p.A.,e1732,Molina di Ledro-Lago,45.873879,10.766534,bus,1,9,2
+mdb-3582,Trentino trasporti S.p.A.,e1733,Molina di Ledro,45.871873,10.771779,bus,2,9,2
+mdb-3582,Trentino trasporti S.p.A.,e1734,Barcesino,45.871071,10.779829,bus,2,9,2
+mdb-3582,Trentino trasporti S.p.A.,e1735,Biacesa,45.864938,10.80495,bus,1,8,2
+mdb-3582,Trentino trasporti S.p.A.,e1736,Tiarno di Sopra-Cooperativa,45.891119,10.674815,bus,1,9,2
 mdb-3582,Trentino trasporti S.p.A.,e1737,Padergnone. Bivio,46.060261,10.992515,bus,2,29,6
 mdb-3582,Trentino trasporti S.p.A.,e1738,Calavino,46.045571,10.98281,bus,2,34,6
 mdb-3582,Trentino trasporti S.p.A.,e1739,Calavino. Via Battisti,46.04142,10.982351,bus,2,34,6
@@ -686,7 +686,7 @@ mdb-3582,Trentino trasporti S.p.A.,e1896,Lizzana-Rovercenter,45.864519,11.029205
 mdb-3582,Trentino trasporti S.p.A.,e1897,Marco-Lavini,45.853419,11.014571,bus,4,14,3
 mdb-3582,Trentino trasporti S.p.A.,e1898,Marco-Officina,45.843877,11.008603,bus,4,14,3
 mdb-3582,Trentino trasporti S.p.A.,e1899,Marco,45.84183,11.007727,bus,4,14,3
-mdb-3582,Trentino trasporti S.p.A.,e19,Tesero. Piazza Battisti,46.288879,11.510906,bus,3,47,20
+mdb-3582,Trentino trasporti S.p.A.,e19,Tesero. Piazza Battisti,46.288879,11.510906,bus,3,46,20
 mdb-3582,Trentino trasporti S.p.A.,e1900,Marco-Via Varini,45.836853,11.010999,bus,4,14,3
 mdb-3582,Trentino trasporti S.p.A.,e1901,Marco-Zona Ind.Le,45.825549,11.01072,bus,4,15,3
 mdb-3582,Trentino trasporti S.p.A.,e1902,Serravalle,45.809259,11.014915,bus,4,20,3
@@ -899,7 +899,7 @@ mdb-3582,Trentino trasporti S.p.A.,e2232,Transacqua. Isolabella,46.175239,11.831
 mdb-3582,Trentino trasporti S.p.A.,e2234,Tonadico. 3 Ponti,46.179987,11.837944,bus,4,6,0
 mdb-3582,Trentino trasporti S.p.A.,e2236,S.Caterina di Pergine,46.017256,11.227009,bus,1,8,0
 mdb-3582,Trentino trasporti S.p.A.,e2238,Torbole,45.871537,10.875033,bus,2,18,8
-mdb-3582,Trentino trasporti S.p.A.,e2241,Rocce Rosse,46.031915,11.045705,bus,1,8,4
+mdb-3582,Trentino trasporti S.p.A.,e2241,Rocce Rosse,46.031915,11.045705,bus,1,8,6
 mdb-3582,Trentino trasporti S.p.A.,e2242,Rovereto. C.Rosmini Pt,45.891069,11.041275,bus,1,1,0
 mdb-3582,Trentino trasporti S.p.A.,e2243,Rovereto. Via Vannetti,45.890246,11.035596,bus,1,1,0
 mdb-3582,Trentino trasporti S.p.A.,e2244,Rovereto. Rosmini-Monumento,45.890843,11.043031,bus,5,14,0
@@ -910,7 +910,7 @@ mdb-3582,Trentino trasporti S.p.A.,e2250,Arco. Via S.Caterina,45.912518,10.87550
 mdb-3582,Trentino trasporti S.p.A.,e2252,Hacleri,46.12446,11.339729,bus,1,11,0
 mdb-3582,Trentino trasporti S.p.A.,e2253,Calvola,45.92649,10.831528,bus,1,5,0
 mdb-3582,Trentino trasporti S.p.A.,e2254,Aldeno-Maso Canova,45.964223,11.092594,bus,2,14,0
-mdb-3582,Trentino trasporti S.p.A.,e2255,Valmesta. Bivio Dismoni,46.222621,11.809215,bus,4,9,7
+mdb-3582,Trentino trasporti S.p.A.,e2255,Valmesta. Bivio Dismoni,46.222621,11.809215,bus,4,8,7
 mdb-3582,Trentino trasporti S.p.A.,e2256,Strigno-Via Roma,46.063335,11.523673,bus,3,37,6
 mdb-3582,Trentino trasporti S.p.A.,e2257,Roncogno. Maso Raot,46.067441,11.20997,bus,1,17,0
 mdb-3582,Trentino trasporti S.p.A.,e2258,Zivignago. Al Ponte,46.072254,11.261132,bus,3,26,0
@@ -920,7 +920,7 @@ mdb-3582,Trentino trasporti S.p.A.,e2261,Zava,46.042113,11.251014,bus,1,2,0
 mdb-3582,Trentino trasporti S.p.A.,e2263,Masetti. Paese,46.051335,11.248907,bus,1,2,0
 mdb-3582,Trentino trasporti S.p.A.,e2264,Ss12 S.Ilario/Via Stroperi,45.912456,11.043863,bus,2,32,9
 mdb-3582,Trentino trasporti S.p.A.,e2265,Terlago. Centro Sportivo,46.08896,11.047684,bus,2,30,1
-mdb-3582,Trentino trasporti S.p.A.,e2266,Vason-Sp85 Al Km 17,46.042742,11.061769,bus,1,9,4
+mdb-3582,Trentino trasporti S.p.A.,e2266,Vason-Sp85 Al Km 17,46.042742,11.061769,bus,1,9,6
 mdb-3582,Trentino trasporti S.p.A.,e2267,Terlago. Via Fies,46.099088,11.042561,bus,3,39,5
 mdb-3582,Trentino trasporti S.p.A.,e2268,M. Terlago. Boccari,46.107772,11.033513,bus,3,37,5
 mdb-3582,Trentino trasporti S.p.A.,e2269,S.Antonio di Mav.-Loc. Pozze,46.184054,10.776845,bus,2,15,9
@@ -931,9 +931,9 @@ mdb-3582,Trentino trasporti S.p.A.,e2278,Vigo Cavedine Sp84,45.977989,10.976705,
 mdb-3582,Trentino trasporti S.p.A.,e2279,Luch. Bivio Con Via Del Ponte,45.969281,10.968596,bus,3,22,2
 mdb-3582,Trentino trasporti S.p.A.,e2280,Baselga Del Bondone,46.078318,11.04692,bus,1,9,0
 mdb-3582,Trentino trasporti S.p.A.,e2281,Besenello. Posta Vecchia,45.951254,11.108,bus,1,22,7
-mdb-3582,Trentino trasporti S.p.A.,e2286,Enguiso Via Del Bo' Civ. 2,45.909556,10.72893,bus,1,14,4
-mdb-3582,Trentino trasporti S.p.A.,e2287,Bezzecca. Eurospin,45.895356,10.715057,bus,1,21,5
-mdb-3582,Trentino trasporti S.p.A.,e2288,Tiarno di Sotto Loc. Degara,45.892988,10.690919,bus,1,21,5
+mdb-3582,Trentino trasporti S.p.A.,e2286,Enguiso Via Del Bo' Civ. 2,45.909556,10.72893,bus,1,13,4
+mdb-3582,Trentino trasporti S.p.A.,e2287,Bezzecca. Eurospin,45.895356,10.715057,bus,1,20,5
+mdb-3582,Trentino trasporti S.p.A.,e2288,Tiarno di Sotto Loc. Degara,45.892988,10.690919,bus,1,20,5
 mdb-3582,Trentino trasporti S.p.A.,e2289,Lodrone-Hotel Castel Lodrone,45.830812,10.539371,bus,2,18,8
 mdb-3582,Trentino trasporti S.p.A.,e2290,"Ragoli ""Croce""",46.054689,10.781687,bus,1,5,0
 mdb-3582,Trentino trasporti S.p.A.,e2291,Bersone-Capolinea,45.946321,10.632473,bus,2,5,0
@@ -992,7 +992,7 @@ mdb-3582,Trentino trasporti S.p.A.,e2353,Costa di Cimone,45.978263,11.060239,bus
 mdb-3582,Trentino trasporti S.p.A.,e2354,Finestrella,45.980687,11.061052,bus,1,7,0
 mdb-3582,Trentino trasporti S.p.A.,e2355,Pietra di Cimone,45.981135,11.063689,bus,1,7,0
 mdb-3582,Trentino trasporti S.p.A.,e2356,Guardia di Folgaria,45.907383,11.132641,bus,1,2,0
-mdb-3582,Trentino trasporti S.p.A.,e2357,Fiera di P. Via Roma 75,46.182359,11.831562,bus,6,16,7
+mdb-3582,Trentino trasporti S.p.A.,e2357,Fiera di P. Via Roma 75,46.182359,11.831562,bus,6,15,7
 mdb-3582,Trentino trasporti S.p.A.,e2358,Regnana. Via Dei Tamagi,46.158145,11.303489,bus,1,6,0
 mdb-3582,Trentino trasporti S.p.A.,e2359,Pieve Tesino Vigili Del Fuoco,46.066276,11.616181,bus,2,23,6
 mdb-3582,Trentino trasporti S.p.A.,e2362,Levico T.-Inc. Via Delle Alte,46.017561,11.341845,bus,1,34,9
@@ -1097,7 +1097,7 @@ mdb-3582,Trentino trasporti S.p.A.,e2478,Cogolo,46.351465,10.693232,bus,1,21,16
 mdb-3582,Trentino trasporti S.p.A.,e2479,Peio. Campeggio V.Di Sole,46.356722,10.679109,bus,1,19,16
 mdb-3582,Trentino trasporti S.p.A.,e2480,Peio-Fonti,46.355635,10.662971,bus,1,19,16
 mdb-3582,Trentino trasporti S.p.A.,e2481,Peio,46.363724,10.675411,bus,1,19,16
-mdb-3582,Trentino trasporti S.p.A.,e25,Predazzo. Autostazione,46.309522,11.604922,bus,3,39,20
+mdb-3582,Trentino trasporti S.p.A.,e25,Predazzo. Autostazione,46.309522,11.604922,bus,3,38,20
 mdb-3582,Trentino trasporti S.p.A.,e2511,Mezzolombardo,46.213452,11.093439,bus,6,102,26
 mdb-3582,Trentino trasporti S.p.A.,e2512,Mezzocorona. Borgata,46.214949,11.11869,bus,3,30,0
 mdb-3582,Trentino trasporti S.p.A.,e2513,Mezzocorona-Staz.Fs,46.20757,11.128288,bus,5,82,21
@@ -1358,8 +1358,8 @@ mdb-3582,Trentino trasporti S.p.A.,e2813,Grumes. Via Fontanelle,46.219673,11.293
 mdb-3582,Trentino trasporti S.p.A.,e2814,Capriana. Loc. Miravalle,46.261788,11.343106,bus,2,18,4
 mdb-3582,Trentino trasporti S.p.A.,e2816,Daiano-Ss620 Bivio Per Daiano,46.299756,11.452592,bus,2,12,4
 mdb-3582,Trentino trasporti S.p.A.,e2817,Canal S.Bovo. Loc. Giaroni,46.161769,11.714304,bus,2,8,0
-mdb-3582,Trentino trasporti S.p.A.,e2819,S.Martino di C. Mtl Taufer,46.252811,11.802532,bus,4,9,7
-mdb-3582,Trentino trasporti S.p.A.,e2820,Sardagna-Rotatoria,46.065665,11.095491,bus,1,19,5
+mdb-3582,Trentino trasporti S.p.A.,e2819,S.Martino di C. Mtl Taufer,46.252811,11.802532,bus,4,8,7
+mdb-3582,Trentino trasporti S.p.A.,e2820,Sardagna-Rotatoria,46.065665,11.095491,bus,1,19,7
 mdb-3582,Trentino trasporti S.p.A.,e2825,Folgaria. P.Le N.Unite,45.913942,11.170209,bus,2,39,2
 mdb-3582,Trentino trasporti S.p.A.,e2827,Mezzomonte. Az. Agricola,45.919873,11.141606,bus,1,14,2
 mdb-3582,Trentino trasporti S.p.A.,e2828,Costa. Via Maffei,45.920588,11.193238,bus,1,15,2
@@ -1397,7 +1397,7 @@ mdb-3582,Trentino trasporti S.p.A.,e3109,Trento. Bellevue,46.053215,11.136439,bu
 mdb-3582,Trentino trasporti S.p.A.,e3122,Piazzo di Segonzano,46.182087,11.252862,bus,1,5,0
 mdb-3582,Trentino trasporti S.p.A.,e3124,Rovereto. Via Zeni,45.89048,11.032626,bus,2,2,0
 mdb-3582,Trentino trasporti S.p.A.,e3134,Molina di Ledro-Sc.Elementare,45.870839,10.774515,bus,1,1,0
-mdb-3582,Trentino trasporti S.p.A.,e3138,Bezzecca. Via Lamarmora,45.897421,10.720161,bus,1,14,4
+mdb-3582,Trentino trasporti S.p.A.,e3138,Bezzecca. Via Lamarmora,45.897421,10.720161,bus,1,13,4
 mdb-3582,Trentino trasporti S.p.A.,e3141,Enguiso-Scuola Elementare,45.904427,10.729467,bus,1,1,0
 mdb-3582,Trentino trasporti S.p.A.,e3149,Tiarno di Sopra-Sc. Elem.,45.888919,10.670415,bus,1,1,0
 mdb-3582,Trentino trasporti S.p.A.,e3154,Pranzo,45.922617,10.818156,bus,3,11,0
@@ -1435,7 +1435,7 @@ mdb-3582,Trentino trasporti S.p.A.,e3555,Parlo,46.180635,11.251649,bus,1,5,0
 mdb-3582,Trentino trasporti S.p.A.,e3558,Roncafort,46.101276,11.101576,bus,1,1,0
 mdb-3582,Trentino trasporti S.p.A.,e3576,Baselga di Pinè-Sc.Medie,46.128336,11.244235,bus,1,1,0
 mdb-3582,Trentino trasporti S.p.A.,e3597,Pergine V. Bivio Via Industria,46.069438,11.237759,bus,1,2,0
-mdb-3582,Trentino trasporti S.p.A.,e36,Soraga,46.396751,11.669549,bus,2,32,20
+mdb-3582,Trentino trasporti S.p.A.,e36,Soraga,46.396751,11.669549,bus,2,31,20
 mdb-3582,Trentino trasporti S.p.A.,e3606,Pergine V.-Scuole Andreatta,46.068639,11.245421,bus,2,5,0
 mdb-3582,Trentino trasporti S.p.A.,e3608,Pergine V.-Sc.Milani,46.064986,11.238484,bus,1,1,0
 mdb-3582,Trentino trasporti S.p.A.,e3610,Perg.-Sc. Rodari,46.06272,11.241612,bus,2,2,0
@@ -1445,7 +1445,7 @@ mdb-3582,Trentino trasporti S.p.A.,e3645,Levico T. Ex Scuole Medie,46.009371,11.
 mdb-3582,Trentino trasporti S.p.A.,e3655,Marter. Via Nazionale 24,46.037114,11.398463,bus,2,35,10
 mdb-3582,Trentino trasporti S.p.A.,e3666,Madice-Loc. Maton Civ. 1,46.020909,10.826259,bus,1,5,0
 mdb-3582,Trentino trasporti S.p.A.,e3696,Castelnuovo Zona Industriale,46.052406,11.50293,bus,3,9,0
-mdb-3582,Trentino trasporti S.p.A.,e37,Vigo di Fassa. Pont De Pant,46.421412,11.676427,bus,1,17,10
+mdb-3582,Trentino trasporti S.p.A.,e37,Vigo di Fassa. Pont De Pant,46.421412,11.676427,bus,1,15,10
 mdb-3582,Trentino trasporti S.p.A.,e3719,Carpanè,45.860001,11.66086,bus,1,6,2
 mdb-3582,Trentino trasporti S.p.A.,e3720,Solagna,45.813809,11.71891,bus,1,6,2
 mdb-3582,Trentino trasporti S.p.A.,e3721,Bassano Del Grappa,45.766527,11.741111,bus,1,6,2
@@ -1488,12 +1488,12 @@ mdb-3582,Trentino trasporti S.p.A.,e3958,Aste Basse,45.79032,11.096299,bus,2,9,0
 mdb-3582,Trentino trasporti S.p.A.,e3959,Tesero. Via Roma,46.288824,11.504362,bus,3,19,10
 mdb-3582,Trentino trasporti S.p.A.,e3960,Trento. Via Guardini,46.091633,11.119294,bus,2,3,0
 mdb-3582,Trentino trasporti S.p.A.,e3965,Predazzo. Scuole Medie,46.31167,11.599322,bus,1,2,0
-mdb-3582,Trentino trasporti S.p.A.,e3967,Trento. Cavalcavia S.Lorenzo,46.070257,11.117333,bus,2,9,3
+mdb-3582,Trentino trasporti S.p.A.,e3967,Trento. Cavalcavia S.Lorenzo,46.070257,11.117333,bus,2,9,4
 mdb-3582,Trentino trasporti S.p.A.,e3969,Pietramurata-Stab.Mecc.Sarca,46.025811,10.944801,bus,1,9,4
 mdb-3582,Trentino trasporti S.p.A.,e3970,Torcegno. Maso Mocchi,46.073768,11.444563,bus,1,1,0
 mdb-3582,Trentino trasporti S.p.A.,e3971,Vezzano. Sud,46.076071,10.996887,bus,5,41,10
 mdb-3582,Trentino trasporti S.p.A.,e3972,Moncovo-Paese,46.26033,11.062998,bus,1,4,0
-mdb-3582,Trentino trasporti S.p.A.,e3974,Trento. Via Sardagna Civ. 9,46.072036,11.09947,bus,1,19,5
+mdb-3582,Trentino trasporti S.p.A.,e3974,Trento. Via Sardagna Civ. 9,46.072036,11.09947,bus,1,19,7
 mdb-3582,Trentino trasporti S.p.A.,e3981,Primolano. Albergo Valsugana,45.965693,11.700897,bus,1,8,0
 mdb-3582,Trentino trasporti S.p.A.,e3982,S.Margherita-Via Trento,45.793803,11.022972,bus,3,14,3
 mdb-3582,Trentino trasporti S.p.A.,e3995,Pomarolo-Via Rovereto,45.923522,11.041612,bus,1,4,0
@@ -1506,21 +1506,21 @@ mdb-3582,Trentino trasporti S.p.A.,e4003,Romeno-Civ. 38,46.399288,11.127018,bus,
 mdb-3582,Trentino trasporti S.p.A.,e4004,Romeno-Caseificio,46.401119,11.128715,bus,1,25,8
 mdb-3582,Trentino trasporti S.p.A.,e4007,Cavareno-Centro Commerciale,46.412957,11.139651,bus,1,31,9
 mdb-3582,Trentino trasporti S.p.A.,e4009,Cimego-Albergo Aurora,45.912808,10.619454,bus,2,17,8
-mdb-3582,Trentino trasporti S.p.A.,e4010,Zortea. Masi di Mezzo,46.163851,11.747295,bus,1,9,0
+mdb-3582,Trentino trasporti S.p.A.,e4010,Zortea. Masi di Mezzo,46.163851,11.747295,bus,1,8,0
 mdb-3582,Trentino trasporti S.p.A.,e4011,Agnedo-Strada Statale,46.048315,11.529295,bus,1,1,1
 mdb-3582,Trentino trasporti S.p.A.,e4013,Cavedago-Albergo Olisamir,46.185905,11.032959,bus,1,16,6
 mdb-3582,Trentino trasporti S.p.A.,e4014,Raut-Sp 203 Civ. 1,46.257035,11.071477,bus,1,2,0
 mdb-3582,Trentino trasporti S.p.A.,e4016,Raut-Sp 203 Dif. Civ. 1,46.257013,11.071696,bus,1,4,0
 mdb-3582,Trentino trasporti S.p.A.,e4018,Sarnonico-Agip,46.42692,11.141863,bus,1,33,9
 mdb-3582,Trentino trasporti S.p.A.,e4019,S.Floriano,46.283386,11.240007,bus,1,1,1
-mdb-3582,Trentino trasporti S.p.A.,e4020,Vaneze. Sp 85 Civ. 20,46.05211,11.0733,bus,1,9,4
+mdb-3582,Trentino trasporti S.p.A.,e4020,Vaneze. Sp 85 Civ. 20,46.05211,11.0733,bus,1,9,6
 mdb-3582,Trentino trasporti S.p.A.,e4021,Lisignago. Campo Sportivo,46.158862,11.19201,bus,2,21,5
 mdb-3582,Trentino trasporti S.p.A.,e4024,Masi D'avio Ss.12 Civ. 2,45.719509,10.940405,bus,3,14,5
 mdb-3582,Trentino trasporti S.p.A.,e4026,Truzzi-Trattoria,46.238819,11.062502,bus,1,1,0
 mdb-3582,Trentino trasporti S.p.A.,e4027,Ravazzone. Via Del Dazio,45.863118,10.997375,bus,5,34,8
 mdb-3582,Trentino trasporti S.p.A.,e4028,Viarago. Via Vinciguerra 33,46.080591,11.264621,bus,2,23,0
 mdb-3582,Trentino trasporti S.p.A.,e4029,Loc. Cazzanelli di Cornè,45.805462,10.97911,bus,3,10,0
-mdb-3582,Trentino trasporti S.p.A.,e4030,Pieve di Ledro. Via Nuova,45.890615,10.727427,bus,2,21,5
+mdb-3582,Trentino trasporti S.p.A.,e4030,Pieve di Ledro. Via Nuova,45.890615,10.727427,bus,2,20,5
 mdb-3582,Trentino trasporti S.p.A.,e4032,Mezzolombardo Corso Del Popolo,46.214319,11.091535,bus,1,1,0
 mdb-3582,Trentino trasporti S.p.A.,e4037,Ss 12 Canova,46.098981,11.111782,bus,1,1,0
 mdb-3582,Trentino trasporti S.p.A.,e4038,Arco. Foro Boario,45.918455,10.888309,bus,5,85,37
@@ -1563,9 +1563,9 @@ mdb-3582,Trentino trasporti S.p.A.,e4148,Cornè Bivio Per Saccone,45.810266,10.9
 mdb-3582,Trentino trasporti S.p.A.,e4149,Storo. Casa di Riposo,45.84847,10.574439,bus,1,33,16
 mdb-3582,Trentino trasporti S.p.A.,e4153,Lausen. Bar Lagorai,46.148566,11.735008,bus,4,16,4
 mdb-3582,Trentino trasporti S.p.A.,e4154,Pergine V. Intermodale,46.063361,11.231385,bus,19,245,20
-mdb-3582,Trentino trasporti S.p.A.,e4155,Feltre. Pasquer,46.021087,11.919113,bus,4,17,7
+mdb-3582,Trentino trasporti S.p.A.,e4155,Feltre. Pasquer,46.021087,11.919113,bus,4,16,7
 mdb-3582,Trentino trasporti S.p.A.,e4156,S.Francesco. Maso Prigheli,46.105439,11.314602,bus,1,11,0
-mdb-3582,Trentino trasporti S.p.A.,e4163,Candriai-Sp 85 Km. 9.4,46.062236,11.079691,bus,1,9,4
+mdb-3582,Trentino trasporti S.p.A.,e4163,Candriai-Sp 85 Km. 9.4,46.062236,11.079691,bus,1,9,6
 mdb-3582,Trentino trasporti S.p.A.,e4164,Zivignago. Paese,46.066738,11.255119,bus,1,16,0
 mdb-3582,Trentino trasporti S.p.A.,e4165,Molina di Fiemme. Via Cembra47,46.26851,11.410242,bus,2,26,8
 mdb-3582,Trentino trasporti S.p.A.,e4167,S.Antonio.Di Mav. Maso Mistrin,46.193116,10.792494,bus,2,15,9
@@ -1638,7 +1638,7 @@ mdb-3582,Trentino trasporti S.p.A.,e4288,Mezzolombardo. Prema,46.202919,11.09851
 mdb-3582,Trentino trasporti S.p.A.,e4289,"M.Bardo""Colonna Vasellame""",46.200361,11.100582,bus,1,1,0
 mdb-3582,Trentino trasporti S.p.A.,e4290,Nave San Rocco. Municipio,46.16682,11.107207,bus,1,2,0
 mdb-3582,Trentino trasporti S.p.A.,e4291,Samone-S.P. 39 Al Km 1.4,46.079477,11.523477,bus,2,8,0
-mdb-3582,Trentino trasporti S.p.A.,e4292,Canal S.Bovo. Al Lago,46.167105,11.710149,bus,4,12,4
+mdb-3582,Trentino trasporti S.p.A.,e4292,Canal S.Bovo. Al Lago,46.167105,11.710149,bus,4,11,4
 mdb-3582,Trentino trasporti S.p.A.,e4293,Tonadico. Madonna Della Luce,46.186459,11.850406,bus,2,6,0
 mdb-3582,Trentino trasporti S.p.A.,e4295,Siror. Bivio Loc. Zocaril,46.204417,11.81854,bus,1,2,1
 mdb-3582,Trentino trasporti S.p.A.,e4297,Palu' Del F. Loc.Tolar Civ.70,46.129215,11.355261,bus,2,4,0
@@ -1651,8 +1651,8 @@ mdb-3582,Trentino trasporti S.p.A.,e4307,Merlonga,46.349288,11.110741,bus,1,4,1
 mdb-3582,Trentino trasporti S.p.A.,e4308,Smarano. Via Schwarz,46.345071,11.111488,bus,1,4,1
 mdb-3582,Trentino trasporti S.p.A.,e4309,Ruffre'. Cimitero,46.414688,11.180434,bus,1,12,4
 mdb-3582,Trentino trasporti S.p.A.,e4310,Preore-Loc. Molina,46.047773,10.764532,bus,2,21,8
-mdb-3582,Trentino trasporti S.p.A.,e4311,Condino. Loc. Mon,45.865413,10.578113,bus,2,19,8
-mdb-3582,Trentino trasporti S.p.A.,e4312,Vigo di Fassa Museo Ladino,46.423147,11.679961,bus,1,16,10
+mdb-3582,Trentino trasporti S.p.A.,e4311,Condino. Loc. Mon,45.865413,10.578113,bus,2,18,8
+mdb-3582,Trentino trasporti S.p.A.,e4312,Vigo di Fassa Museo Ladino,46.423147,11.679961,bus,1,15,10
 mdb-3582,Trentino trasporti S.p.A.,e4314,Pra Da Lac,45.894612,10.962038,bus,1,5,0
 mdb-3582,Trentino trasporti S.p.A.,e4319,Sarnonico-Sc. Elementari,46.419829,11.138397,bus,1,1,0
 mdb-3582,Trentino trasporti S.p.A.,e4324,Calceranica. Staz. Fs,46.007271,11.240533,bus,1,4,1
@@ -1675,7 +1675,7 @@ mdb-3582,Trentino trasporti S.p.A.,e4350,Virti-Bar Giardino,45.941443,11.232602,
 mdb-3582,Trentino trasporti S.p.A.,e4351,Cela-Aguai-Paese,46.301239,11.404066,bus,1,3,0
 mdb-3582,Trentino trasporti S.p.A.,e4363,Spini. Delta Informatica,46.118121,11.103692,bus,1,1,0
 mdb-3582,Trentino trasporti S.p.A.,e4373,Pergine V. Via Marconi 195,46.06762,11.250112,bus,2,8,0
-mdb-3582,Trentino trasporti S.p.A.,e4376,Lenzumo Via U.D'italia 2,45.909331,10.726551,bus,1,14,4
+mdb-3582,Trentino trasporti S.p.A.,e4376,Lenzumo Via U.D'italia 2,45.909331,10.726551,bus,1,13,4
 mdb-3582,Trentino trasporti S.p.A.,e4379,Serravalle Via G.Cantore 21,45.806513,11.017319,bus,3,14,3
 mdb-3582,Trentino trasporti S.p.A.,e4381,Predazzo. Via Fiamme Gialle,46.302856,11.592329,bus,2,16,10
 mdb-3582,Trentino trasporti S.p.A.,e4383,S.Michele. Sp 58 Convitto,46.195559,11.134835,bus,1,15,0
@@ -1695,10 +1695,10 @@ mdb-3582,Trentino trasporti S.p.A.,e4411,Egna. Parcheggio Rio Trodena,46.320854,
 mdb-3582,Trentino trasporti S.p.A.,e4412,Moscheri Civ. 23/B,45.872263,11.071663,bus,1,17,4
 mdb-3582,Trentino trasporti S.p.A.,e4413,Castello di Fiemme. Via Roma,46.285239,11.438516,bus,6,60,40
 mdb-3582,Trentino trasporti S.p.A.,e4415,Cazzano Via Degasperi/Peluso,45.819169,10.967005,bus,1,1,0
-mdb-3582,Trentino trasporti S.p.A.,e4417,Vigo di Fassa. Strada Neva,46.418313,11.676939,bus,1,17,10
+mdb-3582,Trentino trasporti S.p.A.,e4417,Vigo di Fassa. Strada Neva,46.418313,11.676939,bus,1,15,10
 mdb-3582,Trentino trasporti S.p.A.,e4418,Biacesa-Via Nuova,45.865719,10.805985,bus,1,1,0
 mdb-3582,Trentino trasporti S.p.A.,e4426,Rovere'. Trentinalatte,46.252439,11.184666,bus,1,15,0
-mdb-3582,Trentino trasporti S.p.A.,e4432,Cicona. Albergo Cima D'asta,46.160806,11.744048,bus,1,9,0
+mdb-3582,Trentino trasporti S.p.A.,e4432,Cicona. Albergo Cima D'asta,46.160806,11.744048,bus,1,8,0
 mdb-3582,Trentino trasporti S.p.A.,e4434,Rovere. Campo Sportivo,46.248809,11.180106,bus,1,8,0
 mdb-3582,Trentino trasporti S.p.A.,e4436,Comano-Maso Maserac,46.018853,10.877558,bus,1,1,0
 mdb-3582,Trentino trasporti S.p.A.,e4437,Pera. Impianti Vaiolet,46.438715,11.69308,bus,2,16,10
@@ -1816,7 +1816,7 @@ mdb-3582,Trentino trasporti S.p.A.,e4829,Anfo-Locanda Loc. S.Antonio,45.799371,1
 mdb-3582,Trentino trasporti S.p.A.,e4830,"Loc. San Giacomo""Pizzeria""",45.80893,10.509783,bus,1,4,5
 mdb-3582,Trentino trasporti S.p.A.,e4831,Ponte Caffaro. Via Caduti,45.819868,10.524535,bus,1,4,5
 mdb-3582,Trentino trasporti S.p.A.,e4832,Ponte Caffaro. Via Caduti 214,45.825013,10.53016,bus,1,4,5
-mdb-3582,Trentino trasporti S.p.A.,e4834,Vaneze. Via Del Lavachel,46.055447,11.072391,bus,1,9,4
+mdb-3582,Trentino trasporti S.p.A.,e4834,Vaneze. Via Del Lavachel,46.055447,11.072391,bus,1,9,6
 mdb-3582,Trentino trasporti S.p.A.,e4835,Loc. San Giacomo,45.813052,10.515906,bus,1,4,5
 mdb-3582,Trentino trasporti S.p.A.,e4844,Taio Via Roma. 59 E 62,46.317107,11.06921,bus,1,2,0
 mdb-3582,Trentino trasporti S.p.A.,e4845,Taio Via Roma. 122,46.315062,11.069834,bus,2,3,0
@@ -1860,8 +1860,8 @@ mdb-3582,Trentino trasporti S.p.A.,e4925,Bivio Costa di Terragnolo,45.880854,11.
 mdb-3582,Trentino trasporti S.p.A.,e4926,Roverè Della Luna,46.248576,11.167963,bus,1,7,0
 mdb-3582,Trentino trasporti S.p.A.,e4927,Stedileri-Di Fronte Civ. 7,45.872788,11.165591,bus,1,2,0
 mdb-3582,Trentino trasporti S.p.A.,e4939,Nago. Bivio Z.A.I. Mala,45.877839,10.898896,bus,1,17,8
-mdb-3582,Trentino trasporti S.p.A.,e4941,Imer. Via Nazionale 144,46.149776,11.791401,bus,6,22,9
-mdb-3582,Trentino trasporti S.p.A.,e4942,Cicona. Sp Km 2.4,46.160324,11.740889,bus,1,9,0
+mdb-3582,Trentino trasporti S.p.A.,e4941,Imer. Via Nazionale 144,46.149776,11.791401,bus,6,21,9
+mdb-3582,Trentino trasporti S.p.A.,e4942,Cicona. Sp Km 2.4,46.160324,11.740889,bus,1,8,0
 mdb-3582,Trentino trasporti S.p.A.,e4951,Romagnano-Maso Bozza,45.997977,11.10156,bus,2,39,5
 mdb-3582,Trentino trasporti S.p.A.,e4953,Ca' Rossa. Bar Ristoro,45.854603,10.567038,bus,2,36,16
 mdb-3582,Trentino trasporti S.p.A.,e4954,Sopramonte. Via Belina,46.072241,11.06301,bus,1,4,0
@@ -1888,17 +1888,17 @@ mdb-3582,Trentino trasporti S.p.A.,e5010,Morganti-Maso Romina,45.930746,11.22403
 mdb-3582,Trentino trasporti S.p.A.,e5013,Ponzolotti,45.73878,11.070717,bus,1,8,0
 mdb-3582,Trentino trasporti S.p.A.,e5014,Revedea. Sp 79 Civ. 18,46.152755,11.74761,bus,1,2,0
 mdb-3582,Trentino trasporti S.p.A.,e5018,Vigolo Baselga-Paese,46.081576,11.044889,bus,1,5,0
-mdb-3582,Trentino trasporti S.p.A.,e5025,Sardagna Civ.20,46.073125,11.093575,bus,1,19,5
+mdb-3582,Trentino trasporti S.p.A.,e5025,Sardagna Civ.20,46.073125,11.093575,bus,1,19,7
 mdb-3582,Trentino trasporti S.p.A.,e5035,Noriglio Loc. Masi Brenta,45.878437,11.084032,bus,1,12,0
 mdb-3582,Trentino trasporti S.p.A.,e5037,Calceranica. C.So Alpini,46.001501,11.245595,bus,1,11,5
 mdb-3582,Trentino trasporti S.p.A.,e5038,Levico T. Fraz. Campiello,46.018806,11.353073,bus,1,15,4
 mdb-3582,Trentino trasporti S.p.A.,e5043,M.Campiglio. Loc.Paluac,46.205362,10.813257,bus,2,15,9
-mdb-3582,Trentino trasporti S.p.A.,e5049,Rocce Rosse-Nuovi Golfi,46.032921,11.049851,bus,1,8,4
+mdb-3582,Trentino trasporti S.p.A.,e5049,Rocce Rosse-Nuovi Golfi,46.032921,11.049851,bus,1,8,6
 mdb-3582,Trentino trasporti S.p.A.,e5050,Passo Cereda. Civ 9,46.192639,11.902736,bus,1,10,0
 mdb-3582,Trentino trasporti S.p.A.,e5051,Samoclevo. Bivio,46.365038,10.937464,bus,1,2,0
 mdb-3582,Trentino trasporti S.p.A.,e5053,Termon Nord,46.270225,11.036673,bus,1,15,7
 mdb-3582,Trentino trasporti S.p.A.,e5055,"Ragoli ""Macelleria""",46.051813,10.775661,bus,1,7,0
-mdb-3582,Trentino trasporti S.p.A.,e5056,Ziano di Fiemme,46.286803,11.559847,bus,1,18,10
+mdb-3582,Trentino trasporti S.p.A.,e5056,Ziano di Fiemme,46.286803,11.559847,bus,1,17,10
 mdb-3582,Trentino trasporti S.p.A.,e5057,"Ragoli ""Croce""",46.054826,10.781588,bus,1,5,0
 mdb-3582,Trentino trasporti S.p.A.,e5059,Male' Hotel Michela,46.355829,10.912357,bus,1,2,0
 mdb-3582,Trentino trasporti S.p.A.,e5060,Villini Dell'alpe Via Bolzano,46.418562,11.189165,bus,1,3,0
@@ -1943,10 +1943,10 @@ mdb-3582,Trentino trasporti S.p.A.,e5147,Portolo Via San Tomaso,46.305005,11.056
 mdb-3582,Trentino trasporti S.p.A.,e5150,Campitello. Htl Salvan,46.474288,11.738371,bus,2,16,10
 mdb-3582,Trentino trasporti S.p.A.,e5162,Cire' Via Al Dos De La Roda 12,46.074602,11.211547,bus,3,30,8
 mdb-3582,Trentino trasporti S.p.A.,e5165,Calavino. Via Battisti Civ 16,46.041223,10.982287,bus,1,2,0
-mdb-3582,Trentino trasporti S.p.A.,e5169,"Trento. Ss45 ""Scala""",46.077367,11.099788,bus,6,67,20
+mdb-3582,Trentino trasporti S.p.A.,e5169,"Trento. Ss45 ""Scala""",46.077367,11.099788,bus,6,67,21
 mdb-3582,Trentino trasporti S.p.A.,e5173,Strigno Fs. Bretella Mag.Brico,46.052374,11.51093,bus,4,12,1
 mdb-3582,Trentino trasporti S.p.A.,e5175,Campi. Bivio Loc Parisi,45.911474,10.809101,bus,2,9,0
-mdb-3582,Trentino trasporti S.p.A.,e5180,Busarel,46.140569,11.77365,bus,6,24,9
+mdb-3582,Trentino trasporti S.p.A.,e5180,Busarel,46.140569,11.77365,bus,6,23,9
 mdb-3582,Trentino trasporti S.p.A.,e5182,Tres Via Predaia Inc. V.Tavana,46.32116,11.100643,bus,1,9,0
 mdb-3582,Trentino trasporti S.p.A.,e5185,Mezzano. Sc.Elementare,46.156589,11.808298,bus,2,6,0
 mdb-3582,Trentino trasporti S.p.A.,e5190,Centa Bv Tiecheri-Frisanchi,45.965305,11.224655,bus,1,7,0
@@ -1958,7 +1958,7 @@ mdb-3582,Trentino trasporti S.p.A.,e5196,Primolano. Staz. Fs,45.965537,11.702529
 mdb-3582,Trentino trasporti S.p.A.,e52,Alba. Via De Costa,46.461951,11.782995,bus,2,16,10
 mdb-3582,Trentino trasporti S.p.A.,e5201,"Zona Industriale""Luxottica"" R",45.865303,11.018505,bus,1,1,0
 mdb-3582,Trentino trasporti S.p.A.,e5202,Romagnano Loc.Torricella Sft,45.993002,11.098518,bus,2,39,5
-mdb-3582,Trentino trasporti S.p.A.,e5203,Sardagna Civ. 22,46.069494,11.095248,bus,1,19,5
+mdb-3582,Trentino trasporti S.p.A.,e5203,Sardagna Civ. 22,46.069494,11.095248,bus,1,19,7
 mdb-3582,Trentino trasporti S.p.A.,e5204,Frassilongo. Maso Pinterstoll,46.080381,11.285125,bus,1,14,0
 mdb-3582,Trentino trasporti S.p.A.,e5205,Grigno Casearia Monti Trentini,46.0066,11.649479,bus,1,1,0
 mdb-3582,Trentino trasporti S.p.A.,e5207,Baitoni-Via Aldo Sette Civ.1,45.813642,10.547148,bus,2,16,6
@@ -1967,7 +1967,7 @@ mdb-3582,Trentino trasporti S.p.A.,e5231,Barbine. Sp 239 Km. 0.500,46.156779,11.
 mdb-3582,Trentino trasporti S.p.A.,e5234,Riva Del G. Autostazione,45.893199,10.84536,bus,2,30,14
 mdb-3582,Trentino trasporti S.p.A.,e5236,Favrio Civ. 65,45.999625,10.85237,bus,1,2,0
 mdb-3582,Trentino trasporti S.p.A.,e5237,Carbonare. Via Manzoni,45.934042,11.229041,bus,2,16,2
-mdb-3582,Trentino trasporti S.p.A.,e5239,Viote Golfo Sp85,46.020934,11.041721,bus,1,4,2
+mdb-3582,Trentino trasporti S.p.A.,e5239,Viote Golfo Sp85,46.020934,11.041721,bus,1,4,3
 mdb-3582,Trentino trasporti S.p.A.,e5240,Cadine. Strada di Cadine 5,46.086842,11.069376,bus,5,34,10
 mdb-3582,Trentino trasporti S.p.A.,e5247,Trento. Port'aquila,46.069468,11.127846,bus,6,54,13
 mdb-3582,Trentino trasporti S.p.A.,e5248,Telve di Sopra Via S.Pio X,46.07331,11.471687,bus,1,22,0
@@ -1984,7 +1984,7 @@ mdb-3582,Trentino trasporti S.p.A.,e5264,Marcena-Sp 6,46.442657,11.011781,bus,1,
 mdb-3582,Trentino trasporti S.p.A.,e5266,Molveno. Via Nazionale,46.141903,10.96397,bus,2,13,6
 mdb-3582,Trentino trasporti S.p.A.,e5268,Ortise' C/O Accesso Nord Paese,46.328622,10.784458,bus,1,3,0
 mdb-3582,Trentino trasporti S.p.A.,e5273,Molina di F. Via Weber/Rive,46.273245,11.422091,bus,2,21,8
-mdb-3582,Trentino trasporti S.p.A.,e5275,Condino Sp123 Stab. Illen,45.896219,10.606777,bus,2,19,8
+mdb-3582,Trentino trasporti S.p.A.,e5275,Condino Sp123 Stab. Illen,45.896219,10.606777,bus,2,18,8
 mdb-3582,Trentino trasporti S.p.A.,e5276,Aldeno. Viale Europa,45.982499,11.093577,bus,1,20,2
 mdb-3582,Trentino trasporti S.p.A.,e5277,Aldeno Via Del Perer,45.979714,11.093802,bus,2,36,5
 mdb-3582,Trentino trasporti S.p.A.,e5278,Serrada. Via Pasubio,45.888656,11.153267,bus,1,17,0
@@ -2017,7 +2017,7 @@ mdb-3582,Trentino trasporti S.p.A.,e542,Sveseri Bivio,46.207641,11.327802,bus,3,
 mdb-3582,Trentino trasporti S.p.A.,e5425,Zortea. Bar Bellavista,46.163631,11.753061,bus,1,3,0
 mdb-3582,Trentino trasporti S.p.A.,e543,Piazzoli,46.21426,11.323606,bus,2,11,0
 mdb-3582,Trentino trasporti S.p.A.,e544,Facendi,46.214916,11.321416,bus,2,11,0
-mdb-3582,Trentino trasporti S.p.A.,e5449,"Ampola ""Parch. Biotopo""",45.872716,10.652963,bus,2,4,0
+mdb-3582,Trentino trasporti S.p.A.,e5449,"Ampola ""Parch. Biotopo""",45.872716,10.652963,bus,2,3,0
 mdb-3582,Trentino trasporti S.p.A.,e5452,Tres Loc.Bonifica,46.321236,11.082239,bus,1,2,0
 mdb-3582,Trentino trasporti S.p.A.,e5458,Terlago. Via Omigo 8,46.097912,11.047912,bus,1,8,4
 mdb-3582,Trentino trasporti S.p.A.,e5459,Sabbionara-P.Za Conciliazione,45.740126,10.953404,bus,1,1,0
@@ -2039,7 +2039,7 @@ mdb-3582,Trentino trasporti S.p.A.,e549,Sorni. Bivio,46.174732,11.122247,bus,3,7
 mdb-3582,Trentino trasporti S.p.A.,e5491,Tassullo Strada Quattro Ville,46.339811,11.052433,bus,1,2,0
 mdb-3582,Trentino trasporti S.p.A.,e5492,Santa Croce Sp 5 Diram.Bivedo,46.024475,10.836248,bus,1,1,0
 mdb-3582,Trentino trasporti S.p.A.,e5494,Foppiano-Piazzale Chiesa,45.840857,11.062822,bus,1,2,0
-mdb-3582,Trentino trasporti S.p.A.,e5498,Predazzo. Loc. Gac,46.300352,11.588865,bus,1,1,0
+mdb-3582,Trentino trasporti S.p.A.,e5498,Predazzo. Loc. Gac,46.300352,11.588865,bus,1,0,0
 mdb-3582,Trentino trasporti S.p.A.,e5499,Moena. Zona Artigianale,46.360952,11.644586,bus,2,16,10
 mdb-3582,Trentino trasporti S.p.A.,e55,Penia. Htl Panarel,46.456575,11.801529,bus,2,2,1
 mdb-3582,Trentino trasporti S.p.A.,e551,Sorni,46.173837,11.120534,bus,3,4,0
@@ -2052,7 +2052,7 @@ mdb-3582,Trentino trasporti S.p.A.,e5585,Mechel Capitello--Civ. 28,46.348645,11.
 mdb-3582,Trentino trasporti S.p.A.,e5586,Malè Scuola Media,46.353348,10.911185,bus,1,1,0
 mdb-3582,Trentino trasporti S.p.A.,e559,Milon,46.285864,11.479723,bus,3,10,0
 mdb-3582,Trentino trasporti S.p.A.,e5594,Mori. Via Del Garda 63,45.851453,10.972498,bus,2,22,8
-mdb-3582,Trentino trasporti S.p.A.,e5598,Tiarno di Sotto. S.Lucia,45.892696,10.702086,bus,2,22,5
+mdb-3582,Trentino trasporti S.p.A.,e5598,Tiarno di Sotto. S.Lucia,45.892696,10.702086,bus,2,21,5
 mdb-3582,Trentino trasporti S.p.A.,e56,Penia Alta,46.458446,11.799736,bus,2,8,4
 mdb-3582,Trentino trasporti S.p.A.,e560,Masi. Campo Sportivo,46.283461,11.480803,bus,3,10,0
 mdb-3582,Trentino trasporti S.p.A.,e5601,Vo' Sinistro-Via Gen.Cantore,45.729949,10.950645,bus,3,14,5
@@ -2061,7 +2061,7 @@ mdb-3582,Trentino trasporti S.p.A.,e5604,"Coredo ""Rotatoria""",46.347618,11.081
 mdb-3582,Trentino trasporti S.p.A.,e5605,Fondo Via Palade,46.429809,11.140896,bus,1,14,4
 mdb-3582,Trentino trasporti S.p.A.,e5606,Dimaro. Via Campiglio,46.322945,10.875389,bus,1,16,12
 mdb-3582,Trentino trasporti S.p.A.,e5607,Ruffre' Maso Seppi,46.418095,11.177382,bus,1,1,0
-mdb-3582,Trentino trasporti S.p.A.,e5608,Feltre. Via Rizzarda Civ. 16,46.020981,11.900696,bus,4,17,7
+mdb-3582,Trentino trasporti S.p.A.,e5608,Feltre. Via Rizzarda Civ. 16,46.020981,11.900696,bus,4,16,7
 mdb-3582,Trentino trasporti S.p.A.,e5609,Borgo V. Bocciodromo,46.051718,11.454151,bus,3,23,5
 mdb-3582,Trentino trasporti S.p.A.,e561,Masi. Piccolo Bar,46.283362,11.483304,bus,3,10,0
 mdb-3582,Trentino trasporti S.p.A.,e5613,Cornè-Piazzale Deposito,45.808537,10.977751,bus,2,3,0
@@ -2150,7 +2150,7 @@ mdb-3582,Trentino trasporti S.p.A.,e579,Ponte Alto,46.073788,11.150435,bus,5,53,
 mdb-3582,Trentino trasporti S.p.A.,e58,Penia. Htl Panarel,46.45671,11.801523,bus,1,4,2
 mdb-3582,Trentino trasporti S.p.A.,e580,Pine'. Bivio,46.081906,11.194966,bus,5,54,14
 mdb-3582,Trentino trasporti S.p.A.,e5804,Cunevo,46.282902,11.03996,bus,2,22,6
-mdb-3582,Trentino trasporti S.p.A.,e5805,Canazei. Via Pareda,46.476292,11.770949,bus,1,17,10
+mdb-3582,Trentino trasporti S.p.A.,e5805,Canazei. Via Pareda,46.476292,11.770949,bus,1,15,10
 mdb-3582,Trentino trasporti S.p.A.,e5806,Valdeserta Km 113.80,46.312011,11.630471,bus,1,1,0
 mdb-3582,Trentino trasporti S.p.A.,e5808,M. Terlago. Vallene,46.108409,11.04275,bus,1,0,0
 mdb-3582,Trentino trasporti S.p.A.,e5809,M. Terlago. Bivio,46.107982,11.035384,bus,1,0,0
@@ -2182,7 +2182,7 @@ mdb-3582,Trentino trasporti S.p.A.,e5863,Cunevo. Sp67,46.285817,11.037498,bus,1,
 mdb-3582,Trentino trasporti S.p.A.,e587,S. Mauro. Bivio,46.116608,11.222359,bus,2,19,4
 mdb-3582,Trentino trasporti S.p.A.,e588,Tressilla,46.128797,11.237223,bus,2,19,4
 mdb-3582,Trentino trasporti S.p.A.,e589,Baselga. Municipio,46.130018,11.243837,bus,4,55,10
-mdb-3582,Trentino trasporti S.p.A.,e59,Penia. Str. Pian Trevisan,46.457619,11.792331,bus,1,17,10
+mdb-3582,Trentino trasporti S.p.A.,e59,Penia. Str. Pian Trevisan,46.457619,11.792331,bus,1,15,10
 mdb-3582,Trentino trasporti S.p.A.,e590,Baselga di Pine'. Lago,46.135502,11.249832,bus,3,33,7
 mdb-3582,Trentino trasporti S.p.A.,e5903,Maso Colpi. Strada Dell'olmo,45.992321,11.320752,bus,1,11,0
 mdb-3582,Trentino trasporti S.p.A.,e5905,Cunevo-Dir. Trento,46.285934,11.037956,bus,1,9,3
@@ -2192,7 +2192,7 @@ mdb-3582,Trentino trasporti S.p.A.,e591,Sternigo. Bivio,46.141639,11.257918,bus,
 mdb-3582,Trentino trasporti S.p.A.,e5910,Cloz Via di S.Maria,46.415487,11.083092,bus,1,8,3
 mdb-3582,Trentino trasporti S.p.A.,e5911,Trento. Via Innsbruck Sait,46.113158,11.0902,bus,1,1,0
 mdb-3582,Trentino trasporti S.p.A.,e5914,Lizzanella-Via Del Garda Lidl,45.872831,11.028429,bus,1,1,0
-mdb-3582,Trentino trasporti S.p.A.,e5916,Bezzecca. Via Lamarmora,45.896609,10.719659,bus,1,13,4
+mdb-3582,Trentino trasporti S.p.A.,e5916,Bezzecca. Via Lamarmora,45.896609,10.719659,bus,1,12,4
 mdb-3582,Trentino trasporti S.p.A.,e5918,Pongan,46.206608,11.946447,bus,1,6,0
 mdb-3582,Trentino trasporti S.p.A.,e5919,Nogarei,46.20786,11.951984,bus,1,6,0
 mdb-3582,Trentino trasporti S.p.A.,e592,Rizzolaga,46.146548,11.264075,bus,2,31,6
@@ -2213,63 +2213,63 @@ mdb-3582,Trentino trasporti S.p.A.,e5932,Brugnach,46.285178,12.020023,bus,1,6,0
 mdb-3582,Trentino trasporti S.p.A.,e5934,Vigo di Fassa. Pont De Pant,46.421391,11.676166,bus,2,16,10
 mdb-3582,Trentino trasporti S.p.A.,e5935,Vigo di Fassa. Coop,46.422822,11.680401,bus,2,16,10
 mdb-3582,Trentino trasporti S.p.A.,e5936,Vigo di Fassa. Prà De Carolina,46.418249,11.677353,bus,2,16,10
-mdb-3582,Trentino trasporti S.p.A.,e5937,Tesero. Giardino Dolomiti,46.292292,11.48572,bus,2,21,10
-mdb-3582,Trentino trasporti S.p.A.,e5938,Tesero. Loc. Piera,46.291374,11.4928,bus,2,21,10
-mdb-3582,Trentino trasporti S.p.A.,e5939,Tesero. Via Roma,46.288726,11.50476,bus,2,21,10
+mdb-3582,Trentino trasporti S.p.A.,e5937,Tesero. Giardino Dolomiti,46.292292,11.48572,bus,2,20,10
+mdb-3582,Trentino trasporti S.p.A.,e5938,Tesero. Loc. Piera,46.291374,11.4928,bus,2,20,10
+mdb-3582,Trentino trasporti S.p.A.,e5939,Tesero. Via Roma,46.288726,11.50476,bus,2,20,10
 mdb-3582,Trentino trasporti S.p.A.,e594,Piazze. Bivio,46.155325,11.277562,bus,2,31,6
-mdb-3582,Trentino trasporti S.p.A.,e5940,Panchia'. Casa Cantoniera,46.287013,11.532256,bus,1,18,10
-mdb-3582,Trentino trasporti S.p.A.,e5941,Ziano di Fiemme. Roda,46.288619,11.569935,bus,1,18,10
-mdb-3582,Trentino trasporti S.p.A.,e5942,Predazzo. Via Fiamme Gialle,46.302737,11.592037,bus,1,18,10
-mdb-3582,Trentino trasporti S.p.A.,e5943,Predazzo. Borgo Nuovo,46.306732,11.599192,bus,1,18,10
-mdb-3582,Trentino trasporti S.p.A.,e5944,Predazzo. Distrib. Agip,46.31726,11.59695,bus,1,17,10
-mdb-3582,Trentino trasporti S.p.A.,e5945,Predazzo. Loc. Fol,46.322072,11.597853,bus,1,17,10
-mdb-3582,Trentino trasporti S.p.A.,e5946,Predazzo. Impianti Latemar,46.329418,11.600574,bus,1,17,10
-mdb-3582,Trentino trasporti S.p.A.,e5947,Mezzavalle,46.337653,11.610027,bus,1,17,10
-mdb-3582,Trentino trasporti S.p.A.,e5948,Forno,46.347223,11.624662,bus,1,17,10
-mdb-3582,Trentino trasporti S.p.A.,e5949,Forno. Albergo Foresta,46.354202,11.633497,bus,1,17,10
+mdb-3582,Trentino trasporti S.p.A.,e5940,Panchia'. Casa Cantoniera,46.287013,11.532256,bus,1,17,10
+mdb-3582,Trentino trasporti S.p.A.,e5941,Ziano di Fiemme. Roda,46.288619,11.569935,bus,1,17,10
+mdb-3582,Trentino trasporti S.p.A.,e5942,Predazzo. Via Fiamme Gialle,46.302737,11.592037,bus,1,17,10
+mdb-3582,Trentino trasporti S.p.A.,e5943,Predazzo. Borgo Nuovo,46.306732,11.599192,bus,1,17,10
+mdb-3582,Trentino trasporti S.p.A.,e5944,Predazzo. Distrib. Agip,46.31726,11.59695,bus,1,16,10
+mdb-3582,Trentino trasporti S.p.A.,e5945,Predazzo. Loc. Fol,46.322072,11.597853,bus,1,16,10
+mdb-3582,Trentino trasporti S.p.A.,e5946,Predazzo. Impianti Latemar,46.329418,11.600574,bus,1,16,10
+mdb-3582,Trentino trasporti S.p.A.,e5947,Mezzavalle,46.337653,11.610027,bus,1,16,10
+mdb-3582,Trentino trasporti S.p.A.,e5948,Forno,46.347223,11.624662,bus,1,16,10
+mdb-3582,Trentino trasporti S.p.A.,e5949,Forno. Albergo Foresta,46.354202,11.633497,bus,1,16,10
 mdb-3582,Trentino trasporti S.p.A.,e595,Piazze di Bedollo,46.155637,11.288073,bus,2,17,3
-mdb-3582,Trentino trasporti S.p.A.,e5950,Moena. Zona Artigianale,46.360241,11.644187,bus,1,17,10
-mdb-3582,Trentino trasporti S.p.A.,e5951,Moena. Caserma Carab.,46.369534,11.652351,bus,1,17,10
-mdb-3582,Trentino trasporti S.p.A.,e5952,Moena Albergo Trentino,46.372906,11.655019,bus,2,17,10
-mdb-3582,Trentino trasporti S.p.A.,e5954,Moena. Pezzè,46.381338,11.665884,bus,2,17,10
-mdb-3582,Trentino trasporti S.p.A.,e5955,Soraga. Htl Al Lago,46.392385,11.666692,bus,1,16,10
-mdb-3582,Trentino trasporti S.p.A.,e5956,S.Giovanni. Htl Dolomiti,46.421411,11.682258,bus,1,17,10
-mdb-3582,Trentino trasporti S.p.A.,e5957,Pera di Fassa,46.435927,11.690511,bus,1,17,10
-mdb-3582,Trentino trasporti S.p.A.,e5958,Pera. Impianti Vaiolet,46.438804,11.692732,bus,1,17,10
-mdb-3582,Trentino trasporti S.p.A.,e5959,Pera di Fassa. Al Ponte,46.441687,11.695309,bus,1,17,10
+mdb-3582,Trentino trasporti S.p.A.,e5950,Moena. Zona Artigianale,46.360241,11.644187,bus,1,16,10
+mdb-3582,Trentino trasporti S.p.A.,e5951,Moena. Caserma Carab.,46.369534,11.652351,bus,1,16,10
+mdb-3582,Trentino trasporti S.p.A.,e5952,Moena Albergo Trentino,46.372906,11.655019,bus,2,16,10
+mdb-3582,Trentino trasporti S.p.A.,e5954,Moena. Pezzè,46.381338,11.665884,bus,2,16,10
+mdb-3582,Trentino trasporti S.p.A.,e5955,Soraga. Htl Al Lago,46.392385,11.666692,bus,1,15,10
+mdb-3582,Trentino trasporti S.p.A.,e5956,S.Giovanni. Htl Dolomiti,46.421411,11.682258,bus,1,15,10
+mdb-3582,Trentino trasporti S.p.A.,e5957,Pera di Fassa,46.435927,11.690511,bus,1,15,10
+mdb-3582,Trentino trasporti S.p.A.,e5958,Pera. Impianti Vaiolet,46.438804,11.692732,bus,1,15,10
+mdb-3582,Trentino trasporti S.p.A.,e5959,Pera di Fassa. Al Ponte,46.441687,11.695309,bus,1,15,10
 mdb-3582,Trentino trasporti S.p.A.,e596,Castellani-Regnana Bivio,46.15977,11.298662,bus,2,31,6
-mdb-3582,Trentino trasporti S.p.A.,e5960,Mazzin di Fassa,46.458078,11.701328,bus,1,17,10
-mdb-3582,Trentino trasporti S.p.A.,e5961,Campestrin,46.462811,11.715042,bus,1,17,10
-mdb-3582,Trentino trasporti S.p.A.,e5962,Campitello. Htl Salvan,46.473882,11.737634,bus,1,17,10
-mdb-3582,Trentino trasporti S.p.A.,e5963,Alba. Htl Ariston,46.46607,11.781254,bus,1,17,10
-mdb-3582,Trentino trasporti S.p.A.,e5964,Tione-Via Circonvallazione 65,46.036474,10.728284,bus,2,21,10
-mdb-3582,Trentino trasporti S.p.A.,e5965,Villa Rendena,46.062295,10.712218,bus,1,18,10
-mdb-3582,Trentino trasporti S.p.A.,e5966,Iavrè-Artigianato,46.070748,10.713892,bus,1,18,10
-mdb-3582,Trentino trasporti S.p.A.,e5967,Pelugo,46.087352,10.723535,bus,1,18,10
-mdb-3582,Trentino trasporti S.p.A.,e5968,Strembo,46.120431,10.751805,bus,1,18,10
-mdb-3582,Trentino trasporti S.p.A.,e5969,Caderzone Bivio Con Via Pozze,46.12477,10.754084,bus,1,18,10
+mdb-3582,Trentino trasporti S.p.A.,e5960,Mazzin di Fassa,46.458078,11.701328,bus,1,15,10
+mdb-3582,Trentino trasporti S.p.A.,e5961,Campestrin,46.462811,11.715042,bus,1,15,10
+mdb-3582,Trentino trasporti S.p.A.,e5962,Campitello. Htl Salvan,46.473882,11.737634,bus,1,15,10
+mdb-3582,Trentino trasporti S.p.A.,e5963,Alba. Htl Ariston,46.46607,11.781254,bus,1,15,10
+mdb-3582,Trentino trasporti S.p.A.,e5964,Tione-Via Circonvallazione 65,46.036474,10.728284,bus,2,20,10
+mdb-3582,Trentino trasporti S.p.A.,e5965,Villa Rendena,46.062295,10.712218,bus,1,17,10
+mdb-3582,Trentino trasporti S.p.A.,e5966,Iavrè-Artigianato,46.070748,10.713892,bus,1,17,10
+mdb-3582,Trentino trasporti S.p.A.,e5967,Pelugo,46.087352,10.723535,bus,1,17,10
+mdb-3582,Trentino trasporti S.p.A.,e5968,Strembo,46.120431,10.751805,bus,1,17,10
+mdb-3582,Trentino trasporti S.p.A.,e5969,Caderzone Bivio Con Via Pozze,46.12477,10.754084,bus,1,17,10
 mdb-3582,Trentino trasporti S.p.A.,e597,Centrale di Bedollo,46.160829,11.302257,bus,3,37,6
-mdb-3582,Trentino trasporti S.p.A.,e5970,Caderzone,46.128677,10.756344,bus,1,18,10
-mdb-3582,Trentino trasporti S.p.A.,e5971,Caderzone-Off. Alfa Romeo,46.13207,10.764569,bus,1,18,10
-mdb-3582,Trentino trasporti S.p.A.,e5972,Giustino,46.145734,10.768385,bus,1,18,10
-mdb-3582,Trentino trasporti S.p.A.,e5973,Carisolo-Pinemonte Basso,46.187234,10.772049,bus,1,17,10
-mdb-3582,Trentino trasporti S.p.A.,e5974,S.Antonio di Mav.-Loc. Pozze,46.183873,10.776916,bus,1,17,10
-mdb-3582,Trentino trasporti S.p.A.,e5975,S.Antonio.Di Mav. Maso Mistrin,46.193449,10.793036,bus,1,17,10
-mdb-3582,Trentino trasporti S.p.A.,e5976,S.Antonio di M.-Rio Fornas,46.193868,10.795642,bus,1,17,10
-mdb-3582,Trentino trasporti S.p.A.,e5977,S.Antonio di M.-Rio V.Rastrel,46.195216,10.795751,bus,1,17,10
-mdb-3582,Trentino trasporti S.p.A.,e5978,S.Antonio di M.-Palù,46.197239,10.797035,bus,1,17,10
-mdb-3582,Trentino trasporti S.p.A.,e5979,M.Campiglio. Loc.Paluac,46.204727,10.812964,bus,1,17,10
+mdb-3582,Trentino trasporti S.p.A.,e5970,Caderzone,46.128677,10.756344,bus,1,17,10
+mdb-3582,Trentino trasporti S.p.A.,e5971,Caderzone-Off. Alfa Romeo,46.13207,10.764569,bus,1,17,10
+mdb-3582,Trentino trasporti S.p.A.,e5972,Giustino,46.145734,10.768385,bus,1,17,10
+mdb-3582,Trentino trasporti S.p.A.,e5973,Carisolo-Pinemonte Basso,46.187234,10.772049,bus,1,16,10
+mdb-3582,Trentino trasporti S.p.A.,e5974,S.Antonio di Mav.-Loc. Pozze,46.183873,10.776916,bus,1,16,10
+mdb-3582,Trentino trasporti S.p.A.,e5975,S.Antonio.Di Mav. Maso Mistrin,46.193449,10.793036,bus,1,16,10
+mdb-3582,Trentino trasporti S.p.A.,e5976,S.Antonio di M.-Rio Fornas,46.193868,10.795642,bus,1,16,10
+mdb-3582,Trentino trasporti S.p.A.,e5977,S.Antonio di M.-Rio V.Rastrel,46.195216,10.795751,bus,1,16,10
+mdb-3582,Trentino trasporti S.p.A.,e5978,S.Antonio di M.-Palù,46.197239,10.797035,bus,1,16,10
+mdb-3582,Trentino trasporti S.p.A.,e5979,M.Campiglio. Loc.Paluac,46.204727,10.812964,bus,1,16,10
 mdb-3582,Trentino trasporti S.p.A.,e598,Bedollo,46.164986,11.301338,bus,3,19,3
-mdb-3582,Trentino trasporti S.p.A.,e5980,M.Campiglio. Htl Lorenzetti,46.214435,10.822216,bus,1,17,10
-mdb-3582,Trentino trasporti S.p.A.,e5981,M.Campiglio. Htl Betulla,46.220598,10.822394,bus,1,17,10
-mdb-3582,Trentino trasporti S.p.A.,e5982,M.Campiglio.Pietra Gr.,46.224442,10.825115,bus,2,22,14
-mdb-3582,Trentino trasporti S.p.A.,e5983,M.Campiglio. Laghetto,46.22609,10.827893,bus,2,22,14
-mdb-3582,Trentino trasporti S.p.A.,e5984,M.Campiglio. Biv. V.Nambino,46.235427,10.826517,bus,2,22,14
-mdb-3582,Trentino trasporti S.p.A.,e5985,Panchia',46.285515,11.54174,bus,2,34,20
-mdb-3582,Trentino trasporti S.p.A.,e5987,Pozza di Fassa. Vac,46.433082,11.687303,bus,1,17,10
+mdb-3582,Trentino trasporti S.p.A.,e5980,M.Campiglio. Htl Lorenzetti,46.214435,10.822216,bus,1,16,10
+mdb-3582,Trentino trasporti S.p.A.,e5981,M.Campiglio. Htl Betulla,46.220598,10.822394,bus,1,16,10
+mdb-3582,Trentino trasporti S.p.A.,e5982,M.Campiglio.Pietra Gr.,46.224442,10.825115,bus,2,21,14
+mdb-3582,Trentino trasporti S.p.A.,e5983,M.Campiglio. Laghetto,46.22609,10.827893,bus,2,21,14
+mdb-3582,Trentino trasporti S.p.A.,e5984,M.Campiglio. Biv. V.Nambino,46.235427,10.826517,bus,2,21,14
+mdb-3582,Trentino trasporti S.p.A.,e5985,Panchia',46.285515,11.54174,bus,2,33,20
+mdb-3582,Trentino trasporti S.p.A.,e5987,Pozza di Fassa. Vac,46.433082,11.687303,bus,1,15,10
 mdb-3582,Trentino trasporti S.p.A.,e599,Bedollo. Bivio,46.170025,11.312436,bus,2,31,6
 mdb-3582,Trentino trasporti S.p.A.,e6,Salorno,46.240611,11.208101,bus,1,4,3
-mdb-3582,Trentino trasporti S.p.A.,e60,Alba. Impianti Ciampac,46.458437,11.789031,bus,1,17,10
+mdb-3582,Trentino trasporti S.p.A.,e60,Alba. Impianti Ciampac,46.458437,11.789031,bus,1,15,10
 mdb-3582,Trentino trasporti S.p.A.,e600,Bedollo. Villaggio,46.17291,11.317048,bus,2,31,6
 mdb-3582,Trentino trasporti S.p.A.,e601,Brusago. Via Verdi,46.175773,11.321437,bus,2,31,6
 mdb-3582,Trentino trasporti S.p.A.,e6015,Strigno-Via Marconi 49,46.068371,11.522233,bus,3,18,3
@@ -2313,9 +2313,9 @@ mdb-3582,Trentino trasporti S.p.A.,e6071,Val Rosna,46.083562,11.764245,bus,4,13,
 mdb-3582,Trentino trasporti S.p.A.,e6072,Ponte Serra,46.030047,11.762646,bus,4,14,6
 mdb-3582,Trentino trasporti S.p.A.,e6073,Fonzaso. Pedesalto,46.021122,11.781039,bus,3,12,6
 mdb-3582,Trentino trasporti S.p.A.,e6074,Fonzaso,46.016663,11.802558,bus,3,12,6
-mdb-3582,Trentino trasporti S.p.A.,e6075,Feltre-Via Dante Gelateria,46.019243,11.893952,bus,3,17,8
-mdb-3582,Trentino trasporti S.p.A.,e6076,Feltre. Ospedale,46.021603,11.90808,bus,4,19,8
-mdb-3582,Trentino trasporti S.p.A.,e6077,Feltre. Pasquer,46.020697,11.917839,bus,4,19,8
+mdb-3582,Trentino trasporti S.p.A.,e6075,Feltre-Via Dante Gelateria,46.019243,11.893952,bus,3,15,8
+mdb-3582,Trentino trasporti S.p.A.,e6076,Feltre. Ospedale,46.021603,11.90808,bus,4,17,8
+mdb-3582,Trentino trasporti S.p.A.,e6077,Feltre. Pasquer,46.020697,11.917839,bus,4,17,8
 mdb-3582,Trentino trasporti S.p.A.,e6078,Fontane di Lamon,46.036756,11.76174,bus,3,12,6
 mdb-3582,Trentino trasporti S.p.A.,e6079,Tesero. Bivio Via Scandolagia,46.301162,11.505665,bus,1,1,0
 mdb-3582,Trentino trasporti S.p.A.,e608,Piazze di Bedollo,46.155859,11.287329,bus,2,14,3
@@ -2335,14 +2335,14 @@ mdb-3582,Trentino trasporti S.p.A.,e6093,Sarche. Bar Miravalle,46.044455,10.9447
 mdb-3582,Trentino trasporti S.p.A.,e6094,Sarche. Maso Caffaro,46.046073,10.945215,bus,2,20,9
 mdb-3582,Trentino trasporti S.p.A.,e6095,Dambel Chiesetta,46.40533,11.092766,bus,1,1,0
 mdb-3582,Trentino trasporti S.p.A.,e6098,Dimaro,46.325925,10.874205,bus,1,8,6
-mdb-3582,Trentino trasporti S.p.A.,e61,Alba. Via De Costa,46.462159,11.782943,bus,1,17,10
+mdb-3582,Trentino trasporti S.p.A.,e61,Alba. Via De Costa,46.462159,11.782943,bus,1,15,10
 mdb-3582,Trentino trasporti S.p.A.,e610,Pine'. Bivio,46.081958,11.196437,bus,3,27,8
 mdb-3582,Trentino trasporti S.p.A.,e6102,Povo Via Mesiano,46.064943,11.141676,bus,2,10,3
 mdb-3582,Trentino trasporti S.p.A.,e6106,Masi di Sotto-Deposito Tt,45.971235,10.973972,bus,1,3,0
-mdb-3582,Trentino trasporti S.p.A.,e611,Ponte Alto,46.073949,11.150313,bus,5,53,13
+mdb-3582,Trentino trasporti S.p.A.,e611,Ponte Alto,46.073949,11.150313,bus,5,52,13
 mdb-3582,Trentino trasporti S.p.A.,e6117,Coltura,46.058325,10.793776,bus,1,5,0
 mdb-3582,Trentino trasporti S.p.A.,e6119,Speccheri Sp 219 Civ.1,45.766553,11.127715,bus,1,6,2
-mdb-3582,Trentino trasporti S.p.A.,e612,Trento. Port'aquila,46.069729,11.128322,bus,6,58,13
+mdb-3582,Trentino trasporti S.p.A.,e612,Trento. Port'aquila,46.069729,11.128322,bus,6,57,13
 mdb-3582,Trentino trasporti S.p.A.,e6121,Speccheri Sp 219 Civ.1,45.7665,11.128137,bus,1,4,0
 mdb-3582,Trentino trasporti S.p.A.,e6123,Trento.Viale Verona Big Center,46.045647,11.131042,bus,4,25,9
 mdb-3582,Trentino trasporti S.p.A.,e6124,Trento. Verona/Einaudi,46.051718,11.129802,bus,4,25,9
@@ -2393,12 +2393,12 @@ mdb-3582,Trentino trasporti S.p.A.,e6178,S.Michele. Maso Bellaveder,46.196845,11
 mdb-3582,Trentino trasporti S.p.A.,e6179,S.Michele. Maso Bellaveder,46.198811,11.138513,bus,1,8,0
 mdb-3582,Trentino trasporti S.p.A.,e618,Torchio,46.090706,11.197405,bus,2,17,0
 mdb-3582,Trentino trasporti S.p.A.,e6183,Ampola Forte,45.843144,10.62062,bus,1,5,0
-mdb-3582,Trentino trasporti S.p.A.,e6184,Ampola Forte,45.843499,10.619729,bus,2,4,0
+mdb-3582,Trentino trasporti S.p.A.,e6184,Ampola Forte,45.843499,10.619729,bus,2,3,0
 mdb-3582,Trentino trasporti S.p.A.,e619,Cogatti,46.09381,11.197011,bus,2,16,0
 mdb-3582,Trentino trasporti S.p.A.,e6190,Masi di Cavalese,46.283279,11.485455,bus,2,5,0
 mdb-3582,Trentino trasporti S.p.A.,e6192,Masi. Az. Agricola,46.281917,11.49631,bus,1,8,0
 mdb-3582,Trentino trasporti S.p.A.,e6194,Lago di Tesero,46.281976,11.514999,bus,1,5,0
-mdb-3582,Trentino trasporti S.p.A.,e62,Canazei. Rotatoria Faloria,46.471443,11.777931,bus,1,17,10
+mdb-3582,Trentino trasporti S.p.A.,e62,Canazei. Rotatoria Faloria,46.471443,11.777931,bus,1,15,10
 mdb-3582,Trentino trasporti S.p.A.,e620,Seregnano,46.094473,11.20044,bus,2,16,0
 mdb-3582,Trentino trasporti S.p.A.,e6204,Canale di Pergine Valsugana,46.04024,11.227662,bus,1,1,0
 mdb-3582,Trentino trasporti S.p.A.,e6207,Pregasina Regina Mundi,45.854819,10.829186,bus,1,1,0
@@ -2442,7 +2442,7 @@ mdb-3582,Trentino trasporti S.p.A.,e629,Bosco,46.111066,11.170987,bus,2,17,0
 mdb-3582,Trentino trasporti S.p.A.,e6293,V. Vattaro. Difr.Civ.10B,46.005904,11.19084,bus,1,32,4
 mdb-3582,Trentino trasporti S.p.A.,e6294,V.Vattaro Loc.Ca' Da Ronc,46.006519,11.170405,bus,1,32,4
 mdb-3582,Trentino trasporti S.p.A.,e6296,Valsorda,46.007837,11.156881,bus,1,32,4
-mdb-3582,Trentino trasporti S.p.A.,e63,Canazei. Impianti Belvedere,46.474072,11.774719,bus,1,17,10
+mdb-3582,Trentino trasporti S.p.A.,e63,Canazei. Impianti Belvedere,46.474072,11.774719,bus,1,15,10
 mdb-3582,Trentino trasporti S.p.A.,e630,Bosco. Loc. Canova,46.113878,11.175537,bus,2,19,0
 mdb-3582,Trentino trasporti S.p.A.,e6300,S.Rocco,46.035389,11.145806,bus,1,32,4
 mdb-3582,Trentino trasporti S.p.A.,e6303,Cernidor,46.047893,11.137539,bus,3,41,6
@@ -2457,15 +2457,15 @@ mdb-3582,Trentino trasporti S.p.A.,e6318,Passo Rolle Area Pic-Nic,46.279651,11.8
 mdb-3582,Trentino trasporti S.p.A.,e632,Torchio. S.P. 71,46.091408,11.198339,bus,1,12,3
 mdb-3582,Trentino trasporti S.p.A.,e6320,Levico Terme Autostazione,46.010093,11.299169,bus,4,44,5
 mdb-3582,Trentino trasporti S.p.A.,e6325,Trento. Bellevue,46.053008,11.1364,bus,1,15,2
-mdb-3582,Trentino trasporti S.p.A.,e6326,Trento. Cavalcavia S.Lorenzo,46.070046,11.11668,bus,2,12,3
-mdb-3582,Trentino trasporti S.p.A.,e6327,Trento Via Brescia 4,46.070529,11.111408,bus,7,70,24
+mdb-3582,Trentino trasporti S.p.A.,e6326,Trento. Cavalcavia S.Lorenzo,46.070046,11.11668,bus,2,12,4
+mdb-3582,Trentino trasporti S.p.A.,e6327,Trento Via Brescia 4,46.070529,11.111408,bus,7,70,25
 mdb-3582,Trentino trasporti S.p.A.,e6329,Cunevo Via Provinciale 2,46.288766,11.036161,bus,1,1,0
 mdb-3582,Trentino trasporti S.p.A.,e633,Valle Fornace,46.111868,11.210359,bus,1,26,5
 mdb-3582,Trentino trasporti S.p.A.,e6331,Feltre. Bivio Mugnai,46.012884,11.87062,bus,1,4,1
 mdb-3582,Trentino trasporti S.p.A.,e6338,Spera,46.070259,11.50884,bus,2,11,0
 mdb-3582,Trentino trasporti S.p.A.,e634,Fornace. Bivio,46.119113,11.216113,bus,1,13,0
 mdb-3582,Trentino trasporti S.p.A.,e6340,Palù di Giovo. Maso Giaz,46.169978,11.135421,bus,1,1,0
-mdb-3582,Trentino trasporti S.p.A.,e6341,Predazzo. I.T.C.,46.310912,11.599014,bus,2,33,20
+mdb-3582,Trentino trasporti S.p.A.,e6341,Predazzo. I.T.C.,46.310912,11.599014,bus,2,32,20
 mdb-3582,Trentino trasporti S.p.A.,e636,Fornace,46.118059,11.208109,bus,1,13,0
 mdb-3582,Trentino trasporti S.p.A.,e6369,Varone. Alberello,45.907261,10.840173,bus,3,23,8
 mdb-3582,Trentino trasporti S.p.A.,e637,Fornace. Via Dei Pradolini 4,46.120276,11.208418,bus,1,13,0
@@ -2481,7 +2481,7 @@ mdb-3582,Trentino trasporti S.p.A.,e6389,Faver. Loc. Portegnago-Scol,46.198635,1
 mdb-3582,Trentino trasporti S.p.A.,e639,Fornace. Maso Donati,46.12044,11.216452,bus,1,19,5
 mdb-3582,Trentino trasporti S.p.A.,e6394,Terres Sp73,46.307184,11.024753,bus,1,16,6
 mdb-3582,Trentino trasporti S.p.A.,e6398,Ravina. Via Del Ponte,46.035769,11.114347,bus,2,33,3
-mdb-3582,Trentino trasporti S.p.A.,e64,Canazei. Gries,46.477768,11.764654,bus,1,17,10
+mdb-3582,Trentino trasporti S.p.A.,e64,Canazei. Gries,46.477768,11.764654,bus,1,15,10
 mdb-3582,Trentino trasporti S.p.A.,e640,Lases,46.143537,11.21887,bus,1,11,2
 mdb-3582,Trentino trasporti S.p.A.,e6400,Vignole-Dir. Arco,45.908955,10.90159,bus,1,2,0
 mdb-3582,Trentino trasporti S.p.A.,e6401,Bolognano. Bivio-Dir. Arco,45.910867,10.900276,bus,1,2,0
@@ -2512,7 +2512,7 @@ mdb-3582,Trentino trasporti S.p.A.,e6466,Rovereto. V.Zugna Bv.V.Pinera,45.882954
 mdb-3582,Trentino trasporti S.p.A.,e647,Lases. Loc. Ronc Del Mela,46.149543,11.221567,bus,1,11,2
 mdb-3582,Trentino trasporti S.p.A.,e648,Lona. Via Provinciale,46.156074,11.230499,bus,1,18,5
 mdb-3582,Trentino trasporti S.p.A.,e649,Lona,46.159058,11.233019,bus,1,18,5
-mdb-3582,Trentino trasporti S.p.A.,e65,Canazei. Htl Caminetto,46.479392,11.759629,bus,1,17,10
+mdb-3582,Trentino trasporti S.p.A.,e65,Canazei. Htl Caminetto,46.479392,11.759629,bus,1,15,10
 mdb-3582,Trentino trasporti S.p.A.,e650,Lona. Loc. Piazzole,46.162898,11.24096,bus,1,18,5
 mdb-3582,Trentino trasporti S.p.A.,e651,Sevignano,46.170788,11.247115,bus,1,19,5
 mdb-3582,Trentino trasporti S.p.A.,e652,Piazzo di Segonzano. Bivio,46.180042,11.257961,bus,1,18,5
@@ -2522,7 +2522,7 @@ mdb-3582,Trentino trasporti S.p.A.,e655,Segonzano. Bivio Casal,46.196167,11.2586
 mdb-3582,Trentino trasporti S.p.A.,e656,Gaggio/Gresta Bivio,46.207793,11.286814,bus,1,18,4
 mdb-3582,Trentino trasporti S.p.A.,e657,Sp 71. Bivio Valcava,46.217869,11.305171,bus,1,18,4
 mdb-3582,Trentino trasporti S.p.A.,e658,Sover. Bar Vittoria,46.221405,11.314759,bus,1,18,4
-mdb-3582,Trentino trasporti S.p.A.,e66,Campitello. Piazza,46.476723,11.741524,bus,1,17,10
+mdb-3582,Trentino trasporti S.p.A.,e66,Campitello. Piazza,46.476723,11.741524,bus,1,15,10
 mdb-3582,Trentino trasporti S.p.A.,e660,Sover. Loc. Mezauno,46.231132,11.318871,bus,1,15,4
 mdb-3582,Trentino trasporti S.p.A.,e661,Piscine,46.239915,11.324715,bus,1,15,4
 mdb-3582,Trentino trasporti S.p.A.,e662,Piscine. Loc. Grava,46.246753,11.332531,bus,1,14,4
@@ -2531,7 +2531,7 @@ mdb-3582,Trentino trasporti S.p.A.,e665,Loc. Ronco,46.260434,11.384831,bus,1,13,
 mdb-3582,Trentino trasporti S.p.A.,e666,Loc. Melae,46.263129,11.397785,bus,1,13,4
 mdb-3582,Trentino trasporti S.p.A.,e667,Stramentizzo. Bivio,46.26641,11.406553,bus,1,13,4
 mdb-3582,Trentino trasporti S.p.A.,e669,Pradel,46.262399,11.355414,bus,1,7,2
-mdb-3582,Trentino trasporti S.p.A.,e67,Fontanazzo,46.46961,11.726986,bus,1,17,10
+mdb-3582,Trentino trasporti S.p.A.,e67,Fontanazzo,46.46961,11.726986,bus,1,15,10
 mdb-3582,Trentino trasporti S.p.A.,e670,Scancio di Segonzano-Snack Bar,46.191608,11.258888,bus,1,10,3
 mdb-3582,Trentino trasporti S.p.A.,e671,Lases. Distributore Esso,46.150439,11.222691,bus,1,7,3
 mdb-3582,Trentino trasporti S.p.A.,e672,Lases. Pesa,46.14374,11.218679,bus,1,8,3
@@ -2541,7 +2541,7 @@ mdb-3582,Trentino trasporti S.p.A.,e676,Pergine V. Distr. Tamoil,46.065171,11.24
 mdb-3582,Trentino trasporti S.p.A.,e677,Zivignago,46.067277,11.252917,bus,4,26,0
 mdb-3582,Trentino trasporti S.p.A.,e678,Zivignago Cons.S.Orsola,46.070154,11.257157,bus,3,26,0
 mdb-3582,Trentino trasporti S.p.A.,e679,Canezza. Maso Sleifer,46.076277,11.269734,bus,3,26,0
-mdb-3582,Trentino trasporti S.p.A.,e68,Pozza di Fassa,46.427927,11.683273,bus,1,17,10
+mdb-3582,Trentino trasporti S.p.A.,e68,Pozza di Fassa,46.427927,11.683273,bus,1,15,10
 mdb-3582,Trentino trasporti S.p.A.,e682,Canezza,46.076975,11.274488,bus,3,20,0
 mdb-3582,Trentino trasporti S.p.A.,e683,Canezza. Difr. Al Sole,46.08015,11.275942,bus,3,17,0
 mdb-3582,Trentino trasporti S.p.A.,e684,Canezza. Maso Dràzeri,46.084558,11.277665,bus,2,19,0
@@ -2550,7 +2550,7 @@ mdb-3582,Trentino trasporti S.p.A.,e686,Mala. Loc.Agnoletti,46.088687,11.279789,
 mdb-3582,Trentino trasporti S.p.A.,e687,Mala,46.090561,11.281509,bus,1,14,0
 mdb-3582,Trentino trasporti S.p.A.,e688,S.Orsola. Loc.Mantovani,46.095744,11.289212,bus,1,14,0
 mdb-3582,Trentino trasporti S.p.A.,e689,Stefani,46.098591,11.294201,bus,1,14,0
-mdb-3582,Trentino trasporti S.p.A.,e69,Cavalese. Via Esterle,46.293123,11.457258,bus,7,48,25
+mdb-3582,Trentino trasporti S.p.A.,e69,Cavalese. Via Esterle,46.293123,11.457258,bus,7,47,25
 mdb-3582,Trentino trasporti S.p.A.,e690,S.Orsola. Loc.Bertoldi,46.102574,11.298238,bus,1,14,0
 mdb-3582,Trentino trasporti S.p.A.,e691,S. Orsola,46.107694,11.301876,bus,1,7,0
 mdb-3582,Trentino trasporti S.p.A.,e693,S.Orsola. Loc.Donadi,46.111675,11.306192,bus,1,13,0
@@ -2561,7 +2561,7 @@ mdb-3582,Trentino trasporti S.p.A.,e697,Fontanari. Maso Marcheli,46.119435,11.31
 mdb-3582,Trentino trasporti S.p.A.,e698,Fontanari,46.12117,11.316451,bus,1,13,0
 mdb-3582,Trentino trasporti S.p.A.,e699,Palù Del F. Redebus,46.130239,11.34091,bus,1,13,0
 mdb-3582,Trentino trasporti S.p.A.,e7,Laghetti,46.271949,11.23897,bus,1,3,3
-mdb-3582,Trentino trasporti S.p.A.,e70,Cavalese. Htl Garden,46.289338,11.447858,bus,5,27,19
+mdb-3582,Trentino trasporti S.p.A.,e70,Cavalese. Htl Garden,46.289338,11.447858,bus,5,26,19
 mdb-3582,Trentino trasporti S.p.A.,e700,Palu'del F. Loc. Sigismondi,46.129806,11.34449,bus,2,14,0
 mdb-3582,Trentino trasporti S.p.A.,e701,Palu' Del F. Htl Lagorai,46.129513,11.348871,bus,2,14,0
 mdb-3582,Trentino trasporti S.p.A.,e702,Palu' Del Fersina,46.129732,11.352863,bus,2,15,0
@@ -2582,8 +2582,8 @@ mdb-3582,Trentino trasporti S.p.A.,e719,Falcade. Chiesa,46.354317,11.86169,bus,1
 mdb-3582,Trentino trasporti S.p.A.,e72,Salorno-Salurn,46.240219,11.207185,bus,1,2,0
 mdb-3582,Trentino trasporti S.p.A.,e720,Falcade. Via Serafini,46.355063,11.866753,bus,1,0,0
 mdb-3582,Trentino trasporti S.p.A.,e721,Falcade,46.358375,11.87286,bus,1,0,0
-mdb-3582,Trentino trasporti S.p.A.,e722,Trento. Off.Conotter,46.075975,11.101119,bus,6,67,20
-mdb-3582,Trentino trasporti S.p.A.,e723,Trento. Via Brescia,46.070742,11.113498,bus,6,70,20
+mdb-3582,Trentino trasporti S.p.A.,e722,Trento. Off.Conotter,46.075975,11.101119,bus,6,67,21
+mdb-3582,Trentino trasporti S.p.A.,e723,Trento. Via Brescia,46.070742,11.113498,bus,6,70,21
 mdb-3582,Trentino trasporti S.p.A.,e724,Montevideo,46.08037,11.098519,bus,5,59,18
 mdb-3582,Trentino trasporti S.p.A.,e725,Cadine,46.088572,11.064983,bus,5,34,12
 mdb-3582,Trentino trasporti S.p.A.,e726,Terlago. Bivio,46.091545,11.055123,bus,5,57,18
@@ -2598,7 +2598,7 @@ mdb-3582,Trentino trasporti S.p.A.,e735,Padergnone. Case Enel,46.059535,10.98461
 mdb-3582,Trentino trasporti S.p.A.,e736,Due Laghi-Hotel Miralaghi,46.058851,10.979179,bus,3,36,17
 mdb-3582,Trentino trasporti S.p.A.,e737,Castel Toblino,46.056347,10.965435,bus,3,35,17
 mdb-3582,Trentino trasporti S.p.A.,e739,Sarche. Maso Caffaro,46.04581,10.945322,bus,1,18,8
-mdb-3582,Trentino trasporti S.p.A.,e74,Trento. Staz. Fs,46.072601,11.120053,bus,14,92,23
+mdb-3582,Trentino trasporti S.p.A.,e74,Trento. Staz. Fs,46.072601,11.120053,bus,14,91,23
 mdb-3582,Trentino trasporti S.p.A.,e740,Sarche. Bar Miravalle,46.044952,10.943916,bus,1,18,8
 mdb-3582,Trentino trasporti S.p.A.,e741,Comano Terme,46.041193,10.881908,bus,2,26,8
 mdb-3582,Trentino trasporti S.p.A.,e742,Ponte Arche Autostazione,46.035587,10.873615,bus,6,107,35
@@ -2614,7 +2614,7 @@ mdb-3582,Trentino trasporti S.p.A.,e752,Preore-Loc.Signor,46.04462,10.752411,bus
 mdb-3582,Trentino trasporti S.p.A.,e754,Zuclo Bivio-Segheria Tonello,46.038712,10.744444,bus,2,33,14
 mdb-3582,Trentino trasporti S.p.A.,e755,Bolbeno-Bivio,46.033969,10.735272,bus,2,33,14
 mdb-3582,Trentino trasporti S.p.A.,e756,Tione. Bar Arnò,46.034863,10.732479,bus,2,33,14
-mdb-3582,Trentino trasporti S.p.A.,e757,Tione. Autostazione,46.033131,10.726113,bus,4,129,62
+mdb-3582,Trentino trasporti S.p.A.,e757,Tione. Autostazione,46.033131,10.726113,bus,4,128,62
 mdb-3582,Trentino trasporti S.p.A.,e758,Tione-Via Circonvallaz.,46.040221,10.727471,bus,2,16,9
 mdb-3582,Trentino trasporti S.p.A.,e759,Verdesina Bivio,46.056996,10.716267,bus,2,16,9
 mdb-3582,Trentino trasporti S.p.A.,e760,Villa Rendena,46.062248,10.712321,bus,2,16,9
@@ -2654,40 +2654,40 @@ mdb-3582,Trentino trasporti S.p.A.,e791,M.Campiglio. Htl Lorenzetti,46.214136,10
 mdb-3582,Trentino trasporti S.p.A.,e792,M.Campiglio. Htl Betulla,46.220871,10.822454,bus,2,15,9
 mdb-3582,Trentino trasporti S.p.A.,e793,M.Campiglio. Pietra Gr.,46.224519,10.825377,bus,3,19,13
 mdb-3582,Trentino trasporti S.p.A.,e794,M.Campiglio. Laghetto,46.226018,10.827865,bus,3,19,13
-mdb-3582,Trentino trasporti S.p.A.,e795,M.Campiglio. Des Alpes,46.230343,10.827882,bus,3,41,27
+mdb-3582,Trentino trasporti S.p.A.,e795,M.Campiglio. Des Alpes,46.230343,10.827882,bus,3,40,27
 mdb-3582,Trentino trasporti S.p.A.,e796,M.Campiglio. Pradalago,46.23403,10.826075,bus,3,19,13
-mdb-3582,Trentino trasporti S.p.A.,e797,M.Campiglio. Htl Dahu,46.234408,10.823826,bus,2,22,14
-mdb-3582,Trentino trasporti S.p.A.,e798,M.Campiglio. Brenta Alta,46.231941,10.826142,bus,2,22,14
+mdb-3582,Trentino trasporti S.p.A.,e797,M.Campiglio. Htl Dahu,46.234408,10.823826,bus,2,21,14
+mdb-3582,Trentino trasporti S.p.A.,e798,M.Campiglio. Brenta Alta,46.231941,10.826142,bus,2,21,14
 mdb-3582,Trentino trasporti S.p.A.,e799,M.Campiglio. Biv. V.Nambino,46.235465,10.826424,bus,3,19,13
 mdb-3582,Trentino trasporti S.p.A.,e8,Egna-Neumarkt,46.315974,11.272446,bus,2,5,3
 mdb-3582,Trentino trasporti S.p.A.,e80,Gardolo. Bivio Spini,46.119077,11.106058,bus,4,18,2
 mdb-3582,Trentino trasporti S.p.A.,e800,Funivia Grostè,46.236312,10.835359,bus,3,19,13
 mdb-3582,Trentino trasporti S.p.A.,e801,Campo Carlo Magno,46.242978,10.840028,bus,3,19,13
-mdb-3582,Trentino trasporti S.p.A.,e803,Campo Carlo Magno,46.243224,10.840249,bus,2,22,14
-mdb-3582,Trentino trasporti S.p.A.,e804,Funivia Grostè,46.236409,10.83546,bus,2,22,14
-mdb-3582,Trentino trasporti S.p.A.,e807,M.Campiglio. Loc.Fontanella,46.208587,10.819858,bus,1,17,10
-mdb-3582,Trentino trasporti S.p.A.,e808,S.Antonio di M.-Mumble Fratè,46.200491,10.803661,bus,1,17,10
-mdb-3582,Trentino trasporti S.p.A.,e809,S.Antonio di Mavignola,46.191345,10.788899,bus,1,17,10
+mdb-3582,Trentino trasporti S.p.A.,e803,Campo Carlo Magno,46.243224,10.840249,bus,2,21,14
+mdb-3582,Trentino trasporti S.p.A.,e804,Funivia Grostè,46.236409,10.83546,bus,2,21,14
+mdb-3582,Trentino trasporti S.p.A.,e807,M.Campiglio. Loc.Fontanella,46.208587,10.819858,bus,1,16,10
+mdb-3582,Trentino trasporti S.p.A.,e808,S.Antonio di M.-Mumble Fratè,46.200491,10.803661,bus,1,16,10
+mdb-3582,Trentino trasporti S.p.A.,e809,S.Antonio di Mavignola,46.191345,10.788899,bus,1,16,10
 mdb-3582,Trentino trasporti S.p.A.,e81,Gardolo. Loc.Lamar,46.129072,11.109727,bus,1,12,2
-mdb-3582,Trentino trasporti S.p.A.,e811,S.Antonio di M. Punto Info Pab,46.190029,10.78559,bus,1,17,10
-mdb-3582,Trentino trasporti S.p.A.,e812,S.Antonio di M.-Biv.V.Nambr.,46.188255,10.778146,bus,1,17,10
-mdb-3582,Trentino trasporti S.p.A.,e813,S.Antonio di M.-Camping Faè,46.185658,10.778451,bus,1,17,10
-mdb-3582,Trentino trasporti S.p.A.,e814,Carisolo,46.169098,10.763888,bus,1,18,10
-mdb-3582,Trentino trasporti S.p.A.,e815,Pinzolo-Funivie,46.163722,10.76527,bus,1,18,10
-mdb-3582,Trentino trasporti S.p.A.,e816,Giustino-Hotel Royal,46.153492,10.766251,bus,1,18,10
-mdb-3582,Trentino trasporti S.p.A.,e817,Strembo-Bivio Bocenago,46.118148,10.752735,bus,1,18,10
-mdb-3582,Trentino trasporti S.p.A.,e818,Spiazzo Rend.-Conc.Cozzio,46.110693,10.747685,bus,1,18,10
-mdb-3582,Trentino trasporti S.p.A.,e819,Mortaso,46.106523,10.739582,bus,1,18,10
+mdb-3582,Trentino trasporti S.p.A.,e811,S.Antonio di M. Punto Info Pab,46.190029,10.78559,bus,1,16,10
+mdb-3582,Trentino trasporti S.p.A.,e812,S.Antonio di M.-Biv.V.Nambr.,46.188255,10.778146,bus,1,16,10
+mdb-3582,Trentino trasporti S.p.A.,e813,S.Antonio di M.-Camping Faè,46.185658,10.778451,bus,1,16,10
+mdb-3582,Trentino trasporti S.p.A.,e814,Carisolo,46.169098,10.763888,bus,1,17,10
+mdb-3582,Trentino trasporti S.p.A.,e815,Pinzolo-Funivie,46.163722,10.76527,bus,1,17,10
+mdb-3582,Trentino trasporti S.p.A.,e816,Giustino-Hotel Royal,46.153492,10.766251,bus,1,17,10
+mdb-3582,Trentino trasporti S.p.A.,e817,Strembo-Bivio Bocenago,46.118148,10.752735,bus,1,17,10
+mdb-3582,Trentino trasporti S.p.A.,e818,Spiazzo Rend.-Conc.Cozzio,46.110693,10.747685,bus,1,17,10
+mdb-3582,Trentino trasporti S.p.A.,e819,Mortaso,46.106523,10.739582,bus,1,17,10
 mdb-3582,Trentino trasporti S.p.A.,e82,Lavis. Via Cembra 16,46.143209,11.106615,bus,1,12,2
-mdb-3582,Trentino trasporti S.p.A.,e820,Spiazzo Rendena,46.102587,10.736819,bus,1,18,10
-mdb-3582,Trentino trasporti S.p.A.,e821,Borzago,46.098484,10.734349,bus,1,18,10
-mdb-3582,Trentino trasporti S.p.A.,e822,Pelugo-Artigianato,46.088019,10.725276,bus,1,18,10
-mdb-3582,Trentino trasporti S.p.A.,e823,Vigo Rendena-Biv.Val S.Val.,46.082367,10.722319,bus,1,18,10
-mdb-3582,Trentino trasporti S.p.A.,e824,Vigo Rendena,46.0789,10.719151,bus,1,18,10
-mdb-3582,Trentino trasporti S.p.A.,e825,Darè,46.075878,10.717462,bus,1,18,10
-mdb-3582,Trentino trasporti S.p.A.,e826,Iavrè,46.06884,10.711463,bus,1,18,10
-mdb-3582,Trentino trasporti S.p.A.,e827,Verdesina Bivio,46.056765,10.716636,bus,1,18,10
-mdb-3582,Trentino trasporti S.p.A.,e829,Tione-Via Circonvallaz.,46.040013,10.727516,bus,1,18,10
+mdb-3582,Trentino trasporti S.p.A.,e820,Spiazzo Rendena,46.102587,10.736819,bus,1,17,10
+mdb-3582,Trentino trasporti S.p.A.,e821,Borzago,46.098484,10.734349,bus,1,17,10
+mdb-3582,Trentino trasporti S.p.A.,e822,Pelugo-Artigianato,46.088019,10.725276,bus,1,17,10
+mdb-3582,Trentino trasporti S.p.A.,e823,Vigo Rendena-Biv.Val S.Val.,46.082367,10.722319,bus,1,17,10
+mdb-3582,Trentino trasporti S.p.A.,e824,Vigo Rendena,46.0789,10.719151,bus,1,17,10
+mdb-3582,Trentino trasporti S.p.A.,e825,Darè,46.075878,10.717462,bus,1,17,10
+mdb-3582,Trentino trasporti S.p.A.,e826,Iavrè,46.06884,10.711463,bus,1,17,10
+mdb-3582,Trentino trasporti S.p.A.,e827,Verdesina Bivio,46.056765,10.716636,bus,1,17,10
+mdb-3582,Trentino trasporti S.p.A.,e829,Tione-Via Circonvallaz.,46.040013,10.727516,bus,1,17,10
 mdb-3582,Trentino trasporti S.p.A.,e83,Lavis. Via Bresadola,46.143939,11.112485,bus,1,12,2
 mdb-3582,Trentino trasporti S.p.A.,e830,Terlago,46.097757,11.044737,bus,3,40,5
 mdb-3582,Trentino trasporti S.p.A.,e831,Covelo. Bivio,46.098388,11.022714,bus,2,33,4
@@ -2700,15 +2700,15 @@ mdb-3582,Trentino trasporti S.p.A.,e837,M. Terlago. Vallene,46.108947,11.042847,
 mdb-3582,Trentino trasporti S.p.A.,e838,M. Terlago. Htl 2 Laghi,46.112079,11.046116,bus,3,36,5
 mdb-3582,Trentino trasporti S.p.A.,e839,Cadine,46.088856,11.06451,bus,4,31,11
 mdb-3582,Trentino trasporti S.p.A.,e84,Lavis. Via Cembra 50,46.141936,11.11444,bus,1,20,5
-mdb-3582,Trentino trasporti S.p.A.,e841,Trento. Maso Pedrotti,46.07556,11.09822,bus,1,19,5
-mdb-3582,Trentino trasporti S.p.A.,e842,Trento. Loc. S.Antonio,46.069885,11.100436,bus,1,19,5
-mdb-3582,Trentino trasporti S.p.A.,e843,Sardagna-Maso Scala,46.069871,11.097745,bus,1,19,5
-mdb-3582,Trentino trasporti S.p.A.,e844,Sardagna,46.064849,11.097287,bus,1,19,5
-mdb-3582,Trentino trasporti S.p.A.,e845,Sardagna-Tornante Sp 85,46.071419,11.08698,bus,1,9,4
-mdb-3582,Trentino trasporti S.p.A.,e846,Candriai,46.065418,11.083405,bus,1,4,2
-mdb-3582,Trentino trasporti S.p.A.,e847,Candriai. Erica,46.063071,11.082257,bus,1,9,4
-mdb-3582,Trentino trasporti S.p.A.,e848,Centro Degasperi,46.05963,11.077753,bus,1,9,4
-mdb-3582,Trentino trasporti S.p.A.,e849,Vaneze-Bivio Prà Della Fava,46.056969,11.076345,bus,1,9,4
+mdb-3582,Trentino trasporti S.p.A.,e841,Trento. Maso Pedrotti,46.07556,11.09822,bus,1,19,7
+mdb-3582,Trentino trasporti S.p.A.,e842,Trento. Loc. S.Antonio,46.069885,11.100436,bus,1,19,7
+mdb-3582,Trentino trasporti S.p.A.,e843,Sardagna-Maso Scala,46.069871,11.097745,bus,1,19,7
+mdb-3582,Trentino trasporti S.p.A.,e844,Sardagna,46.064849,11.097287,bus,1,19,7
+mdb-3582,Trentino trasporti S.p.A.,e845,Sardagna-Tornante Sp 85,46.071419,11.08698,bus,1,9,6
+mdb-3582,Trentino trasporti S.p.A.,e846,Candriai,46.065418,11.083405,bus,1,4,3
+mdb-3582,Trentino trasporti S.p.A.,e847,Candriai. Erica,46.063071,11.082257,bus,1,9,6
+mdb-3582,Trentino trasporti S.p.A.,e848,Centro Degasperi,46.05963,11.077753,bus,1,9,6
+mdb-3582,Trentino trasporti S.p.A.,e849,Vaneze-Bivio Prà Della Fava,46.056969,11.076345,bus,1,9,6
 mdb-3582,Trentino trasporti S.p.A.,e85,Maso Franch,46.143817,11.118837,bus,1,20,5
 mdb-3582,Trentino trasporti S.p.A.,e850,Bolbeno-Bivio,46.034111,10.735531,bus,3,34,17
 mdb-3582,Trentino trasporti S.p.A.,e851,Zuclo Bivio-Segh. Tonello,46.038509,10.744192,bus,3,34,17
@@ -2728,17 +2728,17 @@ mdb-3582,Trentino trasporti S.p.A.,e868,Tione. Bar Arnò,46.034256,10.733255,bus
 mdb-3582,Trentino trasporti S.p.A.,e869,Sarche. Cassa Rurale,46.046415,10.952064,bus,3,48,17
 mdb-3582,Trentino trasporti S.p.A.,e87,Mosana,46.1544,11.137227,bus,1,20,5
 mdb-3582,Trentino trasporti S.p.A.,e870,Sarche. Centro Comm.,46.046439,10.952246,bus,3,46,18
-mdb-3582,Trentino trasporti S.p.A.,e871,Vaneze,46.051918,11.071935,bus,1,9,4
-mdb-3582,Trentino trasporti S.p.A.,e872,Vaneze-Sp.85,46.051411,11.069388,bus,1,9,4
-mdb-3582,Trentino trasporti S.p.A.,e873,Vaneze-Norge,46.049242,11.066657,bus,1,9,4
-mdb-3582,Trentino trasporti S.p.A.,e874,Vaneze-Baita Montesel,46.045839,11.065181,bus,1,4,2
-mdb-3582,Trentino trasporti S.p.A.,e875,Vaneze-Ex Snack Bar,46.044388,11.060835,bus,1,9,4
-mdb-3582,Trentino trasporti S.p.A.,e877,Viote. Parcheggio,46.021403,11.04117,bus,1,4,2
-mdb-3582,Trentino trasporti S.p.A.,e878,Vason,46.039194,11.058393,bus,1,9,4
-mdb-3582,Trentino trasporti S.p.A.,e879,Vaneze-Baita Montesel,46.046329,11.065046,bus,1,5,2
+mdb-3582,Trentino trasporti S.p.A.,e871,Vaneze,46.051918,11.071935,bus,1,9,6
+mdb-3582,Trentino trasporti S.p.A.,e872,Vaneze-Sp.85,46.051411,11.069388,bus,1,9,6
+mdb-3582,Trentino trasporti S.p.A.,e873,Vaneze-Norge,46.049242,11.066657,bus,1,9,6
+mdb-3582,Trentino trasporti S.p.A.,e874,Vaneze-Baita Montesel,46.045839,11.065181,bus,1,4,3
+mdb-3582,Trentino trasporti S.p.A.,e875,Vaneze-Ex Snack Bar,46.044388,11.060835,bus,1,9,6
+mdb-3582,Trentino trasporti S.p.A.,e877,Viote. Parcheggio,46.021403,11.04117,bus,1,4,4
+mdb-3582,Trentino trasporti S.p.A.,e878,Vason,46.039194,11.058393,bus,1,9,6
+mdb-3582,Trentino trasporti S.p.A.,e879,Vaneze-Baita Montesel,46.046329,11.065046,bus,1,5,3
 mdb-3582,Trentino trasporti S.p.A.,e88,Verla,46.157056,11.152525,bus,2,23,2
-mdb-3582,Trentino trasporti S.p.A.,e880,Candriai,46.065443,11.083975,bus,1,5,2
-mdb-3582,Trentino trasporti S.p.A.,e881,Trento. Loc.Conotter,46.076761,11.099985,bus,1,11,3
+mdb-3582,Trentino trasporti S.p.A.,e880,Candriai,46.065443,11.083975,bus,1,5,3
+mdb-3582,Trentino trasporti S.p.A.,e881,Trento. Loc.Conotter,46.076761,11.099985,bus,1,11,4
 mdb-3582,Trentino trasporti S.p.A.,e884,Zuclo,46.034159,10.747299,bus,1,4,0
 mdb-3582,Trentino trasporti S.p.A.,e885,Bolbeno,46.032566,10.737549,bus,1,6,0
 mdb-3582,Trentino trasporti S.p.A.,e887,Coltura,46.05827,10.793848,bus,1,5,0
@@ -2748,7 +2748,7 @@ mdb-3582,Trentino trasporti S.p.A.,e890,Montagne. Cort,46.050722,10.753625,bus,1
 mdb-3582,Trentino trasporti S.p.A.,e891,Montagne. Larzana,46.058444,10.751302,bus,1,8,0
 mdb-3582,Trentino trasporti S.p.A.,e892,Montagne. Binio,46.065608,10.755138,bus,1,8,0
 mdb-3582,Trentino trasporti S.p.A.,e894,Zuclo,46.034086,10.747093,bus,1,2,0
-mdb-3582,Trentino trasporti S.p.A.,e895,Pinzolo,46.157195,10.764398,bus,1,18,10
+mdb-3582,Trentino trasporti S.p.A.,e895,Pinzolo,46.157195,10.764398,bus,1,17,10
 mdb-3582,Trentino trasporti S.p.A.,e896,Fraveggio. Bivio,46.078617,10.993862,bus,3,14,0
 mdb-3582,Trentino trasporti S.p.A.,e897,Lon,46.084137,10.992651,bus,4,10,0
 mdb-3582,Trentino trasporti S.p.A.,e898,Ciago,46.089243,11.004839,bus,4,19,1
@@ -2760,7 +2760,7 @@ mdb-3582,Trentino trasporti S.p.A.,e901,Margone,46.068219,10.963861,bus,3,9,0
 mdb-3582,Trentino trasporti S.p.A.,e903,Ciago. Sp. 18 Civ.1,46.089161,11.008005,bus,3,9,1
 mdb-3582,Trentino trasporti S.p.A.,e905,Margone. Bivio,46.06794,10.97381,bus,3,8,0
 mdb-3582,Trentino trasporti S.p.A.,e906,Lon. Rist. Fior di Roccia,46.084858,10.991603,bus,4,8,0
-mdb-3582,Trentino trasporti S.p.A.,e909,Borgo Valsugana-C.Intermodale,46.052462,11.463491,bus,10,158,19
+mdb-3582,Trentino trasporti S.p.A.,e909,Borgo Valsugana-C.Intermodale,46.052462,11.463491,bus,10,157,19
 mdb-3582,Trentino trasporti S.p.A.,e91,Ville di Giovo,46.165786,11.157337,bus,1,15,0
 mdb-3582,Trentino trasporti S.p.A.,e910,Borgo V. Ospedale,46.056442,11.464237,bus,5,91,10
 mdb-3582,Trentino trasporti S.p.A.,e911,Borgo V. Valli,46.055485,11.469818,bus,5,69,10

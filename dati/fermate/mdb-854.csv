@@ -702,10 +702,8 @@ mdb-854,Azienda Trasporti Automobilistici Pubblici delle Province di Biella e Ve
 mdb-854,Azienda Trasporti Automobilistici Pubblici delle Province di Biella e Vercelli (ATAP),048AM,CIGLIANO VIA ROMA 54 ANG. VIA BERTAZZI,45.305676,8.027715,bus,2,9,0
 mdb-854,Azienda Trasporti Automobilistici Pubblici delle Province di Biella e Vercelli (ATAP),048AN,CIGLIANO VIA ROMA 17,45.305932,8.027708,bus,1,7,0
 mdb-854,Azienda Trasporti Automobilistici Pubblici delle Province di Biella e Vercelli (ATAP),048AO,CIGLIANO C.SO D'ANNUNZIO 115,45.306389,8.015556,bus,1,3,0
-mdb-854,Azienda Trasporti Automobilistici Pubblici delle Province di Biella e Vercelli (ATAP),048AP,CIGLIANO C.SO D'ANNUNZIO 116,45.306667,8.016389,bus,1,1,0
 mdb-854,Azienda Trasporti Automobilistici Pubblici delle Province di Biella e Vercelli (ATAP),048AQ,CIGLIANO FR.BIV. FRAZ.LOTTI,45.295,8.002778,bus,1,3,0
-mdb-854,Azienda Trasporti Automobilistici Pubblici delle Province di Biella e Vercelli (ATAP),048AR,CIGLIANO BIV. FRAZ.LOTTI,45.294722,8.002778,bus,1,1,0
-mdb-854,Azienda Trasporti Automobilistici Pubblici delle Province di Biella e Vercelli (ATAP),048AS,CIGLIANO VIA XX SETTEMBRE 66,45.309515,8.016185,bus,1,19,2
+mdb-854,Azienda Trasporti Automobilistici Pubblici delle Province di Biella e Vercelli (ATAP),048AS,CIGLIANO VIA XX SETTEMBRE 66,45.309515,8.016185,bus,1,20,2
 mdb-854,Azienda Trasporti Automobilistici Pubblici delle Province di Biella e Vercelli (ATAP),050AA,COGGIOLA VIA GARIBALDI (MUNICIPIO),45.684961,8.185076,bus,4,23,0
 mdb-854,Azienda Trasporti Automobilistici Pubblici delle Province di Biella e Vercelli (ATAP),050AC,COGGIOLA VIA GARIBALDI 86,45.684423,8.187639,bus,4,23,0
 mdb-854,Azienda Trasporti Automobilistici Pubblici delle Province di Biella e Vercelli (ATAP),050AE,COGGIOLA REG.GABBIETTO VIA CREVACUORE42,45.682065,8.19381,bus,4,23,0
@@ -1096,7 +1094,7 @@ mdb-854,Azienda Trasporti Automobilistici Pubblici delle Province di Biella e Ve
 mdb-854,Azienda Trasporti Automobilistici Pubblici delle Province di Biella e Vercelli (ATAP),091AG,MONCRIVELLO VIA CIGLIANO FR.CASCINA AURO,45.324444,8.01,bus,4,17,1
 mdb-854,Azienda Trasporti Automobilistici Pubblici delle Province di Biella e Vercelli (ATAP),091AH,MONCRIVELLO VIA CIGLIANO 36 CASCINA AUR,45.324167,8.010278,bus,3,15,1
 mdb-854,Azienda Trasporti Automobilistici Pubblici delle Province di Biella e Vercelli (ATAP),091AI,MONCRIVELLO SP. FR.BIV. S.TROMPONE,45.311217,7.992222,bus,1,7,1
-mdb-854,Azienda Trasporti Automobilistici Pubblici delle Province di Biella e Vercelli (ATAP),091AJ,MONCRIVELLO SP. BIV. S.TROMPONE,45.311111,7.991944,bus,1,12,1
+mdb-854,Azienda Trasporti Automobilistici Pubblici delle Province di Biella e Vercelli (ATAP),091AJ,MONCRIVELLO SP. BIV. S.TROMPONE,45.311111,7.991944,bus,1,13,1
 mdb-854,Azienda Trasporti Automobilistici Pubblici delle Province di Biella e Vercelli (ATAP),092AA,MONGRANDO SP338 BIVIO CURANUOVA,45.531621,8.010739,bus,1,11,0
 mdb-854,Azienda Trasporti Automobilistici Pubblici delle Province di Biella e Vercelli (ATAP),092AB,MONGRANDO SP338 FR.BIVIO CURANUOVA,45.531815,8.010869,bus,1,12,0
 mdb-854,Azienda Trasporti Automobilistici Pubblici delle Province di Biella e Vercelli (ATAP),092AC,MONGRANDO VIA PROV. CASCINA GALLI,45.526897,8.010419,bus,1,10,0
@@ -2233,12 +2231,12 @@ mdb-854,Azienda Trasporti Automobilistici Pubblici delle Province di Biella e Ve
 mdb-854,Azienda Trasporti Automobilistici Pubblici delle Province di Biella e Vercelli (ATAP),181AO,VILLARBOIT BIVIO PER SAN MARCO ANDATA,45.444376,8.329628,bus,1,1,0
 mdb-854,Azienda Trasporti Automobilistici Pubblici delle Province di Biella e Vercelli (ATAP),181AP,VILLARBOIT BUSONENGO FR.CHIESA,45.409644,8.324311,bus,1,1,0
 mdb-854,Azienda Trasporti Automobilistici Pubblici delle Province di Biella e Vercelli (ATAP),182AA,VILLAREGGIA GERBIDO VIA RONDISSONEFR.45,45.286944,7.976111,bus,1,5,1
-mdb-854,Azienda Trasporti Automobilistici Pubblici delle Province di Biella e Vercelli (ATAP),182AB,VILLAREGGIA GERBIDO VIA RONDISSONE 45,45.287222,7.976111,bus,1,10,1
+mdb-854,Azienda Trasporti Automobilistici Pubblici delle Province di Biella e Vercelli (ATAP),182AB,VILLAREGGIA GERBIDO VIA RONDISSONE 45,45.287222,7.976111,bus,1,11,1
 mdb-854,Azienda Trasporti Automobilistici Pubblici delle Province di Biella e Vercelli (ATAP),182AC,VILLAREGGIA ROCCA VIA RONDISSONE BIVIO,45.275556,7.982778,bus,1,8,1
 mdb-854,Azienda Trasporti Automobilistici Pubblici delle Province di Biella e Vercelli (ATAP),182AD,VILLAREGGIA ROCCA SS11/VIA RONDISSONE,45.275278,7.982222,bus,1,11,1
 mdb-854,Azienda Trasporti Automobilistici Pubblici delle Province di Biella e Vercelli (ATAP),182AE,VILLAREGGIA MAZZE'ROCCA INF. SS.11 KM.35,45.269444,7.979444,bus,1,19,2
 mdb-854,Azienda Trasporti Automobilistici Pubblici delle Province di Biella e Vercelli (ATAP),182AG,VILLAREGGIA P.ZA GUIDO VALLERO,45.310044,7.977115,bus,2,8,1
-mdb-854,Azienda Trasporti Automobilistici Pubblici delle Province di Biella e Vercelli (ATAP),182AH,VILLAREGGIA P.ZA GUIDO VALLERO,45.31015,7.976987,bus,2,14,1
+mdb-854,Azienda Trasporti Automobilistici Pubblici delle Province di Biella e Vercelli (ATAP),182AH,VILLAREGGIA P.ZA GUIDO VALLERO,45.31015,7.976987,bus,2,15,1
 mdb-854,Azienda Trasporti Automobilistici Pubblici delle Province di Biella e Vercelli (ATAP),183AA,VIVERONE SP228 24 (FR. TABACCHI),45.421956,8.053829,bus,2,19,0
 mdb-854,Azienda Trasporti Automobilistici Pubblici delle Province di Biella e Vercelli (ATAP),183AB,VIVERONE SP228/V.UMBERTO (BIV.MUNICIPIO),45.424654,8.050269,bus,2,19,0
 mdb-854,Azienda Trasporti Automobilistici Pubblici delle Province di Biella e Vercelli (ATAP),183AC,VIVERONE SP228 (FR.ENEL),45.430689,8.039962,bus,2,19,0
